@@ -5,6 +5,13 @@ from ..models import Candidate
 from .base import collect, parse_iso, strip_html
 
 MODELS = "https://huggingface.co/api/models"
+_DERIVATIVE_PREFIXES = ("base_model:finetune:", "base_model:quantized:", "base_model:adapter:", "base_model:merge:")
+
+
+def _is_derivative(tags: list[str]) -> bool:
+    """Quantizations, finetunes, adapters and merges flood trending lists; keep original releases."""
+    return "gguf" in tags or any(t.startswith(_DERIVATIVE_PREFIXES) for t in tags)
+
 PAPERS = "https://huggingface.co/api/daily_papers"
 
 
@@ -14,7 +21,7 @@ def _models(cfg: dict, http: HttpClient, now: datetime) -> list[Candidate]:
         raise FetchError("huggingface models: unexpected payload")
     out = []
     for m in data:
-        if not isinstance(m, dict) or not m.get("id"):
+        if not isinstance(m, dict) or not m.get("id") or _is_derivative(m.get("tags") or []):
             continue
         hint = ", ".join(filter(None, [m.get("pipeline_tag"), *(m.get("tags") or [])[:10]]))
         out.append(Candidate(
