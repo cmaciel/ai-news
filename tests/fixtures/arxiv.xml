@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>arXiv Query</title>
+  <entry>
+    <id>http://arxiv.org/abs/2512.01234v1</id>
+    <title>Sparse Attention at Scale</title>
+    <summary>We cut KV cache 4x.</summary>
+    <published>2026-12-07T10:00:00Z</published>
+    <link href="http://arxiv.org/abs/2512.01234v1" rel="alternate" type="text/html"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.05555v1</id>
+    <summary>No title here.</summary>
+    <published>2026-12-07T11:00:00Z</published>
+  </entry>
+</feed>

@@ -1,0 +1,4 @@
+[
+  {"id": "Qwen/Qwen4", "likes": 850, "downloads": 120000, "pipeline_tag": "text-generation", "tags": ["transformers", "moe"]},
+  {"likes": 5, "downloads": 10}
+]

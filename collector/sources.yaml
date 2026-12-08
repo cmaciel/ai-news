@@ -18,11 +18,9 @@ weights:                # multiplied by ln(1 + signal)
 source_bonus:           # keyed by Candidate.source; lets lab posts pass with no social signal
   OpenAI: 4.0
   Google DeepMind: 4.0
-  Meta AI: 4.0
   Mistral: 4.0
   NVIDIA: 3.0
   Hugging Face Blog: 3.0
-  Anthropic: 4.0
   The Decoder: 1.0
   MarkTechPost: 1.0
   Import AI: 1.5
@@ -44,14 +42,12 @@ sources:
     categories: [cs.LG, cs.CL, cs.AI]
     max_results: 100
   rss:
-    feeds:                # every URL is verified (or dropped) in Task 6
-      - {name: OpenAI, url: "https://openai.com/news/rss.xml"}                          # verify
-      - {name: Google DeepMind, url: "https://deepmind.google/blog/rss.xml"}            # verify
-      - {name: Meta AI, url: "https://ai.meta.com/blog/rss/"}                           # verify
-      - {name: Mistral, url: "https://mistral.ai/rss.xml"}                              # verify
-      - {name: NVIDIA, url: "https://developer.nvidia.com/blog/feed"}                   # verify
-      - {name: Hugging Face Blog, url: "https://huggingface.co/blog/feed.xml"}          # verify
-      - {name: Anthropic, url: "https://www.anthropic.com/rss.xml"}                     # verify
-      - {name: The Decoder, url: "https://the-decoder.com/feed/"}                       # verify
-      - {name: MarkTechPost, url: "https://www.marktechpost.com/feed/"}                 # verify
-      - {name: Import AI, url: "https://importai.substack.com/feed"}                    # verify
+    feeds:                # all URLs verified live 2026-12-08; Meta AI and Anthropic have no working feed
+      - {name: OpenAI, url: "https://openai.com/news/rss.xml"}
+      - {name: Google DeepMind, url: "https://deepmind.google/blog/rss.xml"}
+      - {name: Mistral, url: "https://mistral.ai/rss.xml"}
+      - {name: NVIDIA, url: "https://developer.nvidia.com/blog/feed"}
+      - {name: Hugging Face Blog, url: "https://huggingface.co/blog/feed.xml"}
+      - {name: The Decoder, url: "https://the-decoder.com/feed/"}
+      - {name: MarkTechPost, url: "https://www.marktechpost.com/feed/"}
+      - {name: Import AI, url: "https://importai.substack.com/feed"}

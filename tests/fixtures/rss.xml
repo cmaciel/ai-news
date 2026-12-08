@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel><title>Lab Blog</title>
+  <item><title>Introducing Model X</title><link>https://lab.example/model-x</link>
+    <description>&lt;p&gt;Model X is a &lt;b&gt;new&lt;/b&gt; reasoning model.&lt;/p&gt;</description>
+    <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate></item>
+  <item><title>No link entry</title><pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate></item>
+  <item><title>No date entry</title><link>https://lab.example/nodate</link></item>
+</channel></rss>

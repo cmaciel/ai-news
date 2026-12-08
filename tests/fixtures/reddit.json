@@ -1,0 +1,6 @@
+{"data": {"children": [
+  {"data": {"title": "Qwen 4 weights are up", "url": "https://huggingface.co/Qwen/Qwen4", "score": 1200, "num_comments": 340, "permalink": "/r/LocalLLaMA/comments/abc/qwen_4/", "created_utc": 1796726400, "is_self": false, "selftext": ""}},
+  {"data": {"title": "Discussion: is KV cache quantization worth it?", "url": "https://www.reddit.com/r/LocalLLaMA/comments/def/kv/", "score": 90, "num_comments": 45, "permalink": "/r/LocalLLaMA/comments/def/kv/", "created_utc": 1796730000, "is_self": true, "selftext": "I benchmarked KV cache quantization."}},
+  {"data": {"score": 70, "permalink": "/r/LocalLLaMA/comments/ghi/x/", "created_utc": 1796730000}},
+  {"data": {"title": "Low score post", "url": "https://example.com/low", "score": 3, "num_comments": 0, "permalink": "/r/LocalLLaMA/comments/jkl/low/", "created_utc": 1796730000, "is_self": false}}
+]}}
