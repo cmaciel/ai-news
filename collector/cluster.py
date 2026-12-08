@@ -10,6 +10,10 @@ def _norm_title(title: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", title.lower())).strip()
 
 
+def _numbers(title: str) -> frozenset[str]:
+    return frozenset(re.findall(r"\d+(?:\.\d+)?", title))
+
+
 def cluster_candidates(cands: list[Candidate], title_threshold: float = 0.85) -> list[Cluster]:
     parent = list(range(len(cands)))
 
@@ -31,9 +35,12 @@ def cluster_candidates(cands: list[Candidate], title_threshold: float = 0.85) ->
             by_url[key] = i
 
     titles = [_norm_title(c.title) for c in cands]
+    numbers = [_numbers(c.title) for c in cands]  # "Llama 4" and "Llama 5" are different stories
     for i in range(len(cands)):
         for j in range(i + 1, len(cands)):
-            if find(i) != find(j) and SequenceMatcher(None, titles[i], titles[j]).ratio() >= title_threshold:
+            if find(i) == find(j) or numbers[i] != numbers[j]:
+                continue
+            if SequenceMatcher(None, titles[i], titles[j]).ratio() >= title_threshold:
                 union(i, j)
 
     groups: dict[int, list[Candidate]] = {}

@@ -36,14 +36,19 @@ def validate_feed(d: dict) -> None:
                 raise ValueError(f"feed item {n}: malformed source entry")
 
 
-def write_feed(path: str, d: dict) -> None:
-    validate_feed(d)
+def write_json_atomic(path: str, obj) -> None:
     directory = os.path.dirname(os.path.abspath(path))
+    os.makedirs(directory, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=directory, suffix=".tmp")
     try:
         with os.fdopen(fd, "w") as f:
-            json.dump(d, f, indent=2, ensure_ascii=False)
+            json.dump(obj, f, indent=2, ensure_ascii=False)
         os.replace(tmp, path)
     except BaseException:
         os.unlink(tmp)
         raise
+
+
+def write_feed(path: str, d: dict) -> None:
+    validate_feed(d)
+    write_json_atomic(path, d)

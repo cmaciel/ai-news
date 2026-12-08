@@ -59,3 +59,9 @@ def test_signal_only_never_primary():
     assert len(clusters) == 1
     assert clusters[0].primary.source == "Hacker News"
     assert not clusters[0].primary.signal_only
+
+
+def test_titles_differing_only_in_numbers_stay_separate():
+    a = cand("RSS A", "Meta releases Llama 4 with open weights", "https://a.example/1")
+    b = cand("RSS B", "Meta releases Llama 5 with open weights", "https://b.example/2")
+    assert len(cluster_candidates([a, b])) == 2
