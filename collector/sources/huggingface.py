@@ -23,14 +23,12 @@ def _models(cfg: dict, http: HttpClient, now: datetime) -> list[Candidate]:
     for m in data:
         if not isinstance(m, dict) or not m.get("id") or _is_derivative(m.get("tags") or []):
             continue
-        hint = ", ".join(filter(None, [m.get("pipeline_tag"), *(m.get("tags") or [])[:10]]))
         out.append(Candidate(
             source="Hugging Face",
             title=m["id"],
             url=f"https://huggingface.co/{m['id']}",
             published=now,  # observed trending now; the model itself may be older
             signals={"hf_likes": float(m.get("likes") or 0), "hf_downloads": float(m.get("downloads") or 0)},
-            text_hint=hint,
         ))
     return out
 

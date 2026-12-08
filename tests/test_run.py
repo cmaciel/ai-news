@@ -203,3 +203,28 @@ def test_execute_success_writes_valid_feed_and_seen(tmp_path):
     assert code == 0
     validate_feed(json.loads((data / "feed.json").read_text()))
     assert len(json.loads((data / "seen.json").read_text())) == 2
+
+
+# ---- review fixes
+def test_story_keeps_one_id_and_one_item_when_earliest_member_ages_out():
+    older = cand("OpenAI releases GPT-6 with longer context", url="https://openai.example/gpt-6",
+                 hours_ago=45, source="OpenAI", points=0)
+    newer = cand("OpenAI releases GPT-6 with longer context window", url="https://techsite.example/gpt6",
+                 hours_ago=10, points=900)
+    s1, s2 = FakeSummarizer(), FakeSummarizer()
+    cfg = make_cfg(source_bonus={"OpenAI": 4.0})
+    first = run(cfg=cfg, fs=fetchers(a=[older, newer]), summ=s1)
+    assert len(first.feed["items"]) == 1
+    later = run(cfg=cfg, fs=fetchers(a=[older, newer]), summ=s2, seen=first.seen, now=NOW + timedelta(hours=20))
+    assert s2.calls == []  # the first member is now outside the window; same story, not re-summarized
+    assert [i["id"] for i in later.feed["items"]] == [i["id"] for i in first.feed["items"]]
+
+
+def test_republished_candidate_score_decays_across_runs():
+    def observed(now):  # like HF trending / GitHub: "published" is always the moment of observation
+        return Candidate("Hugging Face", "org/new-model", "https://huggingface.co/org/new-model", now,
+                         {"hn_points": 100.0}, text_hint=LONG)
+    first = run(fs=fetchers(hf=[observed(NOW)]))
+    later_now = NOW + timedelta(hours=40)  # > one half-life (36h)
+    second = run(fs=fetchers(hf=[observed(later_now)]), seen=first.seen, now=later_now)
+    assert second.feed["items"][0]["score"] < 0.6 * first.feed["items"][0]["score"]

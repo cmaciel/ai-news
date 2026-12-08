@@ -16,6 +16,7 @@ from .filters import is_howto
 from .models import Candidate, Cluster
 from .rank import score
 from .summarize import MIN_TEXT_CHARS, SummarizerAPIError
+from .urls import canonicalize_url
 
 SEEN_RETENTION_DAYS = 14
 _SIGNAL_LABELS = [("hn_points", "pts"), ("reddit_score", "upvotes"), ("gh_stars", "stars"), ("hf_likes", "likes")]
@@ -69,7 +70,23 @@ def _sources(cluster: Cluster) -> list[dict]:
     return out
 
 
-def prepare(cfg: Config, now: datetime, fetchers: dict[str, Callable[[], list[Candidate]]]) -> Prepared:
+def _member_urls(cluster: Cluster) -> set[str]:
+    return {canonicalize_url(c.url) for c in cluster.candidates}
+
+
+def _url_index(seen: dict) -> dict[str, str]:
+    """canonical member URL -> seen id, so a story keeps its id when its earliest member ages out."""
+    return {u: cid for cid, e in seen.items() for u in e.get("urls", [])}
+
+
+def _match(cluster: Cluster, seen: dict, index: dict[str, str]) -> str | None:
+    if cluster.id in seen:
+        return cluster.id
+    return next((index[u] for u in sorted(_member_urls(cluster)) if u in index), None)
+
+
+def prepare(cfg: Config, now: datetime, fetchers: dict[str, Callable[[], list[Candidate]]],
+            seen: dict | None = None) -> Prepared:
     cands: list[Candidate] = []
     ok, failed = 0, []
     for name, fetch in fetchers.items():
@@ -91,7 +108,16 @@ def prepare(cfg: Config, now: datetime, fetchers: dict[str, Callable[[], list[Ca
     stats["clusters"] = len(clusters)
     clusters = [c for c in clusters if not all(x.signal_only for x in c.candidates)]
     stats["after_signal_only"] = len(clusters)
-    scored = [(c, score(c, cfg.weights, cfg.source_bonus, cfg.half_life_hours, now)) for c in clusters]
+    seen = seen or {}
+    index = _url_index(seen)
+
+    def scored_cluster(c: Cluster) -> tuple[Cluster, float]:
+        # Sources that stamp "published = now" (HF trending, GitHub) must still age: decay from the first sighting.
+        cid = _match(c, seen, index)
+        origin = min(_parse(seen[cid]["first_seen"]), c.first_seen) if cid else None
+        return c, score(c, cfg.weights, cfg.source_bonus, cfg.half_life_hours, now, first_seen=origin)
+
+    scored = [scored_cluster(c) for c in clusters]
     scored = sorted((cs for cs in scored if cs[1] >= cfg.min_score), key=lambda cs: cs[1], reverse=True)
     stats["after_score_floor"] = len(scored)
     return Prepared(scored, stats, ok, failed)
@@ -113,13 +139,17 @@ def run_pipeline(
     seen: dict,
     prev_feed: dict | None,
 ) -> PipelineResult:
-    prep = prepare(cfg, now, fetchers)
+    prep = prepare(cfg, now, fetchers, seen)
     seen = copy.deepcopy(seen)
+    index = _url_index(seen)
     llm_calls = api_failures = 0
     for cluster, sc in prep.clusters:
-        entry = seen.get(cluster.id)
-        if entry is not None:  # known: refresh traction only, never re-summarize
-            entry.update(score=sc, scored_at=_iso(now), last_seen=_iso(now), sources=_sources(cluster))
+        cid = _match(cluster, seen, index)
+        if cid is not None:  # known story: refresh traction only, never re-summarize
+            entry = seen[cid]
+            urls = sorted(set(entry.get("urls", [])) | _member_urls(cluster))
+            entry.update(score=sc, scored_at=_iso(now), last_seen=_iso(now), sources=_sources(cluster), urls=urls)
+            index.update({u: cid for u in urls})
             continue
         if llm_calls >= cfg.max_llm_calls:
             continue
@@ -139,8 +169,9 @@ def run_pipeline(
             "include": summary.include, "category": summary.category, "title": summary.title,
             "summary": summary.summary, "reason_excluded": summary.reason_excluded, "url": cluster.url,
             "first_seen": _iso(cluster.first_seen), "last_seen": _iso(now), "scored_at": _iso(now),
-            "score": sc, "sources": _sources(cluster),
+            "score": sc, "sources": _sources(cluster), "urls": sorted(_member_urls(cluster)),
         }
+        index.update({u: cluster.id for u in seen[cluster.id]["urls"]})
     if llm_calls and api_failures == llm_calls:
         raise PipelineFailed("every LLM call failed; keeping the previous feed")
 
@@ -209,7 +240,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.dry_run:
         try:
-            prep = prepare(cfg, now, fetchers)
+            prep = prepare(cfg, now, fetchers, _load_json(os.path.join(args.data, 'seen.json')) or {})
         except PipelineFailed as e:
             print(f"PIPELINE FAILED: {e}", file=sys.stderr)
             return 1

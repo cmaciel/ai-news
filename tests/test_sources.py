@@ -84,6 +84,7 @@ def test_huggingface_parses_models_and_papers():
     assert set(by_url) == {"https://huggingface.co/Qwen/Qwen4", "https://arxiv.org/abs/2512.01234"}
     m = by_url["https://huggingface.co/Qwen/Qwen4"]
     assert m.signals == {"hf_likes": 850, "hf_downloads": 120000} and m.published == NOW
+    assert m.text_hint == ""  # a tag list is not article text and must never be summarized as one
     # quantized / finetune / adapter / merge / gguf derivatives are dropped; only original releases remain
     assert not any("Qwen4-" in u or "plain-gguf" in u for u in by_url)
     assert by_url["https://arxiv.org/abs/2512.01234"].signals == {"hf_likes": 77}
