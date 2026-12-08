@@ -1,0 +1,57 @@
+# Tunables and sources for the AI news digest. Edit freely; no code changes needed.
+window_hours: 48
+feed_size: 40
+min_score: 3.0          # clusters scoring below this are dropped before any LLM call
+half_life_hours: 36     # score halves every this many hours
+max_llm_calls: 60       # hard cap per run
+min_sources_ok: 3       # fewer successful sources than this => keep previous feed
+
+weights:                # multiplied by ln(1 + signal)
+  hn_points: 1.0
+  hn_comments: 0.5
+  reddit_score: 0.8
+  reddit_comments: 0.4
+  gh_stars: 0.7
+  hf_likes: 0.9
+  hf_downloads: 0.3
+
+source_bonus:           # keyed by Candidate.source; lets lab posts pass with no social signal
+  OpenAI: 4.0
+  Google DeepMind: 4.0
+  Meta AI: 4.0
+  Mistral: 4.0
+  NVIDIA: 3.0
+  Hugging Face Blog: 3.0
+  Anthropic: 4.0
+  The Decoder: 1.0
+  MarkTechPost: 1.0
+  Import AI: 1.5
+
+sources:
+  hackernews:
+    queries: [llm, "language model", gpt, claude, llama, transformer, inference, quantization, diffusion, "open weights"]
+    min_points: 20
+  reddit:
+    subreddits: [LocalLLaMA, MachineLearning]
+    min_score: 50
+  huggingface:
+    models_limit: 50
+  github:
+    topics: [llm, inference, quantization, transformers, "machine-learning"]
+    created_within_days: 14
+    min_stars: 100
+  arxiv:
+    categories: [cs.LG, cs.CL, cs.AI]
+    max_results: 100
+  rss:
+    feeds:                # every URL is verified (or dropped) in Task 6
+      - {name: OpenAI, url: "https://openai.com/news/rss.xml"}                          # verify
+      - {name: Google DeepMind, url: "https://deepmind.google/blog/rss.xml"}            # verify
+      - {name: Meta AI, url: "https://ai.meta.com/blog/rss/"}                           # verify
+      - {name: Mistral, url: "https://mistral.ai/rss.xml"}                              # verify
+      - {name: NVIDIA, url: "https://developer.nvidia.com/blog/feed"}                   # verify
+      - {name: Hugging Face Blog, url: "https://huggingface.co/blog/feed.xml"}          # verify
+      - {name: Anthropic, url: "https://www.anthropic.com/rss.xml"}                     # verify
+      - {name: The Decoder, url: "https://the-decoder.com/feed/"}                       # verify
+      - {name: MarkTechPost, url: "https://www.marktechpost.com/feed/"}                 # verify
+      - {name: Import AI, url: "https://importai.substack.com/feed"}                    # verify
