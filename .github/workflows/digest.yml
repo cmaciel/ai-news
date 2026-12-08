@@ -1,0 +1,65 @@
+name: digest
+
+on:
+  schedule:
+    # UTC. 12:00 / 18:00 / 00:00 UTC = 07:00 / 13:00 / 19:00 US Eastern in winter (an hour earlier on the clock in summer).
+    - cron: "0 12,18,0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit data/feed.json and data/seen.json
+  pages: write
+  id-token: write
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install .
+
+      # Exits 1 (and leaves data/ untouched) when the run cannot produce a trustworthy feed;
+      # later steps are then skipped, so the previously deployed site stays up.
+      - name: Collect and summarize
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m collector.run --config collector/sources.yaml --data data
+
+      - name: Commit data (also keeps the schedule alive)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "data: update digest"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -r site/. _site/
+          rm -rf _site/test
+          cp data/feed.json _site/feed.json
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
