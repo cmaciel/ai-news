@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AI News Digest</title>
+  <meta name="description" content="Trends and releases in AI models, architectures, optimization and deployment.">
+  <meta name="theme-color" content="#0f1720" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>AI News Digest</h1>
+    <p id="updated" class="updated" aria-live="polite">Loading…</p>
+    <nav id="chips" class="chips" aria-label="Filter by category"></nav>
+  </header>
+  <main>
+    <p id="status" class="status" role="status" hidden></p>
+    <ol id="list" class="list"></ol>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
