@@ -3,7 +3,7 @@ window_hours: 48
 feed_size: 40
 min_score: 3.0          # clusters scoring below this are dropped before any LLM call
 half_life_hours: 36     # score halves every this many hours
-max_llm_calls: 60       # hard cap per run
+max_llm_calls: 80       # hard cap per run
 min_sources_ok: 3       # fewer successful sources than this => keep previous feed
 
 weights:                # multiplied by ln(1 + signal)
