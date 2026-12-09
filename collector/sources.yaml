@@ -27,6 +27,8 @@ source_bonus:           # keyed by Candidate.source; lets lab posts pass with no
   Bloomberg News: 3.5
   Wccftech: 3.5
   Yahoo: 3.5
+  The Robot Report: 4.0   # robotics-only feeds: everything in them is on topic, no keywords needed
+  IEEE Spectrum Robotics: 4.0
 
 sources:
   hackernews:
@@ -48,6 +50,8 @@ sources:
       - {name: The Decoder, url: "https://the-decoder.com/feed/"}
       - {name: MarkTechPost, url: "https://www.marktechpost.com/feed/"}
       - {name: Import AI, url: "https://importai.substack.com/feed"}
+      - {name: The Robot Report, url: "https://www.therobotreport.com/feed/"}
+      - {name: IEEE Spectrum Robotics, url: "https://spectrum.ieee.org/feeds/topic/robotics.rss"}
       # General-news outlets: keep only entries that mention one of these words (whole-word, case-insensitive).
       - name: Tom's Hardware
         url: "https://www.tomshardware.com/feeds/all"
