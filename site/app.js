@@ -26,34 +26,45 @@ function renderChips() {
   }
 }
 
+function el(tag, props = {}) {
+  return Object.assign(document.createElement(tag), props);
+}
+
+// Collapsed: tag, title, source line and a small picture. Expanded: full picture, summary, link to the article.
 function card(item) {
-  const li = document.createElement("li");
-  li.className = "card";
-  const tag = Object.assign(document.createElement("span"), { className: "tag", textContent: categoryLabel(item.category) });
-  const h2 = Object.assign(document.createElement("h2"), { textContent: item.title });
-  const p = Object.assign(document.createElement("p"), { textContent: item.summary });
-  const meta = document.createElement("div");
-  meta.className = "meta";
-  meta.append(Object.assign(document.createElement("span"), { textContent: sourceLine(item.sources ?? []) }));
+  const li = el("li", { className: "card" });
+  const details = el("details");
+  const head = el("summary", { className: "head" });
+  const text = el("div", { className: "headtext" });
+  text.append(
+    el("span", { className: "tag", textContent: categoryLabel(item.category) }),
+    el("h2", { textContent: item.title }),
+    el("span", { className: "src", textContent: sourceLine(item.sources ?? []) }),
+  );
+  head.append(text);
+  const src = safeImage(item.image);
+  const onError = (img) => img.addEventListener("error", () => img.remove()); // a missing file must not leave a gap
+  if (src) {
+    const small = el("img", { className: "thumb-sm", src, alt: "", loading: "lazy", decoding: "async" });
+    onError(small);
+    head.append(small);
+  }
+  const body = el("div", { className: "body" });
+  if (src) {
+    const big = el("img", { className: "thumb", src, alt: "", loading: "lazy", decoding: "async" });
+    onError(big);
+    body.append(big);
+  }
+  body.append(el("p", { textContent: item.summary }));
   const href = safeUrl(item.url);
   if (href) {
-    const a = Object.assign(document.createElement("a"), { className: "read", href, textContent: "Read article ↗" });
+    const a = el("a", { className: "read", href, textContent: "Read article ↗" });
     a.target = "_blank";
     a.rel = "noopener noreferrer";
-    meta.append(a);
+    body.append(a);
   }
-  const src = safeImage(item.image);
-  if (src) {
-    const img = document.createElement("img");
-    img.className = "thumb";
-    img.src = src;
-    img.alt = "";
-    img.loading = "lazy";
-    img.decoding = "async";
-    img.addEventListener("error", () => img.remove()); // a missing file must not leave a gap
-    li.append(img);
-  }
-  li.append(tag, h2, p, meta);
+  details.append(head, body);
+  li.append(details);
   return li;
 }
 
