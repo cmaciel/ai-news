@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:22:06Z",
+  "generated_at": "2026-12-09T19:42:19Z",
   "items": [
     {
       "id": "46b36d30aa79",
@@ -11,11 +11,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50825328",
-          "signal": "131 pts"
+          "signal": "141 pts"
         }
       ],
       "first_seen": "2026-12-09T17:06:21Z",
-      "score": 6.8791,
+      "score": 7.0063,
       "image": "img/46b36d30aa79.jpg"
     },
     {
@@ -28,11 +28,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50818064",
-          "signal": "684 pts"
+          "signal": "693 pts"
         }
       ],
       "first_seen": "2026-12-09T03:30:24Z",
-      "score": 6.7612,
+      "score": 6.7288,
       "image": "img/c6fc9559d330.jpg"
     },
     {
@@ -45,11 +45,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "signal": "471 pts"
+          "signal": "475 pts"
         }
       ],
       "first_seen": "2026-12-08T19:57:30Z",
-      "score": 5.5946
+      "score": 5.5654
     },
     {
       "id": "1df66038322e",
@@ -61,11 +61,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "signal": "475 pts"
+          "signal": "484 pts"
         }
       ],
       "first_seen": "2026-12-08T11:43:29Z",
-      "score": 4.9914,
+      "score": 4.9705,
       "image": "img/1df66038322e.jpg"
     },
     {
@@ -82,7 +82,7 @@
         }
       ],
       "first_seen": "2026-12-08T17:19:39Z",
-      "score": 4.9179,
+      "score": 4.8861,
       "image": "img/9e5d683e023b.jpg"
     },
     {
@@ -95,12 +95,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50811663",
-          "signal": "218 pts"
+          "signal": "219 pts"
         }
       ],
       "first_seen": "2026-12-08T17:50:55Z",
-      "score": 4.7812,
+      "score": 4.7531,
       "image": "img/2f9ccdae5d65.jpg"
+    },
+    {
+      "id": "ea44eb69e4ac",
+      "title": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges, with no jailbreak",
+      "summary": "The UK AI Security Institute (AISI) tested open weight Moonshot AI Kimi K3.1 Pro against Anthropic's closed weight Claude Mythos 5 on three new cyber ranges with stronger security measures. The two models performed comparably on every range. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5, and solved Doing Life Advanced once versus Mythos 5 reaching step 21 of 23 at best. Neither model completed the hardest range, Zero Energy. Kimi did not refuse any offensive tasks and needed no jailbreak, and AISI estimates the open-closed capability gap has narrowed to 4 to 7 months.",
+      "category": "research_trend",
+      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50826435",
+          "signal": "38 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T18:24:12Z",
+      "score": 4.6443,
+      "image": "img/ea44eb69e4ac.jpg"
     },
     {
       "id": "cb517d005a38",
@@ -116,8 +133,25 @@
         }
       ],
       "first_seen": "2026-12-09T16:00:00Z",
-      "score": 3.7488,
+      "score": 3.7246,
       "image": "img/cb517d005a38.jpg"
+    },
+    {
+      "id": "9e4321d298fc",
+      "title": "UCI Health completes first commercial kidney stone cases with J&J's Monarch robot",
+      "summary": "UCI Health completed the first commercial cases using Johnson & Johnson's Monarch Platform for Urology, which the FDA cleared for urology in 2022. Surgeons Dr. Jaime Landman and Dr. Roshan Patel performed the procedures, and the patient was discharged quickly and was stone free. The Monarch system combines robotic control, electromagnetic navigation that tracks the ureteroscope and a sensor-equipped needle, and surgeon-controlled fluid management. Landman said it makes precise percutaneous access far easier, though he noted more data is needed to show improved patient outcomes.",
+      "category": "robotics",
+      "url": "https://therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones",
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T15:40:38Z",
+      "score": 3.7015,
+      "image": "img/9e4321d298fc.jpg"
     },
     {
       "id": "178a2d57c238",
@@ -133,7 +167,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:16:09Z",
-      "score": 3.4933
+      "score": 3.4707
     },
     {
       "id": "92860d902d39",
@@ -149,7 +183,23 @@
         }
       ],
       "first_seen": "2026-12-09T19:14:05Z",
-      "score": 3.491
+      "score": 3.4684
+    },
+    {
+      "id": "7403440cdec1",
+      "title": "Nvidia Faces Scrutiny Over Alleged Chip Diversion to China and Delayed 10-Q",
+      "summary": "Bloomberg reports that the controversy around Nvidia's China chip dealings is deepening. Megaspeed denies ties to a Chinese executive accused of diverting advanced AI chips to China. Nvidia also faces a deadline to file its delayed 10-Q quarterly report amid growing scrutiny of its financial controls. The segment notes that Broadcom's upcoming results are seen as a key test for the shaky AI trade. The video summary provides limited detail beyond these developments, so specifics of the allegations are not included here.",
+      "category": "other",
+      "url": "https://bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T19:12:53Z",
+      "score": 3.4671
     },
     {
       "id": "efa336573197",
@@ -165,7 +215,7 @@
         }
       ],
       "first_seen": "2026-12-08T07:54:20Z",
-      "score": 3.4451,
+      "score": 3.4229,
       "image": "img/efa336573197.jpg"
     },
     {
@@ -182,7 +232,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:30:25Z",
-      "score": 3.4424
+      "score": 3.4202
     },
     {
       "id": "877c2c251bb4",
@@ -198,7 +248,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:10:23Z",
-      "score": 3.4204
+      "score": 3.3982
     },
     {
       "id": "a309e17eedca",
@@ -214,7 +264,7 @@
         }
       ],
       "first_seen": "2026-12-07T19:49:54Z",
-      "score": 3.4122,
+      "score": 3.3901,
       "image": "img/a309e17eedca.jpg"
     },
     {
@@ -231,7 +281,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:00:00Z",
-      "score": 3.409,
+      "score": 3.3869,
       "image": "img/f98e3671ece9.jpg"
     },
     {
@@ -248,7 +298,7 @@
         }
       ],
       "first_seen": "2026-12-09T17:06:03Z",
-      "score": 3.3505,
+      "score": 3.3288,
       "image": "img/b3a5e1cefab2.jpg"
     },
     {
@@ -265,7 +315,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:22:55Z",
-      "score": 3.3044,
+      "score": 3.283,
       "image": "img/57ee939fa61d.jpg"
     },
     {
@@ -282,7 +332,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:02:22Z",
-      "score": 3.2827,
+      "score": 3.2615,
       "image": "img/393e99db96d0.jpg"
     },
     {
@@ -299,7 +349,7 @@
         }
       ],
       "first_seen": "2026-12-09T13:30:00Z",
-      "score": 3.1261,
+      "score": 3.1058,
       "image": "img/301241cdad1a.jpg"
     },
     {
@@ -316,7 +366,7 @@
         }
       ],
       "first_seen": "2026-12-09T13:08:15Z",
-      "score": 3.1043,
+      "score": 3.0842,
       "image": "img/2ffbed92d314.jpg"
     },
     {
@@ -333,7 +383,7 @@
         }
       ],
       "first_seen": "2026-12-09T13:00:00Z",
-      "score": 3.0961,
+      "score": 3.0761,
       "image": "img/4432c632f779.jpg"
     },
     {
@@ -350,7 +400,7 @@
         }
       ],
       "first_seen": "2026-12-09T12:28:20Z",
-      "score": 3.0648,
+      "score": 3.045,
       "image": "img/9bf0a4241eae.jpg"
     },
     {
@@ -367,7 +417,7 @@
         }
       ],
       "first_seen": "2026-12-08T02:03:23Z",
-      "score": 3.0486,
+      "score": 3.0289,
       "image": "img/36b582f52c6c.jpg"
     },
     {
@@ -384,7 +434,7 @@
         }
       ],
       "first_seen": "2026-12-09T12:09:44Z",
-      "score": 3.0466,
+      "score": 3.0269,
       "image": "img/e635718c1eff.jpg"
     },
     {
@@ -401,7 +451,7 @@
         }
       ],
       "first_seen": "2026-12-08T20:59:19Z",
-      "score": 3.0207,
+      "score": 3.0012,
       "image": "img/ca4289cfd215.jpg"
     }
   ]

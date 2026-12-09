@@ -7,14 +7,14 @@
     "reason_excluded": "Hacker News discussion thread about whether AI executives' safety warnings are sincere; it is opinion and debate with no new model, architecture, optimization, or deployment information.",
     "url": "https://news.ycombinator.com/item?id=50822944",
     "first_seen": "2026-12-09T14:23:33Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 8.797699596904312,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 8.75809073093711,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50822944",
-        "signal": "654 pts"
+        "signal": "659 pts"
       }
     ],
     "urls": [
@@ -29,14 +29,14 @@
     "reason_excluded": null,
     "url": "https://github.com/google/anneal",
     "first_seen": "2026-12-09T03:30:24Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 6.7611747694355575,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 6.7288347417908145,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818064",
-        "signal": "684 pts"
+        "signal": "693 pts"
       }
     ],
     "urls": [
@@ -52,14 +52,14 @@
     "reason_excluded": "Opinion and commentary piece about Knuth's remarks on AI and a personal reflection on intellectual legacy; it contains no new model release, architecture, optimization, or deployment information.",
     "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "first_seen": "2026-12-08T14:48:53Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 5.887962846207991,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 5.85085911064956,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50809071",
-        "signal": "1047 pts"
+        "signal": "1048 pts"
       }
     ],
     "urls": [
@@ -74,14 +74,14 @@
     "reason_excluded": "Personal Hacker News discussion about burnout and coping strategies; it contains no new AI models, architectures, optimization, deployment, or research information.",
     "url": "https://news.ycombinator.com/item?id=50808749",
     "first_seen": "2026-12-08T14:25:02Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 5.829698477908056,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 5.794078774137554,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50808749",
-        "signal": "1088 pts"
+        "signal": "1092 pts"
       }
     ],
     "urls": [
@@ -96,14 +96,14 @@
     "reason_excluded": "Political finance story about campaign donations linked to Anthropic employees and senators at a Senate hearing; not about AI models, architectures, optimization, or deployment.",
     "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
     "first_seen": "2026-12-08T18:09:27Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 5.706804914070917,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 5.671860607131939,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50812001",
-        "signal": "584 pts"
+        "signal": "585 pts"
       }
     ],
     "urls": [
@@ -118,14 +118,14 @@
     "reason_excluded": null,
     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "first_seen": "2026-12-08T19:57:30Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 5.594553677698985,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 5.565372412912589,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50813672",
-        "signal": "471 pts"
+        "signal": "475 pts"
       }
     ],
     "urls": [
@@ -141,14 +141,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization or deployment; it is a discussion thread asking for writing resources and style advice, which falls under tutorials/guides and off-topic material.",
     "url": "https://news.ycombinator.com/item?id=50820868",
     "first_seen": "2026-12-09T10:29:58Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 5.987478765780291,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 6.053873620113065,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50820868",
-        "signal": "117 pts"
+        "signal": "128 pts"
       }
     ],
     "urls": [
@@ -163,14 +163,14 @@
     "reason_excluded": "Personal reflection on a career and mental health story; not about AI models, architectures, optimization, or deployment. The only AI mention is a passing remark about junior hiring and AI tools.",
     "url": "https://news.ycombinator.com/item?id=50805617",
     "first_seen": "2026-12-08T08:17:34Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 5.139165013548497,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 5.108546889074387,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50805617",
-        "signal": "1510 pts"
+        "signal": "1512 pts"
       }
     ],
     "urls": [
@@ -185,14 +185,14 @@
     "reason_excluded": null,
     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
     "first_seen": "2026-12-08T11:43:29Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 4.991365496511761,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 4.9704996764933265,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50806994",
-        "signal": "475 pts"
+        "signal": "484 pts"
       }
     ],
     "urls": [
@@ -208,14 +208,14 @@
     "reason_excluded": "Personal project log about designing a networking switch chip and fab logistics (wafer.space, dicing, packaging); it is largely a first-person narrative and process explainer without new model, architecture, optimization, or deployment news for the AI field.",
     "url": "https://essenceia.github.io/projects/expresso",
     "first_seen": "2026-12-09T03:59:54Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 5.126988859633214,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 5.104997463610317,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818230",
-        "signal": "196 pts"
+        "signal": "199 pts"
       }
     ],
     "urls": [
@@ -230,9 +230,9 @@
     "reason_excluded": null,
     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
     "first_seen": "2026-12-08T17:19:39Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 4.9179404932648065,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 4.8861318543427235,
     "sources": [
       {
         "name": "Hacker News",
@@ -253,14 +253,14 @@
     "reason_excluded": null,
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
     "first_seen": "2026-12-08T17:50:55Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 4.781223788090629,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 4.753068610258432,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50811663",
-        "signal": "218 pts"
+        "signal": "219 pts"
       }
     ],
     "urls": [
@@ -320,9 +320,9 @@
     "reason_excluded": "This is Anthropic's Usage Policy legal document, not news about a model, architecture, optimization technique, or deployment advance. Its content is mainly prohibitions and terms of use.",
     "url": "https://anthropic.com/legal/aup",
     "first_seen": "2026-12-09T06:18:25Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.7560782810221687,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.7317844250945225,
     "sources": [
       {
         "name": "Hacker News",
@@ -342,9 +342,9 @@
     "reason_excluded": null,
     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "first_seen": "2026-12-09T16:00:00Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.7488143536266443,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.7245674798948984,
     "sources": [
       {
         "name": "OpenAI",
@@ -365,9 +365,9 @@
     "reason_excluded": null,
     "url": "https://carol-lyh.github.io/Jeveration",
     "first_seen": "2026-12-08T07:54:20Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.4451470107304596,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.422864220312824,
     "sources": [
       {
         "name": "Hacker News",
@@ -388,9 +388,9 @@
     "reason_excluded": null,
     "url": "https://cohere.com/blog/transcribe-2",
     "first_seen": "2026-12-07T19:49:54Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.412197488026888,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.3901278111009208,
     "sources": [
       {
         "name": "Hacker News",
@@ -411,9 +411,9 @@
     "reason_excluded": "Product showcase of a Gmail client with setup instructions and feature list; it is a tool/project announcement rather than a model release, architecture, optimization, or deployment trend in AI, and reads as promotional and tutorial-like.",
     "url": "https://github.com/riseandignite/minimail",
     "first_seen": "2026-12-08T12:47:36Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.1152943081795517,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.095144964786598,
     "sources": [
       {
         "name": "Hacker News",
@@ -433,9 +433,9 @@
     "reason_excluded": null,
     "url": "https://zhoujingyu.com/nedo",
     "first_seen": "2026-12-08T02:03:23Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.048601112468947,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.028883132526573,
     "sources": [
       {
         "name": "Hacker News",
@@ -456,9 +456,9 @@
     "reason_excluded": null,
     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
     "first_seen": "2026-12-08T20:59:19Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.020711222485588,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.0011736309479273,
     "sources": [
       {
         "name": "Hacker News",
@@ -501,14 +501,14 @@
     "reason_excluded": null,
     "url": "https://bbc.com/news/articles/cmg46px4gee7o",
     "first_seen": "2026-12-09T17:06:21Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 6.879090522183522,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 7.0063622978675495,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50825328",
-        "signal": "131 pts"
+        "signal": "141 pts"
       }
     ],
     "urls": [
@@ -524,9 +524,9 @@
     "reason_excluded": "Video interview with a market strategist about investment positioning and AI spending outlook; it offers opinion on market conditions rather than new AI models, architectures, optimization, deployment, or robotics developments.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/nvidia-investor-cuts-stake-as-ai-spending-growth-slows-video",
     "first_seen": "2026-12-09T19:18:10Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.4955831000640796,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.4729740951758847,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -546,9 +546,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video",
     "first_seen": "2026-12-09T19:16:09Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.493321660732326,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.4707272825577418,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -569,9 +569,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video",
     "first_seen": "2026-12-09T19:14:05Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.491005670528156,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.468426271895567,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -592,9 +592,9 @@
     "reason_excluded": "Brief video blurb about a JPMorgan asset manager's views on AI capex and Fed policy; it is finance commentary with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/jpmorgan-s-michele-sees-sweet-spot-in-ai-investing-video",
     "first_seen": "2026-12-09T18:54:57Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.4696368614696347,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.447195673686174,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -702,9 +702,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china",
     "first_seen": "2026-12-09T18:30:25Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.4424284077499863,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.420163200924649,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -725,9 +725,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-fading-jevons-paradox-in-ai-boom",
     "first_seen": "2026-12-09T18:10:23Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.4203689612168398,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.398246432199531,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -748,9 +748,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks",
     "first_seen": "2026-12-09T18:00:00Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.4089911657262055,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.386942226901577,
     "sources": [
       {
         "name": "Wccftech",
@@ -771,9 +771,9 @@
     "reason_excluded": "Story is about Kodak reviving microfilm for archival storage; it is not about AI models, architectures, optimization, deployment or robotics. AI is mentioned only as a threat context, so it falls outside the digest's scope.",
     "url": "https://tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
     "first_seen": "2026-12-09T17:41:23Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.388686170511286,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.3667685619176746,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -793,9 +793,9 @@
     "reason_excluded": "Video interview blurb with asset-management CEOs about AI in finance; offers no concrete new information, figures, or AI model, architecture, optimization, deployment or robotics content.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/allspring-bessemer-trust-on-ai-in-finance-video",
     "first_seen": "2026-12-09T17:21:48Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.3674573547388174,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.345677051534845,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -815,9 +815,9 @@
     "reason_excluded": "Video panel teaser with no substantive facts, figures or announcements; only lists speakers and a discussion topic on AI infrastructure returns.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/infrastructure-investors-on-ai-risks-and-returns-video",
     "first_seen": "2026-12-09T17:15:12Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.3603327967736933,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.3385985743411544,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -837,9 +837,9 @@
     "reason_excluded": "Video interview blurb about general views on responsible AI and finance with no new model, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/google-deepmind-on-responsible-ai-video",
     "first_seen": "2026-12-09T17:12:27Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.357368681558936,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.335653630661864,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -859,9 +859,9 @@
     "reason_excluded": "Video interview blurb with a venture investor offering general opinion on AI demand, supply-chain over-ordering, cyber risk and Bitcoin quantum risk; no new model, architecture, optimization, deployment or robotics information is provided.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/risks-behind-the-ai-boom-video",
     "first_seen": "2026-12-09T17:09:40Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.3543713000116964,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.3326756358126692,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -881,9 +881,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029",
     "first_seen": "2026-12-09T17:06:03Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.350480496209461,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.3288099972545906,
     "sources": [
       {
         "name": "Wccftech",
@@ -904,9 +904,9 @@
     "reason_excluded": "Brief video-panel blurb with general opinion on AI's economic debate; no new models, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/ai-changes-how-people-participate-in-economy-vadera-video",
     "first_seen": "2026-12-09T17:01:54Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.3460214933694457,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.3243798347007654,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -926,9 +926,9 @@
     "reason_excluded": "Podcast promo about gamification and general commentary on AI in gaming; no new AI model, architecture, optimization, deployment, or robotics content.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/electronic-arts-co-founder-gamification-of-everything-video",
     "first_seen": "2026-12-09T16:58:43Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.3426051560259693,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.3209855938102946,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -970,9 +970,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin",
     "first_seen": "2026-12-09T16:22:55Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.3044241333440714,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.2830515213234683,
     "sources": [
       {
         "name": "Wccftech",
@@ -993,9 +993,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks",
     "first_seen": "2026-12-09T16:02:22Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.28270471825504,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.2614725847605834,
     "sources": [
       {
         "name": "Wccftech",
@@ -1038,9 +1038,9 @@
     "reason_excluded": "Opinion/warning about AI venture investing losses with no new model, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/articles/2026-12-09/startup-investor-warns-of-truly-catastrophic-losses-in-ai",
     "first_seen": "2026-12-09T15:50:54Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.2706476441021928,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.249493494291904,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -1060,9 +1060,9 @@
     "reason_excluded": "Opinion/sponsored-style council piece from a vendor CEO promoting a connected-vehicle platform; it is about automotive software strategy rather than AI models, architectures, optimization, deployment or robotics, and offers no new AI technical information.",
     "url": "https://forbes.com/councils/forbestechcouncil/2026/12/09/automotives-ai-ambitions-require-a-reset-on-software-strategy",
     "first_seen": "2026-12-09T15:15:53Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.234101421606831,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.21318364830352,
     "sources": [
       {
         "name": "Forbes",
@@ -1104,9 +1104,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
     "first_seen": "2026-12-09T13:30:00Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.1260586822199357,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.1058397161693794,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -1127,9 +1127,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/chinas-deepseek-and-minimax-are-now-holding-back-their-most-powerful-ai-capabilities-over-fears-they-could-compromise-internet-security",
     "first_seen": "2026-12-09T13:08:15Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.1043159870763057,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.084237650124447,
     "sources": [
       {
         "name": "Wccftech",
@@ -1150,9 +1150,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
     "first_seen": "2026-12-09T13:00:00Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.096108374975539,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.0760831238570865,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -1173,9 +1173,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
     "first_seen": "2026-12-09T12:28:20Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.0648054111717418,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.04498262380294,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -1196,9 +1196,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027",
     "first_seen": "2026-12-09T12:09:44Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.046566785786388,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.0268619636207257,
     "sources": [
       {
         "name": "Wccftech",
@@ -1219,9 +1219,9 @@
     "reason_excluded": "Story is about a corporate espionage and smuggling scandal involving Nvidia and Megaspeed, plus personal gossip about Nvidia's CEO; it covers no new AI model, architecture, optimization, deployment, or robotics development.",
     "url": "https://tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
     "first_seen": "2026-12-09T12:00:00Z",
-    "last_seen": "2026-12-09T19:22:06Z",
-    "scored_at": "2026-12-09T19:22:06Z",
-    "score": 3.0370658596972175,
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.0174224883620013,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -1231,6 +1231,229 @@
     ],
     "urls": [
       "https://tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security"
+    ]
+  },
+  "ea44eb69e4ac": {
+    "include": true,
+    "category": "research_trend",
+    "title": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges, with no jailbreak",
+    "summary": "The UK AI Security Institute (AISI) tested open weight Moonshot AI Kimi K3.1 Pro against Anthropic's closed weight Claude Mythos 5 on three new cyber ranges with stronger security measures. The two models performed comparably on every range. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5, and solved Doing Life Advanced once versus Mythos 5 reaching step 21 of 23 at best. Neither model completed the hardest range, Zero Energy. Kimi did not refuse any offensive tasks and needed no jailbreak, and AISI estimates the open-closed capability gap has narrowed to 4 to 7 months.",
+    "reason_excluded": null,
+    "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "first_seen": "2026-12-09T18:24:12Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 4.644272019403847,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50826435",
+        "signal": "38 pts"
+      }
+    ],
+    "urls": [
+      "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    ],
+    "image": "img/ea44eb69e4ac.jpg"
+  },
+  "9e4321d298fc": {
+    "include": true,
+    "category": "robotics",
+    "title": "UCI Health completes first commercial kidney stone cases with J&J's Monarch robot",
+    "summary": "UCI Health completed the first commercial cases using Johnson & Johnson's Monarch Platform for Urology, which the FDA cleared for urology in 2022. Surgeons Dr. Jaime Landman and Dr. Roshan Patel performed the procedures, and the patient was discharged quickly and was stone free. The Monarch system combines robotic control, electromagnetic navigation that tracks the ureteroscope and a sensor-equipped needle, and surgeon-controlled fluid management. Landman said it makes precise percutaneous access far easier, though he noted more data is needed to show improved patient outcomes.",
+    "reason_excluded": null,
+    "url": "https://therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones",
+    "first_seen": "2026-12-09T15:40:38Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.7014918476721808,
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones"
+    ],
+    "image": "img/9e4321d298fc.jpg"
+  },
+  "cb75d86a059b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock valuation and investment opinion piece on Nvidia, AMD and Broadcom share prices and multiples. It contains no new AI model, architecture, optimization, deployment or robotics information, so it falls outside the digest's scope.",
+    "url": "https://tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?.tsrc=rss&ref=yahoofinance&tlnk=yf-261209-f55cm822",
+    "first_seen": "2026-12-09T19:23:58Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.479444112904926,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-f55cm822&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?.tsrc=rss&ref=yahoofinance&tlnk=yf-261209-f55cm822"
+    ]
+  },
+  "b117a2bb4ebc": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-price movement and valuation commentary about Tokyo Electron; it reports no new AI model, architecture, optimization, deployment or robotics development and relies on market sentiment and a GuruFocus score rather than AI technology news.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html?.tsrc=rss",
+    "first_seen": "2026-12-09T19:22:28Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.4777696778248965,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html?.tsrc=rss"
+    ]
+  },
+  "78f058c3a94b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-price movement and executive reshuffle news with no new AI model, architecture, optimization, deployment or robotics details; largely market commentary and valuation metrics.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-55-192027263.html?.tsrc=rss",
+    "first_seen": "2026-12-09T19:20:27Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.475519762743184,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-55-192027263.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-55-192027263.html?.tsrc=rss"
+    ]
+  },
+  "93c312170f18": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-market price movement piece about SK hynix shares, focused on valuation and trading rather than AI models, architectures, optimization, deployment or robotics; the MiniMax memory tool is mentioned only as context for the sell-off.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-191926042.html?.tsrc=rss",
+    "first_seen": "2026-12-09T19:19:26Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.4743860599554166,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-191926042.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-191926042.html?.tsrc=rss"
+    ]
+  },
+  "a43677a01216": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Brief video interview promo with a CEO's general commentary on AI spending; no concrete new release, model, architecture, optimization, deployment or robotics information.",
+    "url": "https://bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video",
+    "first_seen": "2026-12-09T19:19:15Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.474181661107587,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video"
+    ]
+  },
+  "7403440cdec1": {
+    "include": true,
+    "category": "other",
+    "title": "Nvidia Faces Scrutiny Over Alleged Chip Diversion to China and Delayed 10-Q",
+    "summary": "Bloomberg reports that the controversy around Nvidia's China chip dealings is deepening. Megaspeed denies ties to a Chinese executive accused of diverting advanced AI chips to China. Nvidia also faces a deadline to file its delayed 10-Q quarterly report amid growing scrutiny of its financial controls. The segment notes that Broadcom's upcoming results are seen as a key test for the shaky AI trade. The video summary provides limited detail beyond these developments, so specifics of the allegations are not included here.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
+    "first_seen": "2026-12-09T19:12:53Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.4670909013080875,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video"
+    ],
+    "image": null
+  },
+  "096211c877f5": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Mostly corporate deal and investor-messaging news about Marvell and Lumentum. The provided text is truncated and too thin to summarize accurately without adding unsupported details.",
+    "url": "https://marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09?.tsrc=rss",
+    "first_seen": "2026-12-09T19:12:27Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.4666088105119566,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09?.tsrc=rss"
+    ]
+  },
+  "b5332b859532": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking promotional piece listing Taiwan stocks tied to Nvidia news, with screener marketing and analyst-narrative pitches; no new AI model, architecture, optimization, deployment or robotics information.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html?.tsrc=rss",
+    "first_seen": "2026-12-09T19:11:57Z",
+    "last_seen": "2026-12-09T19:42:19Z",
+    "scored_at": "2026-12-09T19:42:19Z",
+    "score": 3.466052635196614,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html?.tsrc=rss"
     ]
   }
 }
