@@ -1,4 +1,4 @@
-import { CATEGORIES, categoryLabel, filterItems, safeUrl, sourceLine, timeAgo } from "./lib.js";
+import { CATEGORIES, categoryLabel, filterItems, safeImage, safeUrl, sourceLine, timeAgo } from "./lib.js";
 
 const $ = (id) => document.getElementById(id);
 const state = { items: [], category: "all" };
@@ -41,6 +41,17 @@ function card(item) {
     a.target = "_blank";
     a.rel = "noopener noreferrer";
     meta.append(a);
+  }
+  const src = safeImage(item.image);
+  if (src) {
+    const img = document.createElement("img");
+    img.className = "thumb";
+    img.src = src;
+    img.alt = "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.addEventListener("error", () => img.remove()); // a missing file must not leave a gap
+    li.append(img);
   }
   li.append(tag, h2, p, meta);
   return li;

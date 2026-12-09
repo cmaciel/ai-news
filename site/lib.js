@@ -43,3 +43,8 @@ export function sourceLine(sources) {
   if (sources.length > 2) shown.push(`+${sources.length - 2} more`);
   return shown.join(" · ");
 }
+
+// Thumbnails are same-origin files the collector writes as img/<12 hex>.jpg; nothing else is ever used as an image.
+export function safeImage(value) {
+  return typeof value === "string" && /^img\/[0-9a-f]{12}\.jpg$/.test(value) ? value : null;
+}

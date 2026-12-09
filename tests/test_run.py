@@ -58,7 +58,7 @@ def _raiser(exc):
 
 
 def articles(text=LONG, image=None):
-    return lambda url: Article(text, image)
+    return lambda url: Article(text, [image] if isinstance(image, str) else (image or []))
 
 
 def run(cfg=None, fs=None, summ=None, fetch_text=lambda url: LONG, seen=None, prev=None, now=NOW,
@@ -276,7 +276,7 @@ def test_known_story_without_an_image_decision_is_backfilled():
     first = run()  # older run: seen entry has no "image" key
     assert "image" not in list(first.seen.values())[0]
     fetched = []
-    res = run(cfg=img_cfg(), seen=first.seen, fetch_article=lambda url: fetched.append(url) or Article("", "https://i/x.png"),
+    res = run(cfg=img_cfg(), seen=first.seen, fetch_article=lambda url: fetched.append(url) or Article("", ["https://i/x.png"]),
               fetch_image=lambda u: b"JPEG")
     item = res.feed["items"][0]
     assert fetched == ["https://news.example/Mistral-releases-Large-3"] and item["image"].startswith("img/")
@@ -313,3 +313,14 @@ def test_no_items_run_keeps_feed_but_saves_new_summaries(tmp_path):
                    FakeSummarizer(exclude=["Mystery launch event", "Other thing"]), articles())
     assert code == 0 and (data / "feed.json").read_text() == before
     assert len(json.loads((data / "seen.json").read_text())) == 2  # the paid-for exclusions are not lost
+
+
+def test_next_candidate_picture_is_tried_when_the_first_is_unusable():
+    asked = []
+
+    def fetch_image(u):
+        asked.append(u)
+        return b"JPEG" if u.endswith("good.png") else None
+    res = run(cfg=img_cfg(), fetch_article=articles(image=["https://i/bad.png", "https://i/good.png", "https://i/never.png"]),
+              fetch_image=fetch_image)
+    assert asked == ["https://i/bad.png", "https://i/good.png"] and "image" in res.feed["items"][0]

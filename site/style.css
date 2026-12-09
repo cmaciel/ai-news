@@ -31,6 +31,11 @@ h1 { margin: 0; font-size: 1.25rem; letter-spacing: -0.01em; }
 main { max-width: 720px; margin: 0 auto; padding: 12px 12px 32px; }
 .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.thumb {
+  display: block; width: calc(100% + 32px); margin: -14px -16px 10px; max-width: none;
+  aspect-ratio: 16 / 9; object-fit: contain; /* show the whole picture: charts and tables stay legible */ background: var(--chip);
+  border-radius: 13px 13px 0 0;
+}
 .tag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
 .card h2 { margin: 4px 0 6px; font-size: 1.08rem; line-height: 1.3; }
 .card p { margin: 0 0 10px; }

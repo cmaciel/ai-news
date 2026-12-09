@@ -39,32 +39,60 @@ def png(w, h, mode="RGB", fmt="PNG"):
 # ---- fetch_article
 def test_article_carries_text_and_og_image():
     a = fetch_article("https://x.example/a", FakeHttp(page('<meta property="og:image" content="https://cdn.example/hero.jpg">')))
-    assert isinstance(a, Article) and "Paragraph 0" in a.text and a.image_url == "https://cdn.example/hero.jpg"
+    assert isinstance(a, Article) and "Paragraph 0" in a.text and a.image_urls == ["https://cdn.example/hero.jpg"]
 
 
 def test_relative_image_url_is_resolved_against_the_article():
     a = fetch_article("https://x.example/news/a", FakeHttp(page('<meta property="og:image" content="/img/hero.jpg">')))
-    assert a.image_url == "https://x.example/img/hero.jpg"
+    assert a.image_urls == ["https://x.example/img/hero.jpg"]
 
 
 def test_non_http_image_url_is_dropped():
     a = fetch_article("https://x.example/a", FakeHttp(page('<meta property="og:image" content="data:image/png;base64,AAAA">')))
-    assert a.image_url is None
+    assert a.image_urls == []
 
 
 def test_page_without_image_has_none():
-    assert fetch_article("https://x.example/a", FakeHttp(page())).image_url is None
+    assert fetch_article("https://x.example/a", FakeHttp(page())).image_urls == []
 
 
 def test_article_failure_is_empty_not_raised():
     a = fetch_article("https://x.example/a", FakeHttp(error=FetchError("boom")))
-    assert a == Article("", None)
+    assert a == Article("", [])
 
 
 def test_image_is_kept_even_when_text_is_boilerplate():
     html = '<html><head><meta property="og:image" content="https://c.example/i.jpg"></head><body><p>Cookies</p></body></html>'
     a = fetch_article("https://x.example/a", FakeHttp(html))
-    assert a.text == "" and a.image_url == "https://c.example/i.jpg"
+    assert a.text == "" and a.image_urls == ["https://c.example/i.jpg"]
+
+
+def body_page(head, imgs):
+    tags = "".join(f'<img src="{u}">' for u in imgs)
+    return f"<html><head>{head}</head><body><article><h1>Large 3</h1>{tags}{BODY}</article></body></html>"
+
+
+def test_generated_social_cards_are_not_the_articles_picture():
+    head = ('<meta property="og:image" content="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/a/b.png">'
+            '<meta name="twitter:image" content="https://opengraph.githubassets.com/abc/o/r">')
+    a = fetch_article("https://huggingface.co/a/b", FakeHttp(body_page(head, [])))
+    assert a.image_urls == []
+
+
+def test_body_pictures_are_candidates_when_meta_has_none_and_logos_are_skipped():
+    imgs = ["/front/assets/huggingface_logo-noborder.svg", "https://cdn-avatars.huggingface.co/v1/x/y.png",
+            "https://img.shields.io/badge/license-mit-blue.png", "https://huggingface.co/a/b/resolve/main/hero.webp",
+            "/a/b/resolve/main/chart.png"]
+    a = fetch_article("https://huggingface.co/a/b", FakeHttp(body_page("", imgs)))
+    assert a.image_urls == ["https://huggingface.co/a/b/resolve/main/hero.webp",
+                            "https://huggingface.co/a/b/resolve/main/chart.png"]
+
+
+def test_meta_image_comes_first_and_candidates_are_limited_and_unique():
+    head = '<meta property="og:image" content="https://c.example/og.jpg">'
+    imgs = ["https://c.example/og.jpg"] + [f"https://c.example/p{i}.jpg" for i in range(10)]
+    a = fetch_article("https://x.example/a", FakeHttp(body_page(head, imgs)))
+    assert a.image_urls[0] == "https://c.example/og.jpg" and len(a.image_urls) == 4 == len(set(a.image_urls))
 
 
 # ---- fetch_thumbnail
@@ -86,7 +114,7 @@ def test_transparent_png_becomes_a_valid_jpeg():
     assert Image.open(io.BytesIO(out)).mode == "RGB"
 
 
-@pytest.mark.parametrize("data", [png(120, 120), png(1000, 80), b"<html>not an image</html>", b""])
+@pytest.mark.parametrize("data", [png(120, 120), png(1000, 80), png(3000, 400), b"<html>not an image</html>", b""])
 def test_tiny_banner_or_non_image_is_rejected(data):
     assert fetch_thumbnail("https://c.example/i", FakeHttp(data=data)) is None
 

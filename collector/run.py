@@ -162,18 +162,22 @@ def run_pipeline(
     images: dict[str, bytes] = {}
     image_budget = [cfg.max_image_fetches if fetch_image else 0]
 
-    def attempt_image(sid: str, entry: dict, image_url: str | None) -> None:
-        """Record the picture decision in seen. Out of budget: leave it undecided so a later run retries."""
-        if not image_url:
+    def attempt_image(sid: str, entry: dict, image_urls: list[str]) -> None:
+        """Record the picture decision in seen: first usable candidate wins. Out of budget before trying
+        anything: leave it undecided so a later run retries."""
+        tried = False
+        for url in image_urls:
+            if image_budget[0] <= 0:
+                break
+            image_budget[0] -= 1
+            tried = True
+            data = fetch_image(url)
+            if data:
+                images[sid] = data
+                entry["image"] = f"img/{sid}.jpg"
+                return
+        if tried or not image_urls:
             entry["image"] = None
-            return
-        if image_budget[0] <= 0:
-            return
-        image_budget[0] -= 1
-        data = fetch_image(image_url)
-        if data:
-            images[sid] = data
-        entry["image"] = f"img/{sid}.jpg" if data else None
 
     for cluster, sc in prep.clusters:
         cid = _match(cluster, seen, index)
@@ -183,7 +187,7 @@ def run_pipeline(
             entry.update(score=sc, scored_at=_iso(now), last_seen=_iso(now), sources=_sources(cluster), urls=urls)
             index.update({u: cid for u in urls})
             if entry["include"] and "image" not in entry and image_budget[0] > 0:  # stories from before thumbnails
-                attempt_image(cid, entry, fetch_article(entry["url"]).image_url)
+                attempt_image(cid, entry, fetch_article(entry["url"]).image_urls)
             continue
         if llm_calls >= cfg.max_llm_calls:
             continue
@@ -207,7 +211,7 @@ def run_pipeline(
             "score": sc, "sources": _sources(cluster), "urls": sorted(_member_urls(cluster)),
         }
         if summary.include and fetch_image:
-            attempt_image(cluster.id, seen[cluster.id], article.image_url)
+            attempt_image(cluster.id, seen[cluster.id], article.image_urls)
         index.update({u: cluster.id for u in seen[cluster.id]["urls"]})
     if llm_calls and api_failures == llm_calls:
         raise PipelineFailed("every LLM call failed; keeping the previous feed")

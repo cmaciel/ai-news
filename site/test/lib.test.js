@@ -57,3 +57,13 @@ test("sourceLine: first two sources with signals and a remainder count", () => {
   assert.equal(sourceLine([{ name: "OpenAI", signal: "" }]), "OpenAI");
   assert.equal(sourceLine([]), "");
 });
+
+import { safeImage } from "../lib.js";
+
+test("safeImage: only collector thumbnails are accepted", () => {
+  assert.equal(safeImage("img/0123456789ab.jpg"), "img/0123456789ab.jpg");
+  for (const bad of ["https://evil.example/x.jpg", "//evil.example/x.jpg", "img/../x.jpg", "img/0123456789ab.svg",
+    "javascript:alert(1)", "", null, undefined, 7]) {
+    assert.equal(safeImage(bad), null, String(bad));
+  }
+});
