@@ -29,6 +29,15 @@ source_bonus:           # keyed by Candidate.source; lets lab posts pass with no
   Yahoo: 3.5
   The Robot Report: 4.0   # robotics-only feeds: everything in them is on topic, no keywords needed
   IEEE Spectrum Robotics: 4.0
+  IEEE Spectrum AI: 3.5
+  Simon Willison: 3.5
+  Interconnects: 3.5
+  Latent Space: 3.5
+  MIT Technology Review: 3.5
+  TechCrunch: 3.5
+  Ars Technica: 3.5
+  The Verge: 3.5
+  Wired: 3.5
 
 sources:
   hackernews:
@@ -64,3 +73,14 @@ sources:
       - name: Yahoo
         url: "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,MSFT,GOOGL,META,AMD,TSM,TSLA&region=US&lang=en-US"
         keywords: *news_keywords
+      # AI-only feeds: no keyword filter (it would only lose stories that avoid the listed words).
+      - {name: IEEE Spectrum AI, url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"}
+      - {name: Simon Willison, url: "https://simonwillison.net/atom/everything/"}
+      - {name: Interconnects, url: "https://www.interconnects.ai/feed"}
+      - {name: Latent Space, url: "https://www.latent.space/feed"}
+      # Broad outlets: keyword-filtered like the other general-news feeds above.
+      - {name: MIT Technology Review, url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", keywords: *news_keywords}
+      - {name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/", keywords: *news_keywords}
+      - {name: Ars Technica, url: "https://arstechnica.com/ai/feed/", keywords: *news_keywords}
+      - {name: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", keywords: *news_keywords}
+      - {name: Wired, url: "https://www.wired.com/feed/tag/ai/latest/rss", keywords: *news_keywords}
