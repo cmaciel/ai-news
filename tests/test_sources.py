@@ -8,7 +8,7 @@ import pytest
 
 from collector.config import Config
 from collector.http import FetchError, HttpClient
-from collector.sources import ALL, arxiv, github, hackernews, huggingface, reddit, rss
+from collector.sources import ALL, arxiv, hackernews, reddit, rss
 from collector.sources.base import collect
 
 FIX = Path(__file__).parent / "fixtures"
@@ -75,48 +75,6 @@ def test_reddit_one_subreddit_failing_keeps_others():
 
 
 # ---- Hugging Face
-def test_huggingface_parses_models_and_papers():
-    http = FakeHttp({
-        "https://huggingface.co/api/models": jfix("hf_models.json"),
-        "https://huggingface.co/api/daily_papers": jfix("hf_papers.json"),
-    })
-    cands = huggingface.fetch({"models_limit": 50}, http, NOW)
-    by_url = {c.url: c for c in cands}
-    assert set(by_url) == {"https://huggingface.co/Qwen/Qwen4", "https://arxiv.org/abs/2512.01234"}
-    m = by_url["https://huggingface.co/Qwen/Qwen4"]
-    assert m.signals == {"hf_likes": 850, "hf_downloads": 120000} and m.published == NOW
-    assert m.text_hint == ""  # a tag list is not article text and must never be summarized as one
-    # quantized / finetune / adapter / merge / gguf derivatives are dropped; only original releases remain
-    assert not any("Qwen4-" in u or "plain-gguf" in u for u in by_url)
-    assert by_url["https://arxiv.org/abs/2512.01234"].signals == {"hf_likes": 77}
-
-
-# ---- GitHub
-def test_github_parses_fixture(monkeypatch):
-    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
-    http = FakeHttp({"https://api.github.com/search/repositories": jfix("github.json")})
-    cands = github.fetch({"topics": ["llm"], "created_within_days": 14, "min_stars": 100}, http, NOW)
-    assert [c.url for c in cands] == ["https://github.com/acme/fastinfer"]
-    assert cands[0].signals == {"gh_stars": 2300} and cands[0].text_hint == "Fast LLM inference engine"
-    assert "Authorization" not in (http.calls[0][1] or {})
-
-
-def test_github_sends_token_when_present(monkeypatch):
-    monkeypatch.setenv("GITHUB_TOKEN", "t0ken")
-    seen = {}
-
-    class Spy(FakeHttp):
-        def _get(self, url, params=None, headers=None):
-            seen["headers"] = headers
-            return super()._get(url, params, headers)
-
-        get_json = _get
-
-    http = Spy({"https://api.github.com/search/repositories": jfix("github.json")})
-    github.fetch({"topics": ["llm"], "created_within_days": 14, "min_stars": 100}, http, NOW)
-    assert seen["headers"]["Authorization"] == "Bearer t0ken"
-
-
 # ---- arXiv
 def test_arxiv_parses_fixture_signal_only():
     http = FakeHttp({"https://export.arxiv.org/api/query": (FIX / "arxiv.xml").read_text()})
@@ -135,11 +93,27 @@ def test_rss_parses_fixture():
     assert cands[1].published == NOW  # undated entries are treated as seen now
 
 
+def test_rss_keywords_keep_only_matching_entries_whole_words_case_insensitive():
+    xml = """<?xml version="1.0"?><rss version="2.0"><channel>
+      <item><title>Nvidia unveils new AI accelerator</title><link>https://n.example/1</link></item>
+      <item><title>Best gaming monitors of 2026</title><link>https://n.example/2</link>
+        <description>Our picks, said the maintainer.</description></item>
+      <item><title>Weekly roundup</title><link>https://n.example/3</link>
+        <description>Humanoid robots enter the warehouse.</description></item>
+      <item><title>Stocks fall as chairs fail</title><link>https://n.example/4</link></item>
+    </channel></rss>"""
+    http = FakeHttp({"https://n.example/feed": xml})
+    feed = {"name": "News", "url": "https://n.example/feed", "keywords": ["AI", "robot", "humanoid"]}
+    cands = rss.fetch({"feeds": [feed]}, http, NOW)
+    # "maintainer"/"chairs" contain "ai" as a substring but are not matches; summary text counts
+    assert [c.url for c in cands] == ["https://n.example/1", "https://n.example/3"]
+    assert len(rss.fetch({"feeds": [{k: v for k, v in feed.items() if k != "keywords"}]}, http, NOW)) == 4
+
+
 # ---- shared failure behavior
 @pytest.mark.parametrize("name,cfg,url,payload", [
     ("hackernews", {"queries": ["llm"], "min_points": 1}, "https://hn.algolia.com/api/v1/search_by_date", {"oops": 1}),
     ("reddit", {"subreddits": ["LocalLLaMA"], "min_score": 1}, "https://www.reddit.com/r/LocalLLaMA/top.json", ["not", "a", "dict"]),
-    ("github", {"topics": ["llm"], "created_within_days": 14, "min_stars": 1}, "https://api.github.com/search/repositories", {"oops": 1}),
 ])
 def test_bad_payload_raises_fetcherror(name, cfg, url, payload):
     with pytest.raises(FetchError):
@@ -165,7 +139,7 @@ def test_collect_partial_failure_ok_total_failure_raises():
 
 
 def test_all_registry_names():
-    assert set(ALL) == {"hackernews", "reddit", "huggingface", "github", "arxiv", "rss"}
+    assert set(ALL) == {"hackernews", "reddit", "arxiv", "rss"}
 
 
 # ---- HttpClient

@@ -1,7 +1,7 @@
 # AI News Digest
 
 A personal digest of what is happening in AI models, architectures, optimization and deployment. It collects
-from Hacker News, Hugging Face, GitHub, arXiv, Reddit (best effort) and lab/industry blogs, clusters duplicates,
+from Hacker News, arXiv, Reddit (best effort), lab blogs and tech/business news outlets, clusters duplicates,
 ranks by traction, drops tutorials/how-tos, and has Claude Haiku write a title and one-paragraph summary for each
 item. A GitHub Actions job refreshes it 3x/day and publishes a small installable web app (PWA) on GitHub Pages.
 
@@ -38,7 +38,7 @@ the run exits non-zero and keeps the previous feed; the workflow then skips depl
 
 ## Thumbnails
 Each item shows a picture taken from the article itself: the page's preview image, else the first real picture in its body
-(model-card charts and banners count). Auto-generated link cards (Hugging Face / GitHub), logos, avatars, badges, SVGs,
+(model-card charts and banners count). Auto-generated link cards, logos, avatars, badges, SVGs,
 tiny images and very wide banners are skipped. Pictures are downloaded once, downscaled to at most 800px wide JPEGs and
 stored in `data/img/` (about 30 KB each; deleted when their story ages out of `seen.json`). No picture means no image slot.
 

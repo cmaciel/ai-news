@@ -21,8 +21,7 @@ body {
 }
 h1 { margin: 0; font-size: 1.25rem; letter-spacing: -0.01em; }
 .updated { margin: 2px 0 10px; color: var(--muted); font-size: 0.85rem; }
-.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
-.chips::-webkit-scrollbar { display: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 6px; }
 .chip {
   flex: none; border: 0; border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 0.875rem;
   background: var(--chip); color: var(--text); cursor: pointer;

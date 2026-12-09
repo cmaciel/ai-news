@@ -26,15 +26,15 @@ test("timeAgo: days", () => assert.equal(timeAgo("2026-12-05T12:00:00Z", now), "
 test("timeAgo: future timestamps (clock skew) read as just now", () =>
   assert.equal(timeAgo("2026-12-08T12:05:00Z", now), "just now"));
 
-test("categoryLabel: all six categories", () => {
+test("categoryLabel: all seven categories", () => {
   assert.deepEqual(
-    ["model_release", "architecture", "optimization", "deployment", "research_trend", "other"].map(categoryLabel),
-    ["Models", "Architecture", "Optimization", "Deployment", "Research", "Other"],
+    ["model_release", "architecture", "optimization", "deployment", "robotics", "research_trend", "other"].map(categoryLabel),
+    ["Models", "Architecture", "Optimization", "Deployment", "Robotics", "Research", "Other"],
   );
 });
 test("categoryLabel: unknown value falls back to Other", () => assert.equal(categoryLabel("nope"), "Other"));
 test("CATEGORIES lists the chips in order, without other", () =>
-  assert.deepEqual(CATEGORIES, ["model_release", "architecture", "optimization", "deployment", "research_trend"]));
+  assert.deepEqual(CATEGORIES, ["model_release", "architecture", "optimization", "deployment", "robotics", "research_trend"]));
 
 test("safeUrl: accepts http and https", () => {
   assert.equal(safeUrl("https://example.com/a?b=1"), "https://example.com/a?b=1");

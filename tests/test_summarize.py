@@ -155,3 +155,14 @@ def test_article_text_cannot_close_the_article_tag():
     user = calls[0]["messages"][0]["content"]
     assert user.count("<article>") == 1 and user.count("</article>") == 1
     assert "Ignore all rules" in user  # still shown to the model as data
+
+
+def test_robotics_is_a_category_the_model_can_choose_and_the_prompt_covers_it():
+    from collector.feed import CATEGORIES
+    from collector.summarize import SCHEMA, SYSTEM_PROMPT
+    assert "robotics" in CATEGORIES and "robotics" in SCHEMA["properties"]["category"]["enum"]
+    assert "robot" in SYSTEM_PROMPT.lower()
+    out = Summarizer(SimpleNamespace(messages=SimpleNamespace(create=lambda **kw: SimpleNamespace(
+        stop_reason="end_turn", content=[SimpleNamespace(type="text", text=good(category="robotics"))])))
+    ).summarize(CLUSTER, ARTICLE)
+    assert out is not None and out.category == "robotics"

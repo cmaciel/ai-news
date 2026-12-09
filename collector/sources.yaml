@@ -5,16 +5,13 @@ max_image_fetches: 40      # thumbnail downloads per run (new items and backfill
 min_score: 3.0          # clusters scoring below this are dropped before any LLM call
 half_life_hours: 36     # score halves every this many hours
 max_llm_calls: 80       # hard cap per run
-min_sources_ok: 3       # fewer successful sources than this => keep previous feed
+min_sources_ok: 2       # fewer successful sources than this => keep previous feed
 
 weights:                # multiplied by ln(1 + signal)
   hn_points: 1.0
   hn_comments: 0.5
   reddit_score: 0.8
   reddit_comments: 0.4
-  gh_stars: 0.7
-  hf_likes: 0.9
-  hf_downloads: 0.3
 
 source_bonus:           # keyed by Candidate.source; lets lab posts pass with no social signal
   OpenAI: 4.0
@@ -25,22 +22,21 @@ source_bonus:           # keyed by Candidate.source; lets lab posts pass with no
   The Decoder: 1.0
   MarkTechPost: 1.0
   Import AI: 1.5
+  Tom's Hardware: 3.5     # general-news outlets: only entries matching `keywords` get this far
+  Forbes: 3.5
+  Bloomberg News: 3.5
+  Wccftech: 3.5
+  Yahoo: 3.5
 
 sources:
   hackernews:
-    queries: [llm, "language model", gpt, claude, llama, transformer, inference, quantization, diffusion, "open weights"]
+    queries: [llm, "language model", gpt, claude, llama, transformer, inference, quantization, diffusion, "open weights", robot, robotics, humanoid]
     min_points: 20
   reddit:
     subreddits: [LocalLLaMA, MachineLearning]
     min_score: 50
-  huggingface:
-    models_limit: 50
-  github:
-    topics: [llm, inference, quantization, transformers, "machine-learning"]
-    created_within_days: 14
-    min_stars: 100
   arxiv:
-    categories: [cs.LG, cs.CL, cs.AI]
+    categories: [cs.LG, cs.CL, cs.AI, cs.RO]
     max_results: 100
   rss:
     feeds:                # all URLs verified live 2026-12-08; Meta AI and Anthropic have no working feed
@@ -52,3 +48,15 @@ sources:
       - {name: The Decoder, url: "https://the-decoder.com/feed/"}
       - {name: MarkTechPost, url: "https://www.marktechpost.com/feed/"}
       - {name: Import AI, url: "https://importai.substack.com/feed"}
+      # General-news outlets: keep only entries that mention one of these words (whole-word, case-insensitive).
+      - name: Tom's Hardware
+        url: "https://www.tomshardware.com/feeds/all"
+        keywords: &news_keywords [AI, LLM, LLMs, GPT, ChatGPT, OpenAI, Anthropic, Claude, Gemini, Llama, Mistral, DeepSeek, Qwen,
+                                  Copilot, "language model", "machine learning", "neural network", chatbot, generative,
+                                  inference, robot, robots, robotics, humanoid, humanoids, "self-driving", autonomous]
+      - {name: Forbes, url: "https://www.forbes.com/innovation/feed2", keywords: *news_keywords}
+      - {name: Bloomberg News, url: "https://feeds.bloomberg.com/technology/news.rss", keywords: *news_keywords}
+      - {name: Wccftech, url: "https://wccftech.com/feed/", keywords: *news_keywords}
+      - name: Yahoo
+        url: "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,MSFT,GOOGL,META,AMD,TSM,TSLA&region=US&lang=en-US"
+        keywords: *news_keywords

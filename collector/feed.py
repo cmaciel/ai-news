@@ -5,7 +5,7 @@ import re
 import tempfile
 from datetime import datetime, timezone
 
-CATEGORIES = {"model_release", "architecture", "optimization", "deployment", "research_trend", "other"}
+CATEGORIES = {"model_release", "architecture", "optimization", "deployment", "robotics", "research_trend", "other"}
 _IMAGE_PATH = re.compile(r"^img/[0-9a-f]{12}\.jpg$")
 _ITEM_STR_KEYS = ("id", "title", "summary", "url", "first_seen")
 
