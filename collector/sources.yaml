@@ -30,9 +30,9 @@ source_bonus:           # keyed by Candidate.source; lets lab posts pass with no
   The Robot Report: 4.0   # robotics-only feeds: everything in them is on topic, no keywords needed
   IEEE Spectrum Robotics: 4.0
   IEEE Spectrum AI: 3.5
-  Simon Willison: 3.5
-  Interconnects: 3.5
-  Latent Space: 3.5
+  Simon Willison: 5.0     # technical writers: above the lab blogs so their posts stay in range for ~27h
+  Interconnects: 5.0
+  Latent Space: 5.0
   MIT Technology Review: 3.5
   TechCrunch: 3.5
   Ars Technica: 3.5
