@@ -1,0 +1,650 @@
+{
+  "generated_at": "2026-12-09T16:40:04Z",
+  "items": [
+    {
+      "id": "04ce1345cda9",
+      "title": "Lightricks releases LTX-2.5, an open-weight video and audio generation model",
+      "summary": "Lightricks has released LTX-2.5, an open-weight model for generating synchronized high-fidelity video and audio from text, image, and video inputs, built for local execution and fine-tuning. New features include native multishot generation that keeps character identity and style across cuts, a new diffusion video decoder replacing the VAE reconstruction stage, a custom Gemma 4 12B text encoder for complex prompts, a prompt enhancer, an optional duration predictor, and an improved distilled checkpoint that is smaller and faster. The weights ship as split, Comfy-aligned safetensors files with distilled, full, and quantized transformer variants. Commercial use is allowed at no cost under the LTX-2.x Community License, with fine-tune transfers possibly requiring a paid license.",
+      "category": "model_release",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "signal": "14880 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 13.1367
+    },
+    {
+      "id": "669158398996",
+      "title": "Meta releases SAM 3, a unified promptable segmentation model for images and video",
+      "summary": "Meta's facebook/sam3 is a unified foundation model for promptable segmentation in images and videos. It can detect, segment, and track objects using text or visual prompts such as points, boxes, and masks. Compared to its predecessor SAM 2, SAM 3 can exhaustively segment all instances of an open-vocabulary concept specified by a short text phrase or exemplars. The model reaches 75-80% of human performance on the new SA-CO benchmark, which contains 270K unique concepts, over 50 times more than existing benchmarks. Official code is in the sam3 repo, and the model is also usable through Hugging Face Transformers. Access requires agreeing to share contact information under Meta's privacy policy.",
+      "category": "model_release",
+      "url": "https://huggingface.co/facebook/sam3",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/facebook/sam3",
+          "signal": "8201 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 12.3499
+    },
+    {
+      "id": "d7c31a933606",
+      "title": "Qwen4-35B-A3B: Open Qwen4 Model with Hybrid Linear and Sparse Attention",
+      "summary": "Alibaba's Qwen team published the Qwen4-35B-A3B model weights on Hugging Face in Transformers format, compatible with Transformers, vLLM, and SGLang. The model has 35B total parameters with 3B activated per token, a mixture of 256 experts with 8 routed plus 1 shared activated, and a native 1,048,576-token context window. Its architecture combines Gated DeltaNet linear attention with Qwen Sparse Attention, plus n-gram embeddings, aimed at faster inference and a smaller cache footprint. The release emphasizes long-horizon agentic work and coding for frontend, 3D, and game development. A December 2026 update refreshed the multi-token prediction module to improve generation speed without changing the main weights. The model is also served through the Qwen Cloud API.",
+      "category": "model_release",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "signal": "7350 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 11.6519
+    },
+    {
+      "id": "99ccc673a30f",
+      "title": "Thinking Machines releases Inkling 2 Mini, an open-weight multimodal MoE model",
+      "summary": "Thinking Machines Lab released Inkling 2 Mini under Apache 2.0 with open weights on Hugging Face. The model accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. It uses a 24-layer sparse Mixture-of-Experts decoder with 26.4B total and 3.4B active parameters, where middle layers run three times with shared weights for 5.4B effective active parameters per token. The checkpoint is about 20GB in mixed NVFP4 and MXFP8 precision and can run on a single NVIDIA DGX Spark or Apple silicon with 32GB or more memory. The model report lists strong coding and agentic benchmark results, including 77.9% on SWEBench Pro v2 (Hard) and 79.2% on SWEBench Verified.",
+      "category": "model_release",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "signal": "4112 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 11.3593
+    },
+    {
+      "id": "2f6c5d38d7db",
+      "title": "Baidu releases Unlimited-SVG, a 0.5B-active model that redraws images as SVG",
+      "summary": "Baidu has released Unlimited-SVG, a multimodal model that converts any image into a structured, editable SVG using about 0.5B activated parameters. Built on DeepSeek-OCR, its DeepEncoder compresses a 2048 x 2048 image into 1024 vision tokens while preserving fine details such as small text and thin strokes. A mixture-of-experts decoder activates roughly 0.5B parameters per token, which the authors say sustains real-time generation well past 10,000 tokens, a regime where complete SVGs for complex images often exceed. The authors position it as a compact, locally deployable alternative to large frontier APIs. The model is available on Hugging Face, ModelScope, and a Hugging Face Spaces demo.",
+      "category": "model_release",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "signal": "2923 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 10.3056
+    },
+    {
+      "id": "b8b74e5d67d7",
+      "title": "Meta releases SAM 3D Body, a promptable full-body 3D human mesh recovery model",
+      "summary": "Meta Superintelligence Labs has released SAM 3D Body (3DB), a promptable model for single-image full-body 3D human mesh recovery covering body, feet, and hands. It uses an encoder-decoder architecture and accepts auxiliary prompts such as 2D keypoints and masks for user-guided inference, similar to the SAM family. The model is built on the Momentum Human Rig (MHR), a parametric mesh representation that decouples skeletal structure from surface shape. Meta says it achieves state-of-the-art performance with strong generalization across in-the-wild conditions, including occlusions, hard poses, and challenging viewpoints. Training relied on a multi-stage annotation pipeline using differentiable optimization, multi-view geometry, and dense keypoint detection. The checkpoint is available on Hugging Face under the SAM License, with a companion dataset released as well.",
+      "category": "model_release",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+          "signal": "2764 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 10.1945
+    },
+    {
+      "id": "fcbb13559872",
+      "title": "Cactus-Compute releases Mirage, a vision model for tiny devices",
+      "summary": "Cactus-Compute has published Mirage on Hugging Face, a vision model aimed at image understanding and structured extraction for tiny devices. The repository provides mirage.cact, mirage.safetensors and the model config. Users install the cactus-compute Python package, which downloads and caches the engine and weights on first use, and can then call the Mirage class to describe an image. The release is part of a collection of seven automation foundation models for tiny devices. The source text is brief and gives no benchmark figures or detailed architecture information.",
+      "category": "model_release",
+      "url": "https://huggingface.co/Cactus-Compute/mirage",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Cactus-Compute/mirage",
+          "signal": "675 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 9.3943
+    },
+    {
+      "id": "69b4ed6979d8",
+      "title": "OpenBMB releases MiniCPM5-15B-A2.5B, a 15B sparse MoE model for on-device agents",
+      "summary": "OpenBMB has released MiniCPM5-15B-A2.5B, a sparse Mixture-of-Experts model with 15B total and 2.5B activated parameters, designed for on-device agents. The company reports 52 tokens/s decoding on an iPhone 18 Pro Max without memory constraints, and about 30 tokens/s with roughly 3 GB of memory using native prefetch-routing training, which improved expert-prefetch prediction accuracy by about 11% on average. OpenBMB says it scores 11 on the AA-Index, ranking first among models under 20B and outperforming Qwen3.6-35B-A3B with less than half its total parameters. The model also reports a 123/126 score at the 2026 Chinese Mathematical Olympiad finals, with official gold-medal certification, and a self-evaluated 32 on IMO 2026. Multiple formats are offered, including GGUF, MLX, GPTQ, and LiteRT-LM.",
+      "category": "model_release",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "signal": "1117 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 9.3902
+    },
+    {
+      "id": "3edc0087da83",
+      "title": "Kandinsky ImageSR 2.0 released for native-resolution enhancement and ×2/×4 upscaling",
+      "summary": "Kandinsky ImageSR 2.0 is a Diffusers-based image super-resolution model from kandinskylab that supports native-resolution enhancement (×1) as well as ×2 and ×4 upscaling. The BF16 transformer includes precomputed zero-text conditioning and visual modulation for 26 timesteps and takes 7.39 GiB on disk. Reported H100 80 GB timings with a 1024 × 1024 input show compiled ×4 inference at 4.04 s versus 7.96 s eager, with a compiled run peaking at 9.35 GiB VRAM. Quantized variants (GGUF Q8_0, INT8 ConvRot, W4A8 ConvRot) and a ComfyUI node are also offered. The transformer and pipeline are MIT licensed.",
+      "category": "model_release",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "signal": "1302 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 9.2668
+    },
+    {
+      "id": "efa3ee19f2b5",
+      "title": "Cohere releases Transcribe 2.0, an open-weight 2B speech recognition model",
+      "summary": "Cohere and Cohere Labs released cohere-transcribe-2.0, an open-weight 2B-parameter speech recognition model covering 14 languages under Apache 2.0. It succeeds cohere-transcribe-03-2026 and adds word-level timestamps, automatic language detection, and verbatim or clean transcript modes. It also works as a forced aligner. The architecture pairs a FastConformer encoder with a lightweight Transformer decoder, and a smaller 450M-parameter sibling, Cohere Transcribe 2 Nano, offers the same features. The model is supported natively in Hugging Face transformers, with vLLM integration for online serving.",
+      "category": "model_release",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "signal": "595 likes"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+          "signal": "305 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 9.0879
+    },
+    {
+      "id": "60fba0e625d2",
+      "title": "PaddleOCR-VL-1.8 Released With Higher Document Parsing Accuracy and Faster Inference",
+      "summary": "PaddlePaddle released PaddleOCR-VL-1.8, a document parsing model that keeps the two-stage design and 0.9B recognition model of the PaddleOCR-VL series. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification, and orders elements by reading order. The model scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on MDPBench and 91.18 on Wild-OmniDocBench, which the authors report as the highest among the systems they evaluated. It parses 4.34 pages per second on a single A100 GPU, 1.34 to 1.57 times the next-fastest system they timed, and reaches 0.868 (1-CER) on CMLOCRBench for eight Chinese ethnic-minority languages.",
+      "category": "model_release",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+          "signal": "647 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 9.0168
+    },
+    {
+      "id": "32db6589726b",
+      "title": "Google releases MedGemma 2, medical multimodal models built on Gemma 4",
+      "summary": "Google has released MedGemma 2, a pair of instruction-tuned medical models built on the Gemma 4 architecture without base architectural changes. The lineup includes a 4B multimodal (E4B) variant for edge and mobile deployment with a 128K-token context window, and a 26B Mixture-of-Experts (A4B) variant with about 4B active parameters per token, aimed at hospital on-premises servers and private cloud, supporting up to 256K tokens. Post-training used de-identified and licensed medical data spanning text, radiology, histopathology, ophthalmology, dermatology, and EHR data, with the 4B model also trained on medical audio. Unlike MedGemma 1 and 1.5, it uses native Gemma 4 vision encoders without additional medical pre-training. The models are designed to move from passive question answering toward reasoning for clinical workflows.",
+      "category": "model_release",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+          "signal": "667 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 8.5877
+    },
+    {
+      "id": "ba2b6b4d30f1",
+      "title": "Google releases MedGemma 2 medical multimodal models built on Gemma 4",
+      "summary": "Google has released MedGemma 2, an update to its MedGemma medical AI collection built on the unmodified Gemma 4 architecture. Two instruction-tuned checkpoints are offered: a 4B effective-parameter E4B model for edge, mobile and local deployment with a 128K-token context window, and a 26B Mixture-of-Experts A4B model with about 4B active parameters per token for hospital on-premises and private cloud servers, supporting up to 256K tokens. The models accept text and vision inputs, with the 4B variant also accepting audio, and output text only. Post-training used de-identified and licensed medical data spanning radiology, histopathology, dermatology, ophthalmology, EHR and documents. The model card reports benchmark comparisons against MedGemma 1.5 and Gemma 4 baselines.",
+      "category": "model_release",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+          "signal": "556 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 8.402
+    },
+    {
+      "id": "4627e3adc323",
+      "title": "Black Forest Labs releases FLUNG 8B, a flow-based language model with parallel decoding",
+      "summary": "Black Forest Labs released FLUNG 8B, a 7.9B-parameter language flow transformer that brings flow-model techniques from FLUX to text. Instead of generating one token at a time, it drafts 128 tokens at once as noise and refines them in parallel, decoding up to 6.5 tokens per forward pass. Trained with variational flow matching on about 1T tokens of open-source data and post-trained for chat, it is described as competitive with open-source discrete diffusion models on math, code and instruction following, and it runs on a single GPU. Weights are released under CC BY-NC 4.0 for non-commercial research only, and the model is not intended for commercial or production use.",
+      "category": "model_release",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "signal": "438 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 7.9374
+    },
+    {
+      "id": "b6020fc82427",
+      "title": "Recursive releases Flint 1.1, a 39.8B mixture-of-experts coding-agent model",
+      "summary": "Recursive has released Flint 1.1, an updated mixture-of-experts language model for coding agents with 39.8 billion total parameters and about 2.5 billion active per token. It is designed to investigate codebases, fix bugs, implement features, and write tests, with text input and output, reasoning, and multi-turn tool use. The model reports 64.5% on Terminal-Bench 2.1, 91.5% on SWE-bench Pro v2, 76.6% on SWE-bench Verified, and 96.2% on IFEval. Its architecture mixes sliding-window and full-attention layers, with 256 routed experts per MoE layer and a documented 262,144-token context. Recursive reports that 4-bit NVFP4 quantization reduces solve rate by only 1.2 points. It runs on one B300 or H200 GPU per replica via an SGLang serving kit.",
+      "category": "model_release",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+          "signal": "381 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 7.8664
+    },
+    {
+      "id": "08cbe0817dd1",
+      "title": "inclusionAI releases Ming-Image-0.2-Design-Layer for editable RGBA layer decomposition",
+      "summary": "inclusionAI has released Ming-Image-0.2-Design-Layer, a 6B-parameter DiT model that upgrades the 0.1 Design-Layer release for editable RGBA layer decomposition. It adds two capabilities: 2D character-rigging decomposition, which separates character illustrations into semantic, occlusion-ordered body and garment parts for editing and animation, and bounding-box-guided decomposition, which extracts specified foreground elements from normalized xyxy boxes without prompt rewriting. The model uses the same inference code and sampling settings as 0.1, with recommended settings of 12 sampling steps, CFG scale 2.0 and BF16 precision on one 80 GiB CUDA GPU. Weights are on Hugging Face and ModelScope, vLLM-Omni is recommended for serving, and the model is released under the MIT License.",
+      "category": "model_release",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+          "signal": "400 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 7.5428
+    },
+    {
+      "id": "c6fc9559d330",
+      "title": "Google releases Anneal, a formal verifier for Rust programs built on Lean 4",
+      "summary": "Google has released Anneal, an alpha-quality formal verifier for Rust that aims to extend Rust's compile-time guarantees to unsafe code and to developer-defined correctness contracts beyond memory safety. Users supply a program, a specification of intended behavior, and a proof that the program meets it; Anneal checks these artifacts against each other and produces a receipt listing what is proven, what is assumed, and what is incorrect. Verification obligations are stated in Lean 4, whose small kernel checks proofs, and a small trusted computing base isolates soundness-critical code. The project anchors its Rust MIR semantics against lean-miri and MiniRust and runs differential testing against rustc and Miri. The authors warn it is not yet a trustworthy oracle for correctness, though it is useful for finding bugs.",
+      "category": "other",
+      "url": "https://github.com/google/anneal",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50818064",
+          "signal": "614 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T03:30:24Z",
+      "score": 7.008
+    },
+    {
+      "id": "764a76d55de7",
+      "title": "inclusionAI releases Ling-3.2-flash, a 560B multimodal mixture-of-experts model",
+      "summary": "inclusionAI has released Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It accepts text, image, and video inputs with a 1M-token context window. On DeepSWE it solves 72.1% of multi-step engineering tasks, up from 59.7% for Ling-3.1-flash-1019, and its Artificial Analysis Intelligence Index score rises from 30 to 33. It scores 92.1 on OmniDocBench 1.5, the highest among seven compared models. The architecture is a hybrid-linear MoE with 512 routed experts and 8 activated per token. Serving recipes for SGLang and vLLM with 1M-token YaRN context are provided.",
+      "category": "model_release",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "signal": "165 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 6.8551
+    },
+    {
+      "id": "e3773e5db6a6",
+      "title": "Google releases Magenta RealTime 3, an open on-device model for live music accompaniment",
+      "summary": "Google DeepMind has released Magenta RealTime 3, an open music generation model built for real-time, on-device accompaniment steered by live audio input. It follows Magenta RealTime 1 and 2 and uses the same three-part design of SpectroStream, MusicCoCa and an encoder-decoder LLM, but the LLM is now a 2.3B-parameter streaming encoder-decoder model. The model receives input audio tokens, style prompts, target roles and guidance values at each 25 Hz frame, and outputs 40 ms of stereo 48 kHz audio per frame. The codebase is licensed under Apache 2.0 and the weights under CC-BY 4.0, with additional usage terms. The model card lists uses such as live performance, music therapy and finetuning on an artist's own catalog.",
+      "category": "model_release",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/google/magenta-realtime-3",
+          "signal": "97 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 6.351
+    },
+    {
+      "id": "c4d12c020c93",
+      "title": "Essay argues restricting LLM use for cryptography research would harm academic cryptography",
+      "summary": "Cryptographer Paul Grubbs argues that proposed restrictions on using large language models for cryptographic research could be a catastrophe for public academic work. He describes a timeline in which AI-assisted cryptanalytic discoveries prompted US government calls for migration to post-quantum cryptography, followed by proposals to limit access. The essay cites Anthropic's new usage policy prohibiting Claude from developing methods to break widely used cryptography, which the company says may affect less than 0.006% of Opus sessions and may flag permitted work by mistake. Grubbs contends the restrictions could let the NSA stifle independent academic cryptography research, and he says he is already hearing of academic requests being rebuffed. The article is an opinion essay and is truncated before its full argument.",
+      "category": "other",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50813672",
+          "signal": "445 pts"
+        }
+      ],
+      "first_seen": "2026-12-08T19:57:30Z",
+      "score": 5.8388
+    },
+    {
+      "id": "6345bdb0cad1",
+      "title": "Vidu S3 releases real-time Avatar and Editing video models with quantized weights",
+      "summary": "Vidu S3 is a pair of video models that run in real time: Avatar, which streams an interactive character with lip sync and body movement, and Editing, which transforms a live camera feed or recorded video using text or reference images while following the source motion. Both can stream 1080p on multiple consumer GPUs and also support offline inference. Each task has Pro and Mini backbones sharing a task-specific refiner. Pro models are Mixture-of-Experts (Avatar 133B total/24B active; Editing 125B total/16B active) with calibrated W4A8 quantization, while Mini models are dense (19B and 12.8B) with INT8. Weights are on Hugging Face under a community license, with access requiring acceptance of T5Gemma's terms.",
+      "category": "model_release",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/GensPI/Vidu-S3",
+          "signal": "404 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 5.4035
+    },
+    {
+      "id": "1df66038322e",
+      "title": "Developer benchmarks local Qwen model against Copilot's GPT for real coding task",
+      "summary": "A developer tested a newly released local model, Qwen4 35B A3B (35B parameters with 3B active per prompt), against a frontier model accessed through GitHub Copilot on a work task requiring frontend and backend development. For planning, Qwen4 finished in 4 minutes 30 seconds versus 5 minutes for GPT Terra 6.1, with comparable quality except for missing some security parts. During implementation, Qwen4 needed 10 corrections and 89 minutes, compared with 4 corrections and 58 minutes for GPT. Copilot Review flagged two security issues in the Qwen4 code and none in the GPT code. The author concludes local models can substitute for frontier models only with more detailed requirements, and suggests using GPT for planning and Qwen4 for implementation to cut token spend.",
+      "category": "research_trend",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50806994",
+          "signal": "451 pts"
+        }
+      ],
+      "first_seen": "2026-12-08T11:43:29Z",
+      "score": 5.2162
+    },
+    {
+      "id": "9e5d683e023b",
+      "title": "Anthropic expands Claude usage policy to bar cryptanalysis with new cyber safeguards",
+      "summary": "Anthropic is expanding its cyber safeguards and updating its Usage Policy to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or solving the mathematical problems its security relies on. The safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 and are expected to affect less than 0.006% of Opus sessions. They cover attacks on standard algorithms, post-quantum replacements, and secure protocol design, and apply to all customers, including the Cyber Verification Program. Adding encryption to apps, non-cryptographic quantum algorithms, and finding bugs in cryptography code are not intended to be restricted. The safeguards may block some legitimate work, such as new cryptography design and related math research, and false positives can be reported via /feedback in Claude Code.",
+      "category": "deployment",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50811208",
+          "signal": "218 pts"
+        }
+      ],
+      "first_seen": "2026-12-08T17:19:39Z",
+      "score": 5.1471
+    },
+    {
+      "id": "2f9ccdae5d65",
+      "title": "GitHub Copilot Fusion ranks first on Artificial Analysis coding agent index at one-third the cost",
+      "summary": "GitHub has made Copilot Fusion generally available on all Copilot plans. It routes each turn of an agentic coding task across models, workflow patterns (single, cascade, or critique) and reasoning effort levels. On the independent Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max). It also reports a 71.2% resolution rate on Terminal-Bench 4.1, 5.4 points ahead of leading frontier models. The system keeps a stable root model to preserve prompt cache hits, reaching a 95% cache hit rate, and falls back to healthy models when one is unavailable.",
+      "category": "deployment",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50811663",
+          "signal": "216 pts"
+        }
+      ],
+      "first_seen": "2026-12-08T17:50:55Z",
+      "score": 5.0305
+    },
+    {
+      "id": "6bebe7597f0e",
+      "title": "Weight Space Labs releases Theta-3B, a foundation model that encodes neural network weights",
+      "summary": "Weight Space Labs has released Theta-3B, the 3B-parameter checkpoint of Theta, a foundation model that learns from neural network weights rather than text, images, or code. It encodes model weights into a compact, differentiable latent space and decodes them back into functional networks. Trained on 50,000 open-weight models curated from more than 3.2 million on Hugging Face, it lets models be compared, reconstructed, and optimized. Reported results include 55.0% average top-1 reconstruction accuracy (originals 77.7%), rising to 65.3% after 10 refinement steps, and a 1.46× geometric-mean speedup over Adam on latent optimization. The checkpoint is MIT-licensed and available with a pip-installable package.",
+      "category": "model_release",
+      "url": "https://huggingface.co/weightspacelabs/theta-3B",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/weightspacelabs/theta-3B",
+          "signal": "152 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 4.5274
+    },
+    {
+      "id": "71afd393c6af",
+      "title": "sleepytoken: open-source tool spends leftover AI subscription tokens overnight on your ideas",
+      "summary": "sleepytoken is an open-source tool that uses unused usage windows from AI subscriptions such as Claude Pro and Max, ChatGPT Plus and Pro (Codex), Gemini, Grok, Cursor and Copilot. It reads agent sessions, notes, TODO comments and GitHub issues, ranks ideas, and lets installed coding agents build projects overnight in parallel. When a limit is hit, the task is handed to another agent or resumed after the window resets. It runs with existing logins at no extra cost, unless paid overage is enabled. A morning report lists what was picked, what was completed, and where results are stored. Installable via Homebrew, npm, cargo or prebuilt binaries.",
+      "category": "other",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "signal": "447 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 4.2734
+    },
+    {
+      "id": "e3b9a5009def",
+      "title": "Theta: open foundation model that encodes and decodes neural network weights",
+      "summary": "Weight Space Labs released Theta, a foundation model that learns from neural network weights rather than text, images, or code. It uses a conditional VAE to encode model weights into a compact, differentiable latent space and decode them back into functional networks. The largest checkpoint is a 3B-parameter transformer trained on 50,000 open-weight models curated from more than 3.2 million on Hugging Face. Reported results include a ResNet-50 on ImageNet reaching 60.4% top-1 accuracy after reconstruction and 67.4% after 10 refinement steps (original: 76.3%), and a CIFAR-10 CNN reaching 66% test accuracy in 2.8x fewer steps than Adam on its weights. Checkpoints are available in 200M, 1B and 3B sizes.",
+      "category": "model_release",
+      "url": "https://github.com/weightspacelabs/theta",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/weightspacelabs/theta",
+          "signal": "346 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 4.0945
+    },
+    {
+      "id": "e95a8f50308b",
+      "title": "Pawn: 0.94M-parameter searchless chess transformer hits 74.6% on DeepMind puzzles",
+      "summary": "Pawn is an open 0.94M-parameter chess transformer that picks moves with one forward pass and no tree search. It solves 74.6% of DeepMind's 10,000-puzzle benchmark, compared with 85.5% reported for DeepMind's 9M-parameter searchless model, and plays at roughly 2000-level strength. Trained from scratch on a single MacBook Pro (M4 Pro) in about 10 hours using Stockfish evaluations from the Lichess database, it uses a Geometric Attention Bias borrowed from Chessformer. The author notes limitations: the Stockfish Elo estimate is inflated by repetition draws, the model has no game history, and pawns always promote to queens. The model runs locally in the browser.",
+      "category": "model_release",
+      "url": "https://github.com/d3xvn/pawn",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/d3xvn/pawn",
+          "signal": "341 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 4.0844
+    },
+    {
+      "id": "40ced2e8ef37",
+      "title": "Qwen4-35B-A3B runs on an 8 GB RTX 3060 at ~70 tok/s with the Strata 0.1.74 engine",
+      "summary": "A GitHub writeup reports running the Qwen4-35B-A3B model (Unsloth UD-IQ4_XS GGUF) on a single 8 GB RTX 3060 with 32 GB system RAM using the Strata 0.1.74 engine. Expert weights stay in host RAM with a working set cached in VRAM. Daily decode is about 70 tok/s, with a 87.1 tok/s peak on highly repetitive output using an MTP draft head that accepted 99% of proposals. Prefill reaches 1483 tok/s on a 15K prompt. Decode holds at 80.5 tok/s with 100K tokens of context. Version 0.1.75.1 raised prefill by roughly 25%, to about 1800 tok/s, with decode unchanged. The author provides the full configuration and measured VRAM peaks.",
+      "category": "optimization",
+      "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+          "signal": "304 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 4.0042
+    },
+    {
+      "id": "cb517d005a38",
+      "title": "OpenAI and Mazda use Astra AI agents to optimize crash cans and vehicle aerodynamics",
+      "summary": "OpenAI and Mazda report how Forward Deployed Engineers worked with Mazda's crash safety and aerodynamics teams to apply OpenAI's Astra model to engineering problems. For a crash can, Astra autonomously explored shapes in Siemens NX, meshed them in HyperMesh and ran crash simulations, finding a design that absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force. For drag reduction, Astra tested dozens of nose panel designs in about 24 hours, finding one with 12.8% lower local pressure deficit, though higher-fidelity whole-car simulation showed total drag rose. Teams of AI agents then optimized a 2017 Mazda CX-5, reaching an estimated 9.3% lower drag than baseline.",
+      "category": "research_trend",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T16:00:00Z",
+      "score": 3.9489
+    },
+    {
+      "id": "7dde3b33b285",
+      "title": "BasinKV: Open-source sparse KV-cache offloading for llama.cpp, SGLang, and vLLM V1",
+      "summary": "BasinKV is an open-source project from Zellige that extends the OasisKV lookahead-prefetch architecture to offload sparse KV-cache to host RAM and NVMe for llama.cpp, SGLang, and vLLM V1. It requires no retraining or new weights and uses stock FlashAttention/FlashInfer decode kernels inside CUDA graphs. Each full-attention head keeps a fixed GPU working set of 2,048 tokens by default, prefetching needed blocks over PCIe while earlier layers compute. The project reports int8 host KV as the quality default, with wht_int4 options cutting host KV size 1.97x and GPU index size 3.82x. Reported platforms include Linux NVIDIA CUDA and AMD ROCm MI300X, with Apple Metal supported for llama.cpp only.",
+      "category": "optimization",
+      "url": "https://github.com/zellige-ai/basinkv",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/zellige-ai/basinkv",
+          "signal": "220 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.7787
+    },
+    {
+      "id": "850280b4ee80",
+      "title": "FreeLLMAPI Hub: Windows-packaged fork routing 87 free LLM providers via one /v1 endpoint",
+      "summary": "A community fork of the open-source tashfeenahmed/freellmapi gateway, FreeLLMAPI Hub, packages the project as a Windows desktop server with a tray icon, start-on-boot, and a live request log. It exposes 87 free LLM providers and 1,313 free model endpoints, about 10.1 billion tokens per month, behind one OpenAI-compatible /v1 endpoint that can also front custom endpoints. Providers are health-checked every 30 seconds with automatic rerouting, a dashboard tracks per-provider quota, and a portable build runs from a USB stick. The fork is unofficial, and the README warns that free quotas can change and that third-party endpoints should not receive secrets.",
+      "category": "deployment",
+      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+          "signal": "215 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.7627
+    },
+    {
+      "id": "9b49ccf5ef24",
+      "title": "Community fork of kiri AI agent adds provider support, memory plugins and Windows builds",
+      "summary": "An extended community fork of kiri, an open-source AI agent rebuilt in Rust that the README says gained over 15k stars in under a month, adds native support for GLM, DeepSeek, Kimi and Qwen alongside OpenAI, Anthropic and local inference. It also offers pluggable long-term memory backends (SQLite, in-memory, or OpenAI-compatible retrieval endpoints), a first-class MCP client, and a per-session token and cost ledger with hard budget cutoffs. Upstream focuses on macOS and Linux, so this fork ships signed Windows installers and portable zips for Windows 10/11 x64. The fork is unofficial and not affiliated with the original author.",
+      "category": "deployment",
+      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+          "signal": "206 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.7329
+    },
+    {
+      "id": "efa336573197",
+      "title": "Jeveration generates 512px images in one forward pass at 78 ms on a frozen VLM",
+      "summary": "Jeveration is a research model that repurposes a frozen vision-language model (Qwen3.5-4B with shared LoRA adapters) to generate images in a single forward pass rather than through autoregressive token-by-token sampling or iterative diffusion denoising. It conditions all 128 image codes on a shared random state to keep parallel predictions globally coherent. The authors report generating a 512x512 image in 78 ms on one H200, up to 122 times faster than existing unified models, with a GenEval score of 0.74 that is 0.11 higher than four-step Show-o Turbo-512. One checkpoint also handles image-to-image translation and dense prediction, including segmentation, depth and surface normals on NYUv2.",
+      "category": "model_release",
+      "url": "https://carol-lyh.github.io/Jeveration",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50805459",
+          "signal": "171 pts"
+        }
+      ],
+      "first_seen": "2026-12-08T07:54:20Z",
+      "score": 3.6259
+    },
+    {
+      "id": "ca8606320003",
+      "title": "Sthiti: open project adds facts to a frozen LLM one at a time without erasing prior knowledge",
+      "summary": "Sthiti is an open-source project that teaches a language model new facts after release, one at a time, without changing its existing weights. Each new subject gets two neurons in an early feed-forward layer that detect the subject's name and add the answer. On Qwen3.5-0.8B, after learning 1,000 facts from one question each, the model answered 52.4% of earlier facts correctly in unseen wordings and kept MMLU and WikiText scores within a point of the released model. LoRA in the same setup retained only 5.7% of earlier facts and scored 27.8% on MMLU versus 47.8% as released. The project notes that running on a laptop CPU is not yet practical, with about five minutes per fact.",
+      "category": "research_trend",
+      "url": "https://github.com/NandhaKishorM/sthiti",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/NandhaKishorM/sthiti",
+          "signal": "170 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.5992
+    },
+    {
+      "id": "a309e17eedca",
+      "title": "Cohere Releases Open-Weight Transcribe 2 Speech Recognition Models Under Apache 2.0",
+      "summary": "Cohere released Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M parameters), two open-weight speech recognition models under Apache 2.0. Cohere says Transcribe 2 is the top-ranked open-weight model on the Hugging Face Open ASR Leaderboard, with a 4.39% WER on seven English datasets and 2.55% across six European languages. Nano reports 5.22% English WER, outperforming ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3 on English. Both add word-level timestamps, automatic language detection, and verbatim/clean modes. Models can run on-device, in private cloud, or via OpenRouter, priced per second of audio.",
+      "category": "model_release",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50799662",
+          "signal": "443 pts"
+        }
+      ],
+      "first_seen": "2026-12-07T19:49:54Z",
+      "score": 3.5943
+    },
+    {
+      "id": "4d45ee662326",
+      "title": "Extensa: CUDA engine claims 35B MoE model at 133–166 tok/s on 8 GB laptop GPU",
+      "summary": "Extensa is a C++20 and CUDA inference engine built for consumer GPUs from Pascal GTX 10-series through Blackwell RTX 50-series. The project reports running the 35B-parameter Qwen4-35B-A3B model, with 36 GB of weights, at 133–166 tok/s interactive decode and 3,032–3,388 tok/s cold 8K prefill on an 8 GB RTX 5060 Laptop GPU, with up to 128K context. It runs raw Hugging Face safetensors without a Python runtime or weight conversion, and includes OpenAI and Anthropic-compatible serving, tool calling, and persistent NVMe prefix caching. These are the project's own self-reported benchmarks, and comparisons are against llama.cpp configurations it selected.",
+      "category": "optimization",
+      "url": "https://github.com/dialectmaterial/extensa",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/dialectmaterial/extensa",
+          "signal": "167 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.5868
+    },
+    {
+      "id": "4cf5b582a475",
+      "title": "persona-loop: an agent skill that tunes AI character personas via blind reviewer loops",
+      "summary": "persona-loop is an open-source agent skill (for Claude Code, Codex, and similar tools) that tunes an AI character's persona until its replies read like a real person. It generates hundreds of replies from the production model, has reviewer agents that cannot see the persona judge them blind, then identifies which persona lines caused problems and revises them in a loop. A worked example reports a bare four-line persona scoring 0.6% human-sounding on unseen scenarios, versus about 87% for the tuned version after ten rounds, with two reviewer groups at 90.5% and 88.3%. The author notes reviewers are models, not humans, that the results come from one model, character, and language, and that a human blind-test step is included. Lightweight and standard modes are offered, along with a Codex test run.",
+      "category": "other",
+      "url": "https://github.com/Eas00000n/persona-loop",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Eas00000n/persona-loop",
+          "signal": "164 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.5742
+    },
+    {
+      "id": "80d771368ed2",
+      "title": "Anvil-1: Rust+CUDA runtime runs 3.3B Pi0.5 VLA policy in under 4.8 GB on Jetson Orin Nano",
+      "summary": "Anvil-1 is an open Rust and CUDA inference runtime for Physical Intelligence's 3.3B-parameter π0.5 vision-language-action policy. It reports 323.4 ms p50 latency for 2-camera, 5-step inference inside 4.8 GB of unified RAM on an 8 GB Jetson Orin Nano Super. The project claims its custom int8 GEMM kernel beats NVIDIA cuBLAS int8 per VLM layer (13.59 ms vs 14.50 ms) and reports 2.45× speedup over SmolVLA 0.45B at iso-10-step. Across 1,936 paired rollouts it reports statistical equivalence to stock bf16. The repo also ships a Python SDK, a C ABI for ROS 2, and a cuda-oxide kernel path on JetPack 6.",
+      "category": "optimization",
+      "url": "https://github.com/Aryan95614/anvil-rt",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Aryan95614/anvil-rt",
+          "signal": "161 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.5613
+    },
+    {
+      "id": "8ec7e0115269",
+      "title": "PocketRL cuts RLVR LLM training memory ~84%, enabling 7B RL on one RTX 5090",
+      "summary": "PocketRL is an open RLVR codebase for training LLMs with reinforcement learning from verifiable rewards at low cost. It reports training a 7B model on a single RTX 5090 in 7.3 hours for $4.71, and a 27B model on four RTX 5090s for $23.53. Its ActGRA method projects gradients onto a low-rank activation basis, cutting optimizer memory at 7B from 56.7 GiB to 0.6 GiB, and it uses 16-bit weights with a rounding remainder instead of 32-bit master weights. Persistent training memory at 7B drops from 113 GiB to 18 GiB, about 84%. The authors report competitive math benchmark scores against released 1.5B and 7B RLVR models, and PocketRL-27B reaches 94.3 on MATH-500. The core methods were discovered by an autonomous research agent and verified by humans.",
+      "category": "optimization",
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/dualverse-ai/pocketrl",
+          "signal": "141 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.4691
+    }
+  ]
+}
