@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:42:19Z",
+  "generated_at": "2026-12-09T20:02:16Z",
   "items": [
     {
       "id": "46b36d30aa79",
@@ -11,11 +11,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50825328",
-          "signal": "141 pts"
+          "signal": "149 pts"
         }
       ],
       "first_seen": "2026-12-09T17:06:21Z",
-      "score": 7.0063,
+      "score": 7.0741,
       "image": "img/46b36d30aa79.jpg"
     },
     {
@@ -28,11 +28,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50818064",
-          "signal": "693 pts"
+          "signal": "696 pts"
         }
       ],
       "first_seen": "2026-12-09T03:30:24Z",
-      "score": 6.7288,
+      "score": 6.6908,
       "image": "img/c6fc9559d330.jpg"
     },
     {
@@ -49,7 +49,24 @@
         }
       ],
       "first_seen": "2026-12-08T19:57:30Z",
-      "score": 5.5654
+      "score": 5.5298
+    },
+    {
+      "id": "ea44eb69e4ac",
+      "title": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges, with no jailbreak",
+      "summary": "The UK AI Security Institute (AISI) tested open weight Moonshot AI Kimi K3.1 Pro against Anthropic's closed weight Claude Mythos 5 on three new cyber ranges with stronger security measures. The two models performed comparably on every range. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5, and solved Doing Life Advanced once versus Mythos 5 reaching step 21 of 23 at best. Neither model completed the hardest range, Zero Energy. Kimi did not refuse any offensive tasks and needed no jailbreak, and AISI estimates the open-closed capability gap has narrowed to 4 to 7 months.",
+      "category": "research_trend",
+      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50826435",
+          "signal": "53 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T18:24:12Z",
+      "score": 5.3168,
+      "image": "img/ea44eb69e4ac.jpg"
     },
     {
       "id": "1df66038322e",
@@ -61,11 +78,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "signal": "484 pts"
+          "signal": "485 pts"
         }
       ],
       "first_seen": "2026-12-08T11:43:29Z",
-      "score": 4.9705,
+      "score": 4.9399,
       "image": "img/1df66038322e.jpg"
     },
     {
@@ -82,7 +99,7 @@
         }
       ],
       "first_seen": "2026-12-08T17:19:39Z",
-      "score": 4.8861,
+      "score": 4.8549,
       "image": "img/9e5d683e023b.jpg"
     },
     {
@@ -99,25 +116,8 @@
         }
       ],
       "first_seen": "2026-12-08T17:50:55Z",
-      "score": 4.7531,
+      "score": 4.7227,
       "image": "img/2f9ccdae5d65.jpg"
-    },
-    {
-      "id": "ea44eb69e4ac",
-      "title": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges, with no jailbreak",
-      "summary": "The UK AI Security Institute (AISI) tested open weight Moonshot AI Kimi K3.1 Pro against Anthropic's closed weight Claude Mythos 5 on three new cyber ranges with stronger security measures. The two models performed comparably on every range. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5, and solved Doing Life Advanced once versus Mythos 5 reaching step 21 of 23 at best. Neither model completed the hardest range, Zero Energy. Kimi did not refuse any offensive tasks and needed no jailbreak, and AISI estimates the open-closed capability gap has narrowed to 4 to 7 months.",
-      "category": "research_trend",
-      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50826435",
-          "signal": "38 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T18:24:12Z",
-      "score": 4.6443,
-      "image": "img/ea44eb69e4ac.jpg"
     },
     {
       "id": "cb517d005a38",
@@ -133,7 +133,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:00:00Z",
-      "score": 3.7246,
+      "score": 3.7008,
       "image": "img/cb517d005a38.jpg"
     },
     {
@@ -150,8 +150,41 @@
         }
       ],
       "first_seen": "2026-12-09T15:40:38Z",
-      "score": 3.7015,
+      "score": 3.6779,
       "image": "img/9e4321d298fc.jpg"
+    },
+    {
+      "id": "43ec0379eff2",
+      "title": "Siri Co-Founder Tom Gruber Proposes Trust-Based Protocol for AI Shopping Agents",
+      "summary": "Tom Gruber, cofounder of Siri, and Ben Vigoda launched the nonprofit Agentic Ecommerce Commons to build an open protocol letting buyer and seller AI agents list products, share reviews, and negotiate deals. The group argues that agents from companies like Meta and OpenAI could be steered by advertising incentives, so it wants rules that keep agents working for users and reward quality over spam. Buyer agents would be tied to verified humans through tokens signed by financial institutions, with no central authority. A prototype app showed a buyer agent chatting with seller agents about budget, needs and shipping speed. Brian Behlendorf, a former Mozilla and EFF board member, attended workshops on the design, though many details remain unresolved.",
+      "category": "other",
+      "url": "https://wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T19:45:00Z",
+      "score": 3.4806,
+      "image": "img/43ec0379eff2.jpg"
+    },
+    {
+      "id": "a6f28eb11ea3",
+      "title": "Google Plans Two-Phase Overhaul of Search Ads with AI Discovery Ad Formats",
+      "summary": "Google is reworking its search advertising business in a two-phase rollout tied to AI Overviews and AI Mode. Nick Fox, Google's senior vice president of knowledge and information, said at the Brainstorm event that AI has been the best thing to happen to search. Google began testing a dedicated discovery ads format in May and late November, with ads appearing inside AI-generated answers and recommendation lists using dynamically generated copy. Advertisers reach these placements through existing AI-powered campaigns such as AI Max, Performance Max, and broad-match search and shopping. Fox said search-query growth in the third quarter reached its highest level in five years.",
+      "category": "deployment",
+      "url": "https://mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T19:30:02Z",
+      "score": 3.464
     },
     {
       "id": "178a2d57c238",
@@ -167,7 +200,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:16:09Z",
-      "score": 3.4707
+      "score": 3.4486
     },
     {
       "id": "92860d902d39",
@@ -183,7 +216,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:14:05Z",
-      "score": 3.4684
+      "score": 3.4463
     },
     {
       "id": "7403440cdec1",
@@ -199,7 +232,24 @@
         }
       ],
       "first_seen": "2026-12-09T19:12:53Z",
-      "score": 3.4671
+      "score": 3.445
+    },
+    {
+      "id": "0e8074df34c8",
+      "title": "Anthropic launches Claude Explore page for discovering colleagues' shared artifacts",
+      "summary": "Anthropic is releasing a beta Claude Explore page on web and desktop that lets users find and reuse artifacts, such as mini-apps, created by colleagues within their company. Users can publish artifacts with a \"Show on Explore\" option, and company admins can feature popular ones. The company also launched a public page showcasing Claude-made work from Anthropic staff and other creators. The feature aims to reduce duplicate work across teams. It is available worldwide except the EU and U.K., and it differs from OpenAI's custom GPTs by keeping collections within each company rather than in a large public marketplace.",
+      "category": "deployment",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T19:00:00Z",
+      "score": 3.4307,
+      "image": "img/0e8074df34c8.jpg"
     },
     {
       "id": "efa336573197",
@@ -211,11 +261,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50805459",
-          "signal": "172 pts"
+          "signal": "173 pts"
         }
       ],
       "first_seen": "2026-12-08T07:54:20Z",
-      "score": 3.4229,
+      "score": 3.4039,
       "image": "img/efa336573197.jpg"
     },
     {
@@ -232,7 +282,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:30:25Z",
-      "score": 3.4202
+      "score": 3.3983
     },
     {
       "id": "877c2c251bb4",
@@ -248,7 +298,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:10:23Z",
-      "score": 3.3982
+      "score": 3.3766
     },
     {
       "id": "a309e17eedca",
@@ -264,7 +314,7 @@
         }
       ],
       "first_seen": "2026-12-07T19:49:54Z",
-      "score": 3.3901,
+      "score": 3.3685,
       "image": "img/a309e17eedca.jpg"
     },
     {
@@ -281,8 +331,59 @@
         }
       ],
       "first_seen": "2026-12-09T18:00:00Z",
-      "score": 3.3869,
+      "score": 3.3653,
       "image": "img/f98e3671ece9.jpg"
+    },
+    {
+      "id": "5c362c3d49b5",
+      "title": "Meta's AI agent Muse expands to Messenger after Instagram and WhatsApp",
+      "summary": "Meta announced that its AI agent Muse is now available in Messenger chats, both in the standalone Messenger app and on Facebook, following its earlier launch in Instagram DMs last month. Muse was already supported within WhatsApp, so it now spans all of Meta's messaging services. Meta says more than 10 million users currently use Muse, with shopping the most popular activity so far, which the company hopes to eventually monetize. CEO Mark Zuckerberg told investors the agent will become profitable after it scales, and that the application is still very compute-intensive, with a goal of improving cost efficiency more than 10 times in the next year.",
+      "category": "deployment",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T17:50:19Z",
+      "score": 3.3549,
+      "image": "img/5c362c3d49b5.jpg"
+    },
+    {
+      "id": "4b1864f487e5",
+      "title": "ChatGPT and Gemini take top two U.S. free iPhone app spots in Apple's 2026 rankings",
+      "summary": "Apple's annual 2026 U.S. download rankings put OpenAI's ChatGPT first among free iPhone apps, its second straight year at the top. Google Gemini made the biggest jump in the top 10, rising from 10th to second place, while TikTok climbed to third. AI chatbots now hold the top two spots, ahead of social apps such as TikTok, WhatsApp, Instagram and Threads, which suggests AI assistants have become a daily routine for many iPhone users. Google Maps dropped out of the top 10, and ByteDance's CapCut debuted in 10th.",
+      "category": "research_trend",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T17:47:47Z",
+      "score": 3.3522,
+      "image": "img/4b1864f487e5.jpg"
+    },
+    {
+      "id": "19165b0af415",
+      "title": "NSA, OpenAI, and Anthropic warn of AI-found cryptography weaknesses, accelerating post-quantum transition",
+      "summary": "The NSA urged an immediate transition to post-quantum cryptography after frontier AI companies reported discoveries affecting some cryptographic systems in use. OpenAI and Anthropic jointly said they had independently found weaknesses in some internet cryptography, without disclosing details, and backed the NSA's call. A coalition including Amazon, Apple, Google, Meta, and Microsoft also urged faster migration. Experts told The Verge the vagueness of the guidance and the lack of disclosed specifics create confusion about how much sooner organizations must act.",
+      "category": "research_trend",
+      "url": "https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T17:34:17Z",
+      "score": 3.3377,
+      "image": "img/19165b0af415.jpg"
     },
     {
       "id": "b3a5e1cefab2",
@@ -298,8 +399,42 @@
         }
       ],
       "first_seen": "2026-12-09T17:06:03Z",
-      "score": 3.3288,
+      "score": 3.3076,
       "image": "img/b3a5e1cefab2.jpg"
+    },
+    {
+      "id": "3539a2a00d2b",
+      "title": "Hercules raises $41M Series A to bring AI-built business software to vibe coding",
+      "summary": "Hercules, a San Francisco startup founded in 2025 by Brendan Falk, who previously sold Fig to Amazon Web Services, raised a $41 million Series A led by General Catalyst, with Andreessen Horowitz participating, bringing its total funding to $46 million. The company targets existing businesses in manufacturing, construction, logistics and wholesale, building AI-generated CRM, ERP and supply chain applications as an alternative to Salesforce, SAP and ServiceNow. It built its own hosting, identity, payments and AI model access infrastructure rather than relying on third parties. Falk said annualized revenue grew from about $1 million in January to tens of millions of dollars in November.",
+      "category": "other",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T17:00:00Z",
+      "score": 3.3011,
+      "image": "img/3539a2a00d2b.jpg"
+    },
+    {
+      "id": "839ab3447bb1",
+      "title": "Chamath Palihapitiya and partner bet on Arizona as next AI data center hub",
+      "summary": "Billionaire investor Chamath Palihapitiya and developer Anita Verma-Lallian have spent roughly $100 million acquiring energized land in Arizona and plan to spend another $500 million over the next couple of years. They believe Arizona will become the next major AI infrastructure hub as Texas faces regulatory oversight and slower capex. Their model is to secure land, zoning and power, then sell the developed shell projects to hyperscalers and AI labs, targeting 6 gigawatts online by 2031 from today's 225 megawatts. Zoning votes for several sites, including one for a 961-acre parcel, are being weighed this week amid growing community opposition.",
+      "category": "other",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T16:30:00Z",
+      "score": 3.2695,
+      "image": "img/839ab3447bb1.jpg"
     },
     {
       "id": "57ee939fa61d",
@@ -315,7 +450,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:22:55Z",
-      "score": 3.283,
+      "score": 3.2621,
       "image": "img/57ee939fa61d.jpg"
     },
     {
@@ -332,8 +467,110 @@
         }
       ],
       "first_seen": "2026-12-09T16:02:22Z",
-      "score": 3.2615,
+      "score": 3.2407,
       "image": "img/393e99db96d0.jpg"
+    },
+    {
+      "id": "12ad480e3b51",
+      "title": "AgentPhone raises $4.5M seed to give AI agents their own phone numbers",
+      "summary": "AgentPhone, co-founded by brothers Manav and Meet Modi, provides infrastructure that lets AI agents obtain phone numbers and communicate over SMS, RCS, iMessage, WhatsApp and voice calls without a human in the loop. Launched in April, the service handles more than a million calls and texts per day, and its revenue has at least doubled monthly over the past six months. The company has 7,500 customers, about 25% of them paid, and supports the U.S., Canada and the U.K. The $4.5 million seed round, backed by Robinhood Ventures, Swift Ventures and YC among others, will fund hiring and expansion, and the company hopes to become a carrier next year.",
+      "category": "deployment",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T15:25:26Z",
+      "score": 3.2025,
+      "image": "img/12ad480e3b51.jpg"
+    },
+    {
+      "id": "541f845477ae",
+      "title": "Checking how the 'AI 2027' forecast is holding up against real-world AI progress",
+      "summary": "A progress check by MIT Technology Review on the AI Futures Project's 'AI 2027' report, which forecast AI developments through 2030. The analysis finds the report broadly accurate on numbers such as lab revenue, global AI power usage, data center spending, and hacking and coding capabilities, but weaker on societal effects. Daniel Kokotajlo says progress feels 'roughly on track,' with some areas faster and some slower. METR estimates Anthropic is improving its models about twice as fast as in 2024 and 2025 with AI help, which Kokotajlo calls five months ahead of schedule. Independent tracker Johannes Haus puts progress at about 70% across 66 hypotheses, though the data is limited and heavily reliant on company-supplied evidence.",
+      "category": "research_trend",
+      "url": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T14:54:05Z",
+      "score": 3.1704,
+      "image": "img/541f845477ae.jpg"
+    },
+    {
+      "id": "8f15e3915103",
+      "title": "Google unveils Gemini 'Minis' sub-agents and broader Workspace agent revamp",
+      "summary": "Google detailed a major revamp of its enterprise Gemini offerings, including Minis, blob-like personal sub-agents that work alongside users across Workspace apps. Each Mini gets its own email address and Google Drive account, runs under the user's credentials, and can be delegated tasks with a simple prompt, with personal and team variants available. The Gemini agent, unveiled in October, can now work across Google and third-party apps like Slack, ground itself in company data, and follow policies. Users can also pick which AI model handles each task, or let Gemini choose automatically via an auto mode.",
+      "category": "deployment",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T14:30:00Z",
+      "score": 3.146,
+      "image": "img/8f15e3915103.jpg"
+    },
+    {
+      "id": "eed9115bfa1f",
+      "title": "Google rolls out Gemini agent for work with customizable Minis agents",
+      "summary": "Google is globally rolling out Gemini agent, a work-focused AI agent that completes tasks across Google Workspace and connected services such as Slack. The cloud-based agent can draw on email, documents and calendar data, so users can start a task on one device and check results on another. Google is also introducing 'Minis,' specialized agents with dedicated functions and boundaries; team Minis have their own Workspace account and can be tagged in Google Chat or mentioned in Google Doc comments. The agent is built for the new Gemini 4 Neon model but also supports other Gemini models and third-party models, including Claude Opus 5.5 and Sonnet 5.5, with OpenAI model support coming in preview.",
+      "category": "deployment",
+      "url": "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T14:30:00Z",
+      "score": 3.146,
+      "image": "img/eed9115bfa1f.jpg"
+    },
+    {
+      "id": "c9066cbdc016",
+      "title": "Nvidia and Emerald AI Plan Energy-Flexible 96 MW Data Center in Northern Virginia",
+      "summary": "Nvidia and the startup Emerald AI are building a 96-megawatt AI data center in Northern Virginia's Data Center Alley, slated to begin operating in early 2027. When the grid is strained, the facility will automatically reduce power use by slowing, pausing, or delaying compute workloads rather than switching to on-site backup power. The project is being tested in PJM Interconnection's territory, one of the most capacity-constrained U.S. grids. Proponents say such flexibility could ease grid load, speed up data center interconnection, and help lower electricity rates, though the approach has not yet been proven at scale.",
+      "category": "deployment",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T14:00:01Z",
+      "score": 3.1159,
+      "image": "img/c9066cbdc016.jpg"
+    },
+    {
+      "id": "a238565ab542",
+      "title": "Amazon's Bee Eclipse ambient AI recorder tested for four days of always-on listening",
+      "summary": "A TechCrunch reporter wore Amazon's Bee Eclipse, a credit-card-sized always-listening AI recording device that magnetically attaches to a phone, for about four days. Amazon acquired the startup Bee last year, and the Eclipse and Frontier wristband are its first products in what it calls 'ambient AI.' Bee processes conversations on-device, encrypts transcripts and deletes audio, but the test showed speaker-attribution errors, consent difficulties with bystanders, and unexpected camera-roll access. The article notes similar features are spreading to Meta's Muse charm and Apple Watch, and that one state attorney general has raised privacy concerns with Apple.",
+      "category": "deployment",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T14:00:00Z",
+      "score": 3.1159,
+      "image": "img/a238565ab542.jpg"
     },
     {
       "id": "301241cdad1a",
@@ -349,7 +586,7 @@
         }
       ],
       "first_seen": "2026-12-09T13:30:00Z",
-      "score": 3.1058,
+      "score": 3.086,
       "image": "img/301241cdad1a.jpg"
     },
     {
@@ -366,7 +603,7 @@
         }
       ],
       "first_seen": "2026-12-09T13:08:15Z",
-      "score": 3.0842,
+      "score": 3.0645,
       "image": "img/2ffbed92d314.jpg"
     },
     {
@@ -383,7 +620,7 @@
         }
       ],
       "first_seen": "2026-12-09T13:00:00Z",
-      "score": 3.0761,
+      "score": 3.0564,
       "image": "img/4432c632f779.jpg"
     },
     {
@@ -400,7 +637,7 @@
         }
       ],
       "first_seen": "2026-12-09T12:28:20Z",
-      "score": 3.045,
+      "score": 3.0255,
       "image": "img/9bf0a4241eae.jpg"
     },
     {
@@ -417,7 +654,7 @@
         }
       ],
       "first_seen": "2026-12-08T02:03:23Z",
-      "score": 3.0289,
+      "score": 3.0095,
       "image": "img/36b582f52c6c.jpg"
     },
     {
@@ -434,25 +671,8 @@
         }
       ],
       "first_seen": "2026-12-09T12:09:44Z",
-      "score": 3.0269,
+      "score": 3.0075,
       "image": "img/e635718c1eff.jpg"
-    },
-    {
-      "id": "ca4289cfd215",
-      "title": "Anthropic restricts Claude from developing methods to break widely used cryptography",
-      "summary": "Anthropic has updated its Usage Policy to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography, or for solving the mathematical problems that such security relies on. The company says it has expanded cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2 to stop Claude from advancing methods to break the cryptography that the world's digital infrastructure depends on. The source text is a short excerpt and cuts off mid-sentence, so further details are not included.",
-      "category": "deployment",
-      "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50814500",
-          "signal": "32 pts"
-        }
-      ],
-      "first_seen": "2026-12-08T20:59:19Z",
-      "score": 3.0012,
-      "image": "img/ca4289cfd215.jpg"
     }
   ]
 }

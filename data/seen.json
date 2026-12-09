@@ -7,14 +7,14 @@
     "reason_excluded": "Hacker News discussion thread about whether AI executives' safety warnings are sincere; it is opinion and debate with no new model, architecture, optimization, or deployment information.",
     "url": "https://news.ycombinator.com/item?id=50822944",
     "first_seen": "2026-12-09T14:23:33Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 8.75809073093711,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 8.721605711644157,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50822944",
-        "signal": "659 pts"
+        "signal": "668 pts"
       }
     ],
     "urls": [
@@ -29,14 +29,14 @@
     "reason_excluded": null,
     "url": "https://github.com/google/anneal",
     "first_seen": "2026-12-09T03:30:24Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 6.7288347417908145,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 6.690844703238676,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818064",
-        "signal": "693 pts"
+        "signal": "696 pts"
       }
     ],
     "urls": [
@@ -52,14 +52,14 @@
     "reason_excluded": "Opinion and commentary piece about Knuth's remarks on AI and a personal reflection on intellectual legacy; it contains no new model release, architecture, optimization, or deployment information.",
     "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "first_seen": "2026-12-08T14:48:53Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 5.85085911064956,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 5.814492046054159,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50809071",
-        "signal": "1048 pts"
+        "signal": "1049 pts"
       }
     ],
     "urls": [
@@ -74,14 +74,14 @@
     "reason_excluded": "Personal Hacker News discussion about burnout and coping strategies; it contains no new AI models, architectures, optimization, deployment, or research information.",
     "url": "https://news.ycombinator.com/item?id=50808749",
     "first_seen": "2026-12-08T14:25:02Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 5.794078774137554,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 5.760537775539645,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50808749",
-        "signal": "1092 pts"
+        "signal": "1094 pts"
       }
     ],
     "urls": [
@@ -96,9 +96,9 @@
     "reason_excluded": "Political finance story about campaign donations linked to Anthropic employees and senators at a Senate hearing; not about AI models, architectures, optimization, or deployment.",
     "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
     "first_seen": "2026-12-08T18:09:27Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 5.671860607131939,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 5.6356643820365,
     "sources": [
       {
         "name": "Hacker News",
@@ -118,9 +118,9 @@
     "reason_excluded": null,
     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "first_seen": "2026-12-08T19:57:30Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 5.565372412912589,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 5.529855765633841,
     "sources": [
       {
         "name": "Hacker News",
@@ -141,14 +141,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization or deployment; it is a discussion thread asking for writing resources and style advice, which falls under tutorials/guides and off-topic material.",
     "url": "https://news.ycombinator.com/item?id=50820868",
     "first_seen": "2026-12-09T10:29:58Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 6.053873620113065,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 6.120882339649003,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50820868",
-        "signal": "128 pts"
+        "signal": "140 pts"
       }
     ],
     "urls": [
@@ -163,9 +163,9 @@
     "reason_excluded": "Personal reflection on a career and mental health story; not about AI models, architectures, optimization, or deployment. The only AI mention is a passing remark about junior hiring and AI tools.",
     "url": "https://news.ycombinator.com/item?id=50805617",
     "first_seen": "2026-12-08T08:17:34Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 5.108546889074387,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 5.075945574282725,
     "sources": [
       {
         "name": "Hacker News",
@@ -185,14 +185,14 @@
     "reason_excluded": null,
     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
     "first_seen": "2026-12-08T11:43:29Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 4.9704996764933265,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 4.939884970928928,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50806994",
-        "signal": "484 pts"
+        "signal": "485 pts"
       }
     ],
     "urls": [
@@ -208,14 +208,14 @@
     "reason_excluded": "Personal project log about designing a networking switch chip and fab logistics (wafer.space, dicing, packaging); it is largely a first-person narrative and process explainer without new model, architecture, optimization, or deployment news for the AI field.",
     "url": "https://essenceia.github.io/projects/expresso",
     "first_seen": "2026-12-09T03:59:54Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 5.104997463610317,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 5.083351625013478,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818230",
-        "signal": "199 pts"
+        "signal": "202 pts"
       }
     ],
     "urls": [
@@ -230,9 +230,9 @@
     "reason_excluded": null,
     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
     "first_seen": "2026-12-08T17:19:39Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 4.8861318543427235,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 4.854949929980303,
     "sources": [
       {
         "name": "Hacker News",
@@ -253,9 +253,9 @@
     "reason_excluded": null,
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
     "first_seen": "2026-12-08T17:50:55Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 4.753068610258432,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 4.7227358582344054,
     "sources": [
       {
         "name": "Hacker News",
@@ -320,9 +320,9 @@
     "reason_excluded": "This is Anthropic's Usage Policy legal document, not news about a model, architecture, optimization technique, or deployment advance. Its content is mainly prohibitions and terms of use.",
     "url": "https://anthropic.com/legal/aup",
     "first_seen": "2026-12-09T06:18:25Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.7317844250945225,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.7079692225684724,
     "sources": [
       {
         "name": "Hacker News",
@@ -342,9 +342,9 @@
     "reason_excluded": null,
     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "first_seen": "2026-12-09T16:00:00Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.7245674798948984,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.7007983338908685,
     "sources": [
       {
         "name": "OpenAI",
@@ -365,14 +365,14 @@
     "reason_excluded": null,
     "url": "https://carol-lyh.github.io/Jeveration",
     "first_seen": "2026-12-08T07:54:20Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.422864220312824,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4038949790419197,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50805459",
-        "signal": "172 pts"
+        "signal": "173 pts"
       }
     ],
     "urls": [
@@ -411,9 +411,9 @@
     "reason_excluded": "Product showcase of a Gmail client with setup instructions and feature list; it is a tool/project announcement rather than a model release, architecture, optimization, or deployment trend in AI, and reads as promotional and tutorial-like.",
     "url": "https://github.com/riseandignite/minimail",
     "first_seen": "2026-12-08T12:47:36Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.095144964786598,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.075392616904925,
     "sources": [
       {
         "name": "Hacker News",
@@ -433,9 +433,9 @@
     "reason_excluded": null,
     "url": "https://zhoujingyu.com/nedo",
     "first_seen": "2026-12-08T02:03:23Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.028883132526573,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.009553649091305,
     "sources": [
       {
         "name": "Hacker News",
@@ -501,14 +501,14 @@
     "reason_excluded": null,
     "url": "https://bbc.com/news/articles/cmg46px4gee7o",
     "first_seen": "2026-12-09T17:06:21Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 7.0063622978675495,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 7.074162540703133,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50825328",
-        "signal": "141 pts"
+        "signal": "149 pts"
       }
     ],
     "urls": [
@@ -524,9 +524,9 @@
     "reason_excluded": "Video interview with a market strategist about investment positioning and AI spending outlook; it offers opinion on market conditions rather than new AI models, architectures, optimization, deployment, or robotics developments.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/nvidia-investor-cuts-stake-as-ai-spending-growth-slows-video",
     "first_seen": "2026-12-09T19:18:10Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.4729740951758847,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.450810547654717,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -546,9 +546,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video",
     "first_seen": "2026-12-09T19:16:09Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.4707272825577418,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.448578073565128,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -569,9 +569,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video",
     "first_seen": "2026-12-09T19:14:05Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.468426271895567,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4462917473082384,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -592,9 +592,9 @@
     "reason_excluded": "Brief video blurb about a JPMorgan asset manager's views on AI capex and Fed policy; it is finance commentary with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/jpmorgan-s-michele-sees-sweet-spot-in-ai-investing-video",
     "first_seen": "2026-12-09T18:54:57Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.447195673686174,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.42519663682764,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -702,9 +702,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china",
     "first_seen": "2026-12-09T18:30:25Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.420163200924649,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.39833667773257,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -725,9 +725,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-fading-jevons-paradox-in-ai-boom",
     "first_seen": "2026-12-09T18:10:23Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.398246432199531,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.376559775684208,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -748,9 +748,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks",
     "first_seen": "2026-12-09T18:00:00Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.386942226901577,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3653277106569397,
     "sources": [
       {
         "name": "Wccftech",
@@ -771,9 +771,9 @@
     "reason_excluded": "Story is about Kodak reviving microfilm for archival storage; it is not about AI models, architectures, optimization, deployment or robotics. AI is mentioned only as a threat context, so it falls outside the digest's scope.",
     "url": "https://tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
     "first_seen": "2026-12-09T17:41:23Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.3667685619176746,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.345282788350147,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -793,9 +793,9 @@
     "reason_excluded": "Video interview blurb with asset-management CEOs about AI in finance; offers no concrete new information, figures, or AI model, architecture, optimization, deployment or robotics content.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/allspring-bessemer-trust-on-ai-in-finance-video",
     "first_seen": "2026-12-09T17:21:48Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.345677051534845,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3243258780765763,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -815,9 +815,9 @@
     "reason_excluded": "Video panel teaser with no substantive facts, figures or announcements; only lists speakers and a discussion topic on AI infrastructure returns.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/infrastructure-investors-on-ai-risks-and-returns-video",
     "first_seen": "2026-12-09T17:15:12Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.3385985743411544,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3172925737408914,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -837,9 +837,9 @@
     "reason_excluded": "Video interview blurb about general views on responsible AI and finance with no new model, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/google-deepmind-on-responsible-ai-video",
     "first_seen": "2026-12-09T17:12:27Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.335653630661864,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3143664238669657,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -859,9 +859,9 @@
     "reason_excluded": "Video interview blurb with a venture investor offering general opinion on AI demand, supply-chain over-ordering, cyber risk and Bitcoin quantum risk; no new model, architecture, optimization, deployment or robotics information is provided.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/risks-behind-the-ai-boom-video",
     "first_seen": "2026-12-09T17:09:40Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.3326756358126692,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.311407433746442,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -881,9 +881,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029",
     "first_seen": "2026-12-09T17:06:03Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.3288099972545906,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3075664646104594,
     "sources": [
       {
         "name": "Wccftech",
@@ -904,9 +904,9 @@
     "reason_excluded": "Brief video-panel blurb with general opinion on AI's economic debate; no new models, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/ai-changes-how-people-participate-in-economy-vadera-video",
     "first_seen": "2026-12-09T17:01:54Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.3243798347007654,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3031645741126865,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -926,9 +926,9 @@
     "reason_excluded": "Podcast promo about gamification and general commentary on AI in gaming; no new AI model, architecture, optimization, deployment, or robotics content.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/electronic-arts-co-founder-gamification-of-everything-video",
     "first_seen": "2026-12-09T16:58:43Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.3209855938102946,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.299791994316486,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -970,9 +970,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin",
     "first_seen": "2026-12-09T16:22:55Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.2830515213234683,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.26210000645085,
     "sources": [
       {
         "name": "Wccftech",
@@ -993,9 +993,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks",
     "first_seen": "2026-12-09T16:02:22Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.2614725847605834,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.240658780614524,
     "sources": [
       {
         "name": "Wccftech",
@@ -1038,9 +1038,9 @@
     "reason_excluded": "Opinion/warning about AI venture investing losses with no new model, architecture, optimization, deployment, or robotics information.",
     "url": "https://bloomberg.com/news/articles/2026-12-09/startup-investor-warns-of-truly-catastrophic-losses-in-ai",
     "first_seen": "2026-12-09T15:50:54Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.249493494291904,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.2287561373445817,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -1060,9 +1060,9 @@
     "reason_excluded": "Opinion/sponsored-style council piece from a vendor CEO promoting a connected-vehicle platform; it is about automotive software strategy rather than AI models, architectures, optimization, deployment or robotics, and offers no new AI technical information.",
     "url": "https://forbes.com/councils/forbestechcouncil/2026/12/09/automotives-ai-ambitions-require-a-reset-on-software-strategy",
     "first_seen": "2026-12-09T15:15:53Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.21318364830352,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.1926780106189954,
     "sources": [
       {
         "name": "Forbes",
@@ -1104,9 +1104,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
     "first_seen": "2026-12-09T13:30:00Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.1058397161693794,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.0860191173811335,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -1127,9 +1127,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/chinas-deepseek-and-minimax-are-now-holding-back-their-most-powerful-ai-capabilities-over-fears-they-could-compromise-internet-security",
     "first_seen": "2026-12-09T13:08:15Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.084237650124447,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.064554909668634,
     "sources": [
       {
         "name": "Wccftech",
@@ -1150,9 +1150,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
     "first_seen": "2026-12-09T13:00:00Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.0760831238570865,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.05645242330295,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -1173,9 +1173,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
     "first_seen": "2026-12-09T12:28:20Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.04498262380294,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.0255503979255485,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -1196,9 +1196,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027",
     "first_seen": "2026-12-09T12:09:44Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.0268619636207257,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.0075453787190676,
     "sources": [
       {
         "name": "Wccftech",
@@ -1241,14 +1241,14 @@
     "reason_excluded": null,
     "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
     "first_seen": "2026-12-09T18:24:12Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 4.644272019403847,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 5.316858105823791,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50826435",
-        "signal": "38 pts"
+        "signal": "53 pts"
       }
     ],
     "urls": [
@@ -1264,9 +1264,9 @@
     "reason_excluded": null,
     "url": "https://therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones",
     "first_seen": "2026-12-09T15:40:38Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.7014918476721808,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.6778699638870256,
     "sources": [
       {
         "name": "The Robot Report",
@@ -1287,9 +1287,9 @@
     "reason_excluded": "Stock valuation and investment opinion piece on Nvidia, AMD and Broadcom share prices and multiples. It contains no new AI model, architecture, optimization, deployment or robotics information, so it falls outside the digest's scope.",
     "url": "https://tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?.tsrc=rss&ref=yahoofinance&tlnk=yf-261209-f55cm822",
     "first_seen": "2026-12-09T19:23:58Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.479444112904926,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.45723927554356,
     "sources": [
       {
         "name": "Yahoo",
@@ -1309,9 +1309,9 @@
     "reason_excluded": "Stock-price movement and valuation commentary about Tokyo Electron; it reports no new AI model, architecture, optimization, deployment or robotics development and relies on market sentiment and a GuruFocus score rather than AI technology news.",
     "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html?.tsrc=rss",
     "first_seen": "2026-12-09T19:22:28Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.4777696778248965,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4555755262390213,
     "sources": [
       {
         "name": "Yahoo",
@@ -1331,9 +1331,9 @@
     "reason_excluded": "Stock-price movement and executive reshuffle news with no new AI model, architecture, optimization, deployment or robotics details; largely market commentary and valuation metrics.",
     "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-55-192027263.html?.tsrc=rss",
     "first_seen": "2026-12-09T19:20:27Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.475519762743184,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.453339969484917,
     "sources": [
       {
         "name": "Yahoo",
@@ -1353,9 +1353,9 @@
     "reason_excluded": "Stock-market price movement piece about SK hynix shares, focused on valuation and trading rather than AI models, architectures, optimization, deployment or robotics; the MiniMax memory tool is mentioned only as context for the sell-off.",
     "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-191926042.html?.tsrc=rss",
     "first_seen": "2026-12-09T19:19:26Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.4743860599554166,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.452213501670669,
     "sources": [
       {
         "name": "Yahoo",
@@ -1375,9 +1375,9 @@
     "reason_excluded": "Brief video interview promo with a CEO's general commentary on AI spending; no concrete new release, model, architecture, optimization, deployment or robotics information.",
     "url": "https://bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video",
     "first_seen": "2026-12-09T19:19:15Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.474181661107587,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4520104072390123,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -1397,9 +1397,9 @@
     "reason_excluded": null,
     "url": "https://bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
     "first_seen": "2026-12-09T19:12:53Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.4670909013080875,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4449648986816674,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -1420,9 +1420,9 @@
     "reason_excluded": "Mostly corporate deal and investor-messaging news about Marvell and Lumentum. The provided text is truncated and too thin to summarize accurately without adding unsupported details.",
     "url": "https://marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09?.tsrc=rss",
     "first_seen": "2026-12-09T19:12:27Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.4666088105119566,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4444858844539117,
     "sources": [
       {
         "name": "Yahoo",
@@ -1442,9 +1442,9 @@
     "reason_excluded": "Stock-picking promotional piece listing Taiwan stocks tied to Nvidia news, with screener marketing and analyst-narrative pitches; no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html?.tsrc=rss",
     "first_seen": "2026-12-09T19:11:57Z",
-    "last_seen": "2026-12-09T19:42:19Z",
-    "scored_at": "2026-12-09T19:42:19Z",
-    "score": 3.466052635196614,
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.443933258493587,
     "sources": [
       {
         "name": "Yahoo",
@@ -1455,5 +1455,372 @@
     "urls": [
       "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html?.tsrc=rss"
     ]
+  },
+  "43ec0379eff2": {
+    "include": true,
+    "category": "other",
+    "title": "Siri Co-Founder Tom Gruber Proposes Trust-Based Protocol for AI Shopping Agents",
+    "summary": "Tom Gruber, cofounder of Siri, and Ben Vigoda launched the nonprofit Agentic Ecommerce Commons to build an open protocol letting buyer and seller AI agents list products, share reviews, and negotiate deals. The group argues that agents from companies like Meta and OpenAI could be steered by advertising incentives, so it wants rules that keep agents working for users and reward quality over spam. Buyer agents would be tied to verified humans through tokens signed by financial institutions, with no central authority. A prototype app showed a buyer agent chatting with seller agents about budget, needs and shipping speed. Brian Behlendorf, a former Mozilla and EFF board member, attended workshops on the design, though many details remain unresolved.",
+    "reason_excluded": null,
+    "url": "https://wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
+    "first_seen": "2026-12-09T19:45:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4806532823319483,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe"
+    ],
+    "image": "img/43ec0379eff2.jpg"
+  },
+  "a6f28eb11ea3": {
+    "include": true,
+    "category": "deployment",
+    "title": "Google Plans Two-Phase Overhaul of Search Ads with AI Discovery Ad Formats",
+    "summary": "Google is reworking its search advertising business in a two-phase rollout tied to AI Overviews and AI Mode. Nick Fox, Google's senior vice president of knowledge and information, said at the Brainstorm event that AI has been the best thing to happen to search. Google began testing a dedicated discovery ads format in May and late November, with ads appearing inside AI-generated answers and recommendation lists using dynamically generated copy. Advertisers reach these placements through existing AI-powered campaigns such as AI Max, Performance Max, and broad-match search and shopping. Fox said search-query growth in the third quarter reached its highest level in five years.",
+    "reason_excluded": null,
+    "url": "https://mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+    "first_seen": "2026-12-09T19:30:02Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.4639763925901716,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss"
+    ],
+    "image": null
+  },
+  "0e8074df34c8": {
+    "include": true,
+    "category": "deployment",
+    "title": "Anthropic launches Claude Explore page for discovering colleagues' shared artifacts",
+    "summary": "Anthropic is releasing a beta Claude Explore page on web and desktop that lets users find and reuse artifacts, such as mini-apps, created by colleagues within their company. Users can publish artifacts with a \"Show on Explore\" option, and company admins can feature popular ones. The company also launched a public page showcasing Claude-made work from Anthropic staff and other creators. The feature aims to reduce duplicate work across teams. It is available worldwide except the EU and U.K., and it differs from OpenAI's custom GPTs by keeping collections within each company rather than in a large public marketplace.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+    "first_seen": "2026-12-09T19:00:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.430751847620776,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues"
+    ],
+    "image": "img/0e8074df34c8.jpg"
+  },
+  "5c362c3d49b5": {
+    "include": true,
+    "category": "deployment",
+    "title": "Meta's AI agent Muse expands to Messenger after Instagram and WhatsApp",
+    "summary": "Meta announced that its AI agent Muse is now available in Messenger chats, both in the standalone Messenger app and on Facebook, following its earlier launch in Instagram DMs last month. Muse was already supported within WhatsApp, so it now spans all of Meta's messaging services. Meta says more than 10 million users currently use Muse, with shopping the most popular activity so far, which the company hopes to eventually monetize. CEO Mark Zuckerberg told investors the agent will become profitable after it scales, and that the application is still very compute-intensive, with a goal of improving cost efficiency more than 10 times in the next year.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+    "first_seen": "2026-12-09T17:50:19Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3548865358754676,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
+    ],
+    "image": "img/5c362c3d49b5.jpg"
+  },
+  "4b1864f487e5": {
+    "include": true,
+    "category": "research_trend",
+    "title": "ChatGPT and Gemini take top two U.S. free iPhone app spots in Apple's 2026 rankings",
+    "summary": "Apple's annual 2026 U.S. download rankings put OpenAI's ChatGPT first among free iPhone apps, its second straight year at the top. Google Gemini made the biggest jump in the top 10, rising from 10th to second place, while TikTok climbed to third. AI chatbots now hold the top two spots, ahead of social apps such as TikTok, WhatsApp, Instagram and Threads, which suggests AI assistants have become a daily routine for many iPhone users. Google Maps dropped out of the top 10, and ByteDance's CapCut debuted in 10th.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+    "first_seen": "2026-12-09T17:47:47Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.352160287836753,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us"
+    ],
+    "image": "img/4b1864f487e5.jpg"
+  },
+  "19165b0af415": {
+    "include": true,
+    "category": "research_trend",
+    "title": "NSA, OpenAI, and Anthropic warn of AI-found cryptography weaknesses, accelerating post-quantum transition",
+    "summary": "The NSA urged an immediate transition to post-quantum cryptography after frontier AI companies reported discoveries affecting some cryptographic systems in use. OpenAI and Anthropic jointly said they had independently found weaknesses in some internet cryptography, without disclosing details, and backed the NSA's call. A coalition including Amazon, Apple, Google, Meta, and Microsoft also urged faster migration. Experts told The Verge the vagueness of the guidance and the lack of disclosed specifics create confusion about how much sooner organizations must act.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "first_seen": "2026-12-09T17:34:17Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.33766957079693,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+    ],
+    "image": "img/19165b0af415.jpg"
+  },
+  "3539a2a00d2b": {
+    "include": true,
+    "category": "other",
+    "title": "Hercules raises $41M Series A to bring AI-built business software to vibe coding",
+    "summary": "Hercules, a San Francisco startup founded in 2025 by Brendan Falk, who previously sold Fig to Amazon Web Services, raised a $41 million Series A led by General Catalyst, with Andreessen Horowitz participating, bringing its total funding to $46 million. The company targets existing businesses in manufacturing, construction, logistics and wholesale, building AI-generated CRM, ERP and supply chain applications as an alternative to Salesforce, SAP and ServiceNow. It built its own hosting, identity, payments and AI model access infrastructure rather than relying on third parties. Falk said annualized revenue grew from about $1 million in January to tens of millions of dollars in November.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+    "first_seen": "2026-12-09T17:00:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.3011512062493407,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses"
+    ],
+    "image": "img/3539a2a00d2b.jpg"
+  },
+  "839ab3447bb1": {
+    "include": true,
+    "category": "other",
+    "title": "Chamath Palihapitiya and partner bet on Arizona as next AI data center hub",
+    "summary": "Billionaire investor Chamath Palihapitiya and developer Anita Verma-Lallian have spent roughly $100 million acquiring energized land in Arizona and plan to spend another $500 million over the next couple of years. They believe Arizona will become the next major AI infrastructure hub as Texas faces regulatory oversight and slower capex. Their model is to secure land, zoning and power, then sell the developed shell projects to hyperscalers and AI labs, targeting 6 gigawatts online by 2031 from today's 225 megawatts. Zoning votes for several sites, including one for a 961-acre parcel, are being weighed this week amid growing community opposition.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+    "first_seen": "2026-12-09T16:30:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.2695233633525573,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot"
+    ],
+    "image": "img/839ab3447bb1.jpg"
+  },
+  "12ad480e3b51": {
+    "include": true,
+    "category": "deployment",
+    "title": "AgentPhone raises $4.5M seed to give AI agents their own phone numbers",
+    "summary": "AgentPhone, co-founded by brothers Manav and Meet Modi, provides infrastructure that lets AI agents obtain phone numbers and communicate over SMS, RCS, iMessage, WhatsApp and voice calls without a human in the loop. Launched in April, the service handles more than a million calls and texts per day, and its revenue has at least doubled monthly over the past six months. The company has 7,500 customers, about 25% of them paid, and supports the U.S., Canada and the U.K. The $4.5 million seed round, backed by Robinhood Ventures, Swift Ventures and YC among others, will fund hiring and expansion, and the company hopes to become a carrier next year.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+    "first_seen": "2026-12-09T15:25:26Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.2024773284526784,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers"
+    ],
+    "image": "img/12ad480e3b51.jpg"
+  },
+  "541f845477ae": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Checking how the 'AI 2027' forecast is holding up against real-world AI progress",
+    "summary": "A progress check by MIT Technology Review on the AI Futures Project's 'AI 2027' report, which forecast AI developments through 2030. The analysis finds the report broadly accurate on numbers such as lab revenue, global AI power usage, data center spending, and hacking and coding capabilities, but weaker on societal effects. Daniel Kokotajlo says progress feels 'roughly on track,' with some areas faster and some slower. METR estimates Anthropic is improving its models about twice as fast as in 2024 and 2025 with AI help, which Kokotajlo calls five months ahead of schedule. Independent tracker Johannes Haus puts progress at about 70% across 66 hypotheses, though the data is limited and heavily reliant on company-supplied evidence.",
+    "reason_excluded": null,
+    "url": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+    "first_seen": "2026-12-09T14:54:05Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.1704210876036933,
+    "sources": [
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
+    ],
+    "image": "img/541f845477ae.jpg"
+  },
+  "8f15e3915103": {
+    "include": true,
+    "category": "deployment",
+    "title": "Google unveils Gemini 'Minis' sub-agents and broader Workspace agent revamp",
+    "summary": "Google detailed a major revamp of its enterprise Gemini offerings, including Minis, blob-like personal sub-agents that work alongside users across Workspace apps. Each Mini gets its own email address and Google Drive account, runs under the user's credentials, and can be delegated tasks with a simple prompt, with personal and team variants available. The Gemini agent, unveiled in October, can now work across Google and third-party apps like Slack, ground itself in company data, and follow policies. Users can also pick which AI model handles each task, or let Gemini choose automatically via an auto mode.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+    "first_seen": "2026-12-09T14:30:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.1460133155001477,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"
+    ],
+    "image": "img/8f15e3915103.jpg"
+  },
+  "eed9115bfa1f": {
+    "include": true,
+    "category": "deployment",
+    "title": "Google rolls out Gemini agent for work with customizable Minis agents",
+    "summary": "Google is globally rolling out Gemini agent, a work-focused AI agent that completes tasks across Google Workspace and connected services such as Slack. The cloud-based agent can draw on email, documents and calendar data, so users can start a task on one device and check results on another. Google is also introducing 'Minis,' specialized agents with dedicated functions and boundaries; team Minis have their own Workspace account and can be tagged in Google Chat or mentioned in Google Doc comments. The agent is built for the new Gemini 4 Neon model but also supports other Gemini models and third-party models, including Claude Opus 5.5 and Sonnet 5.5, with OpenAI model support coming in preview.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "first_seen": "2026-12-09T14:30:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.1460133155001477,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    ],
+    "image": "img/eed9115bfa1f.jpg"
+  },
+  "c9066cbdc016": {
+    "include": true,
+    "category": "deployment",
+    "title": "Nvidia and Emerald AI Plan Energy-Flexible 96 MW Data Center in Northern Virginia",
+    "summary": "Nvidia and the startup Emerald AI are building a 96-megawatt AI data center in Northern Virginia's Data Center Alley, slated to begin operating in early 2027. When the grid is strained, the facility will automatically reduce power use by slowing, pausing, or delaying compute workloads rather than switching to on-site backup power. The project is being tested in PJM Interconnection's territory, one of the most capacity-constrained U.S. grids. Proponents say such flexibility could ease grid load, speed up data center interconnection, and help lower electricity rates, though the approach has not yet been proven at scale.",
+    "reason_excluded": null,
+    "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "first_seen": "2026-12-09T14:00:01Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.115888490699121,
+    "sources": [
+      {
+        "name": "IEEE Spectrum AI",
+        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+    ],
+    "image": "img/c9066cbdc016.jpg"
+  },
+  "a238565ab542": {
+    "include": true,
+    "category": "deployment",
+    "title": "Amazon's Bee Eclipse ambient AI recorder tested for four days of always-on listening",
+    "summary": "A TechCrunch reporter wore Amazon's Bee Eclipse, a credit-card-sized always-listening AI recording device that magnetically attaches to a phone, for about four days. Amazon acquired the startup Bee last year, and the Eclipse and Frontier wristband are its first products in what it calls 'ambient AI.' Bee processes conversations on-device, encrypts transcripts and deletes audio, but the test showed speaker-attribution errors, consent difficulties with bystanders, and unexpected camera-roll access. The article notes similar features are spreading to Meta's Muse charm and Apple Watch, and that one state attorney general has raised privacy concerns with Apple.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+    "first_seen": "2026-12-09T14:00:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.11587182585694,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device"
+    ],
+    "image": "img/a238565ab542.jpg"
+  },
+  "715daf26af9e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Story is about a state-sponsored hacking campaign and malware analysis, not about AI models, architectures, optimization, deployment or robotics; AI is only a peripheral detail (suspected LLM-assisted code).",
+    "url": "https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
+    "first_seen": "2026-12-09T13:00:00Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.05645242330295,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded"
+    ]
+  },
+  "e1b34cb7b142": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google DeepMind launches Nano Banana 3, an editing-focused image model with layers and SVG output",
+    "summary": "Google DeepMind released Nano Banana 3 (NB3), an image model positioned as a precision editing tool rather than a raw generation upgrade. It supports isolating objects, splitting scenes into 3-6 layers, native transparent PNGs, layered SVG output, and up to 8K exports, and is available in the Gemini API and AI Studio at $0.034 per 1K image, with day-0 support from fal, Krea and Higgsfield. On LMArena it rose to #2 for multi-image edits and #1 in 3D imaging and modeling, while placing #7 on text-to-image. The model also builds in promptable segmentation and depth estimation, and is free for all users in the Gemini app.",
+    "reason_excluded": null,
+    "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+    "first_seen": "2026-12-09T12:07:44Z",
+    "last_seen": "2026-12-09T20:02:16Z",
+    "scored_at": "2026-12-09T20:02:16Z",
+    "score": 3.0056157465259448,
+    "sources": [
+      {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need"
+    ],
+    "image": "img/e1b34cb7b142.jpg"
   }
 }
