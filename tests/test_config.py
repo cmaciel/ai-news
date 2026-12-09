@@ -36,4 +36,4 @@ def test_missing_key_raises(tmp_path):
 def test_shipped_sources_yaml_loads():
     cfg = load_config("collector/sources.yaml")
     assert cfg.window_hours == 48 and cfg.feed_size == 40
-    assert {"hackernews", "reddit", "huggingface", "github", "arxiv", "rss"} <= set(cfg.sources)
+    assert {"hackernews", "reddit", "arxiv", "rss"} == set(cfg.sources)
