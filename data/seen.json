@@ -7,19 +7,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/Lightricks/LTX-2.5",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 13.13669557635341,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 12.703901136952338,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
-        "signal": "14880 likes"
+        "signal": "14891 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/Lightricks/LTX-2.5"
-    ]
+    ],
+    "image": null
   },
   "669158398996": {
     "include": true,
@@ -29,19 +30,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/facebook/sam3",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 12.349876405048034,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 11.942929893524177,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/facebook/sam3",
-        "signal": "8201 likes"
+        "signal": "8206 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/facebook/sam3"
-    ]
+    ],
+    "image": null
   },
   "d7c31a933606": {
     "include": true,
@@ -51,19 +53,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 11.651927875589616,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 11.27149545443128,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "signal": "7350 likes"
+        "signal": "7384 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    ]
+    ],
+    "image": "img/d7c31a933606.jpg"
   },
   "99ccc673a30f": {
     "include": true,
@@ -73,19 +76,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 11.359317323429106,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 10.986425649155635,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "signal": "4112 likes"
+        "signal": "4121 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    ]
+    ],
+    "image": "img/99ccc673a30f.jpg"
   },
   "2f6c5d38d7db": {
     "include": true,
@@ -95,19 +99,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/baidu/Unlimited-SVG",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 10.305556849361105,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 9.967315095989063,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "signal": "2923 likes"
+        "signal": "2929 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/baidu/Unlimited-SVG"
-    ]
+    ],
+    "image": null
   },
   "b8b74e5d67d7": {
     "include": true,
@@ -117,19 +122,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 10.194458740910074,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 9.860299101868206,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
-        "signal": "2764 likes"
+        "signal": "2771 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/facebook/sam-3d-body-dinov3"
-    ]
+    ],
+    "image": null
   },
   "fcbb13559872": {
     "include": true,
@@ -139,19 +145,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/Cactus-Compute/mirage",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 9.394285414062491,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 9.094565503630381,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/Cactus-Compute/mirage",
-        "signal": "675 likes"
+        "signal": "683 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/Cactus-Compute/mirage"
-    ]
+    ],
+    "image": "img/fcbb13559872.jpg"
   },
   "69b4ed6979d8": {
     "include": true,
@@ -161,19 +168,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 9.390200161834539,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 9.085034241484118,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-        "signal": "1117 likes"
+        "signal": "1123 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
-    ]
+    ],
+    "image": "img/69b4ed6979d8.jpg"
   },
   "3edc0087da83": {
     "include": true,
@@ -183,19 +191,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 9.266843345472683,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 8.964422539193517,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-        "signal": "1302 likes"
+        "signal": "1307 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-    ]
+    ],
+    "image": null
   },
   "efa3ee19f2b5": {
     "include": true,
@@ -205,25 +214,26 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 9.087879868422554,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 8.804298484986425,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-        "signal": "595 likes"
+        "signal": "605 likes"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-        "signal": "305 likes"
+        "signal": "312 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
-    ]
+    ],
+    "image": "img/efa3ee19f2b5.jpg"
   },
   "60fba0e625d2": {
     "include": true,
@@ -233,19 +243,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 9.01681081168887,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 8.724662192675943,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
-        "signal": "647 likes"
+        "signal": "651 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
-    ]
+    ],
+    "image": "img/60fba0e625d2.jpg"
   },
   "32db6589726b": {
     "include": true,
@@ -255,19 +266,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 8.587710693367464,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 8.316011618435306,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-        "signal": "667 likes"
+        "signal": "676 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/google/medgemma-2-26B-A4B-it"
-    ]
+    ],
+    "image": null
   },
   "ba2b6b4d30f1": {
     "include": true,
@@ -277,19 +289,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/google/medgemma-2-E4B-it",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 8.401996342500725,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 8.143328145161197,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/google/medgemma-2-E4B-it",
-        "signal": "556 likes"
+        "signal": "568 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/google/medgemma-2-E4B-it"
-    ]
+    ],
+    "image": null
   },
   "d724972858ae": {
     "include": false,
@@ -299,14 +312,14 @@
     "reason_excluded": "Hacker News discussion thread about whether AI executives' safety warnings are sincere; it is opinion and debate with no new model, architecture, optimization, or deployment information.",
     "url": "https://news.ycombinator.com/item?id=50822944",
     "first_seen": "2026-12-09T14:23:33Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 8.168239958033563,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 8.876871326932218,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50822944",
-        "signal": "330 pts"
+        "signal": "628 pts"
       }
     ],
     "urls": [
@@ -321,19 +334,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/black-forest-labs/flung-8b",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 7.937368997212469,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 7.685336519049031,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/black-forest-labs/flung-8b",
-        "signal": "438 likes"
+        "signal": "443 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/black-forest-labs/flung-8b"
-    ]
+    ],
+    "image": "img/4627e3adc323.jpg"
   },
   "b6020fc82427": {
     "include": true,
@@ -387,19 +401,20 @@
     "reason_excluded": null,
     "url": "https://github.com/google/anneal",
     "first_seen": "2026-12-09T03:30:24Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 7.007955918948727,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 6.862488613998441,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818064",
-        "signal": "614 pts"
+        "signal": "667 pts"
       }
     ],
     "urls": [
       "https://github.com/google/anneal"
-    ]
+    ],
+    "image": "img/c6fc9559d330.jpg"
   },
   "764a76d55de7": {
     "include": true,
@@ -409,19 +424,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 6.855065405365813,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 6.6496090892995765,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
-        "signal": "165 likes"
+        "signal": "169 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/inclusionAI/Ling-3.2-flash"
-    ]
+    ],
+    "image": "img/764a76d55de7.jpg"
   },
   "e3773e5db6a6": {
     "include": true,
@@ -431,19 +447,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/google/magenta-realtime-3",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 6.3510232636875035,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 6.242006440456595,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/google/magenta-realtime-3",
-        "signal": "97 likes"
+        "signal": "109 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/google/magenta-realtime-3"
-    ]
+    ],
+    "image": null
   },
   "9381283c9090": {
     "include": false,
@@ -453,14 +470,14 @@
     "reason_excluded": "Opinion and commentary piece about Knuth's remarks on AI and a personal reflection on intellectual legacy; it contains no new model release, architecture, optimization, or deployment information.",
     "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "first_seen": "2026-12-08T14:48:53Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 6.168446468692177,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.990167293243239,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50809071",
-        "signal": "1001 pts"
+        "signal": "1037 pts"
       }
     ],
     "urls": [
@@ -475,14 +492,14 @@
     "reason_excluded": "Personal Hacker News discussion about burnout and coping strategies; it contains no new AI models, architectures, optimization, deployment, or research information.",
     "url": "https://news.ycombinator.com/item?id=50808749",
     "first_seen": "2026-12-08T14:25:02Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 6.10335133948011,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.930461658662899,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50808749",
-        "signal": "1044 pts"
+        "signal": "1081 pts"
       }
     ],
     "urls": [
@@ -497,14 +514,14 @@
     "reason_excluded": "Political finance story about campaign donations linked to Anthropic employees and senators at a Senate hearing; not about AI models, architectures, optimization, or deployment.",
     "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
     "first_seen": "2026-12-08T18:09:27Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.993752766320702,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.8099558517277385,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50812001",
-        "signal": "578 pts"
+        "signal": "582 pts"
       }
     ],
     "urls": [
@@ -519,14 +536,14 @@
     "reason_excluded": "Product and project page for an educational game platform, with release notes mostly covering minor UI and community changes. It is not primarily about AI models, architectures, optimization, or deployment.",
     "url": "https://github.com/HKUDS/Game-Anything",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.8606790245591025,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.684306256380071,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/HKUDS/Game-Anything",
-        "signal": "4325 stars"
+        "signal": "4435 stars"
       }
     ],
     "urls": [
@@ -541,19 +558,20 @@
     "reason_excluded": null,
     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "first_seen": "2026-12-08T19:57:30Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.838836171578298,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.683848022813118,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50813672",
-        "signal": "445 pts"
+        "signal": "464 pts"
       }
     ],
     "urls": [
       "https://web.eecs.umich.edu/~paulgrub/essay.html"
-    ]
+    ],
+    "image": null
   },
   "34d2663a43ca": {
     "include": false,
@@ -563,14 +581,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization or deployment; it is a discussion thread asking for writing resources and style advice, which falls under tutorials/guides and off-topic material.",
     "url": "https://news.ycombinator.com/item?id=50820868",
     "first_seen": "2026-12-09T10:29:58Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.617959432062067,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.514181626293138,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50820868",
-        "signal": "64 pts"
+        "signal": "70 pts"
       }
     ],
     "urls": [
@@ -585,14 +603,14 @@
     "reason_excluded": "Personal reflection on a career and mental health story; not about AI models, architectures, optimization, or deployment. The only AI mention is a passing remark about junior hiring and AI tools.",
     "url": "https://news.ycombinator.com/item?id=50805617",
     "first_seen": "2026-12-08T08:17:34Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.409211180848101,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.232806176610166,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50805617",
-        "signal": "1501 pts"
+        "signal": "1507 pts"
       }
     ],
     "urls": [
@@ -607,19 +625,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/GensPI/Vidu-S3",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.403498360395885,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.244341469323452,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/GensPI/Vidu-S3",
-        "signal": "404 likes"
+        "signal": "413 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/GensPI/Vidu-S3"
-    ]
+    ],
+    "image": "img/6345bdb0cad1.jpg"
   },
   "1df66038322e": {
     "include": true,
@@ -629,19 +648,20 @@
     "reason_excluded": null,
     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
     "first_seen": "2026-12-08T11:43:29Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.216156217850599,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.068812085016811,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50806994",
-        "signal": "451 pts"
+        "signal": "463 pts"
       }
     ],
     "urls": [
       "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here"
-    ]
+    ],
+    "image": "img/1df66038322e.jpg"
   },
   "15941f8b5516": {
     "include": false,
@@ -651,14 +671,14 @@
     "reason_excluded": "Personal project log about designing a networking switch chip and fab logistics (wafer.space, dicing, packaging); it is largely a first-person narrative and process explainer without new model, architecture, optimization, or deployment news for the AI field.",
     "url": "https://essenceia.github.io/projects/expresso",
     "first_seen": "2026-12-09T03:59:54Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.212203263076391,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.163439269146775,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818230",
-        "signal": "168 pts"
+        "signal": "189 pts"
       }
     ],
     "urls": [
@@ -673,19 +693,20 @@
     "reason_excluded": null,
     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
     "first_seen": "2026-12-08T17:19:39Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.147086262666812,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.005283898207443,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50811208",
-        "signal": "218 pts"
+        "signal": "225 pts"
       }
     ],
     "urls": [
       "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-    ]
+    ],
+    "image": "img/9e5d683e023b.jpg"
   },
   "2f9ccdae5d65": {
     "include": true,
@@ -695,19 +716,20 @@
     "reason_excluded": null,
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
     "first_seen": "2026-12-08T17:50:55Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 5.0304973837996405,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.867385978821925,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50811663",
-        "signal": "216 pts"
+        "signal": "217 pts"
       }
     ],
     "urls": [
       "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
-    ]
+    ],
+    "image": "img/2f9ccdae5d65.jpg"
   },
   "d930445f967b": {
     "include": false,
@@ -717,9 +739,9 @@
     "reason_excluded": "Product documentation and how-to guide for a Blender add-on (install steps, feature list, settings, FAQ) rather than news about a new model, architecture, optimization, or deployment trend.",
     "url": "https://github.com/liebridunin1973/meshmuse",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.986570949643225,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.822041979716457,
     "sources": [
       {
         "name": "GitHub",
@@ -739,14 +761,14 @@
     "reason_excluded": "Product README and setup guide for a Blender MCP server: mostly feature lists, install and configuration instructions, and a self-run benchmark against another tool. It is not about AI models, architectures, or deployment research, and reads as product promotion and how-to material.",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.917876820246964,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.761604711843743,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-        "signal": "1124 stars"
+        "signal": "1134 stars"
       }
     ],
     "urls": [
@@ -761,9 +783,9 @@
     "reason_excluded": "Free educational textbook/course material for high-school readers about AI math; this is tutorial/course material rather than a model release, architecture, optimization, or deployment news item.",
     "url": "https://github.com/aporiafox/AI-Xue",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.655195334011196,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.50159990724452,
     "sources": [
       {
         "name": "GitHub",
@@ -783,14 +805,14 @@
     "reason_excluded": "Developer tool README covering installation, usage and repo-rewrite benchmarks for code size; it is not about AI models, architectures, model optimization, or deployment, and is largely install guide and promotional material.",
     "url": "https://github.com/NVlabs/nanolize",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.5456276878961805,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.4078258908782235,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/NVlabs/nanolize",
-        "signal": "660 stars"
+        "signal": "672 stars"
       }
     ],
     "urls": [
@@ -805,19 +827,20 @@
     "reason_excluded": null,
     "url": "https://huggingface.co/weightspacelabs/theta-3B",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.527394129253192,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.433116423183156,
     "sources": [
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/weightspacelabs/theta-3B",
-        "signal": "152 likes"
+        "signal": "162 likes"
       }
     ],
     "urls": [
       "https://huggingface.co/weightspacelabs/theta-3B"
-    ]
+    ],
+    "image": null
   },
   "71afd393c6af": {
     "include": true,
@@ -827,19 +850,20 @@
     "reason_excluded": null,
     "url": "https://github.com/erkamyaman/sleepytoken",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.273355262690489,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.160474322065264,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/erkamyaman/sleepytoken",
-        "signal": "447 stars"
+        "signal": "466 stars"
       }
     ],
     "urls": [
       "https://github.com/erkamyaman/sleepytoken"
-    ]
+    ],
+    "image": "img/71afd393c6af.jpg"
   },
   "86eb71a1d8c1": {
     "include": false,
@@ -871,14 +895,14 @@
     "reason_excluded": "Product documentation and promotion for a tool that removes refusals from LLMs, mostly setup instructions and sales pitch for a paid API; no new research or release news beyond a fork version bump and pricing.",
     "url": "https://github.com/Oathbreaker-AI/oathburn",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.167270334001449,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.033280987083338,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/Oathbreaker-AI/oathburn",
-        "signal": "384 stars"
+        "signal": "386 stars"
       }
     ],
     "urls": [
@@ -893,19 +917,20 @@
     "reason_excluded": null,
     "url": "https://github.com/weightspacelabs/theta",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.094527345962801,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 4.035027836859268,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/weightspacelabs/theta",
-        "signal": "346 stars"
+        "signal": "387 stars"
       }
     ],
     "urls": [
       "https://github.com/weightspacelabs/theta"
-    ]
+    ],
+    "image": "img/e3b9a5009def.jpg"
   },
   "e95a8f50308b": {
     "include": true,
@@ -915,19 +940,20 @@
     "reason_excluded": null,
     "url": "https://github.com/d3xvn/pawn",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.084367515943823,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.955518078790255,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/d3xvn/pawn",
-        "signal": "341 stars"
+        "signal": "344 stars"
       }
     ],
     "urls": [
       "https://github.com/d3xvn/pawn"
-    ]
+    ],
+    "image": "img/e95a8f50308b.jpg"
   },
   "067366d28532": {
     "include": false,
@@ -937,14 +963,14 @@
     "reason_excluded": "Personal HN thread about a user completing a mathematics degree, with off-topic comments about Discord servers, study resources and AI's effect on programming joy; not about AI models, architectures, optimization or deployment.",
     "url": "https://news.ycombinator.com/item?id=50798828",
     "first_seen": "2026-12-07T18:46:09Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.011356115180129,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.8817635008577565,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50798828",
-        "signal": "1267 pts"
+        "signal": "1272 pts"
       }
     ],
     "urls": [
@@ -959,9 +985,9 @@
     "reason_excluded": null,
     "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 4.004218243625188,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.872101422338857,
     "sources": [
       {
         "name": "GitHub",
@@ -971,7 +997,8 @@
     ],
     "urls": [
       "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks"
-    ]
+    ],
+    "image": "img/40ced2e8ef37.jpg"
   },
   "028d5d75929c": {
     "include": false,
@@ -981,9 +1008,9 @@
     "reason_excluded": "This is Anthropic's Usage Policy legal document, not news about a model, architecture, optimization technique, or deployment advance. Its content is mainly prohibitions and terms of use.",
     "url": "https://anthropic.com/legal/aup",
     "first_seen": "2026-12-09T06:18:25Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.956549670366034,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.8260069608747136,
     "sources": [
       {
         "name": "Hacker News",
@@ -1003,9 +1030,9 @@
     "reason_excluded": null,
     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "first_seen": "2026-12-09T16:00:00Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.9488980488097063,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.818607797518885,
     "sources": [
       {
         "name": "OpenAI",
@@ -1015,7 +1042,8 @@
     ],
     "urls": [
       "https://openai.com/index/mazda-openai-automotive-design-astra"
-    ]
+    ],
+    "image": "img/cb517d005a38.jpg"
   },
   "969881050eff": {
     "include": false,
@@ -1025,14 +1053,14 @@
     "reason_excluded": "Not about AI model releases, architectures, optimization or deployment in the digest sense; it is a plugin/tool for DeepSeek Harness that patches host safety gates and injects prompts to bypass model refusals, with install guides and usage instructions. Tutorial/how-to material and jailbreak-oriented tooling fall outside the digest scope.",
     "url": "https://github.com/superj0107/dsh-pojia",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.8276420987945916,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.7042014292992542,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/superj0107/dsh-pojia",
-        "signal": "236 stars"
+        "signal": "237 stars"
       }
     ],
     "urls": [
@@ -1047,19 +1075,20 @@
     "reason_excluded": null,
     "url": "https://github.com/zellige-ai/basinkv",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.7787138910624263,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.6570934577962175,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/zellige-ai/basinkv",
-        "signal": "220 stars"
+        "signal": "221 stars"
       }
     ],
     "urls": [
       "https://github.com/zellige-ai/basinkv"
-    ]
+    ],
+    "image": "img/7dde3b33b285.jpg"
   },
   "7775abc2da48": {
     "include": false,
@@ -1069,14 +1098,14 @@
     "reason_excluded": "Promotional GitHub README for a job-search tool with marketing copy, feature lists and setup tutorial; it is a product-promotion piece with no new AI model, architecture, optimization or deployment information of note.",
     "url": "https://github.com/banbanzhige/zeqi",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.769146543952362,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.647883738687468,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/banbanzhige/zeqi",
-        "signal": "217 stars"
+        "signal": "218 stars"
       }
     ],
     "urls": [
@@ -1091,9 +1120,9 @@
     "reason_excluded": null,
     "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.7626948853789153,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.6385469849696364,
     "sources": [
       {
         "name": "GitHub",
@@ -1103,7 +1132,8 @@
     ],
     "urls": [
       "https://github.com/ForceCarpenterHearth/freellmapi-hub"
-    ]
+    ],
+    "image": "img/850280b4ee80.jpg"
   },
   "9b49ccf5ef24": {
     "include": true,
@@ -1113,9 +1143,9 @@
     "reason_excluded": null,
     "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.732903155285758,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.6097382154548123,
     "sources": [
       {
         "name": "GitHub",
@@ -1125,7 +1155,8 @@
     ],
     "urls": [
       "https://github.com/scarletdonorhovel/kiri-agent-extended"
-    ]
+    ],
+    "image": "img/9b49ccf5ef24.jpg"
   },
   "efa336573197": {
     "include": true,
@@ -1135,9 +1166,9 @@
     "reason_excluded": null,
     "url": "https://carol-lyh.github.io/Jeveration",
     "first_seen": "2026-12-08T07:54:20Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.625938205923315,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.5063037169657854,
     "sources": [
       {
         "name": "Hacker News",
@@ -1147,7 +1178,8 @@
     ],
     "urls": [
       "https://carol-lyh.github.io/Jeveration"
-    ]
+    ],
+    "image": "img/efa336573197.jpg"
   },
   "46f53f87334f": {
     "include": false,
@@ -1157,9 +1189,9 @@
     "reason_excluded": "Promotional setup guide and install/tutorial content for a free API proxy service rather than a substantive model release, architecture, optimization, or deployment development; it also presents model names with unverified claims and offers no new industry information.",
     "url": "https://github.com/keirioriawy1989/freelane",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.62330481280168,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.503756005695343,
     "sources": [
       {
         "name": "GitHub",
@@ -1179,9 +1211,9 @@
     "reason_excluded": "Product promotion and how-to for a crypto trading signal app (installation and setup guides, feature list, FAQ) rather than news about AI models, architectures, optimization or deployment research; it offers no new AI information.",
     "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.62330481280168,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.503756005695343,
     "sources": [
       {
         "name": "GitHub",
@@ -1201,9 +1233,9 @@
     "reason_excluded": null,
     "url": "https://github.com/NandhaKishorM/sthiti",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.5991644895518617,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.480412178185403,
     "sources": [
       {
         "name": "GitHub",
@@ -1213,7 +1245,8 @@
     ],
     "urls": [
       "https://github.com/NandhaKishorM/sthiti"
-    ]
+    ],
+    "image": "img/ca8606320003.jpg"
   },
   "a309e17eedca": {
     "include": true,
@@ -1223,9 +1256,9 @@
     "reason_excluded": null,
     "url": "https://cohere.com/blog/transcribe-2",
     "first_seen": "2026-12-07T19:49:54Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.5943150904731933,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.4757239770618713,
     "sources": [
       {
         "name": "Hacker News",
@@ -1235,7 +1268,8 @@
     ],
     "urls": [
       "https://cohere.com/blog/transcribe-2"
-    ]
+    ],
+    "image": "img/a309e17eedca.jpg"
   },
   "4d45ee662326": {
     "include": true,
@@ -1245,19 +1279,20 @@
     "reason_excluded": null,
     "url": "https://github.com/dialectmaterial/extensa",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.5867747855822807,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.484359150957289,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/dialectmaterial/extensa",
-        "signal": "167 stars"
+        "signal": "171 stars"
       }
     ],
     "urls": [
       "https://github.com/dialectmaterial/extensa"
-    ]
+    ],
+    "image": "img/4d45ee662326.jpg"
   },
   "627069b91634": {
     "include": false,
@@ -1267,9 +1302,9 @@
     "reason_excluded": "Promotional README for a small wrapper tool (Streamlit UI over the OmniRoute gateway) with mostly marketing language and unverified claims, such as token savings of up to 95%, and no substantial new information about models, architectures, optimization, or deployment.",
     "url": "https://github.com/titisseptian-SS/omniroute-explorer",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.574161831730406,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.456234468324848,
     "sources": [
       {
         "name": "GitHub",
@@ -1289,9 +1324,9 @@
     "reason_excluded": null,
     "url": "https://github.com/Eas00000n/persona-loop",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.574161831730406,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.456234468324848,
     "sources": [
       {
         "name": "GitHub",
@@ -1301,7 +1336,8 @@
     ],
     "urls": [
       "https://github.com/Eas00000n/persona-loop"
-    ]
+    ],
+    "image": "img/4cf5b582a475.jpg"
   },
   "14ba7cf031a2": {
     "include": false,
@@ -1311,14 +1347,14 @@
     "reason_excluded": "Product-promotion README for a consumer interview-coaching app; it describes features and setup rather than a new model, architecture, optimization, or deployment advance. It also centers on hiding coaching overlays from screen-share feeds during interviews, so it is not a useful addition to an AI-field digest.",
     "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.569906499476939,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.456234468324848,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-        "signal": "163 stars"
+        "signal": "164 stars"
       }
     ],
     "urls": [
@@ -1333,9 +1369,9 @@
     "reason_excluded": "Describes a structured dataset/reference of LLM API free-tier offerings and sourcing rules, with no new model release, architecture, optimization, or deployment news; it is a data catalog rather than AI-field news.",
     "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.5656251405647335,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.4479794402535653,
     "sources": [
       {
         "name": "GitHub",
@@ -1355,9 +1391,9 @@
     "reason_excluded": null,
     "url": "https://github.com/Aryan95614/anvil-rt",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.5613174346626684,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.4438138645692336,
     "sources": [
       {
         "name": "GitHub",
@@ -1367,7 +1403,8 @@
     ],
     "urls": [
       "https://github.com/Aryan95614/anvil-rt"
-    ]
+    ],
+    "image": "img/80d771368ed2.jpg"
   },
   "2fe9246a87fb": {
     "include": false,
@@ -1377,9 +1414,9 @@
     "reason_excluded": "This is a GitHub README for a security testing tool (AI penetration testing platform) that mostly describes usage, install steps, and feature lists rather than a new model, architecture, optimization, or deployment development. It is largely product promotion and documentation with no notable new release or research trend reported.",
     "url": "https://github.com/capture0x/redwitness",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.552621670663678,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.435405012179028,
     "sources": [
       {
         "name": "GitHub",
@@ -1399,9 +1436,9 @@
     "reason_excluded": null,
     "url": "https://github.com/dualverse-ai/pocketrl",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.4690789403208826,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.354618724992657,
     "sources": [
       {
         "name": "GitHub",
@@ -1411,7 +1448,8 @@
     ],
     "urls": [
       "https://github.com/dualverse-ai/pocketrl"
-    ]
+    ],
+    "image": "img/8ec7e0115269.jpg"
   },
   "4344476e63ed": {
     "include": false,
@@ -1421,14 +1459,14 @@
     "reason_excluded": "Setup guide and tool documentation for a developer utility that connects Gemini Web to local coding workflows; it is a how-to/readme with no new AI model, architecture, optimization, or deployment-trend news.",
     "url": "https://github.com/DicSeek/gemlatch",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.390930960521014,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.294853113770405,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/DicSeek/gemlatch",
-        "signal": "126 stars"
+        "signal": "129 stars"
       }
     ],
     "urls": [
@@ -1443,14 +1481,14 @@
     "reason_excluded": "GitHub README for a self-hosted news briefing tool; it is a software product promotion and installation/usage guide rather than an AI model, architecture, optimization, or deployment release story.",
     "url": "https://github.com/Horace-Maxwell/factpack",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.3091714730986386,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.2059512601223785,
     "sources": [
       {
         "name": "GitHub",
         "url": "https://github.com/Horace-Maxwell/factpack",
-        "signal": "112 stars"
+        "signal": "113 stars"
       }
     ],
     "urls": [
@@ -1487,9 +1525,9 @@
     "reason_excluded": null,
     "url": "https://github.com/Iturintel/qix",
     "first_seen": "2026-12-09T16:40:04Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.2903362560546916,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.1817735502618243,
     "sources": [
       {
         "name": "GitHub",
@@ -1499,7 +1537,8 @@
     ],
     "urls": [
       "https://github.com/Iturintel/qix"
-    ]
+    ],
+    "image": "img/9092198d60a2.jpg"
   },
   "5f2a21e9819a": {
     "include": false,
@@ -1509,14 +1548,14 @@
     "reason_excluded": "Product showcase of a Gmail client with setup instructions and feature list; it is a tool/project announcement rather than a model release, architecture, optimization, or deployment trend in AI, and reads as promotional and tutorial-like.",
     "url": "https://github.com/riseandignite/minimail",
     "first_seen": "2026-12-08T12:47:36Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.25984268618144,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.1732932107646863,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50807502",
-        "signal": "48 pts"
+        "signal": "49 pts"
       }
     ],
     "urls": [
@@ -1531,19 +1570,20 @@
     "reason_excluded": null,
     "url": "https://zhoujingyu.com/nedo",
     "first_seen": "2026-12-08T02:03:23Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.208587828110244,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.105358356392505,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50803387",
-        "signal": "173 pts"
+        "signal": "174 pts"
       }
     ],
     "urls": [
       "https://zhoujingyu.com/nedo"
-    ]
+    ],
+    "image": "img/36b582f52c6c.jpg"
   },
   "ca4289cfd215": {
     "include": true,
@@ -1553,19 +1593,20 @@
     "reason_excluded": null,
     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
     "first_seen": "2026-12-08T20:59:19Z",
-    "last_seen": "2026-12-09T16:40:04Z",
-    "scored_at": "2026-12-09T16:40:04Z",
-    "score": 3.1391321012034537,
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.0565776902915687,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50814500",
-        "signal": "30 pts"
+        "signal": "31 pts"
       }
     ],
     "urls": [
       "https://twitter.com/AndrewCurran_/status/2130349842480402538"
-    ]
+    ],
+    "image": "img/ca4289cfd215.jpg"
   },
   "a145a27b7a1d": {
     "include": false,
@@ -1588,5 +1629,250 @@
     "urls": [
       "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
     ]
+  },
+  "46b36d30aa79": {
+    "include": true,
+    "category": "deployment",
+    "title": "Anthropic adds cybersecurity safeguards to block Claude from cracking cryptography",
+    "summary": "Anthropic has announced expanded cybersecurity safeguards for its Claude models, including Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2, aiming to stop them being used to advance methods for breaking the cryptography that digital infrastructure relies on. The company also updated its usage policy. Anthropic chief architect Sam McCandlish said AI capabilities in maths and cryptography were improving rapidly and safeguards needed to keep pace. The move follows warnings from the US NSA about undisclosed AI findings posing a significant threat to sensitive systems, and the NSA has urged operators of critical infrastructure to adopt post-quantum cryptography. In June, US authorities had imposed and later lifted an export ban on Anthropic's most advanced models.",
+    "reason_excluded": null,
+    "url": "https://bbc.com/news/articles/cmg46px4gee7o",
+    "first_seen": "2026-12-09T17:06:21Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 6.037426542636875,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50825328",
+        "signal": "71 pts"
+      }
+    ],
+    "urls": [
+      "https://bbc.com/news/articles/cmg46px4gee7o"
+    ],
+    "image": "img/46b36d30aa79.jpg"
+  },
+  "4da6176eedd3": {
+    "include": true,
+    "category": "model_release",
+    "title": "Ideogram 4.6 dev: open-weight image editing and generation model released on Hugging Face",
+    "summary": "Ideogram has released Ideogram 4.6 dev, an open-weight image editing and generation model built for precise, multi-step edits that change only the requested element. It accepts one or more reference images plus a prompt, and can also generate images from text alone. The model has 9.3B parameters and is available in bf16 (38 GB), fp8 (21 GB) and nf4 (14 GB) variants, with the quantized versions fitting on a single 24 GB GPU. Ideogram reports that it ranks first on Rapidata's Multi-step Image Edit leaderboard as of 9 December 2026. Weights are gated and carry a non-commercial license, with commercial use allowed for companies under US$1M annual revenue, while the code is Apache-2.0.",
+    "reason_excluded": null,
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 5.334351717558891,
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "signal": "78 likes"
+      }
+    ],
+    "urls": [
+      "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    ],
+    "image": "img/4da6176eedd3.jpg"
+  },
+  "de1cf3a6b0a7": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a collection of tutorials and example projects for learning LLMs, RAG, and agents, which falls under tutorials and course material rather than a new model, architecture, optimization, or deployment release.",
+    "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3394792371259654,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+        "signal": "117 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab"
+    ]
+  },
+  "3e3d6cd3c0b4": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a GitHub README-style page for a developer SDK's installation, usage examples, and API documentation (how-to/guide material), not a news item about a new model, architecture, optimization, or deployment release.",
+    "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3335217543584292,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+        "signal": "116 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/MayorBurst81/TanStack-AI-Toolkit"
+    ]
+  },
+  "c57ededb6d40": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "README and getting-started documentation for the AI SDK TypeScript toolkit, mostly install and usage tutorials with no new release, architecture, or optimization news.",
+    "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3335217543584292,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+        "signal": "116 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit"
+    ]
+  },
+  "80c857e5fd06": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a README/documentation page for a developer toolkit (install instructions, code samples, getting-started guide), not a news item about a new model, architecture, optimization, or deployment development. It falls under tutorial/how-to material.",
+    "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3335217543584292,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+        "signal": "116 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit"
+    ]
+  },
+  "d449fbffff10": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a README-style how-to/setup guide for a web crawler tool that generates knowledge files for custom GPTs; it is tutorial/how-to material rather than news about AI models, architectures, optimization, or deployment trends.",
+    "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3335217543584292,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
+        "signal": "116 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge"
+    ]
+  },
+  "d7c320dbcb8c": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a setup guide and tutorial for a web crawler that builds knowledge files for custom GPTs, not a new AI model, architecture, optimization, or deployment development.",
+    "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3335217543584292,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+        "signal": "116 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge"
+    ]
+  },
+  "875140f66fad": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a GitHub repository README for an SDK, consisting mainly of installation instructions, code snippets, and documentation links. It reads as a tutorial/how-to and product documentation rather than news about a new model, architecture, optimization, or deployment development.",
+    "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3335217543584292,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
+        "signal": "116 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/Manevoappraise/TanStack-AI-SDK"
+    ]
+  },
+  "8cde6826aab4": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a collection of tutorials, how-to examples, and learning resources for LLMs, RAG, and agents, not a new model, architecture, optimization, or deployment development.",
+    "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.3335217543584292,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+        "signal": "116 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/raingracklegive/AI-Engineering-Workshop"
+    ]
+  },
+  "eac476f17f02": {
+    "include": true,
+    "category": "other",
+    "title": "Free five-part MLOps mini course for data scientists on GitHub",
+    "summary": "Future-Proof-DS released a free, hands-on MLOps mini course for data scientists on GitHub, with five parts covering project structure with uv, model serving with FastAPI and Docker, experiment tracking with MLflow, CI/CD with GitHub Actions, and model monitoring with Evidently. Each part pairs a written lesson with working code in the repo. The author cites a figure from 9k+ data scientist job postings from 2025 to 2026, where 45% ask for production skills. Parts 1 and 2 are available now with video walkthroughs, while Parts 3 through 5 are marked as coming soon. Prerequisites include Python 3.12, uv, and Docker.",
+    "reason_excluded": null,
+    "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
+    "first_seen": "2026-12-09T18:24:37Z",
+    "last_seen": "2026-12-09T18:24:37Z",
+    "scored_at": "2026-12-09T18:24:37Z",
+    "score": 3.2305843617888814,
+    "sources": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
+        "signal": "100 stars"
+      }
+    ],
+    "urls": [
+      "https://github.com/Future-Proof-DS/mlops-for-data-scientists"
+    ],
+    "image": "img/eac476f17f02.jpg"
   }
 }

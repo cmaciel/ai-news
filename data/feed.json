@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:40:04Z",
+  "generated_at": "2026-12-09T18:24:37Z",
   "items": [
     {
       "id": "04ce1345cda9",
@@ -11,11 +11,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "signal": "14880 likes"
+          "signal": "14891 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 13.1367
+      "score": 12.7039
     },
     {
       "id": "669158398996",
@@ -27,11 +27,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/facebook/sam3",
-          "signal": "8201 likes"
+          "signal": "8206 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 12.3499
+      "score": 11.9429
     },
     {
       "id": "d7c31a933606",
@@ -43,11 +43,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "signal": "7350 likes"
+          "signal": "7384 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 11.6519
+      "score": 11.2715,
+      "image": "img/d7c31a933606.jpg"
     },
     {
       "id": "99ccc673a30f",
@@ -59,11 +60,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "signal": "4112 likes"
+          "signal": "4121 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 11.3593
+      "score": 10.9864,
+      "image": "img/99ccc673a30f.jpg"
     },
     {
       "id": "2f6c5d38d7db",
@@ -75,11 +77,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/baidu/Unlimited-SVG",
-          "signal": "2923 likes"
+          "signal": "2929 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 10.3056
+      "score": 9.9673
     },
     {
       "id": "b8b74e5d67d7",
@@ -91,11 +93,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
-          "signal": "2764 likes"
+          "signal": "2771 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 10.1945
+      "score": 9.8603
     },
     {
       "id": "fcbb13559872",
@@ -107,11 +109,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/Cactus-Compute/mirage",
-          "signal": "675 likes"
+          "signal": "683 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 9.3943
+      "score": 9.0946,
+      "image": "img/fcbb13559872.jpg"
     },
     {
       "id": "69b4ed6979d8",
@@ -123,11 +126,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "signal": "1117 likes"
+          "signal": "1123 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 9.3902
+      "score": 9.085,
+      "image": "img/69b4ed6979d8.jpg"
     },
     {
       "id": "3edc0087da83",
@@ -139,11 +143,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-          "signal": "1302 likes"
+          "signal": "1307 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 9.2668
+      "score": 8.9644
     },
     {
       "id": "efa3ee19f2b5",
@@ -155,16 +159,17 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-          "signal": "595 likes"
+          "signal": "605 likes"
         },
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-          "signal": "305 likes"
+          "signal": "312 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 9.0879
+      "score": 8.8043,
+      "image": "img/efa3ee19f2b5.jpg"
     },
     {
       "id": "60fba0e625d2",
@@ -176,11 +181,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
-          "signal": "647 likes"
+          "signal": "651 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 9.0168
+      "score": 8.7247,
+      "image": "img/60fba0e625d2.jpg"
     },
     {
       "id": "32db6589726b",
@@ -192,11 +198,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-          "signal": "667 likes"
+          "signal": "676 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 8.5877
+      "score": 8.316
     },
     {
       "id": "ba2b6b4d30f1",
@@ -208,11 +214,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/google/medgemma-2-E4B-it",
-          "signal": "556 likes"
+          "signal": "568 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 8.402
+      "score": 8.1433
     },
     {
       "id": "4627e3adc323",
@@ -224,11 +230,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/black-forest-labs/flung-8b",
-          "signal": "438 likes"
+          "signal": "443 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 7.9374
+      "score": 7.6853,
+      "image": "img/4627e3adc323.jpg"
     },
     {
       "id": "b6020fc82427",
@@ -244,7 +251,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 7.8664
+      "score": 7.6068
     },
     {
       "id": "08cbe0817dd1",
@@ -260,7 +267,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 7.5428
+      "score": 7.2939
     },
     {
       "id": "c6fc9559d330",
@@ -272,11 +279,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50818064",
-          "signal": "614 pts"
+          "signal": "667 pts"
         }
       ],
       "first_seen": "2026-12-09T03:30:24Z",
-      "score": 7.008
+      "score": 6.8625,
+      "image": "img/c6fc9559d330.jpg"
     },
     {
       "id": "764a76d55de7",
@@ -288,11 +296,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
-          "signal": "165 likes"
+          "signal": "169 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 6.8551
+      "score": 6.6496,
+      "image": "img/764a76d55de7.jpg"
     },
     {
       "id": "e3773e5db6a6",
@@ -304,11 +313,28 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/google/magenta-realtime-3",
-          "signal": "97 likes"
+          "signal": "109 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 6.351
+      "score": 6.242
+    },
+    {
+      "id": "46b36d30aa79",
+      "title": "Anthropic adds cybersecurity safeguards to block Claude from cracking cryptography",
+      "summary": "Anthropic has announced expanded cybersecurity safeguards for its Claude models, including Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2, aiming to stop them being used to advance methods for breaking the cryptography that digital infrastructure relies on. The company also updated its usage policy. Anthropic chief architect Sam McCandlish said AI capabilities in maths and cryptography were improving rapidly and safeguards needed to keep pace. The move follows warnings from the US NSA about undisclosed AI findings posing a significant threat to sensitive systems, and the NSA has urged operators of critical infrastructure to adopt post-quantum cryptography. In June, US authorities had imposed and later lifted an export ban on Anthropic's most advanced models.",
+      "category": "deployment",
+      "url": "https://bbc.com/news/articles/cmg46px4gee7o",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50825328",
+          "signal": "71 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T17:06:21Z",
+      "score": 6.0374,
+      "image": "img/46b36d30aa79.jpg"
     },
     {
       "id": "c4d12c020c93",
@@ -320,11 +346,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "signal": "445 pts"
+          "signal": "464 pts"
         }
       ],
       "first_seen": "2026-12-08T19:57:30Z",
-      "score": 5.8388
+      "score": 5.6838
+    },
+    {
+      "id": "4da6176eedd3",
+      "title": "Ideogram 4.6 dev: open-weight image editing and generation model released on Hugging Face",
+      "summary": "Ideogram has released Ideogram 4.6 dev, an open-weight image editing and generation model built for precise, multi-step edits that change only the requested element. It accepts one or more reference images plus a prompt, and can also generate images from text alone. The model has 9.3B parameters and is available in bf16 (38 GB), fp8 (21 GB) and nf4 (14 GB) variants, with the quantized versions fitting on a single 24 GB GPU. Ideogram reports that it ranks first on Rapidata's Multi-step Image Edit leaderboard as of 9 December 2026. Weights are gated and carry a non-commercial license, with commercial use allowed for companies under US$1M annual revenue, while the code is Apache-2.0.",
+      "category": "model_release",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "signal": "78 likes"
+        }
+      ],
+      "first_seen": "2026-12-09T18:24:37Z",
+      "score": 5.3343,
+      "image": "img/4da6176eedd3.jpg"
     },
     {
       "id": "6345bdb0cad1",
@@ -336,11 +379,12 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/GensPI/Vidu-S3",
-          "signal": "404 likes"
+          "signal": "413 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 5.4035
+      "score": 5.2443,
+      "image": "img/6345bdb0cad1.jpg"
     },
     {
       "id": "1df66038322e",
@@ -352,11 +396,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "signal": "451 pts"
+          "signal": "463 pts"
         }
       ],
       "first_seen": "2026-12-08T11:43:29Z",
-      "score": 5.2162
+      "score": 5.0688,
+      "image": "img/1df66038322e.jpg"
     },
     {
       "id": "9e5d683e023b",
@@ -368,11 +413,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50811208",
-          "signal": "218 pts"
+          "signal": "225 pts"
         }
       ],
       "first_seen": "2026-12-08T17:19:39Z",
-      "score": 5.1471
+      "score": 5.0053,
+      "image": "img/9e5d683e023b.jpg"
     },
     {
       "id": "2f9ccdae5d65",
@@ -384,11 +430,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50811663",
-          "signal": "216 pts"
+          "signal": "217 pts"
         }
       ],
       "first_seen": "2026-12-08T17:50:55Z",
-      "score": 5.0305
+      "score": 4.8674,
+      "image": "img/2f9ccdae5d65.jpg"
     },
     {
       "id": "6bebe7597f0e",
@@ -400,11 +447,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/weightspacelabs/theta-3B",
-          "signal": "152 likes"
+          "signal": "162 likes"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 4.5274
+      "score": 4.4331
     },
     {
       "id": "71afd393c6af",
@@ -416,11 +463,12 @@
         {
           "name": "GitHub",
           "url": "https://github.com/erkamyaman/sleepytoken",
-          "signal": "447 stars"
+          "signal": "466 stars"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 4.2734
+      "score": 4.1605,
+      "image": "img/71afd393c6af.jpg"
     },
     {
       "id": "e3b9a5009def",
@@ -432,11 +480,12 @@
         {
           "name": "GitHub",
           "url": "https://github.com/weightspacelabs/theta",
-          "signal": "346 stars"
+          "signal": "387 stars"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 4.0945
+      "score": 4.035,
+      "image": "img/e3b9a5009def.jpg"
     },
     {
       "id": "e95a8f50308b",
@@ -448,11 +497,12 @@
         {
           "name": "GitHub",
           "url": "https://github.com/d3xvn/pawn",
-          "signal": "341 stars"
+          "signal": "344 stars"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 4.0844
+      "score": 3.9555,
+      "image": "img/e95a8f50308b.jpg"
     },
     {
       "id": "40ced2e8ef37",
@@ -468,7 +518,8 @@
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 4.0042
+      "score": 3.8721,
+      "image": "img/40ced2e8ef37.jpg"
     },
     {
       "id": "cb517d005a38",
@@ -484,7 +535,8 @@
         }
       ],
       "first_seen": "2026-12-09T16:00:00Z",
-      "score": 3.9489
+      "score": 3.8186,
+      "image": "img/cb517d005a38.jpg"
     },
     {
       "id": "7dde3b33b285",
@@ -496,11 +548,12 @@
         {
           "name": "GitHub",
           "url": "https://github.com/zellige-ai/basinkv",
-          "signal": "220 stars"
+          "signal": "221 stars"
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.7787
+      "score": 3.6571,
+      "image": "img/7dde3b33b285.jpg"
     },
     {
       "id": "850280b4ee80",
@@ -516,7 +569,8 @@
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.7627
+      "score": 3.6385,
+      "image": "img/850280b4ee80.jpg"
     },
     {
       "id": "9b49ccf5ef24",
@@ -532,7 +586,8 @@
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.7329
+      "score": 3.6097,
+      "image": "img/9b49ccf5ef24.jpg"
     },
     {
       "id": "efa336573197",
@@ -548,7 +603,25 @@
         }
       ],
       "first_seen": "2026-12-08T07:54:20Z",
-      "score": 3.6259
+      "score": 3.5063,
+      "image": "img/efa336573197.jpg"
+    },
+    {
+      "id": "4d45ee662326",
+      "title": "Extensa: CUDA engine claims 35B MoE model at 133–166 tok/s on 8 GB laptop GPU",
+      "summary": "Extensa is a C++20 and CUDA inference engine built for consumer GPUs from Pascal GTX 10-series through Blackwell RTX 50-series. The project reports running the 35B-parameter Qwen4-35B-A3B model, with 36 GB of weights, at 133–166 tok/s interactive decode and 3,032–3,388 tok/s cold 8K prefill on an 8 GB RTX 5060 Laptop GPU, with up to 128K context. It runs raw Hugging Face safetensors without a Python runtime or weight conversion, and includes OpenAI and Anthropic-compatible serving, tool calling, and persistent NVMe prefix caching. These are the project's own self-reported benchmarks, and comparisons are against llama.cpp configurations it selected.",
+      "category": "optimization",
+      "url": "https://github.com/dialectmaterial/extensa",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/dialectmaterial/extensa",
+          "signal": "171 stars"
+        }
+      ],
+      "first_seen": "2026-12-09T16:40:04Z",
+      "score": 3.4844,
+      "image": "img/4d45ee662326.jpg"
     },
     {
       "id": "ca8606320003",
@@ -564,7 +637,8 @@
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.5992
+      "score": 3.4804,
+      "image": "img/ca8606320003.jpg"
     },
     {
       "id": "a309e17eedca",
@@ -580,23 +654,8 @@
         }
       ],
       "first_seen": "2026-12-07T19:49:54Z",
-      "score": 3.5943
-    },
-    {
-      "id": "4d45ee662326",
-      "title": "Extensa: CUDA engine claims 35B MoE model at 133–166 tok/s on 8 GB laptop GPU",
-      "summary": "Extensa is a C++20 and CUDA inference engine built for consumer GPUs from Pascal GTX 10-series through Blackwell RTX 50-series. The project reports running the 35B-parameter Qwen4-35B-A3B model, with 36 GB of weights, at 133–166 tok/s interactive decode and 3,032–3,388 tok/s cold 8K prefill on an 8 GB RTX 5060 Laptop GPU, with up to 128K context. It runs raw Hugging Face safetensors without a Python runtime or weight conversion, and includes OpenAI and Anthropic-compatible serving, tool calling, and persistent NVMe prefix caching. These are the project's own self-reported benchmarks, and comparisons are against llama.cpp configurations it selected.",
-      "category": "optimization",
-      "url": "https://github.com/dialectmaterial/extensa",
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.com/dialectmaterial/extensa",
-          "signal": "167 stars"
-        }
-      ],
-      "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.5868
+      "score": 3.4757,
+      "image": "img/a309e17eedca.jpg"
     },
     {
       "id": "4cf5b582a475",
@@ -612,39 +671,8 @@
         }
       ],
       "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.5742
-    },
-    {
-      "id": "80d771368ed2",
-      "title": "Anvil-1: Rust+CUDA runtime runs 3.3B Pi0.5 VLA policy in under 4.8 GB on Jetson Orin Nano",
-      "summary": "Anvil-1 is an open Rust and CUDA inference runtime for Physical Intelligence's 3.3B-parameter π0.5 vision-language-action policy. It reports 323.4 ms p50 latency for 2-camera, 5-step inference inside 4.8 GB of unified RAM on an 8 GB Jetson Orin Nano Super. The project claims its custom int8 GEMM kernel beats NVIDIA cuBLAS int8 per VLM layer (13.59 ms vs 14.50 ms) and reports 2.45× speedup over SmolVLA 0.45B at iso-10-step. Across 1,936 paired rollouts it reports statistical equivalence to stock bf16. The repo also ships a Python SDK, a C ABI for ROS 2, and a cuda-oxide kernel path on JetPack 6.",
-      "category": "optimization",
-      "url": "https://github.com/Aryan95614/anvil-rt",
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.com/Aryan95614/anvil-rt",
-          "signal": "161 stars"
-        }
-      ],
-      "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.5613
-    },
-    {
-      "id": "8ec7e0115269",
-      "title": "PocketRL cuts RLVR LLM training memory ~84%, enabling 7B RL on one RTX 5090",
-      "summary": "PocketRL is an open RLVR codebase for training LLMs with reinforcement learning from verifiable rewards at low cost. It reports training a 7B model on a single RTX 5090 in 7.3 hours for $4.71, and a 27B model on four RTX 5090s for $23.53. Its ActGRA method projects gradients onto a low-rank activation basis, cutting optimizer memory at 7B from 56.7 GiB to 0.6 GiB, and it uses 16-bit weights with a rounding remainder instead of 32-bit master weights. Persistent training memory at 7B drops from 113 GiB to 18 GiB, about 84%. The authors report competitive math benchmark scores against released 1.5B and 7B RLVR models, and PocketRL-27B reaches 94.3 on MATH-500. The core methods were discovered by an autonomous research agent and verified by humans.",
-      "category": "optimization",
-      "url": "https://github.com/dualverse-ai/pocketrl",
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.com/dualverse-ai/pocketrl",
-          "signal": "141 stars"
-        }
-      ],
-      "first_seen": "2026-12-09T16:40:04Z",
-      "score": 3.4691
+      "score": 3.4562,
+      "image": "img/4cf5b582a475.jpg"
     }
   ]
 }
