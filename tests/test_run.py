@@ -324,3 +324,32 @@ def test_next_candidate_picture_is_tried_when_the_first_is_unusable():
     res = run(cfg=img_cfg(), fetch_article=articles(image=["https://i/bad.png", "https://i/good.png", "https://i/never.png"]),
               fetch_image=fetch_image)
     assert asked == ["https://i/bad.png", "https://i/good.png"] and "image" in res.feed["items"][0]
+
+
+# ---- relabeling existing entries
+class FakeCategorizer:
+    def __init__(self, answers, fail=()):
+        self.answers, self.fail, self.calls = answers, set(fail), []
+
+    def categorize(self, title, summary):
+        self.calls.append(title)
+        if title in self.fail:
+            raise SummarizerAPIError("down")
+        return self.answers.get(title)
+
+
+def test_recategorize_updates_included_entries_and_keeps_old_label_on_failure():
+    from collector.run import recategorize, relabel_feed
+    seen = {
+        "a": {"include": True, "category": "research_trend", "title": "Funding story", "summary": "s"},
+        "b": {"include": True, "category": "research_trend", "title": "Broken one", "summary": "s"},
+        "c": {"include": True, "category": "other", "title": "Unknown answer", "summary": "s"},
+        "d": {"include": False, "category": "other", "title": "Excluded", "summary": ""},
+    }
+    cat = FakeCategorizer({"Funding story": "industry"}, fail=["Broken one"])
+    out, changed = recategorize(seen, cat)
+    assert out["a"]["category"] == "industry" and out["b"]["category"] == "research_trend"
+    assert out["c"]["category"] == "other" and changed == 1
+    assert "Excluded" not in cat.calls and seen["a"]["category"] == "research_trend"  # input untouched
+    feed = {"generated_at": "x", "items": [{"id": "a", "category": "research_trend"}, {"id": "zz", "category": "other"}]}
+    assert [i["category"] for i in relabel_feed(feed, out)["items"]] == ["industry", "other"]

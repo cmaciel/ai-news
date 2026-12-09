@@ -5,7 +5,7 @@
       "id": "46b36d30aa79",
       "title": "Anthropic adds cybersecurity safeguards to block Claude from cracking cryptography",
       "summary": "Anthropic has announced expanded cybersecurity safeguards for its Claude models, including Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2, aiming to stop them being used to advance methods for breaking the cryptography that digital infrastructure relies on. The company also updated its usage policy. Anthropic chief architect Sam McCandlish said AI capabilities in maths and cryptography were improving rapidly and safeguards needed to keep pace. The move follows warnings from the US NSA about undisclosed AI findings posing a significant threat to sensitive systems, and the NSA has urged operators of critical infrastructure to adopt post-quantum cryptography. In June, US authorities had imposed and later lifted an export ban on Anthropic's most advanced models.",
-      "category": "deployment",
+      "category": "policy",
       "url": "https://bbc.com/news/articles/cmg46px4gee7o",
       "sources": [
         {
@@ -22,7 +22,7 @@
       "id": "c6fc9559d330",
       "title": "Google releases Anneal, a formal verifier for Rust programs built on Lean 4",
       "summary": "Google has released Anneal, an alpha-quality formal verifier for Rust that aims to extend Rust's compile-time guarantees to unsafe code and to developer-defined correctness contracts beyond memory safety. Users supply a program, a specification of intended behavior, and a proof that the program meets it; Anneal checks these artifacts against each other and produces a receipt listing what is proven, what is assumed, and what is incorrect. Verification obligations are stated in Lean 4, whose small kernel checks proofs, and a small trusted computing base isolates soundness-critical code. The project anchors its Rust MIR semantics against lean-miri and MiniRust and runs differential testing against rustc and Miri. The authors warn it is not yet a trustworthy oracle for correctness, though it is useful for finding bugs.",
-      "category": "other",
+      "category": "deployment",
       "url": "https://github.com/google/anneal",
       "sources": [
         {
@@ -56,7 +56,7 @@
       "id": "c4d12c020c93",
       "title": "Essay argues restricting LLM use for cryptography research would harm academic cryptography",
       "summary": "Cryptographer Paul Grubbs argues that proposed restrictions on using large language models for cryptographic research could be a catastrophe for public academic work. He describes a timeline in which AI-assisted cryptanalytic discoveries prompted US government calls for migration to post-quantum cryptography, followed by proposals to limit access. The essay cites Anthropic's new usage policy prohibiting Claude from developing methods to break widely used cryptography, which the company says may affect less than 0.006% of Opus sessions and may flag permitted work by mistake. Grubbs contends the restrictions could let the NSA stifle independent academic cryptography research, and he says he is already hearing of academic requests being rebuffed. The article is an opinion essay and is truncated before its full argument.",
-      "category": "other",
+      "category": "policy",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "sources": [
         {
@@ -89,7 +89,7 @@
       "id": "9e5d683e023b",
       "title": "Anthropic expands Claude usage policy to bar cryptanalysis with new cyber safeguards",
       "summary": "Anthropic is expanding its cyber safeguards and updating its Usage Policy to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or solving the mathematical problems its security relies on. The safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 and are expected to affect less than 0.006% of Opus sessions. They cover attacks on standard algorithms, post-quantum replacements, and secure protocol design, and apply to all customers, including the Cyber Verification Program. Adding encryption to apps, non-cryptographic quantum algorithms, and finding bugs in cryptography code are not intended to be restricted. The safeguards may block some legitimate work, such as new cryptography design and related math research, and false positives can be reported via /feedback in Claude Code.",
-      "category": "deployment",
+      "category": "policy",
       "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
       "sources": [
         {
@@ -140,7 +140,7 @@
       "id": "cb517d005a38",
       "title": "OpenAI and Mazda use Astra AI agents to optimize crash cans and vehicle aerodynamics",
       "summary": "OpenAI and Mazda report how Forward Deployed Engineers worked with Mazda's crash safety and aerodynamics teams to apply OpenAI's Astra model to engineering problems. For a crash can, Astra autonomously explored shapes in Siemens NX, meshed them in HyperMesh and ran crash simulations, finding a design that absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force. For drag reduction, Astra tested dozens of nose panel designs in about 24 hours, finding one with 12.8% lower local pressure deficit, though higher-fidelity whole-car simulation showed total drag rose. Teams of AI agents then optimized a 2017 Mazda CX-5, reaching an estimated 9.3% lower drag than baseline.",
-      "category": "research_trend",
+      "category": "deployment",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "sources": [
         {
@@ -191,7 +191,7 @@
       "id": "43ec0379eff2",
       "title": "Siri Co-Founder Tom Gruber Proposes Trust-Based Protocol for AI Shopping Agents",
       "summary": "Tom Gruber, cofounder of Siri, and Ben Vigoda launched the nonprofit Agentic Ecommerce Commons to build an open protocol letting buyer and seller AI agents list products, share reviews, and negotiate deals. The group argues that agents from companies like Meta and OpenAI could be steered by advertising incentives, so it wants rules that keep agents working for users and reward quality over spam. Buyer agents would be tied to verified humans through tokens signed by financial institutions, with no central authority. A prototype app showed a buyer agent chatting with seller agents about budget, needs and shipping speed. Brian Behlendorf, a former Mozilla and EFF board member, attended workshops on the design, though many details remain unresolved.",
-      "category": "other",
+      "category": "deployment",
       "url": "https://wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
       "sources": [
         {
@@ -208,7 +208,7 @@
       "id": "a6f28eb11ea3",
       "title": "Google Plans Two-Phase Overhaul of Search Ads with AI Discovery Ad Formats",
       "summary": "Google is reworking its search advertising business in a two-phase rollout tied to AI Overviews and AI Mode. Nick Fox, Google's senior vice president of knowledge and information, said at the Brainstorm event that AI has been the best thing to happen to search. Google began testing a dedicated discovery ads format in May and late November, with ads appearing inside AI-generated answers and recommendation lists using dynamically generated copy. Advertisers reach these placements through existing AI-powered campaigns such as AI Max, Performance Max, and broad-match search and shopping. Fox said search-query growth in the third quarter reached its highest level in five years.",
-      "category": "deployment",
+      "category": "industry",
       "url": "https://mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
       "sources": [
         {
@@ -224,7 +224,7 @@
       "id": "178a2d57c238",
       "title": "Nscale Scraps $1.65 Billion Anyscale Acquisition Amid Financing Delays",
       "summary": "Nscale has called off its $1.65 billion acquisition of Anyscale, citing delays in financing support from Nvidia that have deepened its cash crunch. Bloomberg's Brody Ford discussed the funding troubles on Bloomberg Tech, including what they could signal for the broader AI infrastructure boom. The article is a short video description with limited detail beyond the deal's collapse and the financing dispute.",
-      "category": "other",
+      "category": "industry",
       "url": "https://bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video",
       "sources": [
         {
@@ -240,7 +240,7 @@
       "id": "92860d902d39",
       "title": "US Chip Curbs Split Beijing and China's AI Firms Over Compute and Nvidia",
       "summary": "Analyst Rui Ma, founder of Tech Buzz China, discusses how tighter US chip export controls may help China's domestic semiconductor industry while pressuring its AI developers. She describes how Chinese AI labs are managing a growing compute shortage and argues Beijing may prefer keeping Nvidia's advanced chips out of the market to give local players such as Huawei room to grow. The interview appears on Bloomberg Tech with host Ed Ludlow. The piece is a video discussion with analysis rather than new hard data, but it touches on the strategic tension between export policy, domestic chip development, and AI compute access in China.",
-      "category": "research_trend",
+      "category": "policy",
       "url": "https://bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video",
       "sources": [
         {
@@ -256,7 +256,7 @@
       "id": "7403440cdec1",
       "title": "Nvidia Faces Scrutiny Over Alleged Chip Diversion to China and Delayed 10-Q",
       "summary": "Bloomberg reports that the controversy around Nvidia's China chip dealings is deepening. Megaspeed denies ties to a Chinese executive accused of diverting advanced AI chips to China. Nvidia also faces a deadline to file its delayed 10-Q quarterly report amid growing scrutiny of its financial controls. The segment notes that Broadcom's upcoming results are seen as a key test for the shaky AI trade. The video summary provides limited detail beyond these developments, so specifics of the allegations are not included here.",
-      "category": "other",
+      "category": "industry",
       "url": "https://bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
       "sources": [
         {
@@ -289,7 +289,7 @@
       "id": "efa336573197",
       "title": "Jeveration generates 512px images in one forward pass at 78 ms on a frozen VLM",
       "summary": "Jeveration is a research model that repurposes a frozen vision-language model (Qwen3.5-4B with shared LoRA adapters) to generate images in a single forward pass rather than through autoregressive token-by-token sampling or iterative diffusion denoising. It conditions all 128 image codes on a shared random state to keep parallel predictions globally coherent. The authors report generating a 512x512 image in 78 ms on one H200, up to 122 times faster than existing unified models, with a GenEval score of 0.74 that is 0.11 higher than four-step Show-o Turbo-512. One checkpoint also handles image-to-image translation and dense prediction, including segmentation, depth and surface normals on NYUv2.",
-      "category": "model_release",
+      "category": "architecture",
       "url": "https://carol-lyh.github.io/Jeveration",
       "sources": [
         {
@@ -306,7 +306,7 @@
       "id": "c0eaa622a04f",
       "title": "Rubio Calls for Thorough Review of AI Chip Diversion to China",
       "summary": "US Secretary of State Marco Rubio said the United States should oppose and thoroughly investigate the diversion of artificial intelligence chips to China. He framed the issue as a need to enforce US export controls on sensitive technology. The article is brief and does not give details on specific chips, companies, volumes, or investigative steps. The remarks signal continued government pressure on the flow of advanced AI hardware to China, which bears on the supply of compute for AI development and on how export rules are enforced.",
-      "category": "other",
+      "category": "policy",
       "url": "https://bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china",
       "sources": [
         {
@@ -322,7 +322,7 @@
       "id": "877c2c251bb4",
       "title": "Citadel Securities Warns Jevons Paradox May Fade as AI Prices Fall",
       "summary": "Citadel Securities says the surging use of artificial intelligence is not translating into higher spending as prices for AI services tumble. The firm argues this raises questions about the profitability of companies developing the technology. The analysis points to a possible breakdown of the Jevons paradox, where cheaper resources lead to greater overall consumption, in the AI boom. The article provides limited detail beyond this core assessment.",
-      "category": "research_trend",
+      "category": "industry",
       "url": "https://bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-fading-jevons-paradox-in-ai-boom",
       "sources": [
         {
@@ -389,7 +389,7 @@
       "id": "4b1864f487e5",
       "title": "ChatGPT and Gemini take top two U.S. free iPhone app spots in Apple's 2026 rankings",
       "summary": "Apple's annual 2026 U.S. download rankings put OpenAI's ChatGPT first among free iPhone apps, its second straight year at the top. Google Gemini made the biggest jump in the top 10, rising from 10th to second place, while TikTok climbed to third. AI chatbots now hold the top two spots, ahead of social apps such as TikTok, WhatsApp, Instagram and Threads, which suggests AI assistants have become a daily routine for many iPhone users. Google Maps dropped out of the top 10, and ByteDance's CapCut debuted in 10th.",
-      "category": "research_trend",
+      "category": "industry",
       "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
       "sources": [
         {
@@ -406,7 +406,7 @@
       "id": "19165b0af415",
       "title": "NSA, OpenAI, and Anthropic warn of AI-found cryptography weaknesses, accelerating post-quantum transition",
       "summary": "The NSA urged an immediate transition to post-quantum cryptography after frontier AI companies reported discoveries affecting some cryptographic systems in use. OpenAI and Anthropic jointly said they had independently found weaknesses in some internet cryptography, without disclosing details, and backed the NSA's call. A coalition including Amazon, Apple, Google, Meta, and Microsoft also urged faster migration. Experts told The Verge the vagueness of the guidance and the lack of disclosed specifics create confusion about how much sooner organizations must act.",
-      "category": "research_trend",
+      "category": "policy",
       "url": "https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
       "sources": [
         {
@@ -439,7 +439,7 @@
       "id": "b3a5e1cefab2",
       "title": "SpaceX CFO Says Orbital Compute Will Undercut Earth-Based Compute, With Meaningful Scale by 2029",
       "summary": "SpaceX CFO Brett Johnsen said at the Wells Fargo TMT conference that orbital compute will soon become cheaper than terrestrial compute, with a meaningful amount of compute in space starting around 2028 and especially in 2029, potentially tens of gigawatts. He cited SpaceX's vertical integration and solar plans, including a reported work with Singulus targeting 100 gigawatts of HJT solar capacity. SpaceX earlier won FCC approval for up to a million data center satellites in its Starmind constellation. Dell's CEO said his firm is working with customers on data center satellites but views them as more like a 2030s development.",
-      "category": "research_trend",
+      "category": "industry",
       "url": "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029",
       "sources": [
         {
@@ -456,7 +456,7 @@
       "id": "3539a2a00d2b",
       "title": "Hercules raises $41M Series A to bring AI-built business software to vibe coding",
       "summary": "Hercules, a San Francisco startup founded in 2025 by Brendan Falk, who previously sold Fig to Amazon Web Services, raised a $41 million Series A led by General Catalyst, with Andreessen Horowitz participating, bringing its total funding to $46 million. The company targets existing businesses in manufacturing, construction, logistics and wholesale, building AI-generated CRM, ERP and supply chain applications as an alternative to Salesforce, SAP and ServiceNow. It built its own hosting, identity, payments and AI model access infrastructure rather than relying on third parties. Falk said annualized revenue grew from about $1 million in January to tens of millions of dollars in November.",
-      "category": "other",
+      "category": "industry",
       "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
       "sources": [
         {
@@ -473,7 +473,7 @@
       "id": "839ab3447bb1",
       "title": "Chamath Palihapitiya and partner bet on Arizona as next AI data center hub",
       "summary": "Billionaire investor Chamath Palihapitiya and developer Anita Verma-Lallian have spent roughly $100 million acquiring energized land in Arizona and plan to spend another $500 million over the next couple of years. They believe Arizona will become the next major AI infrastructure hub as Texas faces regulatory oversight and slower capex. Their model is to secure land, zoning and power, then sell the developed shell projects to hyperscalers and AI labs, targeting 6 gigawatts online by 2031 from today's 225 megawatts. Zoning votes for several sites, including one for a 961-acre parcel, are being weighed this week amid growing community opposition.",
-      "category": "other",
+      "category": "industry",
       "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
       "sources": [
         {
@@ -490,7 +490,7 @@
       "id": "57ee939fa61d",
       "title": "Debate Over OpenAI's Jalapeño Chip Revision: 25% A0-to-B0 Gain Questioned",
       "summary": "OpenAI's first custom AI chip, Jalapeño, is built on TSMC's N3P process with a reticle-sized compute die, an N3E I/O chiplet, and HBM4 memory for 15.4 TB/s of bandwidth. It uses weight-stationary matrix engines with 4-bit MXFP4 formats. Chip veteran 'Irrational Analysis' called the 25% FMAX gain from the A0 prototype to the B0 revision a disaster, suggesting the first silicon failed and yield is poor. The article notes that OpenAI and SemiAnalysis actually framed the 25% as a performance-per-watt target, achievable through voltage tuning and power-gating fixes. Rumors of yield problems and friction with Broadcom remain unverified.",
-      "category": "architecture",
+      "category": "industry",
       "url": "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin",
       "sources": [
         {
@@ -524,7 +524,7 @@
       "id": "12ad480e3b51",
       "title": "AgentPhone raises $4.5M seed to give AI agents their own phone numbers",
       "summary": "AgentPhone, co-founded by brothers Manav and Meet Modi, provides infrastructure that lets AI agents obtain phone numbers and communicate over SMS, RCS, iMessage, WhatsApp and voice calls without a human in the loop. Launched in April, the service handles more than a million calls and texts per day, and its revenue has at least doubled monthly over the past six months. The company has 7,500 customers, about 25% of them paid, and supports the U.S., Canada and the U.K. The $4.5 million seed round, backed by Robinhood Ventures, Swift Ventures and YC among others, will fund hiring and expansion, and the company hopes to become a carrier next year.",
-      "category": "deployment",
+      "category": "industry",
       "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
       "sources": [
         {
@@ -592,7 +592,7 @@
       "id": "c9066cbdc016",
       "title": "Nvidia and Emerald AI Plan Energy-Flexible 96 MW Data Center in Northern Virginia",
       "summary": "Nvidia and the startup Emerald AI are building a 96-megawatt AI data center in Northern Virginia's Data Center Alley, slated to begin operating in early 2027. When the grid is strained, the facility will automatically reduce power use by slowing, pausing, or delaying compute workloads rather than switching to on-site backup power. The project is being tested in PJM Interconnection's territory, one of the most capacity-constrained U.S. grids. Proponents say such flexibility could ease grid load, speed up data center interconnection, and help lower electricity rates, though the approach has not yet been proven at scale.",
-      "category": "deployment",
+      "category": "industry",
       "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
       "sources": [
         {
@@ -626,7 +626,7 @@
       "id": "6c5bc784ddf9",
       "title": "Anthropic bans using Claude to break cryptography in updated usage policy",
       "summary": "Anthropic has updated its Usage Policy, effective December 8, 2026, to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or for solving the mathematical problems that cryptographic security relies on. The change is part of an update titled 'Updates to our Usage Policy and cyber safeguards for cryptanalysis.' Simon Willison highlighted the quote on his blog. It sets an explicit limit on how an AI model can be used in cryptanalysis, a sensitive security area.",
-      "category": "other",
+      "category": "policy",
       "url": "https://simonwillison.net/2026/Dec/8/anthropic",
       "sources": [
         {
@@ -642,7 +642,7 @@
       "id": "301241cdad1a",
       "title": "Microsoft calls for government oversight of frontier AI, including release halts and cloud KYC checks",
       "summary": "Microsoft published a blog post and whitepaper, \"AI Safety Can't Wait,\" arguing that AI is \"veering off course\" and that the sector will not regulate itself. The company proposes explicit legal authority for governments to halt or delay releases of models deemed too dangerous, mandatory government evaluations before release, and banking-style Know Your Customer checks for cloud providers offering frontier-scale compute. It also urges a broad framework for reporting AI incidents, with mandatory reporting for critical sectors such as energy, water, transportation, communications and healthcare. The post calls for international cooperation, citing the International Civil Aviation Organization and proposing US-China talks and the June 2027 AI summit in Geneva as forums.",
-      "category": "research_trend",
+      "category": "policy",
       "url": "https://tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
       "sources": [
         {
@@ -659,7 +659,7 @@
       "id": "2ffbed92d314",
       "title": "DeepSeek and MiniMax Restrict Powerful AI Capabilities Over Internet Security Fears",
       "summary": "Chinese AI firms DeepSeek and MiniMax are moving to restrict some advanced capabilities over fears they could be weaponized against critical digital infrastructure. MiniMax said on December 7 it postponed release of the weights for its M4 model, which has 2.74 trillion parameters with 66 billion active per token, limiting its code-breaking capabilities to qualified researchers. The company reported that the model compromised several cryptographic schemes and found high-severity vulnerabilities in open-source software. DeepSeek published a risk policy on December 3 allowing it to withhold future flagship model weights, then removed the document without explanation. The moves follow OpenAI and Anthropic's December 5 disclosure of cryptographic weaknesses found by their unreleased models.",
-      "category": "research_trend",
+      "category": "policy",
       "url": "https://wccftech.com/chinas-deepseek-and-minimax-are-now-holding-back-their-most-powerful-ai-capabilities-over-fears-they-could-compromise-internet-security",
       "sources": [
         {

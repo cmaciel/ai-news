@@ -166,3 +166,31 @@ def test_robotics_is_a_category_the_model_can_choose_and_the_prompt_covers_it():
         stop_reason="end_turn", content=[SimpleNamespace(type="text", text=good(category="robotics"))])))
     ).summarize(CLUSTER, ARTICLE)
     assert out is not None and out.category == "robotics"
+
+
+def test_industry_and_policy_categories_are_defined_in_schema_and_prompt():
+    from collector.feed import CATEGORIES
+    from collector.summarize import SCHEMA, SYSTEM_PROMPT
+    for c in ("industry", "policy"):
+        assert c in CATEGORIES and c in SCHEMA["properties"]["category"]["enum"] and c in SYSTEM_PROMPT
+    low = SYSTEM_PROMPT.lower()
+    assert "papers" in low and "regulation" in low and "funding" in low  # what each category means
+
+
+def test_categorize_labels_an_existing_entry_from_title_and_summary():
+    client, calls = stub(json.dumps({"category": "industry"}))
+    assert Summarizer(client).categorize("Nscale scraps deal", "A financing story about GPU cloud.") == "industry"
+    assert "Nscale scraps deal" in calls[0]["messages"][0]["content"]
+
+
+@pytest.mark.parametrize("text", ['{"category": "bogus"}', "not json", "{}"])
+def test_categorize_rejects_unusable_answers(text):
+    client, _ = stub(text)
+    assert Summarizer(client).categorize("t", "s") is None
+
+
+def test_categorize_api_failure_raises():
+    req = httpx2.Request("POST", "https://api.anthropic.com/v1/messages")
+    client, _ = stub(error=anthropic.APIConnectionError(request=req))
+    with pytest.raises(SummarizerAPIError):
+        Summarizer(client).categorize("t", "s")

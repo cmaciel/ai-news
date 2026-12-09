@@ -249,6 +249,34 @@ def _load_json(path: str):
         return None
 
 
+def recategorize(seen: dict, categorizer) -> tuple[dict, int]:
+    """New copy of seen with included entries re-labeled from their title and summary. An entry whose
+    lookup fails or comes back unusable keeps its old label. Returns (seen, number of labels changed)."""
+    seen = copy.deepcopy(seen)
+    changed = 0
+    for e in seen.values():
+        if not e.get("include"):
+            continue
+        try:
+            category = categorizer.categorize(e["title"], e["summary"])
+        except SummarizerAPIError as err:
+            print(f"categorize failed: {err}", file=sys.stderr)
+            continue
+        if category and category != e["category"]:
+            e["category"] = category
+            changed += 1
+    return seen, changed
+
+
+def relabel_feed(feed: dict, seen: dict) -> dict:
+    """Copy of feed whose items carry the category currently stored in seen."""
+    feed = copy.deepcopy(feed)
+    for item in feed["items"]:
+        if item["id"] in seen:
+            item["category"] = seen[item["id"]]["category"]
+    return feed
+
+
 def _write_images(data_dir: str, seen: dict, images: dict[str, bytes]) -> None:
     """Write new thumbnails, then delete any file no story in seen refers to any more."""
     img_dir = os.path.join(data_dir, "img")
@@ -287,16 +315,39 @@ def execute(cfg_path: str, data_dir: str, now: datetime, fetchers, summarizer, f
     return 0
 
 
+def _recategorize_files(data_dir: str) -> int:
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        print("ANTHROPIC_API_KEY is not set.", file=sys.stderr)
+        return 2
+    import anthropic
+
+    from .summarize import Summarizer
+
+    seen = _load_json(os.path.join(data_dir, "seen.json")) or {}
+    feed = _load_json(os.path.join(data_dir, "feed.json"))
+    seen, changed = recategorize(seen, Summarizer(anthropic.Anthropic(timeout=60.0, max_retries=2)))
+    write_json_atomic(os.path.join(data_dir, "seen.json"), seen)
+    if feed:
+        write_feed(os.path.join(data_dir, "feed.json"), relabel_feed(feed, seen))
+    print(f"relabeled {changed} entries")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Collect and summarize AI news")
     ap.add_argument("--config", default="collector/sources.yaml")
     ap.add_argument("--data", default="data")
+    ap.add_argument("--recategorize", action="store_true",
+                    help="re-label stored summaries with the current categories (needs the API key); no fetching")
     ap.add_argument("--dry-run", action="store_true", help="fetch and rank only: no LLM, writes nothing")
     args = ap.parse_args(argv)
 
     from .articles import fetch_article, fetch_thumbnail
     from .http import HttpClient
     from .sources import ALL
+
+    if args.recategorize:
+        return _recategorize_files(args.data)
 
     cfg = load_config(args.config)
     now = datetime.now(timezone.utc)

@@ -1,5 +1,5 @@
 // Pure helpers for the reader; no DOM access so they can be unit-tested with `node --test`.
-export const CATEGORIES = ["model_release", "architecture", "optimization", "deployment", "robotics", "research_trend"];
+export const CATEGORIES = ["model_release", "architecture", "optimization", "deployment", "robotics", "research_trend", "industry", "policy"];
 
 const LABELS = {
   model_release: "Models",
@@ -8,6 +8,8 @@ const LABELS = {
   deployment: "Deployment",
   robotics: "Robotics",
   research_trend: "Research",
+  industry: "Industry",
+  policy: "Policy",
   other: "Other",
 };
 
