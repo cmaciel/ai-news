@@ -1,5 +1,6 @@
 """Classify and summarize one cluster with Claude Haiku (structured JSON output)."""
 import json
+import re
 from dataclasses import dataclass
 
 import anthropic
@@ -10,6 +11,7 @@ from .models import Cluster
 MIN_TEXT_CHARS = 200
 SUMMARY_WORDS = (40, 140)  # guard rails; the prompt asks for 60 to 100
 MAX_TITLE_CHARS = 120
+_ARTICLE_TAG = re.compile(r"<(/?)\s*article", re.IGNORECASE)  # the page must not be able to close our data fence
 
 SYSTEM_PROMPT = """You curate a personal digest that tracks the AI field: new models and releases, \
 new architectures, optimization techniques, and deployment/serving. The reader wants trends and \
@@ -45,6 +47,10 @@ SCHEMA = {
 }
 
 
+def _defang(m: re.Match) -> str:
+    return f"&lt;{m.group(1)}article"
+
+
 class SummarizerAPIError(Exception):
     """The Claude API call itself failed (as opposed to returning an unusable answer)."""
 
@@ -71,7 +77,7 @@ class Summarizer:
             f"Source(s): {', '.join(cluster.source_names)}\n"
             f"Headline: {cluster.title}\n"
             f"URL: {cluster.url}\n\n"
-            f"<article>\n{text}\n</article>"
+            f"<article>\n{_ARTICLE_TAG.sub(_defang, text)}\n</article>"
         )
         try:
             response = self.client.messages.create(

@@ -65,3 +65,15 @@ def test_titles_differing_only_in_numbers_stay_separate():
     a = cand("RSS A", "Meta releases Llama 4 with open weights", "https://a.example/1")
     b = cand("RSS B", "Meta releases Llama 5 with open weights", "https://b.example/2")
     assert len(cluster_candidates([a, b])) == 2
+
+
+def test_clustering_1500_candidates_is_fast():
+    import random
+    import time
+    rnd = random.Random(1)
+    words = ("model release open weights faster inference quantization attention cache serving training "
+             "agents benchmark context latency kernel gpu cluster").split()
+    cands = [cand("RSS", " ".join(rnd.choices(words, k=9)), f"https://x.example/{i}") for i in range(1500)]
+    t = time.perf_counter()
+    assert len(cluster_candidates(cands)) == 1500
+    assert time.perf_counter() - t < 5.0

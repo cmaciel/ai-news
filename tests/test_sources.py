@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from collector.config import Config
 from collector.http import FetchError, HttpClient
 from collector.sources import ALL, arxiv, github, hackernews, huggingface, reddit, rss
 from collector.sources.base import collect
@@ -180,6 +181,10 @@ class _Handler(BaseHTTPRequestHandler):
         elif path.startswith("/down"):
             self.send_response(500)
             self.end_headers()
+        elif path.startswith("/big"):
+            self.send_response(200)
+            self.end_headers()
+            self.wfile.write(b"x" * 50_000)
         elif path.startswith("/badjson"):
             self.send_response(200)
             self.end_headers()
@@ -221,3 +226,22 @@ def test_http_invalid_json_raises_fetcherror(server):
 
 def test_http_sends_generic_user_agent(server):
     assert HttpClient(retry_delay=0).user_agent == "ai-news-digest/0.1"
+
+
+def test_http_get_text_is_capped(server):
+    big = HttpClient(retry_delay=0, max_text_bytes=1000).get_text(server + "/big")
+    assert 0 < len(big) <= 1000
+
+
+def test_http_get_bytes_over_cap_raises(server):
+    with pytest.raises(FetchError):
+        HttpClient(retry_delay=0).get_bytes(server + "/big", max_bytes=1000)
+    assert HttpClient(retry_delay=0).get_bytes(server + "/big", max_bytes=10_000_000).startswith(b"x")
+
+
+def test_source_config_inherits_global_window():
+    from collector.run import source_config
+    cfg = Config(min_score=1, half_life_hours=36, max_llm_calls=1, min_sources_ok=1, weights={},
+                 sources={"hackernews": {"queries": ["a"]}, "arxiv": {"window_hours": 6}}, window_hours=24)
+    assert source_config(cfg, "hackernews") == {"queries": ["a"], "window_hours": 24}
+    assert source_config(cfg, "arxiv")["window_hours"] == 6

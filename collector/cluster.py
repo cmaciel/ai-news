@@ -35,13 +35,23 @@ def cluster_candidates(cands: list[Candidate], title_threshold: float = 0.85) ->
             by_url[key] = i
 
     titles = [_norm_title(c.title) for c in cands]
-    numbers = [_numbers(c.title) for c in cands]  # "Llama 4" and "Llama 5" are different stories
-    for i in range(len(cands)):
-        for j in range(i + 1, len(cands)):
-            if find(i) == find(j) or numbers[i] != numbers[j]:
-                continue
-            if SequenceMatcher(None, titles[i], titles[j]).ratio() >= title_threshold:
-                union(i, j)
+    tokens = [frozenset(t.split()) for t in titles]
+    # "Llama 4" and "Llama 5" are different stories, so only titles with equal numbers are ever compared.
+    buckets: dict[frozenset[str], list[int]] = {}
+    for i, c in enumerate(cands):
+        buckets.setdefault(_numbers(c.title), []).append(i)
+    for members in buckets.values():
+        for a, i in enumerate(members):
+            matcher = SequenceMatcher(None, autojunk=False)
+            matcher.set_seq2(titles[i])  # seq2 statistics are cached across the inner loop
+            for j in members[a + 1:]:
+                if find(i) == find(j) or len(tokens[i] & tokens[j]) < 0.5 * len(tokens[i] | tokens[j]):
+                    continue  # titles that share few words cannot reach the similarity threshold
+                matcher.set_seq1(titles[j])
+                if (matcher.real_quick_ratio() >= title_threshold
+                        and matcher.quick_ratio() >= title_threshold
+                        and matcher.ratio() >= title_threshold):
+                    union(i, j)
 
     groups: dict[int, list[Candidate]] = {}
     for i, c in enumerate(cands):

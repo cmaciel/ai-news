@@ -85,6 +85,11 @@ def _match(cluster: Cluster, seen: dict, index: dict[str, str]) -> str | None:
     return next((index[u] for u in sorted(_member_urls(cluster)) if u in index), None)
 
 
+def source_config(cfg: Config, name: str) -> dict:
+    """Per-source settings; the global window applies unless the source sets its own."""
+    return {"window_hours": cfg.window_hours, **cfg.sources[name]}
+
+
 def prepare(cfg: Config, now: datetime, fetchers: dict[str, Callable[[], list[Candidate]]],
             seen: dict | None = None) -> Prepared:
     cands: list[Candidate] = []
@@ -235,7 +240,7 @@ def main(argv: list[str] | None = None) -> int:
     cfg = load_config(args.config)
     now = datetime.now(timezone.utc)
     http = HttpClient()
-    fetchers = {name: functools.partial(fn, cfg.sources[name], http, now)
+    fetchers = {name: functools.partial(fn, source_config(cfg, name), http, now)
                 for name, fn in ALL.items() if name in cfg.sources}
 
     if args.dry_run:
@@ -256,7 +261,7 @@ def main(argv: list[str] | None = None) -> int:
 
     from .summarize import Summarizer
 
-    summarizer = Summarizer(anthropic.Anthropic())
+    summarizer = Summarizer(anthropic.Anthropic(timeout=60.0, max_retries=2))
     return execute(args.config, args.data, now, fetchers, summarizer, functools.partial(fetch_text, http=http))
 
 
