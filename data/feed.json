@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-09T18:45:54Z",
+  "generated_at": "2026-12-09T19:22:06Z",
   "items": [
-    {
-      "id": "c6fc9559d330",
-      "title": "Google releases Anneal, a formal verifier for Rust programs built on Lean 4",
-      "summary": "Google has released Anneal, an alpha-quality formal verifier for Rust that aims to extend Rust's compile-time guarantees to unsafe code and to developer-defined correctness contracts beyond memory safety. Users supply a program, a specification of intended behavior, and a proof that the program meets it; Anneal checks these artifacts against each other and produces a receipt listing what is proven, what is assumed, and what is incorrect. Verification obligations are stated in Lean 4, whose small kernel checks proofs, and a small trusted computing base isolates soundness-critical code. The project anchors its Rust MIR semantics against lean-miri and MiniRust and runs differential testing against rustc and Miri. The authors warn it is not yet a trustworthy oracle for correctness, though it is useful for finding bugs.",
-      "category": "other",
-      "url": "https://github.com/google/anneal",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50818064",
-          "signal": "673 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T03:30:24Z",
-      "score": 6.8262,
-      "image": "img/c6fc9559d330.jpg"
-    },
     {
       "id": "46b36d30aa79",
       "title": "Anthropic adds cybersecurity safeguards to block Claude from cracking cryptography",
@@ -28,12 +11,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50825328",
-          "signal": "96 pts"
+          "signal": "131 pts"
         }
       ],
       "first_seen": "2026-12-09T17:06:21Z",
-      "score": 6.4598,
+      "score": 6.8791,
       "image": "img/46b36d30aa79.jpg"
+    },
+    {
+      "id": "c6fc9559d330",
+      "title": "Google releases Anneal, a formal verifier for Rust programs built on Lean 4",
+      "summary": "Google has released Anneal, an alpha-quality formal verifier for Rust that aims to extend Rust's compile-time guarantees to unsafe code and to developer-defined correctness contracts beyond memory safety. Users supply a program, a specification of intended behavior, and a proof that the program meets it; Anneal checks these artifacts against each other and produces a receipt listing what is proven, what is assumed, and what is incorrect. Verification obligations are stated in Lean 4, whose small kernel checks proofs, and a small trusted computing base isolates soundness-critical code. The project anchors its Rust MIR semantics against lean-miri and MiniRust and runs differential testing against rustc and Miri. The authors warn it is not yet a trustworthy oracle for correctness, though it is useful for finding bugs.",
+      "category": "other",
+      "url": "https://github.com/google/anneal",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50818064",
+          "signal": "684 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T03:30:24Z",
+      "score": 6.7612,
+      "image": "img/c6fc9559d330.jpg"
     },
     {
       "id": "c4d12c020c93",
@@ -45,11 +45,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "signal": "466 pts"
+          "signal": "471 pts"
         }
       ],
       "first_seen": "2026-12-08T19:57:30Z",
-      "score": 5.653
+      "score": 5.5946
     },
     {
       "id": "1df66038322e",
@@ -61,11 +61,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "signal": "467 pts"
+          "signal": "475 pts"
         }
       ],
       "first_seen": "2026-12-08T11:43:29Z",
-      "score": 5.0397,
+      "score": 4.9914,
       "image": "img/1df66038322e.jpg"
     },
     {
@@ -82,7 +82,7 @@
         }
       ],
       "first_seen": "2026-12-08T17:19:39Z",
-      "score": 4.974,
+      "score": 4.9179,
       "image": "img/9e5d683e023b.jpg"
     },
     {
@@ -95,11 +95,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50811663",
-          "signal": "217 pts"
+          "signal": "218 pts"
         }
       ],
       "first_seen": "2026-12-08T17:50:55Z",
-      "score": 4.8342,
+      "score": 4.7812,
       "image": "img/2f9ccdae5d65.jpg"
     },
     {
@@ -116,8 +116,40 @@
         }
       ],
       "first_seen": "2026-12-09T16:00:00Z",
-      "score": 3.7926,
+      "score": 3.7488,
       "image": "img/cb517d005a38.jpg"
+    },
+    {
+      "id": "178a2d57c238",
+      "title": "Nscale Scraps $1.65 Billion Anyscale Acquisition Amid Financing Delays",
+      "summary": "Nscale has called off its $1.65 billion acquisition of Anyscale, citing delays in financing support from Nvidia that have deepened its cash crunch. Bloomberg's Brody Ford discussed the funding troubles on Bloomberg Tech, including what they could signal for the broader AI infrastructure boom. The article is a short video description with limited detail beyond the deal's collapse and the financing dispute.",
+      "category": "other",
+      "url": "https://bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T19:16:09Z",
+      "score": 3.4933
+    },
+    {
+      "id": "92860d902d39",
+      "title": "US Chip Curbs Split Beijing and China's AI Firms Over Compute and Nvidia",
+      "summary": "Analyst Rui Ma, founder of Tech Buzz China, discusses how tighter US chip export controls may help China's domestic semiconductor industry while pressuring its AI developers. She describes how Chinese AI labs are managing a growing compute shortage and argues Beijing may prefer keeping Nvidia's advanced chips out of the market to give local players such as Huawei room to grow. The interview appears on Bloomberg Tech with host Ed Ludlow. The piece is a video discussion with analysis rather than new hard data, but it touches on the strategic tension between export policy, domestic chip development, and AI compute access in China.",
+      "category": "research_trend",
+      "url": "https://bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T19:14:05Z",
+      "score": 3.491
     },
     {
       "id": "efa336573197",
@@ -129,12 +161,44 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50805459",
-          "signal": "171 pts"
+          "signal": "172 pts"
         }
       ],
       "first_seen": "2026-12-08T07:54:20Z",
-      "score": 3.4824,
+      "score": 3.4451,
       "image": "img/efa336573197.jpg"
+    },
+    {
+      "id": "c0eaa622a04f",
+      "title": "Rubio Calls for Thorough Review of AI Chip Diversion to China",
+      "summary": "US Secretary of State Marco Rubio said the United States should oppose and thoroughly investigate the diversion of artificial intelligence chips to China. He framed the issue as a need to enforce US export controls on sensitive technology. The article is brief and does not give details on specific chips, companies, volumes, or investigative steps. The remarks signal continued government pressure on the flow of advanced AI hardware to China, which bears on the supply of compute for AI development and on how export rules are enforced.",
+      "category": "other",
+      "url": "https://bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T18:30:25Z",
+      "score": 3.4424
+    },
+    {
+      "id": "877c2c251bb4",
+      "title": "Citadel Securities Warns Jevons Paradox May Fade as AI Prices Fall",
+      "summary": "Citadel Securities says the surging use of artificial intelligence is not translating into higher spending as prices for AI services tumble. The firm argues this raises questions about the profitability of companies developing the technology. The analysis points to a possible breakdown of the Jevons paradox, where cheaper resources lead to greater overall consumption, in the AI boom. The article provides limited detail beyond this core assessment.",
+      "category": "research_trend",
+      "url": "https://bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-fading-jevons-paradox-in-ai-boom",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-fading-jevons-paradox-in-ai-boom",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T18:10:23Z",
+      "score": 3.4204
     },
     {
       "id": "a309e17eedca",
@@ -150,8 +214,195 @@
         }
       ],
       "first_seen": "2026-12-07T19:49:54Z",
-      "score": 3.452,
+      "score": 3.4122,
       "image": "img/a309e17eedca.jpg"
+    },
+    {
+      "id": "f98e3671ece9",
+      "title": "DirectX 12 LinAlg Neural Rendering Speeds AI Inference Up to 9.6X in Evolve Benchmarks",
+      "summary": "Traverse Research's Evolve GPU benchmark analysis tested Microsoft's DirectX 12 Linear Algebra (LinAlg) API, introduced with Shader Model 6.10, which gives developers a common interface to NVIDIA Tensor Cores, AMD AI Accelerators and Intel XMX engines. At 1440p, neural network inference for Neural Radiance Caching ran up to 9.6X faster on an RTX 5070 Ti (2.306 ms to 0.240 ms), with the RX 9070 XT at 4.1X and Intel Arc B390 at 7.0X. Results remain uneven: the RX 9070 XT suffered a 265X slowdown in one training mode, which an AMD driver update partly addressed with about 1.7X faster Thread-mode inference.",
+      "category": "optimization",
+      "url": "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T18:00:00Z",
+      "score": 3.409,
+      "image": "img/f98e3671ece9.jpg"
+    },
+    {
+      "id": "b3a5e1cefab2",
+      "title": "SpaceX CFO Says Orbital Compute Will Undercut Earth-Based Compute, With Meaningful Scale by 2029",
+      "summary": "SpaceX CFO Brett Johnsen said at the Wells Fargo TMT conference that orbital compute will soon become cheaper than terrestrial compute, with a meaningful amount of compute in space starting around 2028 and especially in 2029, potentially tens of gigawatts. He cited SpaceX's vertical integration and solar plans, including a reported work with Singulus targeting 100 gigawatts of HJT solar capacity. SpaceX earlier won FCC approval for up to a million data center satellites in its Starmind constellation. Dell's CEO said his firm is working with customers on data center satellites but views them as more like a 2030s development.",
+      "category": "research_trend",
+      "url": "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T17:06:03Z",
+      "score": 3.3505,
+      "image": "img/b3a5e1cefab2.jpg"
+    },
+    {
+      "id": "57ee939fa61d",
+      "title": "Debate Over OpenAI's Jalapeño Chip Revision: 25% A0-to-B0 Gain Questioned",
+      "summary": "OpenAI's first custom AI chip, Jalapeño, is built on TSMC's N3P process with a reticle-sized compute die, an N3E I/O chiplet, and HBM4 memory for 15.4 TB/s of bandwidth. It uses weight-stationary matrix engines with 4-bit MXFP4 formats. Chip veteran 'Irrational Analysis' called the 25% FMAX gain from the A0 prototype to the B0 revision a disaster, suggesting the first silicon failed and yield is poor. The article notes that OpenAI and SemiAnalysis actually framed the 25% as a performance-per-watt target, achievable through voltage tuning and power-gating fixes. Rumors of yield problems and friction with Broadcom remain unverified.",
+      "category": "architecture",
+      "url": "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T16:22:55Z",
+      "score": 3.3044,
+      "image": "img/57ee939fa61d.jpg"
+    },
+    {
+      "id": "393e99db96d0",
+      "title": "M5 Pro MacBook Pro Runs Qwen4-35B-A3B at 60 tok/s on 5W in Low Power Mode",
+      "summary": "A Reddit user benchmarked a 16-inch MacBook Pro with an M5 Pro (18-core CPU, 20-core GPU, 64GB unified memory) running the quantized unsloth Qwen4-35B-A3B GGUF model with DFlash speculative decoding and int8 KV caching over a 480K context window. In macOS Low Power Mode the chip averaged 58.9 tokens per second for decode and 1,072 tokens per second for prefill at a mean draw of 5W. High Power Mode roughly doubled throughput to 121.7 tokens per second but raised power to 27.5W, about 5.5 times higher. The results highlight Apple Silicon's efficiency for long-running local AI workloads on laptops.",
+      "category": "optimization",
+      "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T16:02:22Z",
+      "score": 3.2827,
+      "image": "img/393e99db96d0.jpg"
+    },
+    {
+      "id": "301241cdad1a",
+      "title": "Microsoft calls for government oversight of frontier AI, including release halts and cloud KYC checks",
+      "summary": "Microsoft published a blog post and whitepaper, \"AI Safety Can't Wait,\" arguing that AI is \"veering off course\" and that the sector will not regulate itself. The company proposes explicit legal authority for governments to halt or delay releases of models deemed too dangerous, mandatory government evaluations before release, and banking-style Know Your Customer checks for cloud providers offering frontier-scale compute. It also urges a broad framework for reporting AI incidents, with mandatory reporting for critical sectors such as energy, water, transportation, communications and healthcare. The post calls for international cooperation, citing the International Civil Aviation Organization and proposing US-China talks and the June 2027 AI summit in Geneva as forums.",
+      "category": "research_trend",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T13:30:00Z",
+      "score": 3.1261,
+      "image": "img/301241cdad1a.jpg"
+    },
+    {
+      "id": "2ffbed92d314",
+      "title": "DeepSeek and MiniMax Restrict Powerful AI Capabilities Over Internet Security Fears",
+      "summary": "Chinese AI firms DeepSeek and MiniMax are moving to restrict some advanced capabilities over fears they could be weaponized against critical digital infrastructure. MiniMax said on December 7 it postponed release of the weights for its M4 model, which has 2.74 trillion parameters with 66 billion active per token, limiting its code-breaking capabilities to qualified researchers. The company reported that the model compromised several cryptographic schemes and found high-severity vulnerabilities in open-source software. DeepSeek published a risk policy on December 3 allowing it to withhold future flagship model weights, then removed the document without explanation. The moves follow OpenAI and Anthropic's December 5 disclosure of cryptographic weaknesses found by their unreleased models.",
+      "category": "research_trend",
+      "url": "https://wccftech.com/chinas-deepseek-and-minimax-are-now-holding-back-their-most-powerful-ai-capabilities-over-fears-they-could-compromise-internet-security",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/chinas-deepseek-and-minimax-are-now-holding-back-their-most-powerful-ai-capabilities-over-fears-they-could-compromise-internet-security/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T13:08:15Z",
+      "score": 3.1043,
+      "image": "img/2ffbed92d314.jpg"
+    },
+    {
+      "id": "4432c632f779",
+      "title": "MiniMax open-sources MFlashKV, letting AI chips read KV cache directly from SSDs",
+      "summary": "Chinese AI lab MiniMax has open-sourced MFlashKV, an NVMe I/O engine that lets AI accelerators read and write SSDs directly, bypassing the CPU and operating system, so the key-value cache can live on flash instead of costly HBM. In MiniMax's testing, $1.25-per-GB SSDs matched $220-per-GB HBM on time per token in a 768-session test on its M4 model, and the model spent under 2% of decode time waiting on the SSD. The approach is motivated by limited HBM supply in China. The code currently supports Nvidia Hopper-or-newer GPUs and Huawei Ascend 950, and the model must be trained to prefetch cache pieces two layers ahead, which MiniMax says it did to recover performance.",
+      "category": "optimization",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T13:00:00Z",
+      "score": 3.0961,
+      "image": "img/4432c632f779.jpg"
+    },
+    {
+      "id": "9bf0a4241eae",
+      "title": "Musk's Memphis-area AI data center turbines reportedly produce NO2 plume visible from space",
+      "summary": "A New York Times report, citing a study using NASA satellite data compiled by MIT researchers and the pollution-tracking non-profit Carbon Mapper, claims the 69 portable gas turbines powering SpaceX's Colossus 2 AI data center in Mississippi have produced a nitrogen dioxide plume detectable from space. The turbines, which exceed 1,500 megawatts of capacity, were installed because the site faced a year-long wait for grid connection. Emissions were said to reach over 1,200 kg per hour by August 2026, roughly 19 times the permit limit for the site's 41 permanent turbines, and 55 turbines reportedly lack emission controls. The company has promised to remove the turbines by July next year.",
+      "category": "deployment",
+      "url": "https://tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T12:28:20Z",
+      "score": 3.0648,
+      "image": "img/9bf0a4241eae.jpg"
+    },
+    {
+      "id": "36b582f52c6c",
+      "title": "NeDO: Unsupervised Learned Iterative Solver for Penetration-Free Cloth Simulation",
+      "summary": "Researchers from Dalian University of Technology and NVIDIA introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation that minimizes the implicit Euler incremental potential. Trained fully unsupervised with about 110K parameters on a small amount of single-layer garment data, it takes under 2 hours on one commodity GPU. The authors report residuals two orders of magnitude lower than VBD and four orders lower than Newton at equal wall-clock time, and faster-than-real-time performance on a 45K-triangle two-layer outfit. NeDO reports zero intersections where learned one-shot simulators accumulate many, and it generalizes to multi-layer garments, volumetric objects and robotic manipulation.",
+      "category": "research_trend",
+      "url": "https://zhoujingyu.com/nedo",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50803387",
+          "signal": "174 pts"
+        }
+      ],
+      "first_seen": "2026-12-08T02:03:23Z",
+      "score": 3.0486,
+      "image": "img/36b582f52c6c.jpg"
+    },
+    {
+      "id": "e635718c1eff",
+      "title": "NAND Flash Spot Prices Drop Over 20% in a Week as Sellers Dump Inventory",
+      "summary": "TrendForce reports that the average spot price of 512Gb TLC NAND fell 20.46% in a single week, from $12.659 on November 30 to $10.069 on December 7, following an 8.18% decline the prior week, for a cumulative drop of about 27% over two weeks. The firm attributes the collapse to sluggish consumer spending, weaker expectations for 2027, and cash-strapped suppliers and distributors clearing unsold inventory. DDR4 spot prices also fell 1.85%, and DDR5 began showing modest corrections. TrendForce's outlook anticipates easing supply and possible oversupply in 2027, though Counterpoint notes long-term agreements already commit over half of 2027 and 2028 capacity at several suppliers.",
+      "category": "other",
+      "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T12:09:44Z",
+      "score": 3.0466,
+      "image": "img/e635718c1eff.jpg"
+    },
+    {
+      "id": "ca4289cfd215",
+      "title": "Anthropic restricts Claude from developing methods to break widely used cryptography",
+      "summary": "Anthropic has updated its Usage Policy to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography, or for solving the mathematical problems that such security relies on. The company says it has expanded cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2 to stop Claude from advancing methods to break the cryptography that the world's digital infrastructure depends on. The source text is a short excerpt and cuts off mid-sentence, so further details are not included.",
+      "category": "deployment",
+      "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50814500",
+          "signal": "32 pts"
+        }
+      ],
+      "first_seen": "2026-12-08T20:59:19Z",
+      "score": 3.0207,
+      "image": "img/ca4289cfd215.jpg"
     }
   ]
 }
