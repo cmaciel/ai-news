@@ -1,6 +1,7 @@
 # Tunables and sources for the AI news digest. Edit freely; no code changes needed.
 window_hours: 48
 feed_size: 40
+max_image_fetches: 40      # thumbnail downloads per run (new items and backfill)
 min_score: 3.0          # clusters scoring below this are dropped before any LLM call
 half_life_hours: 36     # score halves every this many hours
 max_llm_calls: 80       # hard cap per run

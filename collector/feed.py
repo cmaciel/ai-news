@@ -1,10 +1,12 @@
 """Build, validate and atomically write the public feed.json."""
 import json
 import os
+import re
 import tempfile
 from datetime import datetime, timezone
 
 CATEGORIES = {"model_release", "architecture", "optimization", "deployment", "research_trend", "other"}
+_IMAGE_PATH = re.compile(r"^img/[0-9a-f]{12}\.jpg$")
 _ITEM_STR_KEYS = ("id", "title", "summary", "url", "first_seen")
 
 
@@ -26,6 +28,8 @@ def validate_feed(d: dict) -> None:
                 raise ValueError(f"feed item {n}: {key} missing or empty")
         if it.get("category") not in CATEGORIES:
             raise ValueError(f"feed item {n}: invalid category {it.get('category')!r}")
+        if "image" in it and not (isinstance(it["image"], str) and _IMAGE_PATH.match(it["image"])):
+            raise ValueError(f"feed item {n}: image must be a relative img/<id>.jpg path")
         if not isinstance(it.get("score"), (int, float)):
             raise ValueError(f"feed item {n}: score must be a number")
         srcs = it.get("sources")

@@ -9,6 +9,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from typing import Callable
 
+from .articles import Article
 from .cluster import cluster_candidates
 from .config import Config, load_config
 from .feed import build_feed, validate_feed, write_feed, write_json_atomic
@@ -24,6 +25,14 @@ _SIGNAL_LABELS = [("hn_points", "pts"), ("reddit_score", "upvotes"), ("gh_stars"
 
 class PipelineFailed(Exception):
     """The run could not produce a trustworthy feed; the previous one must be kept."""
+
+
+class NoItems(PipelineFailed):
+    """Nothing publishable this run. The summaries paid for are still valid: they travel with the error."""
+
+    def __init__(self, message: str, seen: dict, images: dict[str, bytes]):
+        super().__init__(message)
+        self.seen, self.images = seen, images
 
 
 @dataclass
@@ -42,6 +51,7 @@ class PipelineResult:
     sources_failed: list[str]
     llm_calls: int
     stats: dict[str, int] = field(default_factory=dict)
+    images: dict[str, bytes] = field(default_factory=dict)  # new thumbnails this run, by story id
 
 
 def _iso(dt: datetime) -> str:
@@ -128,8 +138,8 @@ def prepare(cfg: Config, now: datetime, fetchers: dict[str, Callable[[], list[Ca
     return Prepared(scored, stats, ok, failed)
 
 
-def _best_text(cluster: Cluster, fetch_text: Callable[[str], str]) -> str:
-    text = fetch_text(cluster.url) or ""
+def _best_text(cluster: Cluster, article: Article) -> str:
+    text = article.text or ""
     if len(text.strip()) >= MIN_TEXT_CHARS:
         return text
     return max((c.text_hint for c in cluster.candidates), key=len, default="")
@@ -140,14 +150,31 @@ def run_pipeline(
     now: datetime,
     fetchers: dict[str, Callable[[], list[Candidate]]],
     summarizer,
-    fetch_text: Callable[[str], str],
+    fetch_article: Callable[[str], Article],
     seen: dict,
     prev_feed: dict | None,
+    fetch_image: Callable[[str], bytes | None] | None = None,
 ) -> PipelineResult:
     prep = prepare(cfg, now, fetchers, seen)
     seen = copy.deepcopy(seen)
     index = _url_index(seen)
     llm_calls = api_failures = 0
+    images: dict[str, bytes] = {}
+    image_budget = [cfg.max_image_fetches if fetch_image else 0]
+
+    def attempt_image(sid: str, entry: dict, image_url: str | None) -> None:
+        """Record the picture decision in seen. Out of budget: leave it undecided so a later run retries."""
+        if not image_url:
+            entry["image"] = None
+            return
+        if image_budget[0] <= 0:
+            return
+        image_budget[0] -= 1
+        data = fetch_image(image_url)
+        if data:
+            images[sid] = data
+        entry["image"] = f"img/{sid}.jpg" if data else None
+
     for cluster, sc in prep.clusters:
         cid = _match(cluster, seen, index)
         if cid is not None:  # known story: refresh traction only, never re-summarize
@@ -155,10 +182,13 @@ def run_pipeline(
             urls = sorted(set(entry.get("urls", [])) | _member_urls(cluster))
             entry.update(score=sc, scored_at=_iso(now), last_seen=_iso(now), sources=_sources(cluster), urls=urls)
             index.update({u: cid for u in urls})
+            if entry["include"] and "image" not in entry and image_budget[0] > 0:  # stories from before thumbnails
+                attempt_image(cid, entry, fetch_article(entry["url"]).image_url)
             continue
         if llm_calls >= cfg.max_llm_calls:
             continue
-        text = _best_text(cluster, fetch_text)
+        article = fetch_article(cluster.url)
+        text = _best_text(cluster, article)
         if len(text.strip()) < MIN_TEXT_CHARS:
             continue  # nothing reliable to summarize; retried on a later run
         llm_calls += 1
@@ -176,6 +206,8 @@ def run_pipeline(
             "first_seen": _iso(cluster.first_seen), "last_seen": _iso(now), "scored_at": _iso(now),
             "score": sc, "sources": _sources(cluster), "urls": sorted(_member_urls(cluster)),
         }
+        if summary.include and fetch_image:
+            attempt_image(cluster.id, seen[cluster.id], article.image_url)
         index.update({u: cluster.id for u in seen[cluster.id]["urls"]})
     if llm_calls and api_failures == llm_calls:
         raise PipelineFailed("every LLM call failed; keeping the previous feed")
@@ -189,17 +221,20 @@ def run_pipeline(
         if not e["include"] or _parse(e["last_seen"]) < window_start:
             continue
         idle_hours = (now - _parse(e["scored_at"])).total_seconds() / 3600
-        items.append({
+        item = {
             "id": cid, "title": e["title"], "summary": e["summary"], "category": e["category"],
             "url": e["url"], "sources": e["sources"], "first_seen": e["first_seen"],
             "score": round(e["score"] * 0.5 ** (idle_hours / cfg.half_life_hours), 4),
-        })
+        }
+        if e.get("image"):
+            item["image"] = e["image"]
+        items.append(item)
     items = sorted(items, key=lambda i: i["score"], reverse=True)[: cfg.feed_size]
     if not items and prev_feed and prev_feed.get("items"):
-        raise PipelineFailed("run produced no items; keeping the previous feed")
+        raise NoItems("run produced no items; keeping the previous feed", seen, images)
     feed = build_feed(items, now)
     validate_feed(feed)
-    return PipelineResult(feed, seen, prep.sources_ok, prep.sources_failed, llm_calls, prep.stats)
+    return PipelineResult(feed, seen, prep.sources_ok, prep.sources_failed, llm_calls, prep.stats, images)
 
 
 def _load_json(path: str):
@@ -210,15 +245,37 @@ def _load_json(path: str):
         return None
 
 
-def execute(cfg_path: str, data_dir: str, now: datetime, fetchers, summarizer, fetch_text) -> int:
+def _write_images(data_dir: str, seen: dict, images: dict[str, bytes]) -> None:
+    """Write new thumbnails, then delete any file no story in seen refers to any more."""
+    img_dir = os.path.join(data_dir, "img")
+    os.makedirs(img_dir, exist_ok=True)
+    for sid, data in images.items():
+        tmp = os.path.join(img_dir, f"{sid}.jpg.tmp")
+        with open(tmp, "wb") as f:
+            f.write(data)
+        os.replace(tmp, os.path.join(img_dir, f"{sid}.jpg"))
+    wanted = {os.path.basename(e["image"]) for e in seen.values() if e.get("image")}
+    for name in os.listdir(img_dir):
+        if name not in wanted:
+            os.unlink(os.path.join(img_dir, name))
+
+
+def execute(cfg_path: str, data_dir: str, now: datetime, fetchers, summarizer, fetch_article,
+            fetch_image=None) -> int:
     cfg = load_config(cfg_path)
     seen = _load_json(os.path.join(data_dir, "seen.json")) or {}
     prev = _load_json(os.path.join(data_dir, "feed.json"))
     try:
-        res = run_pipeline(cfg, now, fetchers, summarizer, fetch_text, seen, prev)
+        res = run_pipeline(cfg, now, fetchers, summarizer, fetch_article, seen, prev, fetch_image=fetch_image)
+    except NoItems as e:  # keep the live feed, but not at the price of re-paying for the summaries
+        _write_images(data_dir, e.seen, e.images)
+        write_json_atomic(os.path.join(data_dir, "seen.json"), e.seen)
+        print(f"::warning::{e}", file=sys.stderr)
+        return 0
     except PipelineFailed as e:
         print(f"PIPELINE FAILED: {e}", file=sys.stderr)
         return 1
+    _write_images(data_dir, res.seen, res.images)
     write_feed(os.path.join(data_dir, "feed.json"), res.feed)
     write_json_atomic(os.path.join(data_dir, "seen.json"), res.seen)
     print(f"published {len(res.feed['items'])} items; sources ok={res.sources_ok} "
@@ -233,7 +290,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--dry-run", action="store_true", help="fetch and rank only: no LLM, writes nothing")
     args = ap.parse_args(argv)
 
-    from .articles import fetch_text
+    from .articles import fetch_article, fetch_thumbnail
     from .http import HttpClient
     from .sources import ALL
 
@@ -262,7 +319,8 @@ def main(argv: list[str] | None = None) -> int:
     from .summarize import Summarizer
 
     summarizer = Summarizer(anthropic.Anthropic(timeout=60.0, max_retries=2))
-    return execute(args.config, args.data, now, fetchers, summarizer, functools.partial(fetch_text, http=http))
+    return execute(args.config, args.data, now, fetchers, summarizer, functools.partial(fetch_article, http=http),
+                   functools.partial(fetch_thumbnail, http=http))
 
 
 if __name__ == "__main__":

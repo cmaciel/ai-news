@@ -1,8 +1,10 @@
 import json
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 
 import pytest
 
+from collector.articles import Article
 from collector.config import Config
 from collector.feed import validate_feed
 from collector.models import Candidate
@@ -55,9 +57,15 @@ def _raiser(exc):
     return f
 
 
-def run(cfg=None, fs=None, summ=None, fetch_text=lambda url: LONG, seen=None, prev=None, now=NOW):
+def articles(text=LONG, image=None):
+    return lambda url: Article(text, image)
+
+
+def run(cfg=None, fs=None, summ=None, fetch_text=lambda url: LONG, seen=None, prev=None, now=NOW,
+        fetch_article=None, fetch_image=None):
     return run_pipeline(cfg or make_cfg(), now, fs or fetchers(hn=[cand("Mistral releases Large 3")]),
-                        summ or FakeSummarizer(), fetch_text, seen if seen is not None else {}, prev)
+                        summ or FakeSummarizer(), fetch_article or (lambda url: Article(fetch_text(url), None)),
+                        seen if seen is not None else {}, prev, fetch_image=fetch_image)
 
 
 def test_end_to_end_builds_valid_feed():
@@ -189,7 +197,7 @@ def test_execute_failure_leaves_data_files_byte_identical(tmp_path):
     (data / "feed.json").write_text('{"previous": true}')
     (data / "seen.json").write_text('{"x": 1}')
     code = execute(write_cfg(tmp_path), str(data), NOW, fetchers(hn=[cand("A")], reddit=RuntimeError("x")),
-                   FakeSummarizer(), lambda url: LONG)
+                   FakeSummarizer(), articles())
     assert code == 1
     assert (data / "feed.json").read_text() == '{"previous": true}'
     assert (data / "seen.json").read_text() == '{"x": 1}'
@@ -199,7 +207,7 @@ def test_execute_success_writes_valid_feed_and_seen(tmp_path):
     data = tmp_path / "data"
     code = execute(write_cfg(tmp_path), str(data), NOW,
                    fetchers(hn=[cand("Mistral releases Large 3")], rss=[cand("Another story", source="Lab")]),
-                   FakeSummarizer(), lambda url: LONG)
+                   FakeSummarizer(), articles())
     assert code == 0
     validate_feed(json.loads((data / "feed.json").read_text()))
     assert len(json.loads((data / "seen.json").read_text())) == 2
@@ -228,3 +236,80 @@ def test_republished_candidate_score_decays_across_runs():
     later_now = NOW + timedelta(hours=40)  # > one half-life (36h)
     second = run(fs=fetchers(hf=[observed(later_now)]), seen=first.seen, now=later_now)
     assert second.feed["items"][0]["score"] < 0.6 * first.feed["items"][0]["score"]
+
+
+# ---- thumbnails
+def img_cfg(**over):
+    return make_cfg(**{"max_image_fetches": 40, **over})
+
+
+def test_new_item_gets_a_thumbnail_from_its_article():
+    asked = []
+    res = run(cfg=img_cfg(), fetch_article=articles(image="https://img.example/a.png"),
+              fetch_image=lambda u: asked.append(u) or b"JPEGDATA")
+    item = res.feed["items"][0]
+    assert asked == ["https://img.example/a.png"]
+    assert item["image"] == f"img/{item['id']}.jpg" and res.images == {item["id"]: b"JPEGDATA"}
+    assert res.seen[item["id"]]["image"] == item["image"]
+    validate_feed(res.feed)
+
+
+def test_no_image_means_no_image_field_and_no_retry():
+    calls = []
+    res = run(cfg=img_cfg(), fetch_article=articles(image="https://img.example/a.png"),
+              fetch_image=lambda u: calls.append(u))  # returns None: unusable image
+    assert "image" not in res.feed["items"][0] and res.images == {}
+    assert list(res.seen.values())[0]["image"] is None
+    run(cfg=img_cfg(), seen=res.seen, fetch_article=articles(image="https://img.example/a.png"),
+        fetch_image=lambda u: calls.append(u))
+    assert len(calls) == 1  # a failed lookup is remembered; the article is not hit again
+
+
+def test_excluded_story_never_downloads_an_image():
+    calls = []
+    run(cfg=img_cfg(), summ=FakeSummarizer(exclude=["Mistral releases Large 3"]),
+        fetch_article=articles(image="https://img.example/a.png"), fetch_image=lambda u: calls.append(u))
+    assert calls == []
+
+
+def test_known_story_without_an_image_decision_is_backfilled():
+    first = run()  # older run: seen entry has no "image" key
+    assert "image" not in list(first.seen.values())[0]
+    fetched = []
+    res = run(cfg=img_cfg(), seen=first.seen, fetch_article=lambda url: fetched.append(url) or Article("", "https://i/x.png"),
+              fetch_image=lambda u: b"JPEG")
+    item = res.feed["items"][0]
+    assert fetched == ["https://news.example/Mistral-releases-Large-3"] and item["image"].startswith("img/")
+
+
+def test_image_downloads_per_run_are_capped():
+    cs = [cand(f"Story number {n} about {w}", points=100 + n) for n, w in enumerate(["alpha", "bravo", "charlie"])]
+    calls = []
+    res = run(cfg=img_cfg(max_image_fetches=2), fs=fetchers(hn=cs), fetch_article=articles(image="https://i/x.png"),
+              fetch_image=lambda u: calls.append(u) or b"J")
+    assert len(calls) == 2 and len(res.feed["items"]) == 3
+
+
+def test_execute_writes_thumbnails_and_removes_orphans(tmp_path):
+    data = tmp_path / "data"
+    (data / "img").mkdir(parents=True)
+    (data / "img" / "deadbeef0000.jpg").write_bytes(b"old")
+    code = execute(write_cfg(tmp_path), str(data), NOW, fetchers(hn=[cand("A story")], rss=[cand("B story", source="Lab")]),
+                   FakeSummarizer(), articles(image="https://i/x.png"), fetch_image=lambda u: b"JPEG")
+    assert code == 0
+    feed = json.loads((data / "feed.json").read_text())
+    names = sorted(p.name for p in (data / "img").iterdir())
+    assert names == sorted(Path(i["image"]).name for i in feed["items"])
+    assert all((data / i["image"]).read_bytes() == b"JPEG" for i in feed["items"])
+
+
+def test_no_items_run_keeps_feed_but_saves_new_summaries(tmp_path):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "feed.json").write_text(json.dumps(run().feed))
+    before = (data / "feed.json").read_text()
+    code = execute(write_cfg(tmp_path), str(data), NOW + timedelta(days=5),
+                   fetchers(hn=[cand("Mystery launch event", hours_ago=-119)], rss=[cand("Other thing", hours_ago=-119, source="Lab")]),
+                   FakeSummarizer(exclude=["Mystery launch event", "Other thing"]), articles())
+    assert code == 0 and (data / "feed.json").read_text() == before
+    assert len(json.loads((data / "seen.json").read_text())) == 2  # the paid-for exclusions are not lost

@@ -57,3 +57,14 @@ def test_write_feed_does_not_touch_file_on_invalid(tmp_path):
         write_feed(str(path), bad)
     assert path.read_bytes() == before
     assert json.loads(before)["items"][0]["id"] == "stable-cluster-id"
+
+
+def test_item_image_is_optional_but_must_be_a_relative_thumbnail_path():
+    from collector.feed import validate_feed
+    base = {"id": "abc123abc123", "title": "t", "summary": "s", "category": "other", "url": "https://x/y",
+            "first_seen": "2026-12-08T00:00:00Z", "score": 1.0, "sources": [{"name": "n", "url": "u", "signal": ""}]}
+    validate_feed({"generated_at": "x", "items": [base]})
+    validate_feed({"generated_at": "x", "items": [{**base, "image": "img/abc123abc123.jpg"}]})
+    for bad in ("https://evil.example/x.jpg", "../x.jpg", "img/../../x.jpg", 5, ""):
+        with pytest.raises(ValueError):
+            validate_feed({"generated_at": "x", "items": [{**base, "image": bad}]})

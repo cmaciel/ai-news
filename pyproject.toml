@@ -8,6 +8,7 @@ dependencies = [
   "pyyaml",
   "anthropic",
   "trafilatura",
+  "Pillow",
 ]
 
 [project.optional-dependencies]

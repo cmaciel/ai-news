@@ -16,6 +16,7 @@ class Config:
     sources: dict[str, dict]
     window_hours: int = 48
     feed_size: int = 40
+    max_image_fetches: int = 40
     source_bonus: dict[str, float] = field(default_factory=dict)
 
 
