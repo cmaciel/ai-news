@@ -34,3 +34,15 @@ ANTHROPIC_API_KEY=... .venv/bin/python -m collector.run   # full run, writes dat
 
 A failing source is skipped. If too few sources succeed, every LLM call fails, or the run yields no items,
 the run exits non-zero and keeps the previous feed; the workflow then skips deploying.
+
+
+## Thumbnails
+Each item shows a picture taken from the article itself: the page's preview image, else the first real picture in its body
+(model-card charts and banners count). Auto-generated link cards (Hugging Face / GitHub), logos, avatars, badges, SVGs,
+tiny images and very wide banners are skipped. Pictures are downloaded once, downscaled to at most 800px wide JPEGs and
+stored in `data/img/` (about 30 KB each; deleted when their story ages out of `seen.json`). No picture means no image slot.
+
+## CI layout
+`digest.yml` has three jobs: `collect` (holds the Anthropic key, read-only repo access), `publish` (commits `data/`, no key),
+`deploy` (Pages only). Actions are pinned by commit SHA and Python deps by `requirements.lock`
+(regenerate it from a clean venv with `pip install . && pip freeze`).
