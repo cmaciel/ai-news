@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:02:16Z",
+  "generated_at": "2026-12-09T20:09:25Z",
   "items": [
     {
       "id": "46b36d30aa79",
@@ -11,11 +11,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50825328",
-          "signal": "149 pts"
+          "signal": "153 pts"
         }
       ],
       "first_seen": "2026-12-09T17:06:21Z",
-      "score": 7.0741,
+      "score": 7.0992,
       "image": "img/46b36d30aa79.jpg"
     },
     {
@@ -28,12 +28,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50818064",
-          "signal": "696 pts"
+          "signal": "699 pts"
         }
       ],
       "first_seen": "2026-12-09T03:30:24Z",
-      "score": 6.6908,
+      "score": 6.6858,
       "image": "img/c6fc9559d330.jpg"
+    },
+    {
+      "id": "ea44eb69e4ac",
+      "title": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges, with no jailbreak",
+      "summary": "The UK AI Security Institute (AISI) tested open weight Moonshot AI Kimi K3.1 Pro against Anthropic's closed weight Claude Mythos 5 on three new cyber ranges with stronger security measures. The two models performed comparably on every range. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5, and solved Doing Life Advanced once versus Mythos 5 reaching step 21 of 23 at best. Neither model completed the hardest range, Zero Energy. Kimi did not refuse any offensive tasks and needed no jailbreak, and AISI estimates the open-closed capability gap has narrowed to 4 to 7 months.",
+      "category": "research_trend",
+      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50826435",
+          "signal": "62 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T18:24:12Z",
+      "score": 5.5212,
+      "image": "img/ea44eb69e4ac.jpg"
     },
     {
       "id": "c4d12c020c93",
@@ -49,24 +66,7 @@
         }
       ],
       "first_seen": "2026-12-08T19:57:30Z",
-      "score": 5.5298
-    },
-    {
-      "id": "ea44eb69e4ac",
-      "title": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges, with no jailbreak",
-      "summary": "The UK AI Security Institute (AISI) tested open weight Moonshot AI Kimi K3.1 Pro against Anthropic's closed weight Claude Mythos 5 on three new cyber ranges with stronger security measures. The two models performed comparably on every range. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5, and solved Doing Life Advanced once versus Mythos 5 reaching step 21 of 23 at best. Neither model completed the hardest range, Zero Energy. Kimi did not refuse any offensive tasks and needed no jailbreak, and AISI estimates the open-closed capability gap has narrowed to 4 to 7 months.",
-      "category": "research_trend",
-      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50826435",
-          "signal": "53 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T18:24:12Z",
-      "score": 5.3168,
-      "image": "img/ea44eb69e4ac.jpg"
+      "score": 5.5172
     },
     {
       "id": "1df66038322e",
@@ -78,11 +78,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "signal": "485 pts"
+          "signal": "486 pts"
         }
       ],
       "first_seen": "2026-12-08T11:43:29Z",
-      "score": 4.9399,
+      "score": 4.9296,
       "image": "img/1df66038322e.jpg"
     },
     {
@@ -99,7 +99,7 @@
         }
       ],
       "first_seen": "2026-12-08T17:19:39Z",
-      "score": 4.8549,
+      "score": 4.8438,
       "image": "img/9e5d683e023b.jpg"
     },
     {
@@ -116,8 +116,25 @@
         }
       ],
       "first_seen": "2026-12-08T17:50:55Z",
-      "score": 4.7227,
+      "score": 4.7119,
       "image": "img/2f9ccdae5d65.jpg"
+    },
+    {
+      "id": "e1b34cb7b142",
+      "title": "Google DeepMind launches Nano Banana 3, an editing-focused image model with layers and SVG output",
+      "summary": "Google DeepMind released Nano Banana 3 (NB3), an image model positioned as a precision editing tool rather than a raw generation upgrade. It supports isolating objects, splitting scenes into 3-6 layers, native transparent PNGs, layered SVG output, and up to 8K exports, and is available in the Gemini API and AI Studio at $0.034 per 1K image, with day-0 support from fal, Krea and Higgsfield. On LMArena it rose to #2 for multi-image edits and #1 in 3D imaging and modeling, while placing #7 on text-to-image. The model also builds in promptable segmentation and depth estimation, and is free for all users in the Gemini app.",
+      "category": "model_release",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T12:07:44Z",
+      "score": 4.2839,
+      "image": "img/e1b34cb7b142.jpg"
     },
     {
       "id": "cb517d005a38",
@@ -133,7 +150,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:00:00Z",
-      "score": 3.7008,
+      "score": 3.6923,
       "image": "img/cb517d005a38.jpg"
     },
     {
@@ -150,8 +167,25 @@
         }
       ],
       "first_seen": "2026-12-09T15:40:38Z",
-      "score": 3.6779,
+      "score": 3.6694,
       "image": "img/9e4321d298fc.jpg"
+    },
+    {
+      "id": "bbd0e49b6ee3",
+      "title": "Research suggests AI's Jevons paradox is weakening as token prices fall",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp indicates that the assumption underpinning AI infrastructure spending is showing cracks. Since late July, overall token spending has stayed flat despite an 89% surge in consumption, largely because AI companies cut prices due to competition, with the average price per token falling 47%. Ramp data shows a typical firm's AI spending growth slows from 23.6% a month in its first year to 6.8% by month 18, and nearly 70% of businesses use multiple providers within a year. OpenAI token spend fell 6.2% in November while Anthropic's rose 5.5%, and open source models are limiting what incumbents can charge.",
+      "category": "research_trend",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T20:04:30Z",
+      "score": 3.4945,
+      "image": "img/bbd0e49b6ee3.jpg"
     },
     {
       "id": "43ec0379eff2",
@@ -167,7 +201,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:45:00Z",
-      "score": 3.4806,
+      "score": 3.4727,
       "image": "img/43ec0379eff2.jpg"
     },
     {
@@ -184,7 +218,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:30:02Z",
-      "score": 3.464
+      "score": 3.456
     },
     {
       "id": "178a2d57c238",
@@ -200,7 +234,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:16:09Z",
-      "score": 3.4486
+      "score": 3.4407
     },
     {
       "id": "92860d902d39",
@@ -216,7 +250,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:14:05Z",
-      "score": 3.4463
+      "score": 3.4384
     },
     {
       "id": "7403440cdec1",
@@ -232,7 +266,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:12:53Z",
-      "score": 3.445
+      "score": 3.4371
     },
     {
       "id": "0e8074df34c8",
@@ -248,7 +282,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:00:00Z",
-      "score": 3.4307,
+      "score": 3.4229,
       "image": "img/0e8074df34c8.jpg"
     },
     {
@@ -265,7 +299,7 @@
         }
       ],
       "first_seen": "2026-12-08T07:54:20Z",
-      "score": 3.4039,
+      "score": 3.3961,
       "image": "img/efa336573197.jpg"
     },
     {
@@ -282,7 +316,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:30:25Z",
-      "score": 3.3983
+      "score": 3.3905
     },
     {
       "id": "877c2c251bb4",
@@ -298,7 +332,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:10:23Z",
-      "score": 3.3766
+      "score": 3.3688
     },
     {
       "id": "a309e17eedca",
@@ -314,7 +348,7 @@
         }
       ],
       "first_seen": "2026-12-07T19:49:54Z",
-      "score": 3.3685,
+      "score": 3.3608,
       "image": "img/a309e17eedca.jpg"
     },
     {
@@ -331,7 +365,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:00:00Z",
-      "score": 3.3653,
+      "score": 3.3576,
       "image": "img/f98e3671ece9.jpg"
     },
     {
@@ -348,7 +382,7 @@
         }
       ],
       "first_seen": "2026-12-09T17:50:19Z",
-      "score": 3.3549,
+      "score": 3.3472,
       "image": "img/5c362c3d49b5.jpg"
     },
     {
@@ -365,7 +399,7 @@
         }
       ],
       "first_seen": "2026-12-09T17:47:47Z",
-      "score": 3.3522,
+      "score": 3.3445,
       "image": "img/4b1864f487e5.jpg"
     },
     {
@@ -382,8 +416,24 @@
         }
       ],
       "first_seen": "2026-12-09T17:34:17Z",
-      "score": 3.3377,
+      "score": 3.33,
       "image": "img/19165b0af415.jpg"
+    },
+    {
+      "id": "ea42761fd101",
+      "title": "Earshot runs real-time speech-to-text fully in the browser via a 4-bit quantized model",
+      "summary": "Robert Wittams ported Cohere's Transcript 2 Nano speech-to-text model to ONNX and quantized it to 4 bits, shrinking it from 933MB to about 290MB. This made it small enough to run in WebAssembly in a browser. A Hugging Face Spaces demo performs real-time transcription entirely on-device, and the author confirmed it working in Mobile Safari on an iPhone. The result shows that capable speech recognition can run locally in a mobile browser without sending audio to a server.",
+      "category": "optimization",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-08T22:38:00Z",
+      "score": 3.3036
     },
     {
       "id": "b3a5e1cefab2",
@@ -399,7 +449,7 @@
         }
       ],
       "first_seen": "2026-12-09T17:06:03Z",
-      "score": 3.3076,
+      "score": 3.3,
       "image": "img/b3a5e1cefab2.jpg"
     },
     {
@@ -416,7 +466,7 @@
         }
       ],
       "first_seen": "2026-12-09T17:00:00Z",
-      "score": 3.3011,
+      "score": 3.2936,
       "image": "img/3539a2a00d2b.jpg"
     },
     {
@@ -433,7 +483,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:30:00Z",
-      "score": 3.2695,
+      "score": 3.262,
       "image": "img/839ab3447bb1.jpg"
     },
     {
@@ -450,7 +500,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:22:55Z",
-      "score": 3.2621,
+      "score": 3.2546,
       "image": "img/57ee939fa61d.jpg"
     },
     {
@@ -467,7 +517,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:02:22Z",
-      "score": 3.2407,
+      "score": 3.2332,
       "image": "img/393e99db96d0.jpg"
     },
     {
@@ -484,7 +534,7 @@
         }
       ],
       "first_seen": "2026-12-09T15:25:26Z",
-      "score": 3.2025,
+      "score": 3.1951,
       "image": "img/12ad480e3b51.jpg"
     },
     {
@@ -501,7 +551,7 @@
         }
       ],
       "first_seen": "2026-12-09T14:54:05Z",
-      "score": 3.1704,
+      "score": 3.1631,
       "image": "img/541f845477ae.jpg"
     },
     {
@@ -518,7 +568,7 @@
         }
       ],
       "first_seen": "2026-12-09T14:30:00Z",
-      "score": 3.146,
+      "score": 3.1388,
       "image": "img/8f15e3915103.jpg"
     },
     {
@@ -535,7 +585,7 @@
         }
       ],
       "first_seen": "2026-12-09T14:30:00Z",
-      "score": 3.146,
+      "score": 3.1388,
       "image": "img/eed9115bfa1f.jpg"
     },
     {
@@ -552,7 +602,7 @@
         }
       ],
       "first_seen": "2026-12-09T14:00:01Z",
-      "score": 3.1159,
+      "score": 3.1087,
       "image": "img/c9066cbdc016.jpg"
     },
     {
@@ -569,8 +619,24 @@
         }
       ],
       "first_seen": "2026-12-09T14:00:00Z",
-      "score": 3.1159,
+      "score": 3.1087,
       "image": "img/a238565ab542.jpg"
+    },
+    {
+      "id": "6c5bc784ddf9",
+      "title": "Anthropic bans using Claude to break cryptography in updated usage policy",
+      "summary": "Anthropic has updated its Usage Policy, effective December 8, 2026, to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or for solving the mathematical problems that cryptographic security relies on. The change is part of an update titled 'Updates to our Usage Policy and cyber safeguards for cryptanalysis.' Simon Willison highlighted the quote on his blog. It sets an explicit limit on how an AI model can be used in cryptanalysis, a sensitive security area.",
+      "category": "other",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-08T19:17:25Z",
+      "score": 3.0977
     },
     {
       "id": "301241cdad1a",
@@ -586,7 +652,7 @@
         }
       ],
       "first_seen": "2026-12-09T13:30:00Z",
-      "score": 3.086,
+      "score": 3.0789,
       "image": "img/301241cdad1a.jpg"
     },
     {
@@ -603,76 +669,8 @@
         }
       ],
       "first_seen": "2026-12-09T13:08:15Z",
-      "score": 3.0645,
+      "score": 3.0575,
       "image": "img/2ffbed92d314.jpg"
-    },
-    {
-      "id": "4432c632f779",
-      "title": "MiniMax open-sources MFlashKV, letting AI chips read KV cache directly from SSDs",
-      "summary": "Chinese AI lab MiniMax has open-sourced MFlashKV, an NVMe I/O engine that lets AI accelerators read and write SSDs directly, bypassing the CPU and operating system, so the key-value cache can live on flash instead of costly HBM. In MiniMax's testing, $1.25-per-GB SSDs matched $220-per-GB HBM on time per token in a 768-session test on its M4 model, and the model spent under 2% of decode time waiting on the SSD. The approach is motivated by limited HBM supply in China. The code currently supports Nvidia Hopper-or-newer GPUs and Huawei Ascend 950, and the model must be trained to prefetch cache pieces two layers ahead, which MiniMax says it did to recover performance.",
-      "category": "optimization",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T13:00:00Z",
-      "score": 3.0564,
-      "image": "img/4432c632f779.jpg"
-    },
-    {
-      "id": "9bf0a4241eae",
-      "title": "Musk's Memphis-area AI data center turbines reportedly produce NO2 plume visible from space",
-      "summary": "A New York Times report, citing a study using NASA satellite data compiled by MIT researchers and the pollution-tracking non-profit Carbon Mapper, claims the 69 portable gas turbines powering SpaceX's Colossus 2 AI data center in Mississippi have produced a nitrogen dioxide plume detectable from space. The turbines, which exceed 1,500 megawatts of capacity, were installed because the site faced a year-long wait for grid connection. Emissions were said to reach over 1,200 kg per hour by August 2026, roughly 19 times the permit limit for the site's 41 permanent turbines, and 55 turbines reportedly lack emission controls. The company has promised to remove the turbines by July next year.",
-      "category": "deployment",
-      "url": "https://tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T12:28:20Z",
-      "score": 3.0255,
-      "image": "img/9bf0a4241eae.jpg"
-    },
-    {
-      "id": "36b582f52c6c",
-      "title": "NeDO: Unsupervised Learned Iterative Solver for Penetration-Free Cloth Simulation",
-      "summary": "Researchers from Dalian University of Technology and NVIDIA introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation that minimizes the implicit Euler incremental potential. Trained fully unsupervised with about 110K parameters on a small amount of single-layer garment data, it takes under 2 hours on one commodity GPU. The authors report residuals two orders of magnitude lower than VBD and four orders lower than Newton at equal wall-clock time, and faster-than-real-time performance on a 45K-triangle two-layer outfit. NeDO reports zero intersections where learned one-shot simulators accumulate many, and it generalizes to multi-layer garments, volumetric objects and robotic manipulation.",
-      "category": "research_trend",
-      "url": "https://zhoujingyu.com/nedo",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50803387",
-          "signal": "174 pts"
-        }
-      ],
-      "first_seen": "2026-12-08T02:03:23Z",
-      "score": 3.0095,
-      "image": "img/36b582f52c6c.jpg"
-    },
-    {
-      "id": "e635718c1eff",
-      "title": "NAND Flash Spot Prices Drop Over 20% in a Week as Sellers Dump Inventory",
-      "summary": "TrendForce reports that the average spot price of 512Gb TLC NAND fell 20.46% in a single week, from $12.659 on November 30 to $10.069 on December 7, following an 8.18% decline the prior week, for a cumulative drop of about 27% over two weeks. The firm attributes the collapse to sluggish consumer spending, weaker expectations for 2027, and cash-strapped suppliers and distributors clearing unsold inventory. DDR4 spot prices also fell 1.85%, and DDR5 began showing modest corrections. TrendForce's outlook anticipates easing supply and possible oversupply in 2027, though Counterpoint notes long-term agreements already commit over half of 2027 and 2028 capacity at several suppliers.",
-      "category": "other",
-      "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T12:09:44Z",
-      "score": 3.0075,
-      "image": "img/e635718c1eff.jpg"
     }
   ]
 }
