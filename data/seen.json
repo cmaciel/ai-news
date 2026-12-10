@@ -7,14 +7,14 @@
     "reason_excluded": "Hacker News discussion thread about whether AI executives' safety warnings are sincere; it is opinion and debate with no new model, architecture, optimization, or deployment information.",
     "url": "https://news.ycombinator.com/item?id=50822944",
     "first_seen": "2026-12-09T14:23:33Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 8.670760713419897,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 7.15712079519815,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50822944",
-        "signal": "673 pts"
+        "signal": "772 pts"
       }
     ],
     "urls": [
@@ -29,14 +29,14 @@
     "reason_excluded": null,
     "url": "https://github.com/google/anneal",
     "first_seen": "2026-12-09T03:30:24Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 6.660529840303084,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 5.435289083405129,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818064",
-        "signal": "705 pts"
+        "signal": "759 pts"
       }
     ],
     "urls": [
@@ -52,14 +52,14 @@
     "reason_excluded": "Opinion and commentary piece about Knuth's remarks on AI and a personal reflection on intellectual legacy; it contains no new model release, architecture, optimization, or deployment information.",
     "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "first_seen": "2026-12-08T14:48:53Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 5.774537241297031,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.685039090951805,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50809071",
-        "signal": "1053 pts"
+        "signal": "1090 pts"
       }
     ],
     "urls": [
@@ -74,14 +74,14 @@
     "reason_excluded": "Personal Hacker News discussion about burnout and coping strategies; it contains no new AI models, architectures, optimization, deployment, or research information.",
     "url": "https://news.ycombinator.com/item?id=50808749",
     "first_seen": "2026-12-08T14:25:02Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 5.720795485449173,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.64435128987987,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50808749",
-        "signal": "1096 pts"
+        "signal": "1117 pts"
       }
     ],
     "urls": [
@@ -96,14 +96,14 @@
     "reason_excluded": "Political finance story about campaign donations linked to Anthropic employees and senators at a Senate hearing; not about AI models, architectures, optimization, or deployment.",
     "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
     "first_seen": "2026-12-08T18:09:27Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 5.595761121924846,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.53247366693079,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50812001",
-        "signal": "585 pts"
+        "signal": "588 pts"
       }
     ],
     "urls": [
@@ -118,14 +118,14 @@
     "reason_excluded": null,
     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "first_seen": "2026-12-08T19:57:30Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 5.489811701411762,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.481769738329534,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50813672",
-        "signal": "475 pts"
+        "signal": "498 pts"
       }
     ],
     "urls": [
@@ -141,14 +141,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization or deployment; it is a discussion thread asking for writing resources and style advice, which falls under tutorials/guides and off-topic material.",
     "url": "https://news.ycombinator.com/item?id=50820868",
     "first_seen": "2026-12-09T10:29:58Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 6.182948776982407,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 5.698674420892294,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50820868",
-        "signal": "155 pts"
+        "signal": "343 pts"
       }
     ],
     "urls": [
@@ -163,14 +163,14 @@
     "reason_excluded": "Personal reflection on a career and mental health story; not about AI models, architectures, optimization, or deployment. The only AI mention is a passing remark about junior hiring and AI tools.",
     "url": "https://news.ycombinator.com/item?id=50805617",
     "first_seen": "2026-12-08T08:17:34Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 5.03918846900205,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.078615192279996,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50805617",
-        "signal": "1512 pts"
+        "signal": "1533 pts"
       }
     ],
     "urls": [
@@ -185,14 +185,14 @@
     "reason_excluded": null,
     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
     "first_seen": "2026-12-08T11:43:29Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 4.906301628262402,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.977413125410521,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50806994",
-        "signal": "487 pts"
+        "signal": "499 pts"
       }
     ],
     "urls": [
@@ -208,14 +208,14 @@
     "reason_excluded": "Personal project log about designing a networking switch chip and fab logistics (wafer.space, dicing, packaging); it is largely a first-person narrative and process explainer without new model, architecture, optimization, or deployment news for the AI field.",
     "url": "https://essenceia.github.io/projects/expresso",
     "first_seen": "2026-12-09T03:59:54Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 5.071531078262633,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.237886034728666,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50818230",
-        "signal": "205 pts"
+        "signal": "242 pts"
       }
     ],
     "urls": [
@@ -230,14 +230,14 @@
     "reason_excluded": null,
     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
     "first_seen": "2026-12-08T17:19:39Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 4.819793149219525,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.90669217037145,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50811208",
-        "signal": "225 pts"
+        "signal": "227 pts"
       }
     ],
     "urls": [
@@ -253,14 +253,14 @@
     "reason_excluded": null,
     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
     "first_seen": "2026-12-08T17:50:55Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 4.691255705151799,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.7973629908435753,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50811663",
-        "signal": "220 pts"
+        "signal": "222 pts"
       }
     ],
     "urls": [
@@ -501,14 +501,14 @@
     "reason_excluded": null,
     "url": "https://bbc.com/news/articles/cmg46px4gee7o",
     "first_seen": "2026-12-09T17:06:21Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 7.091620049240599,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 6.105179920163631,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50825328",
-        "signal": "156 pts"
+        "signal": "221 pts"
       }
     ],
     "urls": [
@@ -1173,14 +1173,19 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
     "first_seen": "2026-12-09T12:28:20Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 3.0036410860779212,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 5.266454475358474,
     "sources": [
       {
         "name": "Tom's Hardware",
         "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
         "signal": ""
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50824844",
+        "signal": "20 pts"
       }
     ],
     "urls": [
@@ -1241,14 +1246,14 @@
     "reason_excluded": null,
     "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
     "first_seen": "2026-12-09T18:24:12Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 5.776458616989164,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 6.590423457778532,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50826435",
-        "signal": "77 pts"
+        "signal": "411 pts"
       }
     ],
     "urls": [
@@ -1808,9 +1813,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
     "first_seen": "2026-12-09T12:07:44Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 4.262643985805476,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.4447413245169582,
     "sources": [
       {
         "name": "Latent Space",
@@ -1831,9 +1836,9 @@
     "reason_excluded": "Release notes for Datasette, a general data tool release with table filters, token UI, CSV import and CORS config; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://simonwillison.net/2026/Dec/9/datasette",
     "first_seen": "2026-12-09T05:52:48Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 3.779429086666759,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.0542441736339967,
     "sources": [
       {
         "name": "Simon Willison",
@@ -1966,9 +1971,9 @@
     "reason_excluded": null,
     "url": "https://therobotreport.com/inside-neuralinks-brain-controlled-robot-arm",
     "first_seen": "2026-12-09T19:41:35Z",
-    "last_seen": "2026-12-09T20:24:55Z",
-    "scored_at": "2026-12-09T20:24:55Z",
-    "score": 3.944756401301242,
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.187849005444787,
     "sources": [
       {
         "name": "The Robot Report",
@@ -2024,5 +2029,549 @@
     "urls": [
       "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-tesla-shares-at-335-just-watched-it-fall-3-despite-germany-signaling-eu-approval-for-musks-self-driving-tech-heres-whats-left-of-his-30000-gain?.tsrc=rss"
     ]
+  },
+  "e48dacd50913": {
+    "include": true,
+    "category": "model_release",
+    "title": "Meta releases Universal Brain Model, one encoder across EEG, MEG, iEEG, fMRI and fNIRS",
+    "summary": "Meta's Universal Brain Model uses a single encoder to read recordings from five brain-imaging devices: EEG, MEG, intracranial EEG, fMRI and fNIRS, each with its own input layer. It was pretrained on 113k hours of recordings by reconstructing masked brain signals and predicting stimuli such as text, speech, images and video. The project reports first place on every device of NeuralBench, a benchmark of 74 tasks and 60 models, with performance that scales with model size and compute. Four released checkpoints range from 1.6M to 85M encoder parameters, with a 308M large model listed as coming soon. The v0.1 checkpoints were trained on only a subset of the pretraining studies.",
+    "reason_excluded": null,
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "first_seen": "2026-12-10T02:39:35Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 6.878934772832959,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50832741",
+        "signal": "185 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/facebookresearch/universal-brain"
+    ],
+    "image": "img/e48dacd50913.jpg"
+  },
+  "0fd77dbf1b86": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Security advisory about a code injection vulnerability in Cisco Secure Email Gateway's anti-spam engine. It is not about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "first_seen": "2026-12-10T00:10:33Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 6.234748565970276,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50831338",
+        "signal": "160 pts"
+      }
+    ],
+    "urls": [
+      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+    ]
+  },
+  "0d82f49dcbda": {
+    "include": true,
+    "category": "deployment",
+    "title": "Zed Moves Its GPUI Rust UI Framework to Its Own Repository Under Apache 2.0",
+    "summary": "Zed has moved GPUI, the GPU-accelerated Rust UI framework it built from scratch for its editor, into a standalone repository under the Apache 2.0 license, with a new crates.io release and a new site at gpui.rs. GPUI draws every pixel of Zed and also powers Delta, a successor app that has been ported to the web via WebAssembly. Zed will keep merge rights and maintain the core, while accepting bug fixes, documentation and benchmarked performance work, and discussing new core features first. The post credits newer AI coding agents, such as Opus 4.5 and later models, with making Rust easier to write, which the authors say is drawing more teams to native app development with GPUI. The repository also ships an AGENTS.md and skills for coding agents.",
+    "reason_excluded": null,
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "first_seen": "2026-12-09T19:05:35Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 5.873948305628685,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50827147",
+        "signal": "217 pts"
+      }
+    ],
+    "urls": [
+      "https://zed.dev/blog/gpui-own-repository"
+    ],
+    "image": "img/0d82f49dcbda.jpg"
+  },
+  "7f620094f3e0": {
+    "include": true,
+    "category": "deployment",
+    "title": "Anthropic launches Explore, a shared gallery for Claude artifacts",
+    "summary": "Anthropic has launched Explore, a page where users can find and build on artifacts that coworkers share with Claude. Artifacts are apps made by describing them to Claude, such as dashboards or calculators. Team and Enterprise customers get a company-specific Explore page, and anyone can browse a public page. Users can choose \"Make your own\" to get a private copy and modify it. Explore is in beta on web and desktop, is off by default on Enterprise, and the public page is unavailable in the EU and UK. Klaviyo cites over 7,000 artifacts made by its teams this year.",
+    "reason_excluded": null,
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "first_seen": "2026-12-09T21:50:25Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 5.786507183982198,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50829443",
+        "signal": "124 pts"
+      }
+    ],
+    "urls": [
+      "https://claude.com/resources/articles/explore-artifacts"
+    ],
+    "image": "img/7f620094f3e0.jpg"
+  },
+  "c44557f980cb": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a local feature on hidden oil wells in Los Angeles.",
+    "url": "https://lamag.com/technology/hidden-oil-wells",
+    "first_seen": "2026-12-10T00:34:37Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.820028497534464,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50831582",
+        "signal": "54 pts"
+      }
+    ],
+    "urls": [
+      "https://lamag.com/technology/hidden-oil-wells"
+    ]
+  },
+  "a4238b8a95e9": {
+    "include": true,
+    "category": "industry",
+    "title": "Meta's Muse app reportedly reaches ~26M MAU with rising day-14 retention",
+    "summary": "Latent Space's AI news roundup highlights Meta's Muse as the personal agent with the strongest public numbers among four contenders, alongside Grok Bot, Instinct and ChatGPT Dots. Citing Sensor Tower data via Deedy Das, the Muse app has about 26M monthly active users. Its day-14 retention rose from 22.5% to 32% in two months, ahead of X at 29.6% and ChatGPT at 26.9%. The authors caution that Sensor Tower tracks only a proxy of mobile downloads and that web and desktop usage is not captured. They frame the growth of Muse and Grok Bot against frontier labs Anthropic, OpenAI and Google DeepMind as a key storyline.",
+    "reason_excluded": null,
+    "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
+    "first_seen": "2026-12-10T04:44:23Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.743025707493409,
+    "sources": [
+      {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus"
+    ],
+    "image": "img/a4238b8a95e9.jpg"
+  },
+  "21219fa58be5": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Fundraiser promotion for the Python Software Foundation with a novelty snake-maker tool; it is not about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/10/donate",
+    "first_seen": "2026-12-10T01:39:20Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.4695710832414886,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/10/donate/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/10/donate"
+    ]
+  },
+  "88bb3f2e1967": {
+    "include": true,
+    "category": "deployment",
+    "title": "Datasette plugin runs local Qwen models via llama-server for offline data analysis",
+    "summary": "Simon Willison introduces datasette-llama-server, a new Datasette plugin that uses a llama-server subprocess from llama.cpp to serve local models that can be prompted through Datasette Agent. In a demo video he runs Qwen 3.5 4B (2.7 GB) and a Qwen 4 35B-A3B model (58.8 GB) to explore data, answer questions, and build a custom dashboard with Datasette Apps. Because the models are local, the setup can run entirely offline once the models are installed. He also shares the uvx command he used on a Mac to start Datasette with the required plugins and the bundled llama-server.",
+    "reason_excluded": null,
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+    "first_seen": "2026-12-09T23:56:27Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.324415714433257,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/9/running-local-llms"
+    ],
+    "image": "img/88bb3f2e1967.jpg"
+  },
+  "eb05ed311a74": {
+    "include": true,
+    "category": "deployment",
+    "title": "datasette-llama-server-mac 1.1.1a0 bundles llama-server for Apple Silicon Macs",
+    "summary": "Simon Willison released datasette-llama-server-mac 1.1.1a0, a plugin that packages the latest compiled macOS binary of llama-server from llama.cpp. Its purpose is to let a single uvx command start a working Datasette, Datasette Agent and llama-server combination on a Mac. Once running, the server provides a UI for installing and running local models. The release was built mainly for a demo video, and the post describes it as a cheeky little plugin rather than a major launch.",
+    "reason_excluded": null,
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+    "first_seen": "2026-12-09T22:58:54Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.245285854443547,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac"
+    ],
+    "image": null
+  },
+  "24dfa296ca63": {
+    "include": true,
+    "category": "deployment",
+    "title": "datasette-llama-server Adds a Datasette Page for Managing llama.cpp Model Serving",
+    "summary": "Simon Willison released datasette-llama-server 0.1a0, a Datasette plugin that manages a llama-server subprocess from the llama.cpp project. The llama-server binary can serve any GGUF model from Hugging Face through an OpenAI-compatible API supporting chat completion and responses endpoints, along with a JavaScript UI. Because llama-server exposes HTTP endpoints for loading models and checking server status, the plugin can add a new Datasette page where users select which models load and install new models from Hugging Face. A full demo is included in the latest Datasette Advent calendar video.",
+    "reason_excluded": null,
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+    "first_seen": "2026-12-09T22:49:53Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 4.233020036693319,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/9/datasette-llama-server"
+    ],
+    "image": "img/24dfa296ca63.jpg"
+  },
+  "bbf298c6bb8a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a climate risk mapping tool built on FEMA data, and the content is largely a user guide.",
+    "url": "https://fulton-ring.github.io/nri-future-risk",
+    "first_seen": "2026-12-09T20:05:33Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.4780780760418573,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50828059",
+        "signal": "37 pts"
+      }
+    ],
+    "urls": [
+      "https://fulton-ring.github.io/nri-future-risk"
+    ]
+  },
+  "f66df232f750": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Executive appointment announcement (CTO hire) at Vaisala; not a substantive AI model, architecture, optimization, deployment or robotics story, and AI is mentioned only in passing as a future focus.",
+    "url": "https://finance.yahoo.com/technology/articles/vaisala-welcomes-johannes-rastas-chief-070000999.html?.tsrc=rss",
+    "first_seen": "2026-12-10T07:00:00Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.4677983490894486,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/articles/vaisala-welcomes-johannes-rastas-chief-070000999.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/articles/vaisala-welcomes-johannes-rastas-chief-070000999.html?.tsrc=rss"
+    ]
+  },
+  "01e90f8f087a": {
+    "include": true,
+    "category": "industry",
+    "title": "Broadcom Reports 97% Revenue Growth as AI Chip Demand Outstrips Supply",
+    "summary": "Broadcom reported fourth-quarter revenue of $35.4 billion, up 97% year over year and above estimates of $34.9 billion, with adjusted operating income up 98% to $23.6 billion. AI semiconductor revenue rose 245% to $22.3 billion, making AI chips about two-thirds of the business. CEO Hock Tan said demand for AI compute among frontier model customers continues to exceed the company's ability to supply, for both XPUs and networking. Broadcom also announced a $20 billion share repurchase authorization and an 11% dividend increase. It guided fiscal first-quarter revenue to $38.7 billion.",
+    "reason_excluded": null,
+    "url": "https://fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors?.tsrc=rss",
+    "first_seen": "2026-12-10T06:51:02Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.457834390878041,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors?.tsrc=rss"
+    ],
+    "image": "img/01e90f8f087a.jpg"
+  },
+  "66773ad73877": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "General stock market and investment outlook piece about European equities; AI is only a peripheral mention and the article is not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://bloomberg.com/news/articles/2026-12-10/-unloved-europe-poised-for-stock-rally-in-2027-ubs-wealth-unit-says",
+    "first_seen": "2026-12-10T06:30:00Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.4345738844920395,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/-unloved-europe-poised-for-stock-rally-in-2027-ubs-wealth-unit-says",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-10/-unloved-europe-poised-for-stock-rally-in-2027-ubs-wealth-unit-says"
+    ]
+  },
+  "2b893973e51f": {
+    "include": true,
+    "category": "robotics",
+    "title": "ARLOG launches AI robotic piece-picking for AutoStore ports, running 24/7",
+    "summary": "Odense-based warehouse automation provider ARLOG has introduced a robotic piece-picking platform that converts AutoStore ports into automated picking stations for round-the-clock operation. The system combines AI vision, automatic tool changing and a robot arm for part singulation, and handles soft and hard goods such as shoes, cosmetics and car care products. ARLOG says the robots are already in daily use in Danish warehouses, including at a retailer, with installation done the same day and no safety fence required. A remote operator center monitors each pick and can intervene by clicking the correct item in the camera image, letting one operator support many robots. The company says it targets single-shift warehouses with flexible pricing, and the robot fits AutoStore and other AS/RS systems such as Exotec, Geek+, Knapp and Dematic.",
+    "reason_excluded": null,
+    "url": "https://therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
+    "first_seen": "2026-12-09T23:29:14Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.429449033372565,
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations"
+    ],
+    "image": "img/2b893973e51f.jpg"
+  },
+  "b4c779bacbbf": {
+    "include": true,
+    "category": "industry",
+    "title": "Neocloud stocks fall as Nscale delays $45B Anthropic data center project",
+    "summary": "Neocloud stocks including CoreWeave, Nebius, Iren and Applied Digital fell in extended trading after Nscale announced a delay in construction of a $45 billion U.S. data center project for Anthropic in West Virginia. Nscale said the delay was chiefly due to a financing squeeze, with full financing \"not yet secured.\" The Monarch Project will be wound down and eventually paused. The news revived concerns about AI funding pullbacks amid rising U.S. interest rates, as neoclouds rely heavily on debt to finance buildouts. Nvidia also filed its delayed 10-Q, flagging risks from a U.S. probe into chip shipments to China.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+    "first_seen": "2026-12-10T06:05:31Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.407695066485618,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss"
+    ],
+    "image": "img/b4c779bacbbf.jpg"
+  },
+  "9f7188d665cb": {
+    "include": true,
+    "category": "industry",
+    "title": "Rivals race to challenge Nvidia's AI chip dominance as Huang faces political turmoil",
+    "summary": "The Telegraph examines how Nvidia's grip on the AI chip market, which powers most AI systems, is being challenged. Google, Amazon, OpenAI, Anthropic, Meta and China are all developing or adopting their own chips to reduce reliance on Nvidia. Nvidia's sales have grown from $27bn in 2022 to a projected $424bn this year, with profits projected at $235bn. CEO Jensen Huang has faced a political firestorm over a personal affair with an alleged Chinese spy, resigning briefly before returning, and an analyst says rivals may now see an opening. Google's TPUs are reported to be in use by millions, including for Anthropic's Claude.",
+    "reason_excluded": null,
+    "url": "https://telegraph.co.uk/business/2026/12/10/the-race-to-smash-jensen-huangs-chip-monopoly?.tsrc=rss",
+    "first_seen": "2026-12-10T06:00:00Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.4016677385904313,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.telegraph.co.uk/business/2026/12/10/the-race-to-smash-jensen-huangs-chip-monopoly/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://telegraph.co.uk/business/2026/12/10/the-race-to-smash-jensen-huangs-chip-monopoly?.tsrc=rss"
+    ],
+    "image": "img/9f7188d665cb.jpg"
+  },
+  "a27c3c931f04": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Investment opinion and stock-picking commentary about Ray Dalio's 13F holdings with promotional content; it is not a model, architecture, optimization, deployment, or robotics story.",
+    "url": "https://fool.com/investing/2026/12/10/billionaire-ray-dalio-trimmed-nvidia-during-the-sell-off-here-s-the-ai-stock-his-firm-bought-instead?.tsrc=rss",
+    "first_seen": "2026-12-10T05:20:01Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.35830073416619,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/10/billionaire-ray-dalio-trimmed-nvidia-during-the-sell-off-here-s-the-ai-stock-his-firm-bought-instead/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/10/billionaire-ray-dalio-trimmed-nvidia-during-the-sell-off-here-s-the-ai-stock-his-firm-bought-instead?.tsrc=rss"
+    ]
+  },
+  "2fd10fc15baa": {
+    "include": false,
+    "category": "policy",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Primarily a public-opinion and personal-controversy story about Nvidia's CEO rather than AI models, architectures, optimization, deployment or robotics; the AI-sentiment poll is not a measured finding about AI system behavior or progress.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/trump-may-jensen-huang-back-044551925.html?.tsrc=rss",
+    "first_seen": "2026-12-10T04:45:51Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.321680994805478,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/trump-may-jensen-huang-back-044551925.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/trump-may-jensen-huang-back-044551925.html?.tsrc=rss"
+    ]
+  },
+  "42b650474abe": {
+    "include": true,
+    "category": "industry",
+    "title": "Fitch Warns AI Infrastructure Debt Boom Raises Risk of Financial Contagion",
+    "summary": "Fitch Ratings warns that the rapid expansion of debt financing for artificial intelligence infrastructure is raising the risk of losses spreading across financial markets. According to the agency, increasingly complex funding arrangements expose more creditors to a potential downturn in the AI sector. The warning highlights financial stability concerns tied to the heavy borrowing behind AI data centers and related compute buildout. The article provides limited additional detail beyond Fitch's assessment.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+    "first_seen": "2026-12-10T02:42:18Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.192561592464613,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns"
+    ],
+    "image": null
+  },
+  "2e3c837a558b": {
+    "include": true,
+    "category": "policy",
+    "title": "Congressional Democrats Plan Special Committee on AI Industry Guardrails",
+    "summary": "Congressional Democrats plan to establish a special joint committee on artificial intelligence. The move reflects concern as the technology advances rapidly, unsettling ordinary Americans as well as the companies driving its progress. The article provided is only a brief excerpt, so further details such as the committee's membership, mandate or timeline are not available from the provided text.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+    "first_seen": "2026-12-10T02:36:33Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.1866761621167883,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails"
+    ],
+    "image": null
+  },
+  "0ecba7bc17e6": {
+    "include": true,
+    "category": "robotics",
+    "title": "Nothing's CEO Carl Pei says the company will stay a challenger in AI notetaking earbuds",
+    "summary": "Nothing, the London hardware startup, is making its first AI wearable bet with Ear (note), $199 earbuds that take notes. CEO Carl Pei told TechCrunch the company wants more than a sub-1% share of the notetaking market, which he estimates will reach single-digit billions of dollars. Nothing chose earbuds because it already builds them, and it is pairing the hardware with an Essential app, an MCP server for AI agents, and a Granola partnership. The company faces competition from Plaud, Pocket, Notta and Vibe, and is dealing with memory price increases that have hurt smartphone sales.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+    "first_seen": "2026-12-10T02:00:00Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.1495181387643734,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei"
+    ],
+    "image": "img/0ecba7bc17e6.jpg"
+  },
+  "550e879ddd76": {
+    "include": true,
+    "category": "policy",
+    "title": "OpenAI adds in-chat warnings, chat endings and temporary pauses to curb violence-related harm",
+    "summary": "OpenAI, working with violence-prevention organization Moonshot, is rolling out new ChatGPT interventions that interrupt potentially harmful conversations earlier. These include automated in-chat warnings for users who appear fixated on violence, ending conversations that raise safety concerns while showing a crisis-support message, and temporarily pausing account access for 24 hours when concerning use continues across conversations. Parents with linked teen accounts may receive safety notifications. In initial findings, OpenAI estimates about 60% of accounts reviewed by its safety experts would have triggered an intervention earlier, and accounts with the protections sent 43% fewer messages indicating potential risk of harm to others.",
+    "reason_excluded": null,
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "first_seen": "2026-12-09T18:00:00Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.0856062552484214,
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://openai.com/index/violence-interventions-in-chatgpt"
+    ],
+    "image": "img/550e879ddd76.jpg"
+  },
+  "83932ed94912": {
+    "include": true,
+    "category": "industry",
+    "title": "Nscale Pauses West Virginia Data Center Built for Anthropic Amid Cash Crunch",
+    "summary": "Nscale Plc is pausing construction on a major data center project in West Virginia that is meant to support Anthropic PBC. The pause draws attention to a deepening cash crunch at Nscale, an AI infrastructure provider that was once high-flying. The source article is brief and does not give further figures, timelines or details on the financing problems. The story matters for the AI field because it bears on the compute capacity available to a leading model developer and on the financial health of firms building AI infrastructure.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+    "first_seen": "2026-12-09T23:29:02Z",
+    "last_seen": "2026-12-10T07:28:48Z",
+    "scored_at": "2026-12-10T07:28:48Z",
+    "score": 3.000575320213302,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+    ],
+    "image": null
   }
 }

@@ -1,39 +1,22 @@
 {
-  "generated_at": "2026-12-09T20:24:55Z",
+  "generated_at": "2026-12-10T07:28:48Z",
   "items": [
     {
-      "id": "46b36d30aa79",
-      "title": "Anthropic adds cybersecurity safeguards to block Claude from cracking cryptography",
-      "summary": "Anthropic has announced expanded cybersecurity safeguards for its Claude models, including Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2, aiming to stop them being used to advance methods for breaking the cryptography that digital infrastructure relies on. The company also updated its usage policy. Anthropic chief architect Sam McCandlish said AI capabilities in maths and cryptography were improving rapidly and safeguards needed to keep pace. The move follows warnings from the US NSA about undisclosed AI findings posing a significant threat to sensitive systems, and the NSA has urged operators of critical infrastructure to adopt post-quantum cryptography. In June, US authorities had imposed and later lifted an export ban on Anthropic's most advanced models.",
-      "category": "policy",
-      "url": "https://bbc.com/news/articles/cmg46px4gee7o",
+      "id": "e48dacd50913",
+      "title": "Meta releases Universal Brain Model, one encoder across EEG, MEG, iEEG, fMRI and fNIRS",
+      "summary": "Meta's Universal Brain Model uses a single encoder to read recordings from five brain-imaging devices: EEG, MEG, intracranial EEG, fMRI and fNIRS, each with its own input layer. It was pretrained on 113k hours of recordings by reconstructing masked brain signals and predicting stimuli such as text, speech, images and video. The project reports first place on every device of NeuralBench, a benchmark of 74 tasks and 60 models, with performance that scales with model size and compute. Four released checkpoints range from 1.6M to 85M encoder parameters, with a 308M large model listed as coming soon. The v0.1 checkpoints were trained on only a subset of the pretraining studies.",
+      "category": "model_release",
+      "url": "https://github.com/facebookresearch/universal-brain",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50825328",
-          "signal": "156 pts"
+          "url": "https://news.ycombinator.com/item?id=50832741",
+          "signal": "185 pts"
         }
       ],
-      "first_seen": "2026-12-09T17:06:21Z",
-      "score": 7.0916,
-      "image": "img/46b36d30aa79.jpg"
-    },
-    {
-      "id": "c6fc9559d330",
-      "title": "Google releases Anneal, a formal verifier for Rust programs built on Lean 4",
-      "summary": "Google has released Anneal, an alpha-quality formal verifier for Rust that aims to extend Rust's compile-time guarantees to unsafe code and to developer-defined correctness contracts beyond memory safety. Users supply a program, a specification of intended behavior, and a proof that the program meets it; Anneal checks these artifacts against each other and produces a receipt listing what is proven, what is assumed, and what is incorrect. Verification obligations are stated in Lean 4, whose small kernel checks proofs, and a small trusted computing base isolates soundness-critical code. The project anchors its Rust MIR semantics against lean-miri and MiniRust and runs differential testing against rustc and Miri. The authors warn it is not yet a trustworthy oracle for correctness, though it is useful for finding bugs.",
-      "category": "deployment",
-      "url": "https://github.com/google/anneal",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50818064",
-          "signal": "705 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T03:30:24Z",
-      "score": 6.6605,
-      "image": "img/c6fc9559d330.jpg"
+      "first_seen": "2026-12-10T02:39:35Z",
+      "score": 6.8789,
+      "image": "img/e48dacd50913.jpg"
     },
     {
       "id": "ea44eb69e4ac",
@@ -45,12 +28,119 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "signal": "77 pts"
+          "signal": "411 pts"
         }
       ],
       "first_seen": "2026-12-09T18:24:12Z",
-      "score": 5.7765,
+      "score": 6.5904,
       "image": "img/ea44eb69e4ac.jpg"
+    },
+    {
+      "id": "46b36d30aa79",
+      "title": "Anthropic adds cybersecurity safeguards to block Claude from cracking cryptography",
+      "summary": "Anthropic has announced expanded cybersecurity safeguards for its Claude models, including Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2, aiming to stop them being used to advance methods for breaking the cryptography that digital infrastructure relies on. The company also updated its usage policy. Anthropic chief architect Sam McCandlish said AI capabilities in maths and cryptography were improving rapidly and safeguards needed to keep pace. The move follows warnings from the US NSA about undisclosed AI findings posing a significant threat to sensitive systems, and the NSA has urged operators of critical infrastructure to adopt post-quantum cryptography. In June, US authorities had imposed and later lifted an export ban on Anthropic's most advanced models.",
+      "category": "policy",
+      "url": "https://bbc.com/news/articles/cmg46px4gee7o",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50825328",
+          "signal": "221 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T17:06:21Z",
+      "score": 6.1052,
+      "image": "img/46b36d30aa79.jpg"
+    },
+    {
+      "id": "0d82f49dcbda",
+      "title": "Zed Moves Its GPUI Rust UI Framework to Its Own Repository Under Apache 2.0",
+      "summary": "Zed has moved GPUI, the GPU-accelerated Rust UI framework it built from scratch for its editor, into a standalone repository under the Apache 2.0 license, with a new crates.io release and a new site at gpui.rs. GPUI draws every pixel of Zed and also powers Delta, a successor app that has been ported to the web via WebAssembly. Zed will keep merge rights and maintain the core, while accepting bug fixes, documentation and benchmarked performance work, and discussing new core features first. The post credits newer AI coding agents, such as Opus 4.5 and later models, with making Rust easier to write, which the authors say is drawing more teams to native app development with GPUI. The repository also ships an AGENTS.md and skills for coding agents.",
+      "category": "deployment",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50827147",
+          "signal": "217 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T19:05:35Z",
+      "score": 5.8739,
+      "image": "img/0d82f49dcbda.jpg"
+    },
+    {
+      "id": "7f620094f3e0",
+      "title": "Anthropic launches Explore, a shared gallery for Claude artifacts",
+      "summary": "Anthropic has launched Explore, a page where users can find and build on artifacts that coworkers share with Claude. Artifacts are apps made by describing them to Claude, such as dashboards or calculators. Team and Enterprise customers get a company-specific Explore page, and anyone can browse a public page. Users can choose \"Make your own\" to get a private copy and modify it. Explore is in beta on web and desktop, is off by default on Enterprise, and the public page is unavailable in the EU and UK. Klaviyo cites over 7,000 artifacts made by its teams this year.",
+      "category": "deployment",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50829443",
+          "signal": "124 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T21:50:25Z",
+      "score": 5.7865,
+      "image": "img/7f620094f3e0.jpg"
+    },
+    {
+      "id": "c6fc9559d330",
+      "title": "Google releases Anneal, a formal verifier for Rust programs built on Lean 4",
+      "summary": "Google has released Anneal, an alpha-quality formal verifier for Rust that aims to extend Rust's compile-time guarantees to unsafe code and to developer-defined correctness contracts beyond memory safety. Users supply a program, a specification of intended behavior, and a proof that the program meets it; Anneal checks these artifacts against each other and produces a receipt listing what is proven, what is assumed, and what is incorrect. Verification obligations are stated in Lean 4, whose small kernel checks proofs, and a small trusted computing base isolates soundness-critical code. The project anchors its Rust MIR semantics against lean-miri and MiniRust and runs differential testing against rustc and Miri. The authors warn it is not yet a trustworthy oracle for correctness, though it is useful for finding bugs.",
+      "category": "deployment",
+      "url": "https://github.com/google/anneal",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50818064",
+          "signal": "759 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T03:30:24Z",
+      "score": 5.4353,
+      "image": "img/c6fc9559d330.jpg"
+    },
+    {
+      "id": "9bf0a4241eae",
+      "title": "Musk's Memphis-area AI data center turbines reportedly produce NO2 plume visible from space",
+      "summary": "A New York Times report, citing a study using NASA satellite data compiled by MIT researchers and the pollution-tracking non-profit Carbon Mapper, claims the 69 portable gas turbines powering SpaceX's Colossus 2 AI data center in Mississippi have produced a nitrogen dioxide plume detectable from space. The turbines, which exceed 1,500 megawatts of capacity, were installed because the site faced a year-long wait for grid connection. Emissions were said to reach over 1,200 kg per hour by August 2026, roughly 19 times the permit limit for the site's 41 permanent turbines, and 55 turbines reportedly lack emission controls. The company has promised to remove the turbines by July next year.",
+      "category": "industry",
+      "url": "https://tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+          "signal": ""
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50824844",
+          "signal": "20 pts"
+        }
+      ],
+      "first_seen": "2026-12-09T12:28:20Z",
+      "score": 5.2664,
+      "image": "img/9bf0a4241eae.jpg"
+    },
+    {
+      "id": "a4238b8a95e9",
+      "title": "Meta's Muse app reportedly reaches ~26M MAU with rising day-14 retention",
+      "summary": "Latent Space's AI news roundup highlights Meta's Muse as the personal agent with the strongest public numbers among four contenders, alongside Grok Bot, Instinct and ChatGPT Dots. Citing Sensor Tower data via Deedy Das, the Muse app has about 26M monthly active users. Its day-14 retention rose from 22.5% to 32% in two months, ahead of X at 29.6% and ChatGPT at 26.9%. The authors caution that Sensor Tower tracks only a proxy of mobile downloads and that web and desktop usage is not captured. They frame the growth of Muse and Grok Bot against frontier labs Anthropic, OpenAI and Google DeepMind as a key storyline.",
+      "category": "industry",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-10T04:44:23Z",
+      "score": 4.743,
+      "image": "img/a4238b8a95e9.jpg"
     },
     {
       "id": "c4d12c020c93",
@@ -62,11 +152,61 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "signal": "475 pts"
+          "signal": "498 pts"
         }
       ],
       "first_seen": "2026-12-08T19:57:30Z",
-      "score": 5.4898
+      "score": 4.4818
+    },
+    {
+      "id": "88bb3f2e1967",
+      "title": "Datasette plugin runs local Qwen models via llama-server for offline data analysis",
+      "summary": "Simon Willison introduces datasette-llama-server, a new Datasette plugin that uses a llama-server subprocess from llama.cpp to serve local models that can be prompted through Datasette Agent. In a demo video he runs Qwen 3.5 4B (2.7 GB) and a Qwen 4 35B-A3B model (58.8 GB) to explore data, answer questions, and build a custom dashboard with Datasette Apps. Because the models are local, the setup can run entirely offline once the models are installed. He also shares the uvx command he used on a Mac to start Datasette with the required plugins and the bundled llama-server.",
+      "category": "deployment",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T23:56:27Z",
+      "score": 4.3244,
+      "image": "img/88bb3f2e1967.jpg"
+    },
+    {
+      "id": "eb05ed311a74",
+      "title": "datasette-llama-server-mac 1.1.1a0 bundles llama-server for Apple Silicon Macs",
+      "summary": "Simon Willison released datasette-llama-server-mac 1.1.1a0, a plugin that packages the latest compiled macOS binary of llama-server from llama.cpp. Its purpose is to let a single uvx command start a working Datasette, Datasette Agent and llama-server combination on a Mac. Once running, the server provides a UI for installing and running local models. The release was built mainly for a demo video, and the post describes it as a cheeky little plugin rather than a major launch.",
+      "category": "deployment",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T22:58:54Z",
+      "score": 4.2453
+    },
+    {
+      "id": "24dfa296ca63",
+      "title": "datasette-llama-server Adds a Datasette Page for Managing llama.cpp Model Serving",
+      "summary": "Simon Willison released datasette-llama-server 0.1a0, a Datasette plugin that manages a llama-server subprocess from the llama.cpp project. The llama-server binary can serve any GGUF model from Hugging Face through an OpenAI-compatible API supporting chat completion and responses endpoints, along with a JavaScript UI. Because llama-server exposes HTTP endpoints for loading models and checking server status, the plugin can add a new Datasette page where users select which models load and install new models from Hugging Face. A full demo is included in the latest Datasette Advent calendar video.",
+      "category": "deployment",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T22:49:53Z",
+      "score": 4.233,
+      "image": "img/24dfa296ca63.jpg"
     },
     {
       "id": "1df66038322e",
@@ -78,11 +218,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "signal": "487 pts"
+          "signal": "499 pts"
         }
       ],
       "first_seen": "2026-12-08T11:43:29Z",
-      "score": 4.9063,
+      "score": 3.9774,
       "image": "img/1df66038322e.jpg"
     },
     {
@@ -95,11 +235,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50811208",
-          "signal": "225 pts"
+          "signal": "227 pts"
         }
       ],
       "first_seen": "2026-12-08T17:19:39Z",
-      "score": 4.8198,
+      "score": 3.9067,
       "image": "img/9e5d683e023b.jpg"
     },
     {
@@ -112,12 +252,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50811663",
-          "signal": "220 pts"
+          "signal": "222 pts"
         }
       ],
       "first_seen": "2026-12-08T17:50:55Z",
-      "score": 4.6912,
+      "score": 3.7974,
       "image": "img/2f9ccdae5d65.jpg"
+    },
+    {
+      "id": "01e90f8f087a",
+      "title": "Broadcom Reports 97% Revenue Growth as AI Chip Demand Outstrips Supply",
+      "summary": "Broadcom reported fourth-quarter revenue of $35.4 billion, up 97% year over year and above estimates of $34.9 billion, with adjusted operating income up 98% to $23.6 billion. AI semiconductor revenue rose 245% to $22.3 billion, making AI chips about two-thirds of the business. CEO Hock Tan said demand for AI compute among frontier model customers continues to exceed the company's ability to supply, for both XPUs and networking. Broadcom also announced a $20 billion share repurchase authorization and an 11% dividend increase. It guided fiscal first-quarter revenue to $38.7 billion.",
+      "category": "industry",
+      "url": "https://fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-10T06:51:02Z",
+      "score": 3.4578,
+      "image": "img/01e90f8f087a.jpg"
     },
     {
       "id": "e1b34cb7b142",
@@ -133,8 +290,75 @@
         }
       ],
       "first_seen": "2026-12-09T12:07:44Z",
-      "score": 4.2626,
+      "score": 3.4447,
       "image": "img/e1b34cb7b142.jpg"
+    },
+    {
+      "id": "2b893973e51f",
+      "title": "ARLOG launches AI robotic piece-picking for AutoStore ports, running 24/7",
+      "summary": "Odense-based warehouse automation provider ARLOG has introduced a robotic piece-picking platform that converts AutoStore ports into automated picking stations for round-the-clock operation. The system combines AI vision, automatic tool changing and a robot arm for part singulation, and handles soft and hard goods such as shoes, cosmetics and car care products. ARLOG says the robots are already in daily use in Danish warehouses, including at a retailer, with installation done the same day and no safety fence required. A remote operator center monitors each pick and can intervene by clicking the correct item in the camera image, letting one operator support many robots. The company says it targets single-shift warehouses with flexible pricing, and the robot fits AutoStore and other AS/RS systems such as Exotec, Geek+, Knapp and Dematic.",
+      "category": "robotics",
+      "url": "https://therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T23:29:14Z",
+      "score": 3.4294,
+      "image": "img/2b893973e51f.jpg"
+    },
+    {
+      "id": "b4c779bacbbf",
+      "title": "Neocloud stocks fall as Nscale delays $45B Anthropic data center project",
+      "summary": "Neocloud stocks including CoreWeave, Nebius, Iren and Applied Digital fell in extended trading after Nscale announced a delay in construction of a $45 billion U.S. data center project for Anthropic in West Virginia. Nscale said the delay was chiefly due to a financing squeeze, with full financing \"not yet secured.\" The Monarch Project will be wound down and eventually paused. The news revived concerns about AI funding pullbacks amid rising U.S. interest rates, as neoclouds rely heavily on debt to finance buildouts. Nvidia also filed its delayed 10-Q, flagging risks from a U.S. probe into chip shipments to China.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-10T06:05:31Z",
+      "score": 3.4077,
+      "image": "img/b4c779bacbbf.jpg"
+    },
+    {
+      "id": "9f7188d665cb",
+      "title": "Rivals race to challenge Nvidia's AI chip dominance as Huang faces political turmoil",
+      "summary": "The Telegraph examines how Nvidia's grip on the AI chip market, which powers most AI systems, is being challenged. Google, Amazon, OpenAI, Anthropic, Meta and China are all developing or adopting their own chips to reduce reliance on Nvidia. Nvidia's sales have grown from $27bn in 2022 to a projected $424bn this year, with profits projected at $235bn. CEO Jensen Huang has faced a political firestorm over a personal affair with an alleged Chinese spy, resigning briefly before returning, and an analyst says rivals may now see an opening. Google's TPUs are reported to be in use by millions, including for Anthropic's Claude.",
+      "category": "industry",
+      "url": "https://telegraph.co.uk/business/2026/12/10/the-race-to-smash-jensen-huangs-chip-monopoly?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.telegraph.co.uk/business/2026/12/10/the-race-to-smash-jensen-huangs-chip-monopoly/?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-10T06:00:00Z",
+      "score": 3.4017,
+      "image": "img/9f7188d665cb.jpg"
+    },
+    {
+      "id": "42b650474abe",
+      "title": "Fitch Warns AI Infrastructure Debt Boom Raises Risk of Financial Contagion",
+      "summary": "Fitch Ratings warns that the rapid expansion of debt financing for artificial intelligence infrastructure is raising the risk of losses spreading across financial markets. According to the agency, increasingly complex funding arrangements expose more creditors to a potential downturn in the AI sector. The warning highlights financial stability concerns tied to the heavy borrowing behind AI data centers and related compute buildout. The article provides limited additional detail beyond Fitch's assessment.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-10T02:42:18Z",
+      "score": 3.1926
     },
     {
       "id": "636f7edf197a",
@@ -150,8 +374,74 @@
         }
       ],
       "first_seen": "2026-12-09T19:41:35Z",
-      "score": 3.9448,
+      "score": 3.1878,
       "image": "img/636f7edf197a.jpg"
+    },
+    {
+      "id": "2e3c837a558b",
+      "title": "Congressional Democrats Plan Special Committee on AI Industry Guardrails",
+      "summary": "Congressional Democrats plan to establish a special joint committee on artificial intelligence. The move reflects concern as the technology advances rapidly, unsettling ordinary Americans as well as the companies driving its progress. The article provided is only a brief excerpt, so further details such as the committee's membership, mandate or timeline are not available from the provided text.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-10T02:36:33Z",
+      "score": 3.1867
+    },
+    {
+      "id": "0ecba7bc17e6",
+      "title": "Nothing's CEO Carl Pei says the company will stay a challenger in AI notetaking earbuds",
+      "summary": "Nothing, the London hardware startup, is making its first AI wearable bet with Ear (note), $199 earbuds that take notes. CEO Carl Pei told TechCrunch the company wants more than a sub-1% share of the notetaking market, which he estimates will reach single-digit billions of dollars. Nothing chose earbuds because it already builds them, and it is pairing the hardware with an Essential app, an MCP server for AI agents, and a Granola partnership. The company faces competition from Plaud, Pocket, Notta and Vibe, and is dealing with memory price increases that have hurt smartphone sales.",
+      "category": "robotics",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-10T02:00:00Z",
+      "score": 3.1495,
+      "image": "img/0ecba7bc17e6.jpg"
+    },
+    {
+      "id": "550e879ddd76",
+      "title": "OpenAI adds in-chat warnings, chat endings and temporary pauses to curb violence-related harm",
+      "summary": "OpenAI, working with violence-prevention organization Moonshot, is rolling out new ChatGPT interventions that interrupt potentially harmful conversations earlier. These include automated in-chat warnings for users who appear fixated on violence, ending conversations that raise safety concerns while showing a crisis-support message, and temporarily pausing account access for 24 hours when concerning use continues across conversations. Parents with linked teen accounts may receive safety notifications. In initial findings, OpenAI estimates about 60% of accounts reviewed by its safety experts would have triggered an intervention earlier, and accounts with the protections sent 43% fewer messages indicating potential risk of harm to others.",
+      "category": "policy",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T18:00:00Z",
+      "score": 3.0856,
+      "image": "img/550e879ddd76.jpg"
+    },
+    {
+      "id": "83932ed94912",
+      "title": "Nscale Pauses West Virginia Data Center Built for Anthropic Amid Cash Crunch",
+      "summary": "Nscale Plc is pausing construction on a major data center project in West Virginia that is meant to support Anthropic PBC. The pause draws attention to a deepening cash crunch at Nscale, an AI infrastructure provider that was once high-flying. The source article is brief and does not give further figures, timelines or details on the financing problems. The story matters for the AI field because it bears on the compute capacity available to a leading model developer and on the financial health of firms building AI infrastructure.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-09T23:29:02Z",
+      "score": 3.0006
     },
     {
       "id": "cb517d005a38",
@@ -167,7 +457,7 @@
         }
       ],
       "first_seen": "2026-12-09T16:00:00Z",
-      "score": 3.674,
+      "score": 2.969,
       "image": "img/cb517d005a38.jpg"
     },
     {
@@ -184,7 +474,7 @@
         }
       ],
       "first_seen": "2026-12-09T15:40:38Z",
-      "score": 3.6512,
+      "score": 2.9506,
       "image": "img/9e4321d298fc.jpg"
     },
     {
@@ -201,7 +491,7 @@
         }
       ],
       "first_seen": "2026-12-09T20:04:30Z",
-      "score": 3.4771,
+      "score": 2.81,
       "image": "img/bbd0e49b6ee3.jpg"
     },
     {
@@ -218,7 +508,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:45:00Z",
-      "score": 3.4554,
+      "score": 2.7924,
       "image": "img/43ec0379eff2.jpg"
     },
     {
@@ -235,7 +525,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:30:02Z",
-      "score": 3.4389
+      "score": 2.779
     },
     {
       "id": "178a2d57c238",
@@ -251,7 +541,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:16:09Z",
-      "score": 3.4236
+      "score": 2.7667
     },
     {
       "id": "92860d902d39",
@@ -267,7 +557,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:14:05Z",
-      "score": 3.4213
+      "score": 2.7649
     },
     {
       "id": "7403440cdec1",
@@ -283,7 +573,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:12:53Z",
-      "score": 3.42
+      "score": 2.7638
     },
     {
       "id": "0e8074df34c8",
@@ -299,7 +589,7 @@
         }
       ],
       "first_seen": "2026-12-09T19:00:00Z",
-      "score": 3.4059,
+      "score": 2.7524,
       "image": "img/0e8074df34c8.jpg"
     },
     {
@@ -316,7 +606,7 @@
         }
       ],
       "first_seen": "2026-12-08T07:54:20Z",
-      "score": 3.3792,
+      "score": 2.7308,
       "image": "img/efa336573197.jpg"
     },
     {
@@ -333,7 +623,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:30:25Z",
-      "score": 3.3737
+      "score": 2.7264
     },
     {
       "id": "877c2c251bb4",
@@ -349,7 +639,7 @@
         }
       ],
       "first_seen": "2026-12-09T18:10:23Z",
-      "score": 3.3521
+      "score": 2.7089
     },
     {
       "id": "a309e17eedca",
@@ -365,7 +655,7 @@
         }
       ],
       "first_seen": "2026-12-07T19:49:54Z",
-      "score": 3.3441,
+      "score": 2.7024,
       "image": "img/a309e17eedca.jpg"
     },
     {
@@ -382,295 +672,8 @@
         }
       ],
       "first_seen": "2026-12-09T18:00:00Z",
-      "score": 3.341,
+      "score": 2.6999,
       "image": "img/f98e3671ece9.jpg"
-    },
-    {
-      "id": "5c362c3d49b5",
-      "title": "Meta's AI agent Muse expands to Messenger after Instagram and WhatsApp",
-      "summary": "Meta announced that its AI agent Muse is now available in Messenger chats, both in the standalone Messenger app and on Facebook, following its earlier launch in Instagram DMs last month. Muse was already supported within WhatsApp, so it now spans all of Meta's messaging services. Meta says more than 10 million users currently use Muse, with shopping the most popular activity so far, which the company hopes to eventually monetize. CEO Mark Zuckerberg told investors the agent will become profitable after it scales, and that the application is still very compute-intensive, with a goal of improving cost efficiency more than 10 times in the next year.",
-      "category": "deployment",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T17:50:19Z",
-      "score": 3.3306,
-      "image": "img/5c362c3d49b5.jpg"
-    },
-    {
-      "id": "4b1864f487e5",
-      "title": "ChatGPT and Gemini take top two U.S. free iPhone app spots in Apple's 2026 rankings",
-      "summary": "Apple's annual 2026 U.S. download rankings put OpenAI's ChatGPT first among free iPhone apps, its second straight year at the top. Google Gemini made the biggest jump in the top 10, rising from 10th to second place, while TikTok climbed to third. AI chatbots now hold the top two spots, ahead of social apps such as TikTok, WhatsApp, Instagram and Threads, which suggests AI assistants have become a daily routine for many iPhone users. Google Maps dropped out of the top 10, and ByteDance's CapCut debuted in 10th.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T17:47:47Z",
-      "score": 3.3279,
-      "image": "img/4b1864f487e5.jpg"
-    },
-    {
-      "id": "19165b0af415",
-      "title": "NSA, OpenAI, and Anthropic warn of AI-found cryptography weaknesses, accelerating post-quantum transition",
-      "summary": "The NSA urged an immediate transition to post-quantum cryptography after frontier AI companies reported discoveries affecting some cryptographic systems in use. OpenAI and Anthropic jointly said they had independently found weaknesses in some internet cryptography, without disclosing details, and backed the NSA's call. A coalition including Amazon, Apple, Google, Meta, and Microsoft also urged faster migration. Experts told The Verge the vagueness of the guidance and the lack of disclosed specifics create confusion about how much sooner organizations must act.",
-      "category": "policy",
-      "url": "https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T17:34:17Z",
-      "score": 3.3135,
-      "image": "img/19165b0af415.jpg"
-    },
-    {
-      "id": "ea42761fd101",
-      "title": "Earshot runs real-time speech-to-text fully in the browser via a 4-bit quantized model",
-      "summary": "Robert Wittams ported Cohere's Transcript 2 Nano speech-to-text model to ONNX and quantized it to 4 bits, shrinking it from 933MB to about 290MB. This made it small enough to run in WebAssembly in a browser. A Hugging Face Spaces demo performs real-time transcription entirely on-device, and the author confirmed it working in Mobile Safari on an iPhone. The result shows that capable speech recognition can run locally in a mobile browser without sending audio to a server.",
-      "category": "optimization",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-08T22:38:00Z",
-      "score": 3.2872
-    },
-    {
-      "id": "b3a5e1cefab2",
-      "title": "SpaceX CFO Says Orbital Compute Will Undercut Earth-Based Compute, With Meaningful Scale by 2029",
-      "summary": "SpaceX CFO Brett Johnsen said at the Wells Fargo TMT conference that orbital compute will soon become cheaper than terrestrial compute, with a meaningful amount of compute in space starting around 2028 and especially in 2029, potentially tens of gigawatts. He cited SpaceX's vertical integration and solar plans, including a reported work with Singulus targeting 100 gigawatts of HJT solar capacity. SpaceX earlier won FCC approval for up to a million data center satellites in its Starmind constellation. Dell's CEO said his firm is working with customers on data center satellites but views them as more like a 2030s development.",
-      "category": "industry",
-      "url": "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T17:06:03Z",
-      "score": 3.2836,
-      "image": "img/b3a5e1cefab2.jpg"
-    },
-    {
-      "id": "3539a2a00d2b",
-      "title": "Hercules raises $41M Series A to bring AI-built business software to vibe coding",
-      "summary": "Hercules, a San Francisco startup founded in 2025 by Brendan Falk, who previously sold Fig to Amazon Web Services, raised a $41 million Series A led by General Catalyst, with Andreessen Horowitz participating, bringing its total funding to $46 million. The company targets existing businesses in manufacturing, construction, logistics and wholesale, building AI-generated CRM, ERP and supply chain applications as an alternative to Salesforce, SAP and ServiceNow. It built its own hosting, identity, payments and AI model access infrastructure rather than relying on third parties. Falk said annualized revenue grew from about $1 million in January to tens of millions of dollars in November.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T17:00:00Z",
-      "score": 3.2772,
-      "image": "img/3539a2a00d2b.jpg"
-    },
-    {
-      "id": "839ab3447bb1",
-      "title": "Chamath Palihapitiya and partner bet on Arizona as next AI data center hub",
-      "summary": "Billionaire investor Chamath Palihapitiya and developer Anita Verma-Lallian have spent roughly $100 million acquiring energized land in Arizona and plan to spend another $500 million over the next couple of years. They believe Arizona will become the next major AI infrastructure hub as Texas faces regulatory oversight and slower capex. Their model is to secure land, zoning and power, then sell the developed shell projects to hyperscalers and AI labs, targeting 6 gigawatts online by 2031 from today's 225 megawatts. Zoning votes for several sites, including one for a 961-acre parcel, are being weighed this week amid growing community opposition.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T16:30:00Z",
-      "score": 3.2458,
-      "image": "img/839ab3447bb1.jpg"
-    },
-    {
-      "id": "57ee939fa61d",
-      "title": "Debate Over OpenAI's Jalapeño Chip Revision: 25% A0-to-B0 Gain Questioned",
-      "summary": "OpenAI's first custom AI chip, Jalapeño, is built on TSMC's N3P process with a reticle-sized compute die, an N3E I/O chiplet, and HBM4 memory for 15.4 TB/s of bandwidth. It uses weight-stationary matrix engines with 4-bit MXFP4 formats. Chip veteran 'Irrational Analysis' called the 25% FMAX gain from the A0 prototype to the B0 revision a disaster, suggesting the first silicon failed and yield is poor. The article notes that OpenAI and SemiAnalysis actually framed the 25% as a performance-per-watt target, achievable through voltage tuning and power-gating fixes. Rumors of yield problems and friction with Broadcom remain unverified.",
-      "category": "industry",
-      "url": "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T16:22:55Z",
-      "score": 3.2385,
-      "image": "img/57ee939fa61d.jpg"
-    },
-    {
-      "id": "393e99db96d0",
-      "title": "M5 Pro MacBook Pro Runs Qwen4-35B-A3B at 60 tok/s on 5W in Low Power Mode",
-      "summary": "A Reddit user benchmarked a 16-inch MacBook Pro with an M5 Pro (18-core CPU, 20-core GPU, 64GB unified memory) running the quantized unsloth Qwen4-35B-A3B GGUF model with DFlash speculative decoding and int8 KV caching over a 480K context window. In macOS Low Power Mode the chip averaged 58.9 tokens per second for decode and 1,072 tokens per second for prefill at a mean draw of 5W. High Power Mode roughly doubled throughput to 121.7 tokens per second but raised power to 27.5W, about 5.5 times higher. The results highlight Apple Silicon's efficiency for long-running local AI workloads on laptops.",
-      "category": "optimization",
-      "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T16:02:22Z",
-      "score": 3.2172,
-      "image": "img/393e99db96d0.jpg"
-    },
-    {
-      "id": "12ad480e3b51",
-      "title": "AgentPhone raises $4.5M seed to give AI agents their own phone numbers",
-      "summary": "AgentPhone, co-founded by brothers Manav and Meet Modi, provides infrastructure that lets AI agents obtain phone numbers and communicate over SMS, RCS, iMessage, WhatsApp and voice calls without a human in the loop. Launched in April, the service handles more than a million calls and texts per day, and its revenue has at least doubled monthly over the past six months. The company has 7,500 customers, about 25% of them paid, and supports the U.S., Canada and the U.K. The $4.5 million seed round, backed by Robinhood Ventures, Swift Ventures and YC among others, will fund hiring and expansion, and the company hopes to become a carrier next year.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T15:25:26Z",
-      "score": 3.1793,
-      "image": "img/12ad480e3b51.jpg"
-    },
-    {
-      "id": "541f845477ae",
-      "title": "Checking how the 'AI 2027' forecast is holding up against real-world AI progress",
-      "summary": "A progress check by MIT Technology Review on the AI Futures Project's 'AI 2027' report, which forecast AI developments through 2030. The analysis finds the report broadly accurate on numbers such as lab revenue, global AI power usage, data center spending, and hacking and coding capabilities, but weaker on societal effects. Daniel Kokotajlo says progress feels 'roughly on track,' with some areas faster and some slower. METR estimates Anthropic is improving its models about twice as fast as in 2024 and 2025 with AI help, which Kokotajlo calls five months ahead of schedule. Independent tracker Johannes Haus puts progress at about 70% across 66 hypotheses, though the data is limited and heavily reliant on company-supplied evidence.",
-      "category": "research_trend",
-      "url": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
-      "sources": [
-        {
-          "name": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T14:54:05Z",
-      "score": 3.1475,
-      "image": "img/541f845477ae.jpg"
-    },
-    {
-      "id": "8f15e3915103",
-      "title": "Google unveils Gemini 'Minis' sub-agents and broader Workspace agent revamp",
-      "summary": "Google detailed a major revamp of its enterprise Gemini offerings, including Minis, blob-like personal sub-agents that work alongside users across Workspace apps. Each Mini gets its own email address and Google Drive account, runs under the user's credentials, and can be delegated tasks with a simple prompt, with personal and team variants available. The Gemini agent, unveiled in October, can now work across Google and third-party apps like Slack, ground itself in company data, and follow policies. Users can also pick which AI model handles each task, or let Gemini choose automatically via an auto mode.",
-      "category": "deployment",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T14:30:00Z",
-      "score": 3.1232,
-      "image": "img/8f15e3915103.jpg"
-    },
-    {
-      "id": "eed9115bfa1f",
-      "title": "Google rolls out Gemini agent for work with customizable Minis agents",
-      "summary": "Google is globally rolling out Gemini agent, a work-focused AI agent that completes tasks across Google Workspace and connected services such as Slack. The cloud-based agent can draw on email, documents and calendar data, so users can start a task on one device and check results on another. Google is also introducing 'Minis,' specialized agents with dedicated functions and boundaries; team Minis have their own Workspace account and can be tagged in Google Chat or mentioned in Google Doc comments. The agent is built for the new Gemini 4 Neon model but also supports other Gemini models and third-party models, including Claude Opus 5.5 and Sonnet 5.5, with OpenAI model support coming in preview.",
-      "category": "deployment",
-      "url": "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T14:30:00Z",
-      "score": 3.1232,
-      "image": "img/eed9115bfa1f.jpg"
-    },
-    {
-      "id": "c9066cbdc016",
-      "title": "Nvidia and Emerald AI Plan Energy-Flexible 96 MW Data Center in Northern Virginia",
-      "summary": "Nvidia and the startup Emerald AI are building a 96-megawatt AI data center in Northern Virginia's Data Center Alley, slated to begin operating in early 2027. When the grid is strained, the facility will automatically reduce power use by slowing, pausing, or delaying compute workloads rather than switching to on-site backup power. The project is being tested in PJM Interconnection's territory, one of the most capacity-constrained U.S. grids. Proponents say such flexibility could ease grid load, speed up data center interconnection, and help lower electricity rates, though the approach has not yet been proven at scale.",
-      "category": "industry",
-      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "sources": [
-        {
-          "name": "IEEE Spectrum AI",
-          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T14:00:01Z",
-      "score": 3.0933,
-      "image": "img/c9066cbdc016.jpg"
-    },
-    {
-      "id": "a238565ab542",
-      "title": "Amazon's Bee Eclipse ambient AI recorder tested for four days of always-on listening",
-      "summary": "A TechCrunch reporter wore Amazon's Bee Eclipse, a credit-card-sized always-listening AI recording device that magnetically attaches to a phone, for about four days. Amazon acquired the startup Bee last year, and the Eclipse and Frontier wristband are its first products in what it calls 'ambient AI.' Bee processes conversations on-device, encrypts transcripts and deletes audio, but the test showed speaker-attribution errors, consent difficulties with bystanders, and unexpected camera-roll access. The article notes similar features are spreading to Meta's Muse charm and Apple Watch, and that one state attorney general has raised privacy concerns with Apple.",
-      "category": "deployment",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T14:00:00Z",
-      "score": 3.0933,
-      "image": "img/a238565ab542.jpg"
-    },
-    {
-      "id": "6c5bc784ddf9",
-      "title": "Anthropic bans using Claude to break cryptography in updated usage policy",
-      "summary": "Anthropic has updated its Usage Policy, effective December 8, 2026, to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or for solving the mathematical problems that cryptographic security relies on. The change is part of an update titled 'Updates to our Usage Policy and cyber safeguards for cryptanalysis.' Simon Willison highlighted the quote on his blog. It sets an explicit limit on how an AI model can be used in cryptanalysis, a sensitive security area.",
-      "category": "policy",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-08T19:17:25Z",
-      "score": 3.0823
-    },
-    {
-      "id": "301241cdad1a",
-      "title": "Microsoft calls for government oversight of frontier AI, including release halts and cloud KYC checks",
-      "summary": "Microsoft published a blog post and whitepaper, \"AI Safety Can't Wait,\" arguing that AI is \"veering off course\" and that the sector will not regulate itself. The company proposes explicit legal authority for governments to halt or delay releases of models deemed too dangerous, mandatory government evaluations before release, and banking-style Know Your Customer checks for cloud providers offering frontier-scale compute. It also urges a broad framework for reporting AI incidents, with mandatory reporting for critical sectors such as energy, water, transportation, communications and healthcare. The post calls for international cooperation, citing the International Civil Aviation Organization and proposing US-China talks and the June 2027 AI summit in Geneva as forums.",
-      "category": "policy",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-09T13:30:00Z",
-      "score": 3.0637,
-      "image": "img/301241cdad1a.jpg"
     }
   ]
 }
