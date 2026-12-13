@@ -3617,14 +3617,14 @@
     "reason_excluded": null,
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
     "first_seen": "2026-12-11T18:57:48Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 13.408879720583021,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 8.914338300465907,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50857431",
-        "signal": "1283 pts"
+        "signal": "1719 pts"
       },
       {
         "name": "OpenAI",
@@ -3651,14 +3651,14 @@
     "reason_excluded": null,
     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
     "first_seen": "2026-12-11T21:12:51Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 7.095990467195035,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.935602545194513,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50859326",
-        "signal": "343 pts"
+        "signal": "505 pts"
       }
     ],
     "urls": [
@@ -3674,14 +3674,14 @@
     "reason_excluded": null,
     "url": "https://twitter.com/jcenters/status/2131159012800626885",
     "first_seen": "2026-12-11T16:36:22Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 6.886814206562277,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.632259289770297,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50855390",
-        "signal": "402 pts"
+        "signal": "515 pts"
       }
     ],
     "urls": [
@@ -3697,14 +3697,14 @@
     "reason_excluded": null,
     "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
     "first_seen": "2026-12-11T23:10:41Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 6.401405777698679,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.788583296998864,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50860580",
-        "signal": "207 pts"
+        "signal": "403 pts"
       }
     ],
     "urls": [
@@ -3720,14 +3720,14 @@
     "reason_excluded": "Release notes for a terminal coding agent tool's v1.0 update; it is mostly UI and feature tweaks with no clear AI model, architecture, optimization, or robotics news, so it falls outside the digest's scope.",
     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
     "first_seen": "2026-12-11T18:05:42Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 6.222058720360229,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.216365777753551,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50856699",
-        "signal": "205 pts"
+        "signal": "263 pts"
       }
     ],
     "urls": [
@@ -3742,14 +3742,14 @@
     "reason_excluded": "Opinion/commentary essay about Microsoft and GitHub reliability and vendor trust; contains no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
     "first_seen": "2026-12-11T12:16:48Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 6.113888047969014,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.9663313055528318,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50851912",
-        "signal": "397 pts"
+        "signal": "401 pts"
       }
     ],
     "urls": [
@@ -3764,14 +3764,14 @@
     "reason_excluded": null,
     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
     "first_seen": "2026-12-11T22:46:00Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 6.108251713383624,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.2939033134448215,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50860362",
-        "signal": "122 pts"
+        "signal": "183 pts"
       }
     ],
     "urls": [
@@ -3787,14 +3787,14 @@
     "reason_excluded": "Article is a tutorial-style explainer on the Dafny verification language with code walkthroughs, not news about a new AI model, architecture, optimization, deployment or robotics development.",
     "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
     "first_seen": "2026-12-11T17:42:32Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 5.816490010336343,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.9363727636446137,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50856392",
-        "signal": "192 pts"
+        "signal": "255 pts"
       }
     ],
     "urls": [
@@ -3809,14 +3809,14 @@
     "reason_excluded": null,
     "url": "https://arxiv.org/abs/2509.24372",
     "first_seen": "2026-12-11T17:12:56Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 5.605785715734207,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.7216769910311154,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50855968",
-        "signal": "193 pts"
+        "signal": "223 pts"
       }
     ],
     "urls": [
@@ -3832,9 +3832,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
     "first_seen": "2026-12-12T04:30:34Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 4.898187763324016,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.1716571474806403,
     "sources": [
       {
         "name": "Latent Space",
@@ -3855,14 +3855,14 @@
     "reason_excluded": "Promotional, experiential blog post from NGINX about a home-lab agent building a Kubernetes cluster; it is largely a product-promotion piece and a how-to style walkthrough with no new model, architecture, or research finding.",
     "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
     "first_seen": "2026-12-11T17:03:34Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 4.708034707176087,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.1052601596096054,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50855832",
-        "signal": "55 pts"
+        "signal": "61 pts"
       }
     ],
     "urls": [
@@ -3877,9 +3877,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
     "first_seen": "2026-12-12T01:57:00Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 4.662657306360275,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.01914730233508,
     "sources": [
       {
         "name": "Latent Space",
@@ -3966,14 +3966,14 @@
     "reason_excluded": "Hacker News discussion thread with speculative opinion and sarcasm about whether Anthropic will release a software factory product; no new model, release, or verified factual news.",
     "url": "https://news.ycombinator.com/item?id=50859956",
     "first_seen": "2026-12-11T22:04:24Z",
-    "last_seen": "2026-12-12T05:34:40Z",
-    "scored_at": "2026-12-12T05:34:40Z",
-    "score": 3.971517025370045,
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.8592096730311134,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50859956",
-        "signal": "21 pts"
+        "signal": "88 pts"
       }
     ],
     "urls": [
@@ -4516,6 +4516,605 @@
     ],
     "urls": [
       "https://wccftech.com/mark-zuckerbergs-estimated-80-billion-metaverse-bet-draws-mockery-from-spacex-investor-steve-jurvetson-who-says-meta-loses-talent-like-crazy"
+    ]
+  },
+  "672f85fba041": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The page is only a GitHub PDF viewer with navigation text. It gives no content about the preprint, so there is nothing to summarize, and the subject is pure mathematics rather than AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "first_seen": "2026-12-12T18:11:14Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 7.697746585426372,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50867875",
+        "signal": "508 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    ]
+  },
+  "b802c9540d92": {
+    "include": true,
+    "category": "deployment",
+    "title": "TableTop-Beamer: open-source projector mapping for board games with camera-driven effects",
+    "summary": "TableTop-Beamer is a hobby project that drives a ceiling-mounted short-throw projector to beam animations onto tabletop board games, controlled in real time from a phone. A Raspberry Pi runs the fullscreen output view while a USB board camera sends images to a PC for local processing. For Nemesis and Nemesis: Lockdown, a 24-class local EdgeCrafter detector recognizes miniatures, tokens and tracks so effects can fire automatically, and an optional AI-controlled Xeno Player is supported. Features include automatic projection calibration, pre-shipped board packages, and self-contained exportable board packages. The author notes that the recognition model was trained on their own setup and may miss pieces on other tables.",
+    "reason_excluded": null,
+    "url": "https://github.com/McFredward/TableTop-Beamer",
+    "first_seen": "2026-12-12T17:02:50Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 6.259096273430466,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50867196",
+        "signal": "299 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/McFredward/TableTop-Beamer"
+    ],
+    "image": "img/b802c9540d92.jpg"
+  },
+  "2ad5f6db6efd": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. The page is GitHub boilerplate with only a PDF viewer, so it contains no usable content about the claimed proof.",
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "first_seen": "2026-12-12T21:35:37Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 6.059212551336307,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50869920",
+        "signal": "113 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+    ]
+  },
+  "0496d1737e98": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Project README for a peer-to-peer web project; it is a general decentralized web tool with no AI models, architectures, optimization, deployment of AI, or robotics content, and largely consists of setup instructions and how-tos.",
+    "url": "https://github.com/plainprince/pwb",
+    "first_seen": "2026-12-12T10:35:10Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 5.593829404232373,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50864434",
+        "signal": "222 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/plainprince/pwb"
+    ]
+  },
+  "eb3bbaf1174c": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The source is a pricing and plan comparison page for Claude subscriptions, which is product-promotion material with no substantive new model, architecture, or technical information.",
+    "url": "https://claude.com/pricing",
+    "first_seen": "2026-12-12T21:12:15Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 5.372334742316525,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50869666",
+        "signal": "58 pts"
+      }
+    ],
+    "urls": [
+      "https://claude.com/pricing"
+    ]
+  },
+  "c916c64f99f3": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a DIY hardware hack and how-to guide for modifying an IKEA air sensor with an ESP32 (wiring, flashing, configuration). It is a tutorial-style project about a consumer sensor's temperature offset, not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "first_seen": "2026-12-12T18:35:46Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 5.0920361130793745,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50868134",
+        "signal": "85 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/tuct/alpstuga-esphome"
+    ]
+  },
+  "d86cc47dac69": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hobby emulator project for running classic Mac OS on Apple Silicon; it is not about AI models, architectures, optimization or robotics, and the article only mentions AI in an authorship note.",
+    "url": "https://github.com/dadanobel/ptolemy",
+    "first_seen": "2026-12-12T14:46:13Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 5.0138844142774674,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50866006",
+        "signal": "110 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/dadanobel/ptolemy"
+    ]
+  },
+  "301bc62a4456": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a hobby bare-metal DOS-like operating system project for an ESP32-P4 board.",
+    "url": "https://github.com/jthwho/bmds",
+    "first_seen": "2026-12-12T22:17:45Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.790918714149712,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50870327",
+        "signal": "56 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/jthwho/bmds"
+    ]
+  },
+  "3cb8d62fca70": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Software tool for a macOS network firewall, not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/Azzurriii/egron",
+    "first_seen": "2026-12-12T14:06:24Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.755504521008538,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50865651",
+        "signal": "85 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/Azzurriii/egron"
+    ]
+  },
+  "02c2a0890221": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is only a GitHub page wrapper for a math preprint on odd zeta values; it is not about AI models, architectures, optimization, deployment or robotics, and the PDF content is not provided.",
+    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+    "first_seen": "2026-12-12T22:26:36Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.679730213123419,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50870425",
+        "signal": "44 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+    ]
+  },
+  "945658d8b671": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Describes a Datasette authentication plugin and documentation on permissions; this is a software/tooling note about web authentication rather than AI models, architectures, optimization, deployment of AI, or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+    "first_seen": "2026-12-12T23:54:53Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.608420361532037,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky"
+    ]
+  },
+  "40c794d129c7": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Datasette authentication plugin for Bluesky/AT Protocol sign-in; this is a general web authentication tool rather than an AI model, architecture, optimization, deployment or robotics story, and the piece is a plugin announcement with no AI subject.",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+    "first_seen": "2026-12-12T23:35:39Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.580064763536732,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+    ]
+  },
+  "468cea1b1f56": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. It is a Linux porting and setup guide for a 2020 iPad Pro, which is also a how-to project.",
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "first_seen": "2026-12-12T20:33:39Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.472433390349244,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50869295",
+        "signal": "58 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/Pauli1Go/a12z-linux"
+    ]
+  },
+  "b9789c552a0a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Feature documentation and keyboard-shortcut guide for a Hacker News browser extension; it is a how-to/product description with no AI model, architecture, optimization, deployment or robotics news.",
+    "url": "https://veeragoni.github.io/hackernews-powertools",
+    "first_seen": "2026-12-12T17:58:30Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.234756432126609,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50867755",
+        "signal": "35 pts"
+      }
+    ],
+    "urls": [
+      "https://veeragoni.github.io/hackernews-powertools"
+    ]
+  },
+  "3284feafb5c9": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Project README for a P2P messenger application with installation instructions; it is not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/ficecompany/finet",
+    "first_seen": "2026-12-12T18:26:32Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.183568835063476,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50868034",
+        "signal": "30 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/ficecompany/finet"
+    ]
+  },
+  "b704cf348cec": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hobbyist how-to/project showcase for a self-hosted iPad wall dashboard; not about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+    "first_seen": "2026-12-12T06:23:05Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.181150148360592,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50863119",
+        "signal": "85 pts"
+      }
+    ],
+    "urls": [
+      "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+    ]
+  },
+  "cce7c9c91829": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Argument that recursive self-improvement hype assumes hill climbing never gets stuck",
+    "summary": "An opinion essay argues that a sizeable portion of AI researchers hold a naive view that AI progress will continue indefinitely through recursive self-improvement. The author contends that self-improvement by hill climbing is well understood to converge to local optima, and that the view lacks sophisticated backing. The essay also rejects AI doomerism as adding an extra unjustified assumption on top of the same flawed premise. It argues AI will speed up research much as past tools like compilers and frameworks did, and that real harms can only be learned through model-free learning from deployment rather than predicted by reasoning. It compares the hype to the 2008 housing bubble and calls sophisticated terms like RSI a cover for betting on hill climbing.",
+    "reason_excluded": null,
+    "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+    "first_seen": "2026-12-12T22:03:58Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 4.002379302207533,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50870210",
+        "signal": "29 pts"
+      }
+    ],
+    "urls": [
+      "https://twitter.com/kjaved_/status/2131425163702874339"
+    ],
+    "image": "img/cce7c9c91829.jpg"
+  },
+  "ceddd89d87c8": {
+    "include": true,
+    "category": "deployment",
+    "title": "glTF conversion of Microsoft Rocketbox avatars for three.js, with a small loader",
+    "summary": "A Show HN project converts Microsoft's 115 rigged, MIT-licensed Rocketbox human avatars from FBX and TGA sources (about 10 GB) into small .glb files that three.js loads directly. The mid level averages 1.12 MB per avatar using WebP textures and meshopt compression, and low averages 0.51 MB for crowds and phones. Each file keeps ARKit blendshapes and visemes for face tracking and lip sync. Twenty-five shared animation clips, in one file per skeleton, play on all avatars. A TypeScript loader with no dependencies beyond three.js handles face shapes, crossfades and detail-level switching. The project is useful for web-based avatar and embodied applications.",
+    "reason_excluded": null,
+    "url": "https://github.com/ch-bas/rocketbox-threejs",
+    "first_seen": "2026-12-12T19:38:48Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.778963175096281,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50868786",
+        "signal": "34 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/ch-bas/rocketbox-threejs"
+    ],
+    "image": "img/ceddd89d87c8.jpg"
+  },
+  "eaae64db614e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion of an informal one-shot game-generation experiment and a proposed benchmark; it is largely opinion and anecdote with no new model release, architecture, optimization, or measured findings beyond a single personal demo.",
+    "url": "https://news.ycombinator.com/item?id=50864361",
+    "first_seen": "2026-12-12T10:19:00Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.6692748850346315,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50864361",
+        "signal": "35 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50864361"
+    ]
+  },
+  "2c681e2a6fb1": {
+    "include": true,
+    "category": "policy",
+    "title": "Deutsche Bank outlines five governance challenges facing AI development",
+    "summary": "Deutsche Bank says AI development is increasingly outpacing existing governance frameworks, identifying five interconnected challenges that could shape the industry's growth and investment outlook. They are model safety and cybersecurity, corporate governance and systemic risks tied to AI companies' importance to financial markets, national security, infrastructure governance amid growing opposition to data centers, and accountability for users as autonomous systems reduce direct human involvement. The bank notes that addressing one risk could intensify another and that balancing innovation with governance is expected to be among the most difficult policy challenges of 2027. Microsoft has called for tighter AI safety controls, and the NSA has warned that foreign actors are targeting AI laboratories.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/5-urgent-governance-challenges-ai-030446701.html?.tsrc=rss",
+    "first_seen": "2026-12-13T03:04:46Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.4285726613443472,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/5-urgent-governance-challenges-ai-030446701.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/5-urgent-governance-challenges-ai-030446701.html?.tsrc=rss"
+    ],
+    "image": "img/2c681e2a6fb1.jpg"
+  },
+  "6f66391328d5": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a product README for a note-taking app, a general productivity tool with no AI model, architecture, optimization, deployment, or robotics subject. It is mostly feature description and how-to usage material.",
+    "url": "https://github.com/cr545l/offidia",
+    "first_seen": "2026-12-12T14:21:34Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.295560829832437,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50865776",
+        "signal": "25 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/cr545l/offidia"
+    ]
+  },
+  "d271995f4131": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-focused analysis and investment commentary on Nvidia and related companies, built mainly on analyst estimates and Musk remarks with no new AI model, architecture, optimization, deployment or robotics development; it reads as market hype rather than digest-worthy AI news.",
+    "url": "https://tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?.tsrc=rss&ref=yahoofinance&tlnk=yf-261212-jm4cwcvj",
+    "first_seen": "2026-12-13T00:50:30Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.283985150516735,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?ref=yahoofinance&tlnk=yf-261212-jm4cwcvj&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?.tsrc=rss&ref=yahoofinance&tlnk=yf-261212-jm4cwcvj"
+    ]
+  },
+  "07ae97201c2c": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Investment podcast commentary about a hedge fund letter and stock picks; it offers speculative opinion on AI's market impact rather than new AI models, architectures, optimization, deployment, or robotics developments.",
+    "url": "https://fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity?.tsrc=rss",
+    "first_seen": "2026-12-13T00:28:02Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.2603941187639887,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity?.tsrc=rss"
+    ]
+  },
+  "bac9a982583c": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-focused investment commentary and opinion on AI labs' valuations and Microsoft's position, with no new model, architecture, optimization, deployment or robotics development; it is largely investing analysis and promotional content for a stock-research platform.",
+    "url": "https://tikr.com/blog/openai-and-anthropic-are-ibm-and-oracle-per-an-ai-startup-founder-so-who-becomes-the-microsoft-of-ai?.tsrc=rss&ref=yahoofinance&tlnk=yf-261212-xj6pv35q",
+    "first_seen": "2026-12-13T00:20:34Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.2525913564145625,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/openai-and-anthropic-are-ibm-and-oracle-per-an-ai-startup-founder-so-who-becomes-the-microsoft-of-ai?ref=yahoofinance&tlnk=yf-261212-xj6pv35q&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/openai-and-anthropic-are-ibm-and-oracle-per-an-ai-startup-founder-so-who-becomes-the-microsoft-of-ai?.tsrc=rss&ref=yahoofinance&tlnk=yf-261212-xj6pv35q"
+    ]
+  },
+  "ab4f82abdc2c": {
+    "include": false,
+    "category": "policy",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Brief political news about a prime minister seeking assurances from AI leaders on cyber security; it contains no details on AI models, architectures, optimization, deployment or robotics, so it falls outside the digest's scope.",
+    "url": "https://bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+    "first_seen": "2026-12-13T00:07:45Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.2392412875223346,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders"
+    ]
+  },
+  "858ce5d2109a": {
+    "include": true,
+    "category": "policy",
+    "title": "Senator Blumenthal Proposes Federal Inquiry Into Google's AI Use in Schools",
+    "summary": "Senator Richard Blumenthal has challenged Google's use of AI in school products, calling for a federal inquiry into Alphabet's education footprint. He cited monopoly concerns and the lack of opt-out options for AI tools in classrooms. Parent groups, members of Congress, and Google employees have also objected to compulsory AI chatbot features in educational settings. The article notes that scrutiny could affect how Alphabet embeds Gemini-style tools in education compared with rivals, though it frames the impact as more likely higher compliance and product-adjustment costs than a loss of education market access.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-draws-call-federal-231157833.html?.tsrc=rss",
+    "first_seen": "2026-12-12T23:11:57Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.1817546765706357,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-draws-call-federal-231157833.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-draws-call-federal-231157833.html?.tsrc=rss"
+    ],
+    "image": "img/858ce5d2109a.jpg"
+  },
+  "6bd1f79a75bf": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a formal verification project auditing Swiss legislation with Lean 4, with no AI model content.",
+    "url": "https://mancap314.github.io/swiss-law-audit.html",
+    "first_seen": "2026-12-12T19:47:18Z",
+    "last_seen": "2026-12-13T04:09:01Z",
+    "scored_at": "2026-12-13T04:09:01Z",
+    "score": 3.173063662865088,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50868864",
+        "signal": "23 pts"
+      }
+    ],
+    "urls": [
+      "https://mancap314.github.io/swiss-law-audit.html"
     ]
   }
 }
