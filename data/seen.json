@@ -4526,14 +4526,14 @@
     "reason_excluded": "The page is only a GitHub PDF viewer with navigation text. It gives no content about the preprint, so there is nothing to summarize, and the subject is pure mathematics rather than AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
     "first_seen": "2026-12-12T18:11:14Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 7.697746585426372,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 5.054412417822614,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50867875",
-        "signal": "508 pts"
+        "signal": "619 pts"
       }
     ],
     "urls": [
@@ -4548,14 +4548,14 @@
     "reason_excluded": null,
     "url": "https://github.com/McFredward/TableTop-Beamer",
     "first_seen": "2026-12-12T17:02:50Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 6.259096273430466,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 4.232125048304267,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50867196",
-        "signal": "299 pts"
+        "signal": "405 pts"
       }
     ],
     "urls": [
@@ -4571,14 +4571,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. The page is GitHub boilerplate with only a PDF viewer, so it contains no usable content about the claimed proof.",
     "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
     "first_seen": "2026-12-12T21:35:37Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 6.059212551336307,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.958580305825884,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50869920",
-        "signal": "113 pts"
+        "signal": "122 pts"
       }
     ],
     "urls": [
@@ -4593,14 +4593,14 @@
     "reason_excluded": "Project README for a peer-to-peer web project; it is a general decentralized web tool with no AI models, architectures, optimization, deployment of AI, or robotics content, and largely consists of setup instructions and how-tos.",
     "url": "https://github.com/plainprince/pwb",
     "first_seen": "2026-12-12T10:35:10Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 5.593829404232373,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.6103590363926594,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50864434",
-        "signal": "222 pts"
+        "signal": "231 pts"
       }
     ],
     "urls": [
@@ -4615,14 +4615,14 @@
     "reason_excluded": "The source is a pricing and plan comparison page for Claude subscriptions, which is product-promotion material with no substantive new model, architecture, or technical information.",
     "url": "https://claude.com/pricing",
     "first_seen": "2026-12-12T21:12:15Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 5.372334742316525,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.558604075375383,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50869666",
-        "signal": "58 pts"
+        "signal": "68 pts"
       }
     ],
     "urls": [
@@ -4637,14 +4637,14 @@
     "reason_excluded": "This is a DIY hardware hack and how-to guide for modifying an IKEA air sensor with an ESP32 (wiring, flashing, configuration). It is a tutorial-style project about a consumer sensor's temperature offset, not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/tuct/alpstuga-esphome",
     "first_seen": "2026-12-12T18:35:46Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 5.0920361130793745,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.5942060399292783,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50868134",
-        "signal": "85 pts"
+        "signal": "125 pts"
       }
     ],
     "urls": [
@@ -4659,14 +4659,14 @@
     "reason_excluded": "Hobby emulator project for running classic Mac OS on Apple Silicon; it is not about AI models, architectures, optimization or robotics, and the article only mentions AI in an authorship note.",
     "url": "https://github.com/dadanobel/ptolemy",
     "first_seen": "2026-12-12T14:46:13Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 5.0138844142774674,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.258755259987336,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50866006",
-        "signal": "110 pts"
+        "signal": "119 pts"
       }
     ],
     "urls": [
@@ -4681,14 +4681,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a hobby bare-metal DOS-like operating system project for an ESP32-P4 board.",
     "url": "https://github.com/jthwho/bmds",
     "first_seen": "2026-12-12T22:17:45Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 4.790918714149712,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.719982246948607,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50870327",
-        "signal": "56 pts"
+        "signal": "121 pts"
       }
     ],
     "urls": [
@@ -4703,14 +4703,14 @@
     "reason_excluded": "Software tool for a macOS network firewall, not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/Azzurriii/egron",
     "first_seen": "2026-12-12T14:06:24Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 4.755504521008538,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.112629909433051,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50865651",
-        "signal": "85 pts"
+        "signal": "97 pts"
       }
     ],
     "urls": [
@@ -4725,14 +4725,14 @@
     "reason_excluded": "The article is only a GitHub page wrapper for a math preprint on odd zeta values; it is not about AI models, architectures, optimization, deployment or robotics, and the PDF content is not provided.",
     "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
     "first_seen": "2026-12-12T22:26:36Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 4.679730213123419,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.3148946143694613,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50870425",
-        "signal": "44 pts"
+        "signal": "67 pts"
       }
     ],
     "urls": [
@@ -4791,14 +4791,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. It is a Linux porting and setup guide for a 2020 iPad Pro, which is also a how-to project.",
     "url": "https://github.com/Pauli1Go/a12z-linux",
     "first_seen": "2026-12-12T20:33:39Z",
-    "last_seen": "2026-12-13T04:09:01Z",
-    "scored_at": "2026-12-13T04:09:01Z",
-    "score": 4.472433390349244,
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.8258342212508154,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50869295",
-        "signal": "58 pts"
+        "signal": "153 pts"
       }
     ],
     "urls": [
@@ -5116,5 +5116,610 @@
     "urls": [
       "https://mancap314.github.io/swiss-law-audit.html"
     ]
+  },
+  "fca28a214c1b": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Analysis estimates LLMs will output 1.7x the tokens humans have written digitally by end-2026",
+    "summary": "A research paper estimates that by December 2026 LLMs will have generated about 1.7 times as many output tokens as humans have written across all digital sources, including the indexed public web, private messages, emails and local or cloud files. The authors estimate LLMs produced an indexed public web's worth of output tokens every 15 days in 2026. Their method triangulates global token volume, around 200-230 quadrillion total tokens with roughly 6.5% output, using Anthropic revenue, a Ramp market-share figure and OpenRouter blended prices. They estimate the accumulated human-generated digital text stock at about 8.7 quadrillion tokens, with 0.6 quadrillion on the indexed public web. The paper argues most LLM output lands outside these corpora.",
+    "reason_excluded": null,
+    "url": "https://sid.ai/research/llm-output-vs-human-text",
+    "first_seen": "2026-12-13T19:06:06Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 7.354716618092209,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50879862",
+        "signal": "366 pts"
+      }
+    ],
+    "urls": [
+      "https://sid.ai/research/llm-output-vs-human-text"
+    ],
+    "image": "img/fca28a214c1b.jpg"
+  },
+  "2468dc43ad8e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal career announcement about leaving Canonical to support open source in Namibia; not about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://vurt.org/articles/leaving-canonical",
+    "first_seen": "2026-12-13T23:31:19Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 6.635363322357776,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50882876",
+        "signal": "198 pts"
+      }
+    ],
+    "urls": [
+      "https://vurt.org/articles/leaving-canonical"
+    ]
+  },
+  "d9f55bf9074b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion thread asking what people are optimistic about; it is community opinion and debate with no new release, research, or product news about AI models or robotics.",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "first_seen": "2026-12-13T04:16:47Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 6.376675438046261,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50872798",
+        "signal": "627 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50872798"
+    ]
+  },
+  "0786e71d42a9": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a hobbyist project porting macOS to an Android tablet, with no AI subject matter.",
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "first_seen": "2026-12-13T21:00:41Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 6.0489165095229875,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50881180",
+        "signal": "133 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+    ]
+  },
+  "9b5140f983a4": {
+    "include": true,
+    "category": "optimization",
+    "title": "Standard fixes BitTorrent infohashes so independent tools produce identical torrents for open-weight models",
+    "summary": "A new packing spec for open-weight model distribution fixes every choice that makes BitTorrent tools produce different infohashes for the same model folder. Differences in piece size, file order, padding file names and layout can split a swarm, leaving each half with fewer seeders. The standard mandates a hybrid v1+v2 multi-file layout even for single files, byte-wise UTF-8 path sorting, piece size computed from total size alone (256 KiB to 256 MiB), BEP 47 zero padding so every file ends on a piece edge, and BEP 52 merkle roots built from 16 KiB blocks. Conformance is defined as byte-identical info dictionaries against a reference builder.",
+    "reason_excluded": null,
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "first_seen": "2026-12-13T14:26:20Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 5.798533546215675,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50876782",
+        "signal": "269 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+    ],
+    "image": "img/9b5140f983a4.jpg"
+  },
+  "b934ff30cfa4": {
+    "include": true,
+    "category": "deployment",
+    "title": "Safe C and Safe C++ subset adds compile-time memory safety checks to existing toolchains",
+    "summary": "The Safe C and Safe C++ project, made by Chad Smith, defines a subset of ISO C and C++ that can be checked for memory safety. The analyzer rejects footguns such as new/delete, pointer arithmetic, and dangling references, and suggests safe replacements like std::span or std::vector. It can run statically in CI without replacing the existing toolchain, or act as the compiler, adding run-time bounds checks with a reported 0% to 9% overhead for most ports. Code can be adopted one file at a time or opted out with __unsafe. The core logic is said to be proven sound in Lean, and the project builds on LLVM work such as Clang's lifetime analysis and -fbounds-safety.",
+    "reason_excluded": null,
+    "url": "https://safe-c-project.github.io/",
+    "first_seen": "2026-12-13T05:21:47Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 5.597355896667332,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50873078",
+        "signal": "340 pts"
+      }
+    ],
+    "urls": [
+      "https://safe-c-project.github.io/"
+    ],
+    "image": null
+  },
+  "3c2f00d5815b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Primarily a software port of VS Code to Rust (a code editor, not AI models, architectures, optimization or deployment); AI is not the subject of the project, so it falls outside the digest's scope.",
+    "url": "https://github.com/rokartur/rscode",
+    "first_seen": "2026-12-13T04:45:00Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 4.935177217502229,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50872936",
+        "signal": "175 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/rokartur/rscode"
+    ]
+  },
+  "dcc27e5ec751": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Tool-usage note about a screenshot CLI feature for recording website videos; it is a how-to style tool description with no new AI model, architecture, optimization, deployment, or robotics development.",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+    "first_seen": "2026-12-13T23:45:15Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 4.645376593325972,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/13/shot-scraper-video"
+    ]
+  },
+  "ee9a46c1cdca": {
+    "include": true,
+    "category": "model_release",
+    "title": "Simon Willison finds GPT-6.3 Astra strong at animated video and 3D-style creation via code",
+    "summary": "Simon Willison reports that OpenAI's newly generally available GPT-6.3 Astra shows notable skill at 2D animation and 3D modeling. He tested the prompt \"Make the most AI-slop video you possibly can\" in ChatGPT's Work mode using Astra Ultra. Since OpenAI retired its Sora video model earlier this year, Astra produced the animation by writing a custom C++ animation engine, Python and JavaScript code, and six images generated with the image tool, which he believes is ChatGPT Images 2.6. The project totaled 1,635 lines of C++, 660 of Python and 158 of JavaScript, with narration, music and captions all produced programmatically. He also began testing it on a game project in Codex.",
+    "reason_excluded": null,
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+    "first_seen": "2026-12-13T22:16:51Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 4.5154495670810455,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast"
+    ],
+    "image": "img/ee9a46c1cdca.jpg"
+  },
+  "d4e00e74d3fc": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News Ask HN discussion thread about practitioner experiences building software with Claude; it is opinion and anecdote with no new model, release, or measured finding, so it does not fit the digest.",
+    "url": "https://news.ycombinator.com/item?id=50876719",
+    "first_seen": "2026-12-13T14:22:07Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 4.513451558085102,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50876719",
+        "signal": "39 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50876719"
+    ]
+  },
+  "291323e13ec4": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hardware security hacking write-up about fault-injecting a Bosch smart home microcontroller to extract firmware; it is not about AI models, architectures, optimization, deployment or robotics, and reads as a how-to walkthrough.",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "first_seen": "2026-12-13T04:34:55Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 4.390754564537586,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50872883",
+        "signal": "189 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+    ]
+  },
+  "682e7faecb2c": {
+    "include": true,
+    "category": "model_release",
+    "title": "ACE Music v1 Flash: open-weight local text-to-song model released",
+    "summary": "ACE Music v1 Flash is an open-weight text-to-song model trained for local inference, released as free, open-source software. It generates up to 10 minutes of 48 kHz stereo music sung in 30 languages or instrumental from a description and optional lyrics. It is built on Qwen3.5 2B modified into a looped transformer, and streams audio while the song is still being written. The authors report the highest SongBench score (6.582) and highest overall index (83.28) among open-weight models on WildSongBench, with only Mureka 9 scoring higher overall. Every measured machine writes songs faster than they play, from 8x real time on an RTX 5090 to 1.2x on a 16 GB Radeon. Installers cover macOS, Windows and Linux, with a command line and HTTP API also available.",
+    "reason_excluded": null,
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "first_seen": "2026-12-13T09:30:38Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 4.11908888098504,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50874344",
+        "signal": "41 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    ],
+    "image": "img/682e7faecb2c.jpg"
+  },
+  "f91055a0633c": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Retro computing emulator page for the MIT CADR Lisp Machine; it is a historical hardware emulation project rather than a new AI model, architecture, optimization, deployment or robotics development, and the text is largely a usage guide and UI documentation.",
+    "url": "https://stass.github.io/webcadr",
+    "first_seen": "2026-12-14T00:25:12Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.8211316756661433,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50883325",
+        "signal": "28 pts"
+      }
+    ],
+    "urls": [
+      "https://stass.github.io/webcadr"
+    ]
+  },
+  "2f39febab4fc": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "General market roundup about stock movements and upcoming earnings; mentions AI companies only in passing with no substantive AI model, architecture, optimization, deployment or robotics news.",
+    "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
+    "first_seen": "2026-12-14T03:25:10Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.4895370681489846,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss"
+    ]
+  },
+  "5c072107546d": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking and investment watchlist content promoting screeners and individual equities; it is market commentary rather than news about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss",
+    "first_seen": "2026-12-14T03:10:32Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.473189110730435,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss"
+    ]
+  },
+  "2d51a6253b48": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-focused market commentary about Shopify's share price gains and analyst pick; the AI mention (Meta's Muse agent) is peripheral and the article is promotional with no substantive new AI model, architecture, or deployment information.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+    "first_seen": "2026-12-14T03:02:21Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.4640803295534575,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss"
+    ]
+  },
+  "293b2a9822ae": {
+    "include": true,
+    "category": "industry",
+    "title": "Oracle and Micron earnings test AI spending and memory chip demand",
+    "summary": "Oracle reports earnings Monday after the close, followed by Micron later in the week, as investors reassess the AI boom amid concerns over financing costs, project delays and scrutiny of Nvidia. Oracle's stock has fallen roughly 68% from its September 2025 peak, and investors fear it is borrowing too much to fund AI data centers and has exposure to OpenAI. Analysts expect Oracle cloud infrastructure revenue to more than double to $9.06 billion. Micron's revenue is forecast to more than quadruple to about $62 billion, with investors watching guidance on memory demand and planned high-bandwidth memory price increases starting January 1.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
+    "first_seen": "2026-12-14T02:57:39Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.4588596137321246,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss"
+    ],
+    "image": "img/293b2a9822ae.jpg"
+  },
+  "10d1b7848d2e": {
+    "include": true,
+    "category": "policy",
+    "title": "Anthropic's Amodei Says US Must Stay Ahead of China on AI",
+    "summary": "Anthropic CEO and cofounder Dario Amodei told ABC's 60 Minutes that the US must maintain its lead over China in artificial intelligence. He said authoritarian governments could use the technology for hacking, mass surveillance and military domination. The remarks come from a short Bloomberg video segment with commentary from Bloomberg reporters Yvonne Man and Annabelle Droulers. The piece is a statement of policy position rather than a new product or measured result.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
+    "first_seen": "2026-12-14T02:49:16Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.4495670117436354,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video"
+    ],
+    "image": null
+  },
+  "86671e8e15ac": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "General market-movement news about stock futures; the AI angle is only a market backdrop (Nvidia investigation, data center halt) rather than a model, architecture, optimization, deployment or robotics development, and it contains unverified claims about personal conduct that are not relevant to the digest.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss",
+    "first_seen": "2026-12-14T01:40:57Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.374765364898548,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss"
+    ]
+  },
+  "42971614263e": {
+    "include": true,
+    "category": "policy",
+    "title": "Anthropic CEO Says None of Its Models Are Too Dangerous to Release",
+    "summary": "Anthropic PBC Chief Executive Officer Dario Amodei said the company currently has no models it considers too dangerous or unpredictable to release. He said the company continues to assess the risks posed by increasingly powerful AI systems. The statement addresses how a leading AI developer weighs safety against public availability as its models grow more capable.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+    "first_seen": "2026-12-14T01:24:25Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.356907721993214,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
+    ],
+    "image": null
+  },
+  "c4ddc7b7b7e2": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Market commentary on Treasury demand and equity sentiment; the subject is macro markets rather than AI models, architectures, optimization, deployment or robotics, and it contains no new AI-specific information.",
+    "url": "https://bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
+    "first_seen": "2026-12-14T01:09:45Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.341145373681537,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video"
+    ]
+  },
+  "bdb77b9c876f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking and investment commentary about Snowflake and Meta tied to currency moves; no new AI model, architecture, optimization, deployment or robotics development is reported, and the article promotes a stock screener.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
+    "first_seen": "2026-12-14T01:08:22Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.3396625226177465,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss"
+    ]
+  },
+  "b3ebd71ccc01": {
+    "include": true,
+    "category": "deployment",
+    "title": "Safe C and Safe C++ alpha: compile-time memory safety checks for C and C++",
+    "summary": "Safe C and Safe C++ are an alpha static analyzer and compiler built on ISO C, ISO C++ and Clang that aims to catch memory bugs at compile time, with the stated goal that code it accepts is as safe as Rust. The tool checks a restricted subset of the languages, refusing constructs it cannot verify such as new, raw pointer arithmetic and unchecked casts, and suggests fixes for each error. C++ needs few annotations, C needs ownership annotations, and files can be checked incrementally with unchecked code placed in __unsafe blocks. Bounds are checked at run time while everything else is checked at compile time, and the project claims performance close to Rust. It can run as check-only via safec++ -fsyntax-only, and is available through Homebrew and release packages under Apache 2.0 with LLVM exceptions.",
+    "reason_excluded": null,
+    "url": "https://github.com/safe-c-project/safe-c",
+    "first_seen": "2026-12-12T21:42:21Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.318017478045828,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50869995",
+        "signal": "51 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/safe-c-project/safe-c"
+    ],
+    "image": "img/b3ebd71ccc01.jpg"
+  },
+  "e5620f066187": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock valuation and analyst price-target commentary about Tesla after SpaceX merger talks ended; it is financial market news rather than AI model, architecture, optimization, deployment or robotics content.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
+    "first_seen": "2026-12-14T00:36:43Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.305914804645731,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss"
+    ]
+  },
+  "abc2edad0d66": {
+    "include": true,
+    "category": "policy",
+    "title": "TRACE Act Would Register Users of Foreign-Built Open AI Models; Nvidia and Meta Exposed",
+    "summary": "Reps. Josh Gottheimer and John Moolenaar introduced the TRACE Act on Dec. 9, which would require platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models built by foreign adversaries, such as Alibaba's Qwen. Chamath Palihapitiya said on the All-In podcast that a bill restricting open models would 'crater the stock market.' Former White House AI czar David Sacks said an outright ban won't pass but expects a new regulator with know-your-customer checks for open models. Nvidia, which agreed to buy Hugging Face for about $11.9 billion, and Meta, which releases open models, are cited as having the most to lose. Nvidia's revenue from AI clouds, industrial and enterprise buyers rose 195% in the quarter ended Oct. 25.",
+    "reason_excluded": null,
+    "url": "https://tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?.tsrc=rss&ref=yahoofinance&tlnk=yf-261213-4gh8fjqm",
+    "first_seen": "2026-12-14T00:21:19Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.2896176639898123,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?.tsrc=rss&ref=yahoofinance&tlnk=yf-261213-4gh8fjqm"
+    ],
+    "image": "img/abc2edad0d66.jpg"
+  },
+  "c018e046d4c1": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal discussion thread about burnout and overwhelm among AI engineers; it contains no new model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=50879332",
+    "first_seen": "2026-12-13T18:11:13Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.231051224034832,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50879332",
+        "signal": "23 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50879332"
+    ]
+  },
+  "097f61e9d40c": {
+    "include": true,
+    "category": "deployment",
+    "title": "Developer Boots Qwen3.5-9B from a 16 GB USB Stick on RTX 3090 Without an OS or CUDA",
+    "summary": "Developer Alexey Fateev demonstrated Alibaba's Qwen3.5-9B model running at 105.4 tokens per second on an NVIDIA RTX 3090, booted from a bootable 16 GB USB drive with no Windows, Linux, or CUDA runtime. The open-source llm.asm project, written in assembly, boots through UEFI using a 704 KB executable, loads a compressed 5.3 GB model, and initializes the GPU with NVIDIA's R610 GPU firmware, bypassing the usual graphics driver. The demo supports a 64K-token context window. According to the project's GitHub documentation, earlier testing showed the larger Qwen4-35B-A3B running at around 150 tokens per second on a single RTX 3090. The project is experimental and released under the MIT license.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required",
+    "first_seen": "2026-12-13T22:53:33Z",
+    "last_seen": "2026-12-14T03:34:29Z",
+    "scored_at": "2026-12-14T03:34:29Z",
+    "score": 3.1982599423762625,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required"
+    ],
+    "image": "img/097f61e9d40c.jpg"
   }
 }

@@ -1,6 +1,40 @@
 {
-  "generated_at": "2026-12-13T04:09:01Z",
+  "generated_at": "2026-12-14T03:34:29Z",
   "items": [
+    {
+      "id": "fca28a214c1b",
+      "title": "Analysis estimates LLMs will output 1.7x the tokens humans have written digitally by end-2026",
+      "summary": "A research paper estimates that by December 2026 LLMs will have generated about 1.7 times as many output tokens as humans have written across all digital sources, including the indexed public web, private messages, emails and local or cloud files. The authors estimate LLMs produced an indexed public web's worth of output tokens every 15 days in 2026. Their method triangulates global token volume, around 200-230 quadrillion total tokens with roughly 6.5% output, using Anthropic revenue, a Ramp market-share figure and OpenRouter blended prices. They estimate the accumulated human-generated digital text stock at about 8.7 quadrillion tokens, with 0.6 quadrillion on the indexed public web. The paper argues most LLM output lands outside these corpora.",
+      "category": "research_trend",
+      "url": "https://sid.ai/research/llm-output-vs-human-text",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50879862",
+          "signal": "366 pts"
+        }
+      ],
+      "first_seen": "2026-12-13T19:06:06Z",
+      "score": 7.3547,
+      "image": "img/fca28a214c1b.jpg"
+    },
+    {
+      "id": "9b5140f983a4",
+      "title": "Standard fixes BitTorrent infohashes so independent tools produce identical torrents for open-weight models",
+      "summary": "A new packing spec for open-weight model distribution fixes every choice that makes BitTorrent tools produce different infohashes for the same model folder. Differences in piece size, file order, padding file names and layout can split a swarm, leaving each half with fewer seeders. The standard mandates a hybrid v1+v2 multi-file layout even for single files, byte-wise UTF-8 path sorting, piece size computed from total size alone (256 KiB to 256 MiB), BEP 47 zero padding so every file ends on a piece edge, and BEP 52 merkle roots built from 16 KiB blocks. Conformance is defined as byte-identical info dictionaries against a reference builder.",
+      "category": "optimization",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50876782",
+          "signal": "269 pts"
+        }
+      ],
+      "first_seen": "2026-12-13T14:26:20Z",
+      "score": 5.7985,
+      "image": "img/9b5140f983a4.jpg"
+    },
     {
       "id": "a0beaac744c1",
       "title": "OpenAI Launches GPT-6.3 Astra as Its New Flagship Model",
@@ -25,8 +59,41 @@
         }
       ],
       "first_seen": "2026-12-11T18:57:48Z",
-      "score": 8.9143,
+      "score": 5.6782,
       "image": "img/a0beaac744c1.jpg"
+    },
+    {
+      "id": "b934ff30cfa4",
+      "title": "Safe C and Safe C++ subset adds compile-time memory safety checks to existing toolchains",
+      "summary": "The Safe C and Safe C++ project, made by Chad Smith, defines a subset of ISO C and C++ that can be checked for memory safety. The analyzer rejects footguns such as new/delete, pointer arithmetic, and dangling references, and suggests safe replacements like std::span or std::vector. It can run statically in CI without replacing the existing toolchain, or act as the compiler, adding run-time bounds checks with a reported 0% to 9% overhead for most ports. Code can be adopted one file at a time or opted out with __unsafe. The core logic is said to be proven sound in Lean, and the project builds on LLVM work such as Clang's lifetime analysis and -fbounds-safety.",
+      "category": "deployment",
+      "url": "https://safe-c-project.github.io/",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50873078",
+          "signal": "340 pts"
+        }
+      ],
+      "first_seen": "2026-12-13T05:21:47Z",
+      "score": 5.5973
+    },
+    {
+      "id": "ee9a46c1cdca",
+      "title": "Simon Willison finds GPT-6.3 Astra strong at animated video and 3D-style creation via code",
+      "summary": "Simon Willison reports that OpenAI's newly generally available GPT-6.3 Astra shows notable skill at 2D animation and 3D modeling. He tested the prompt \"Make the most AI-slop video you possibly can\" in ChatGPT's Work mode using Astra Ultra. Since OpenAI retired its Sora video model earlier this year, Astra produced the animation by writing a custom C++ animation engine, Python and JavaScript code, and six images generated with the image tool, which he believes is ChatGPT Images 2.6. The project totaled 1,635 lines of C++, 660 of Python and 158 of JavaScript, with narration, music and captions all produced programmatically. He also began testing it on a game project in Codex.",
+      "category": "model_release",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-13T22:16:51Z",
+      "score": 4.5154,
+      "image": "img/ee9a46c1cdca.jpg"
     },
     {
       "id": "b802c9540d92",
@@ -38,12 +105,129 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50867196",
-          "signal": "299 pts"
+          "signal": "405 pts"
         }
       ],
       "first_seen": "2026-12-12T17:02:50Z",
-      "score": 6.2591,
+      "score": 4.2321,
       "image": "img/b802c9540d92.jpg"
+    },
+    {
+      "id": "682e7faecb2c",
+      "title": "ACE Music v1 Flash: open-weight local text-to-song model released",
+      "summary": "ACE Music v1 Flash is an open-weight text-to-song model trained for local inference, released as free, open-source software. It generates up to 10 minutes of 48 kHz stereo music sung in 30 languages or instrumental from a description and optional lyrics. It is built on Qwen3.5 2B modified into a looped transformer, and streams audio while the song is still being written. The authors report the highest SongBench score (6.582) and highest overall index (83.28) among open-weight models on WildSongBench, with only Mureka 9 scoring higher overall. Every measured machine writes songs faster than they play, from 8x real time on an RTX 5090 to 1.2x on a 16 GB Radeon. Installers cover macOS, Windows and Linux, with a command line and HTTP API also available.",
+      "category": "model_release",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50874344",
+          "signal": "41 pts"
+        }
+      ],
+      "first_seen": "2026-12-13T09:30:38Z",
+      "score": 4.1191,
+      "image": "img/682e7faecb2c.jpg"
+    },
+    {
+      "id": "293b2a9822ae",
+      "title": "Oracle and Micron earnings test AI spending and memory chip demand",
+      "summary": "Oracle reports earnings Monday after the close, followed by Micron later in the week, as investors reassess the AI boom amid concerns over financing costs, project delays and scrutiny of Nvidia. Oracle's stock has fallen roughly 68% from its September 2025 peak, and investors fear it is borrowing too much to fund AI data centers and has exposure to OpenAI. Analysts expect Oracle cloud infrastructure revenue to more than double to $9.06 billion. Micron's revenue is forecast to more than quadruple to about $62 billion, with investors watching guidance on memory demand and planned high-bandwidth memory price increases starting January 1.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-14T02:57:39Z",
+      "score": 3.4588,
+      "image": "img/293b2a9822ae.jpg"
+    },
+    {
+      "id": "10d1b7848d2e",
+      "title": "Anthropic's Amodei Says US Must Stay Ahead of China on AI",
+      "summary": "Anthropic CEO and cofounder Dario Amodei told ABC's 60 Minutes that the US must maintain its lead over China in artificial intelligence. He said authoritarian governments could use the technology for hacking, mass surveillance and military domination. The remarks come from a short Bloomberg video segment with commentary from Bloomberg reporters Yvonne Man and Annabelle Droulers. The piece is a statement of policy position rather than a new product or measured result.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-14T02:49:16Z",
+      "score": 3.4496
+    },
+    {
+      "id": "42971614263e",
+      "title": "Anthropic CEO Says None of Its Models Are Too Dangerous to Release",
+      "summary": "Anthropic PBC Chief Executive Officer Dario Amodei said the company currently has no models it considers too dangerous or unpredictable to release. He said the company continues to assess the risks posed by increasingly powerful AI systems. The statement addresses how a leading AI developer weighs safety against public availability as its models grow more capable.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-14T01:24:25Z",
+      "score": 3.3569
+    },
+    {
+      "id": "b3ebd71ccc01",
+      "title": "Safe C and Safe C++ alpha: compile-time memory safety checks for C and C++",
+      "summary": "Safe C and Safe C++ are an alpha static analyzer and compiler built on ISO C, ISO C++ and Clang that aims to catch memory bugs at compile time, with the stated goal that code it accepts is as safe as Rust. The tool checks a restricted subset of the languages, refusing constructs it cannot verify such as new, raw pointer arithmetic and unchecked casts, and suggests fixes for each error. C++ needs few annotations, C needs ownership annotations, and files can be checked incrementally with unchecked code placed in __unsafe blocks. Bounds are checked at run time while everything else is checked at compile time, and the project claims performance close to Rust. It can run as check-only via safec++ -fsyntax-only, and is available through Homebrew and release packages under Apache 2.0 with LLVM exceptions.",
+      "category": "deployment",
+      "url": "https://github.com/safe-c-project/safe-c",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50869995",
+          "signal": "51 pts"
+        }
+      ],
+      "first_seen": "2026-12-12T21:42:21Z",
+      "score": 3.318,
+      "image": "img/b3ebd71ccc01.jpg"
+    },
+    {
+      "id": "abc2edad0d66",
+      "title": "TRACE Act Would Register Users of Foreign-Built Open AI Models; Nvidia and Meta Exposed",
+      "summary": "Reps. Josh Gottheimer and John Moolenaar introduced the TRACE Act on Dec. 9, which would require platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models built by foreign adversaries, such as Alibaba's Qwen. Chamath Palihapitiya said on the All-In podcast that a bill restricting open models would 'crater the stock market.' Former White House AI czar David Sacks said an outright ban won't pass but expects a new regulator with know-your-customer checks for open models. Nvidia, which agreed to buy Hugging Face for about $11.9 billion, and Meta, which releases open models, are cited as having the most to lose. Nvidia's revenue from AI clouds, industrial and enterprise buyers rose 195% in the quarter ended Oct. 25.",
+      "category": "policy",
+      "url": "https://tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?.tsrc=rss&ref=yahoofinance&tlnk=yf-261213-4gh8fjqm",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-14T00:21:19Z",
+      "score": 3.2896,
+      "image": "img/abc2edad0d66.jpg"
+    },
+    {
+      "id": "097f61e9d40c",
+      "title": "Developer Boots Qwen3.5-9B from a 16 GB USB Stick on RTX 3090 Without an OS or CUDA",
+      "summary": "Developer Alexey Fateev demonstrated Alibaba's Qwen3.5-9B model running at 105.4 tokens per second on an NVIDIA RTX 3090, booted from a bootable 16 GB USB drive with no Windows, Linux, or CUDA runtime. The open-source llm.asm project, written in assembly, boots through UEFI using a 704 KB executable, loads a compressed 5.3 GB model, and initializes the GPU with NVIDIA's R610 GPU firmware, bypassing the usual graphics driver. The demo supports a 64K-token context window. According to the project's GitHub documentation, earlier testing showed the larger Qwen4-35B-A3B running at around 150 tokens per second on a single RTX 3090. The project is experimental and released under the MIT license.",
+      "category": "deployment",
+      "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-13T22:53:33Z",
+      "score": 3.1982,
+      "image": "img/097f61e9d40c.jpg"
     },
     {
       "id": "8176e92ea46f",
@@ -59,7 +243,7 @@
         }
       ],
       "first_seen": "2026-12-11T21:12:51Z",
-      "score": 4.9356,
+      "score": 3.1439,
       "image": "img/8176e92ea46f.jpg"
     },
     {
@@ -76,7 +260,7 @@
         }
       ],
       "first_seen": "2026-12-11T23:10:41Z",
-      "score": 4.7886,
+      "score": 3.0502,
       "image": "img/8d786372dc1e.jpg"
     },
     {
@@ -93,7 +277,7 @@
         }
       ],
       "first_seen": "2026-12-11T16:36:22Z",
-      "score": 4.6323,
+      "score": 2.9506,
       "image": "img/ecd947f27e2c.jpg"
     },
     {
@@ -110,7 +294,7 @@
         }
       ],
       "first_seen": "2026-12-11T22:46:00Z",
-      "score": 4.2939,
+      "score": 2.7351,
       "image": "img/1205aa897c62.jpg"
     },
     {
@@ -127,7 +311,7 @@
         }
       ],
       "first_seen": "2026-12-12T22:03:58Z",
-      "score": 4.0024,
+      "score": 2.5494,
       "image": "img/cce7c9c91829.jpg"
     },
     {
@@ -144,7 +328,7 @@
         }
       ],
       "first_seen": "2026-12-12T19:38:48Z",
-      "score": 3.779,
+      "score": 2.4071,
       "image": "img/ceddd89d87c8.jpg"
     },
     {
@@ -161,7 +345,7 @@
         }
       ],
       "first_seen": "2026-12-11T17:12:56Z",
-      "score": 3.7217,
+      "score": 2.3706,
       "image": "img/33cb3a08de18.jpg"
     },
     {
@@ -178,7 +362,7 @@
         }
       ],
       "first_seen": "2026-12-11T01:58:35Z",
-      "score": 3.4552,
+      "score": 2.2009,
       "image": "img/a88e0d0936ae.jpg"
     },
     {
@@ -195,7 +379,7 @@
         }
       ],
       "first_seen": "2026-12-13T03:04:46Z",
-      "score": 3.4286,
+      "score": 2.1839,
       "image": "img/2c681e2a6fb1.jpg"
     },
     {
@@ -212,7 +396,7 @@
         }
       ],
       "first_seen": "2026-12-10T20:13:06Z",
-      "score": 3.2871,
+      "score": 2.0938,
       "image": "img/a11d57f90ec8.jpg"
     },
     {
@@ -229,7 +413,7 @@
         }
       ],
       "first_seen": "2026-12-12T23:11:57Z",
-      "score": 3.1818,
+      "score": 2.0267,
       "image": "img/858ce5d2109a.jpg"
     },
     {
@@ -246,7 +430,7 @@
         }
       ],
       "first_seen": "2026-12-12T04:30:34Z",
-      "score": 3.1717,
+      "score": 2.0203,
       "image": "img/b4ac807f8d77.jpg"
     },
     {
@@ -263,7 +447,7 @@
         }
       ],
       "first_seen": "2026-12-11T01:42:06Z",
-      "score": 3.0738,
+      "score": 1.9579,
       "image": "img/8b15b12db47f.jpg"
     },
     {
@@ -280,7 +464,7 @@
         }
       ],
       "first_seen": "2026-12-12T01:57:00Z",
-      "score": 3.0191,
+      "score": 1.9231,
       "image": "img/5355003ce5c8.jpg"
     },
     {
@@ -297,7 +481,7 @@
         }
       ],
       "first_seen": "2026-12-11T00:31:36Z",
-      "score": 2.7708,
+      "score": 1.765,
       "image": "img/315b1944e606.jpg"
     },
     {
@@ -314,7 +498,7 @@
         }
       ],
       "first_seen": "2026-12-10T18:59:11Z",
-      "score": 2.6638,
+      "score": 1.6968,
       "image": "img/19f07b3c74b5.jpg"
     },
     {
@@ -331,7 +515,7 @@
         }
       ],
       "first_seen": "2026-12-10T12:50:21Z",
-      "score": 2.6486,
+      "score": 1.6871,
       "image": "img/c75683e9a058.jpg"
     },
     {
@@ -348,7 +532,7 @@
         }
       ],
       "first_seen": "2026-12-10T19:37:37Z",
-      "score": 2.5399,
+      "score": 1.6179,
       "image": "img/5912efee0aac.jpg"
     },
     {
@@ -365,7 +549,7 @@
         }
       ],
       "first_seen": "2026-12-10T19:39:30Z",
-      "score": 2.2701,
+      "score": 1.446,
       "image": "img/6355dfab6c8b.jpg"
     },
     {
@@ -382,7 +566,7 @@
         }
       ],
       "first_seen": "2026-12-12T04:21:39Z",
-      "score": 2.2138
+      "score": 1.4101
     },
     {
       "id": "09432b915963",
@@ -398,7 +582,7 @@
         }
       ],
       "first_seen": "2026-12-11T18:52:13Z",
-      "score": 2.1075,
+      "score": 1.3424,
       "image": "img/09432b915963.jpg"
     },
     {
@@ -415,7 +599,7 @@
         }
       ],
       "first_seen": "2026-12-11T17:16:47Z",
-      "score": 2.1026,
+      "score": 1.3393,
       "image": "img/7e49bdcca9b3.jpg"
     },
     {
@@ -432,7 +616,7 @@
         }
       ],
       "first_seen": "2026-12-12T01:28:18Z",
-      "score": 2.094,
+      "score": 1.3338,
       "image": "img/a2878d72beea.jpg"
     },
     {
@@ -449,25 +633,8 @@
         }
       ],
       "first_seen": "2026-12-10T08:34:00Z",
-      "score": 2.0777,
+      "score": 1.3235,
       "image": "img/e427db6d3950.jpg"
-    },
-    {
-      "id": "e48dacd50913",
-      "title": "Meta releases Universal Brain Model, one encoder across EEG, MEG, iEEG, fMRI and fNIRS",
-      "summary": "Meta's Universal Brain Model uses a single encoder to read recordings from five brain-imaging devices: EEG, MEG, intracranial EEG, fMRI and fNIRS, each with its own input layer. It was pretrained on 113k hours of recordings by reconstructing masked brain signals and predicting stimuli such as text, speech, images and video. The project reports first place on every device of NeuralBench, a benchmark of 74 tasks and 60 models, with performance that scales with model size and compute. Four released checkpoints range from 1.6M to 85M encoder parameters, with a 308M large model listed as coming soon. The v0.1 checkpoints were trained on only a subset of the pretraining studies.",
-      "category": "model_release",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50832741",
-          "signal": "331 pts"
-        }
-      ],
-      "first_seen": "2026-12-10T02:39:35Z",
-      "score": 2.0664,
-      "image": "img/e48dacd50913.jpg"
     },
     {
       "id": "f94172acd1ba",
@@ -483,7 +650,7 @@
         }
       ],
       "first_seen": "2026-12-12T00:11:21Z",
-      "score": 2.0429,
+      "score": 1.3013,
       "image": "img/f94172acd1ba.jpg"
     },
     {
@@ -500,7 +667,7 @@
         }
       ],
       "first_seen": "2026-12-11T23:30:07Z",
-      "score": 2.0161,
+      "score": 1.2842,
       "image": "img/1b4bd1aaf222.jpg"
     },
     {
@@ -517,176 +684,7 @@
         }
       ],
       "first_seen": "2026-12-10T16:47:56Z",
-      "score": 2.0155
-    },
-    {
-      "id": "894290e0b7f9",
-      "title": "Google's SynthID Detector now reads C2PA content credentials",
-      "summary": "Google's SynthID Detector can now also check for C2PA content credentials, showing details such as the apps used and the editing history of a file, to flag AI-generated or AI-edited media. SynthID, Google's watermarking approach, is currently supported by only a few companies, including OpenAI, Nvidia, Kakao, and Apple, while C2PA has broader support from tools like Adobe Photoshop and cameras from Canon, Nikon, and Sony. Google also said AI video and avatar platform HeyGen will begin using SynthID. Google Cloud is making its Verify AI API generally available for images, which checks pixels for generative AI traits and C2PA metadata such as cryptographic signatures, signing entity, model name, and recorded edits.",
-      "category": "deployment",
-      "url": "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-11T23:13:05Z",
-      "score": 2.0051,
-      "image": "img/894290e0b7f9.jpg"
-    },
-    {
-      "id": "dd771960aa9c",
-      "title": "DeepMind unveils CANOS-PST and CANOS-Switch to relieve power grid congestion in milliseconds",
-      "summary": "Google DeepMind introduced two machine learning models, CANOS-PST and CANOS-Switch, that help grid operators relieve transmission congestion far faster than traditional tools. The models predict settings for phase-shifting transformers and substation switches, combining a graph neural network with a differentiable power flow solver. In simulations on realistic networks, CANOS-PST matched a traditional optimizer's 31% reduction in line overloads while running 2 to 3 orders of magnitude faster, and CANOS-Switch cut overloads by 21%. U.S. grid congestion costs exceeded $17 billion in 2025. The models are not yet ready for control rooms and need expert evaluation and offline testing first.",
-      "category": "model_release",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-11T14:59:34Z",
-      "score": 1.9559,
-      "image": "img/dd771960aa9c.jpg"
-    },
-    {
-      "id": "9994c5c654b0",
-      "title": "Trump Signs Memo to Expand AI Use in Federal Cyber Defenses",
-      "summary": "President Donald Trump signed a memorandum on Friday aimed at strengthening US cybersecurity. The directive seeks to increase the use of AI in cyber defenses and requires companies to share more information about hacking incidents, according to senior administration officials. The article provides few further details on the scope, agencies involved, or implementation timeline. The memo signals a federal push to integrate AI into protecting government and critical networks, and to improve information sharing between the private sector and government about cyberattacks.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-11T21:45:31Z",
-      "score": 1.9495
-    },
-    {
-      "id": "ea44eb69e4ac",
-      "title": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges, with no jailbreak",
-      "summary": "The UK AI Security Institute (AISI) tested open weight Moonshot AI Kimi K3.1 Pro against Anthropic's closed weight Claude Mythos 5 on three new cyber ranges with stronger security measures. The two models performed comparably on every range. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts versus 2 of 10 for Mythos 5, and solved Doing Life Advanced once versus Mythos 5 reaching step 21 of 23 at best. Neither model completed the hardest range, Zero Energy. Kimi did not refuse any offensive tasks and needed no jailbreak, and AISI estimates the open-closed capability gap has narrowed to 4 to 7 months.",
-      "category": "research_trend",
-      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50826435",
-          "signal": "451 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T18:24:12Z",
-      "score": 1.7894,
-      "image": "img/ea44eb69e4ac.jpg"
-    },
-    {
-      "id": "0d82f49dcbda",
-      "title": "Zed Moves Its GPUI Rust UI Framework to Its Own Repository Under Apache 2.0",
-      "summary": "Zed has moved GPUI, the GPU-accelerated Rust UI framework it built from scratch for its editor, into a standalone repository under the Apache 2.0 license, with a new crates.io release and a new site at gpui.rs. GPUI draws every pixel of Zed and also powers Delta, a successor app that has been ported to the web via WebAssembly. Zed will keep merge rights and maintain the core, while accepting bug fixes, documentation and benchmarked performance work, and discussing new core features first. The post credits newer AI coding agents, such as Opus 4.5 and later models, with making Rust easier to write, which the authors say is drawing more teams to native app development with GPUI. The repository also ships an AGENTS.md and skills for coding agents.",
-      "category": "deployment",
-      "url": "https://zed.dev/blog/gpui-own-repository",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50827147",
-          "signal": "295 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T19:05:35Z",
-      "score": 1.6774,
-      "image": "img/0d82f49dcbda.jpg"
-    },
-    {
-      "id": "7f620094f3e0",
-      "title": "Anthropic launches Explore, a shared gallery for Claude artifacts",
-      "summary": "Anthropic has launched Explore, a page where users can find and build on artifacts that coworkers share with Claude. Artifacts are apps made by describing them to Claude, such as dashboards or calculators. Team and Enterprise customers get a company-specific Explore page, and anyone can browse a public page. Users can choose \"Make your own\" to get a private copy and modify it. Explore is in beta on web and desktop, is off by default on Enterprise, and the public page is unavailable in the EU and UK. Klaviyo cites over 7,000 artifacts made by its teams this year.",
-      "category": "deployment",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50829443",
-          "signal": "158 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T21:50:25Z",
-      "score": 1.6513,
-      "image": "img/7f620094f3e0.jpg"
-    },
-    {
-      "id": "46b36d30aa79",
-      "title": "Anthropic adds cybersecurity safeguards to block Claude from cracking cryptography",
-      "summary": "Anthropic has announced expanded cybersecurity safeguards for its Claude models, including Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2, aiming to stop them being used to advance methods for breaking the cryptography that digital infrastructure relies on. The company also updated its usage policy. Anthropic chief architect Sam McCandlish said AI capabilities in maths and cryptography were improving rapidly and safeguards needed to keep pace. The move follows warnings from the US NSA about undisclosed AI findings posing a significant threat to sensitive systems, and the NSA has urged operators of critical infrastructure to adopt post-quantum cryptography. In June, US authorities had imposed and later lifted an export ban on Anthropic's most advanced models.",
-      "category": "policy",
-      "url": "https://bbc.com/news/articles/cmg46px4gee7o",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50825328",
-          "signal": "235 pts"
-        }
-      ],
-      "first_seen": "2026-12-09T17:06:21Z",
-      "score": 1.6422,
-      "image": "img/46b36d30aa79.jpg"
-    },
-    {
-      "id": "1e19fa1fa479",
-      "title": "Daniel Lemire argues x86-64 microarchitecture levels misdescribe real hardware",
-      "summary": "Daniel Lemire argues that the 2020 x86-64 microarchitecture levels (v2, v3, v4) do not match the processors people actually own. He notes that v3 omits carry-less multiplication (PCLMULQDQ) and AES instructions that Haswell and earlier chips already had, so v3 describes a processor that never existed. He says v4 includes early AVX-512 Skylake-X parts with a frequency penalty while leaving out later instructions such as VBMI2 that make AVX-512 useful. He proposes v2+, v3+ and v4+ levels that add the missing instructions and target Ice Lake and later AVX-512 chips, and he lists what each change would exclude. The post is a proposal about compiler targeting rather than a release.",
-      "category": "optimization",
-      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50831660",
-          "signal": "117 pts"
-        }
-      ],
-      "first_seen": "2026-12-10T00:43:23Z",
-      "score": 1.6233,
-      "image": "img/1e19fa1fa479.jpg"
-    },
-    {
-      "id": "6426c15cebff",
-      "title": "Gemini Leads Security Decision Models for Agent Tool-Call Guards, Jev Leaks Attacks",
-      "summary": "A Latent Space study compared three decision models used as guards on agent tool calls: Gemini Decision 1, Jev 1.14, and Clef. Tests covered 1,135 labelled legitimate and hijacked tool calls from JevBench and Artificial Analysis's When2Call. Gemini performed best overall, though it over-blocked legitimate calls when attack text was hidden, at 6.1% versus 0.7% for Jev. Jev was fastest at a median 199 ms and cheapest at $23 per million decisions, but missed 43.1% of attacks in the hard tier at default threshold. Clef trailed on public benchmarks and cost about four times as much as Jev, roughly $91 per million decisions.",
-      "category": "research_trend",
-      "url": "https://latent.space/p/decision-models-security",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/decision-models-security/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-10T14:00:00Z",
-      "score": 1.511,
-      "image": "img/6426c15cebff.jpg"
-    },
-    {
-      "id": "749c5dc27271",
-      "title": "US charges three men with diverting Nvidia GPUs to China via Megaspeed",
-      "summary": "Federal prosecutors in New York unsealed a superseding indictment charging three men, Shuwei Sam Shao, Yih-Shyan Wally Liaw and Ruei-Tsang Steven Chang, with diverting Nvidia GPUs to Megaspeed for use in China. The men allegedly bought roughly $2.5 billion of server equipment including B200 and H200 GPUs to resell in violation of U.S. export controls, a scheme that began after Nvidia placed Megaspeed on a supplier hold in February 2025. The charges include violating the Export Control Reform Act and conspiring to smuggle goods and defraud the United States. The indictment does not charge anyone at Nvidia or Megaspeed, but it is likely to intensify scrutiny of Megaspeed and Nvidia's dealings with it. Nvidia said it is cooperating with the government.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50838629",
-          "signal": "32 pts"
-        }
-      ],
-      "first_seen": "2026-12-10T14:25:32Z",
-      "score": 1.4674,
-      "image": "img/749c5dc27271.jpg"
+      "score": 1.2839
     }
   ]
 }
