@@ -1,27 +1,139 @@
 {
-  "generated_at": "2026-12-15T09:51:23Z",
+  "generated_at": "2026-12-16T05:45:19Z",
   "items": [
     {
-      "id": "ee9a46c1cdca",
-      "title": "Simon Willison finds GPT-6.3 Astra strong at animated video and 3D-style creation via code",
-      "summary": "Simon Willison reports that OpenAI's newly generally available GPT-6.3 Astra shows notable skill at 2D animation and 3D modeling. He tested the prompt \"Make the most AI-slop video you possibly can\" in ChatGPT's Work mode using Astra Ultra. Since OpenAI retired its Sora video model earlier this year, Astra produced the animation by writing a custom C++ animation engine, Python and JavaScript code, and six images generated with the image tool, which he believes is ChatGPT Images 2.6. The project totaled 1,635 lines of C++, 660 of Python and 158 of JavaScript, with narration, music and captions all produced programmatically. He also began testing it on a game project in Codex.",
-      "category": "model_release",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "id": "f5e94a339d7a",
+      "title": "Researcher releases unpatched iOS 15-27.3 sandbox escape after Apple gives no response",
+      "summary": "A security researcher published Hotd0g, a sandbox escape affecting iOS 15.0 through 27.3 (RC) that remains unpatched and is described as a zero-day. The exploit abuses siriactionsd, a mobile-privileged process that handles Shortcuts and exposes an XPC interface. Its resolveBookmarkData method lacks the allowFileBookmarksAccess check used by sibling methods, letting callers resolve bookmarks and obtain sandbox extensions. The blob integrity check also fails to validate provider and item fields, so the attacker can swap them. Chained with a path traversal in PhotosFileProvider, the exploit can read and write under /private/var/mobile/Containers, Media and Library, excluding Keychain, TCC and live Health data.",
+      "category": "other",
+      "url": "https://github.com/lostfnm/hotd0g",
       "sources": [
         {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "signal": ""
-        },
-        {
           "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50899404",
-          "signal": "602 pts"
+          "url": "https://news.ycombinator.com/item?id=50906571",
+          "signal": "1974 pts"
         }
       ],
-      "first_seen": "2026-12-13T22:16:51Z",
-      "score": 7.4108,
-      "image": "img/ee9a46c1cdca.jpg"
+      "first_seen": "2026-12-15T16:03:32Z",
+      "score": 8.4924,
+      "image": "img/f5e94a339d7a.jpg"
+    },
+    {
+      "id": "99279744a8b4",
+      "title": "Open letter urges Congress to protect open-source and open-weight AI from TRACE Act",
+      "summary": "An open letter and public petition calls on the U.S. Congress to protect open-source and open-weight AI. It objects to a group of pending measures, including the TRACE Act (H.R. 11301), which would require online platforms to collect personal identifying information from users uploading or downloading designated foreign-origin AI models. The letter argues this raises First Amendment concerns, citing court precedents on code as expression and the right to receive information. It also cites benefits of open models for consumers, researchers, students and small businesses, and urges Congress to reject the TRACE Act in its current form while ensuring proportionate, evidence-based regulation.",
+      "category": "policy",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50913048",
+          "signal": "593 pts"
+        }
+      ],
+      "first_seen": "2026-12-16T00:36:57Z",
+      "score": 8.2538
+    },
+    {
+      "id": "ee80c8b267d0",
+      "title": "Go Project Says Human Review Must Stay as LLM Contributions Surge",
+      "summary": "The Go blog reports that LLM-generated code has become far more capable since early 2026, and that the Go project is seeing a flood of AI-assisted contributions. Total change lists have more than doubled over three months compared with the same period last year, and casual contributions have tripled while their landing rate fell to about 30%. The post argues that because Go may be used in security, banking, healthcare and industrial control software, human review remains essential. It also warns that unreviewed machine output placed on maintainers breaks the open-source social contract, and that contributors must review and stand behind their own submissions.",
+      "category": "policy",
+      "url": "https://go.dev/blog/llm-era",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50905666",
+          "signal": "380 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T14:53:47Z",
+      "score": 6.3038,
+      "image": "img/ee80c8b267d0.jpg"
+    },
+    {
+      "id": "1137d186a2f0",
+      "title": "ilogs: LLM-based lossless text compression 26x faster than paq8px",
+      "summary": "Voyage AI built ilogs, a lossless text compressor that co-optimizes a small language model with a compression engine, using model pruning and speculative unzipping. On a mix of agent coding logs and Wikipedia, it reports a 26x speedup and 1.4x better compression than the best baseline, paq8px -8. The authors say the zipped output is byte-identical across devices, tested between an H100 and an M5 Max laptop, with checks for guaranteed lossless compression. The model is a pruned and healed version of Qwen3-0.6B-Base. The authors note that ilogs remains much slower than classical tools like gzip, so it suits cases where high compression ratios justify the compute cost.",
+      "category": "optimization",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50913660",
+          "signal": "83 pts"
+        }
+      ],
+      "first_seen": "2026-12-16T01:42:12Z",
+      "score": 5.6864,
+      "image": "img/1137d186a2f0.jpg"
+    },
+    {
+      "id": "cb6abc3bd12f",
+      "title": "ChatGPT merges Chat and Work, unifies usage limits with Codex, and rolls out GPT-6.3 Astra",
+      "summary": "OpenAI's ChatGPT release notes describe several updates. The separate Chat and Work tabs were removed, so users can handle quick questions and larger projects in one conversation, with automatic switching to higher reasoning for complex tasks. ChatGPT and Codex now share one usage allowance, while Instant text chats remain unlimited. GPT-6.3 Astra was rolled out with gains in coding, visual design and analysis, along with video and audio understanding in Work and Codex. Other notes cover a Skydive feature for Mac that can guide or perform actions on the screen, email for personal assistant 'dots' on ChatGPT Plus, and updated Read Aloud voices.",
+      "category": "model_release",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906936",
+          "signal": "146 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T16:30:49Z",
+      "score": 5.6631,
+      "image": "img/cb6abc3bd12f.jpg"
+    },
+    {
+      "id": "e61b92195f94",
+      "title": "Dedalus Machines: sleeping, live-resizing VMs with object-storage-backed disks",
+      "summary": "Dedalus Machines (DMs) is a Show HN project offering a cloud compute primitive that sleeps when idle, wakes in milliseconds with files intact, and resizes CPU, RAM and storage live without rebooting. Each DM is a real VM with its own kernel, root access, Docker and /dev/kvm. The design separates compute from storage: writes land in a local journal and are checkpointed to object storage, using a POSIX filesystem called dedalusfs backed by S3, or a plain block device. The author says a host failure lets the DM restart on a new host from its last committed state, and that the box can move across availability zones, regions or clouds. The post criticizes existing AWS options such as Lambda, EC2, EBS and Fargate for fixed sizing, slow boots and billing for unused disk space.",
+      "category": "deployment",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50905886",
+          "signal": "113 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T15:10:39Z",
+      "score": 5.0904
+    },
+    {
+      "id": "45b3c68fe986",
+      "title": "AMDA: Open-Source Rust Runtime Runs Unmodified CUDA Binaries on AMD GPUs Without ROCm",
+      "summary": "AMDA is a 10.04 MiB, std-only Rust GPU runtime that runs unmodified CUDA binaries on AMD GPUs without ROCm, nvcc, or external crates. It talks directly to Linux /dev/kfd and provides drop-in CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL and NVML shims across CDNA and RDNA GPUs. The project reports Qwen2.5-0.5B decode at 1,007.3 tok/s on an MI300X, 1.28× stock ROCm on llama.cpp, and BF16 GEMM at 834.1 TFLOP/s on MI325X, about 1.01× hipBLASLt. These are self-reported benchmarks from the project's own documentation. The runtime aims to offer a lighter alternative to the HIP, CLR and ROCr stack for running CUDA-targeted software on AMD hardware.",
+      "category": "deployment",
+      "url": "https://github.com/cleett/amda",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906026",
+          "signal": "138 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T15:21:50Z",
+      "score": 5.0654,
+      "image": "img/45b3c68fe986.jpg"
+    },
+    {
+      "id": "532c9cd43711",
+      "title": "GPT-6.3 Astra Reassembles Four Cross-Cut Shredded Documents From One Overhead Scan",
+      "summary": "A Latent Space AI news roundup opens with a shredded-document demo: Thijs Simonian says GPT-6.3 Astra reassembled four cross-cut shredded documents (a W-9, a Social Security card, an invoice and a dog photo) from one overhead scan in 20 minutes, without being told what was shredded. The piece compares this to DARPA's 2011 Shredder Challenge, which took 33 days and nearly 600 person-hours, and traces computer vision jigsaw research back to 1964. It also cites ShredBench, an ACL 2026 benchmark of 756 documents where multimodal LLMs degrade as fragmentation rises. The issue additionally covers Gemini Decision 2, NVIDIA's open-weight Nemotron 3.5 Decision, and Amazon's Ora robotics action model.",
+      "category": "research_trend",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-16T05:10:37Z",
+      "score": 4.9446,
+      "image": "img/532c9cd43711.jpg"
     },
     {
       "id": "a93e48f13411",
@@ -33,29 +145,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50896804",
-          "signal": "327 pts"
+          "signal": "460 pts"
         }
       ],
       "first_seen": "2026-12-14T20:43:21Z",
-      "score": 6.2788,
+      "score": 4.592,
       "image": "img/a93e48f13411.jpg"
     },
     {
-      "id": "4ce359c16313",
-      "title": "Google Antigravity CLI rewrites whole task log on every output tick, causing huge disk writes",
-      "summary": "A GitHub issue for Google's Antigravity CLI (agy) reports that background task logs are truncated and fully rewritten about once a second while new output arrives, instead of being appended. In one case a 25 MB log drove 287 GB of total writes since start, while other agy processes wrote 0 to 3 GB over up to three days. Measurements on Linux, macOS and Windows show write amplification of roughly 46x to 70,000x for small amounts of new output, and the issue notes this is especially harmful on mobile and embedded flash storage. The reporter proposes append-only task logs, stopping orphaned background tasks, and a setting to cap task-log persistence.",
-      "category": "other",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "id": "54640eda3720",
+      "title": "Harbor Becomes a Standard Platform for AI Agent Evals, Backed by $60M Seed Round",
+      "summary": "Latent Space interviews Alex Shaw, cofounder of Manifest, the company behind Harbor, an open framework for running AI agent evaluations. Harbor grew out of the team behind Terminal-Bench and extends from single model calls and SWE-bench-style patches to full computer environments where agents work in isolated sandboxes checked by verifiers. The episode covers running hundreds of trials in parallel, testing graders by asking agents to cheat, and building rubrics for subjective tasks. Since recording, Manifest announced a $60M seed round and opened Harbor Hub to everyone. The article says Harbor's estimated usage reached 500 trillion tokens a week at recording and passed 600 trillion by launch.",
+      "category": "deployment",
+      "url": "https://latent.space/p/harbor",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50888073",
-          "signal": "530 pts"
+          "name": "Latent Space",
+          "url": "https://latent.space/p/harbor/",
+          "signal": ""
         }
       ],
-      "first_seen": "2026-12-14T10:40:24Z",
-      "score": 5.7398,
-      "image": "img/4ce359c16313.jpg"
+      "first_seen": "2026-12-15T21:51:03Z",
+      "score": 4.2941,
+      "image": "img/54640eda3720.jpg"
     },
     {
       "id": "1135b00329c4",
@@ -67,11 +179,62 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899093",
-          "signal": "105 pts"
+          "signal": "147 pts"
         }
       ],
       "first_seen": "2026-12-15T00:05:28Z",
-      "score": 5.6743
+      "score": 4.2164
+    },
+    {
+      "id": "4ce359c16313",
+      "title": "Google Antigravity CLI rewrites whole task log on every output tick, causing huge disk writes",
+      "summary": "A GitHub issue for Google's Antigravity CLI (agy) reports that background task logs are truncated and fully rewritten about once a second while new output arrives, instead of being appended. In one case a 25 MB log drove 287 GB of total writes since start, while other agy processes wrote 0 to 3 GB over up to three days. Measurements on Linux, macOS and Windows show write amplification of roughly 46x to 70,000x for small amounts of new output, and the issue notes this is especially harmful on mobile and embedded flash storage. The reporter proposes append-only task logs, stopping orphaned background tasks, and a setting to cap task-log persistence.",
+      "category": "other",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50888073",
+          "signal": "547 pts"
+        }
+      ],
+      "first_seen": "2026-12-14T10:40:24Z",
+      "score": 3.9384,
+      "image": "img/4ce359c16313.jpg"
+    },
+    {
+      "id": "3c1ab42e2e54",
+      "title": "Anthropic, OpenAI and Meta disrupt Russian deceptive recruitment operation using Claude",
+      "summary": "Anthropic, OpenAI and Meta each detected and disrupted activity on their services tied to a deceptive operation recruiting foreign nationals into Russia's armed forces for its war against Ukraine. Anthropic found at least 12 accounts linked to a team of at least 52 people working for a Moscow software company used as a front. The operation targeted economically vulnerable job seekers in countries such as Zimbabwe, the Democratic Republic of Congo and Ecuador, offering noncombat jobs with deceptive pay promises while recruits were meant to become frontline soldiers. Claude was used for back-office work, including recruit tracking software, recruiter scripts, travel routing and a monitoring app. The companies banned accounts and shared indicators with other platforms.",
+      "category": "policy",
+      "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50907830",
+          "signal": "43 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T17:29:55Z",
+      "score": 3.8564,
+      "image": "img/3c1ab42e2e54.jpg"
+    },
+    {
+      "id": "714dc2c9fa2f",
+      "title": "HarnessKG Evolves Hypergraph Memory to Improve LLM Context Engineering",
+      "summary": "HarnessKG is a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. An evolutionary loop modifies memory candidates, has the model evaluate them on validation data, and keeps changes only when there is empirical evidence of improvement. Across medical, chemical, and legal benchmarks, it improves accuracy over prompting the frozen model without memory, reports the highest observed accuracy among the retrieval methods evaluated, and the highest average among harness optimization methods under a shared protocol. Selected hypergraphs also raise a second frozen model's average accuracy when transferred unchanged.",
+      "category": "architecture",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906326",
+          "signal": "53 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T15:44:26Z",
+      "score": 3.5748,
+      "image": "img/714dc2c9fa2f.jpg"
     },
     {
       "id": "a482e3502e61",
@@ -83,12 +246,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50890140",
-          "signal": "228 pts"
+          "signal": "248 pts"
         }
       ],
       "first_seen": "2026-12-14T14:04:36Z",
-      "score": 5.1172,
+      "score": 3.5562,
       "image": "img/a482e3502e61.jpg"
+    },
+    {
+      "id": "cb4355d7a4e3",
+      "title": "Hugging Face download counts slow as resolve_revision caching change and local model formats rise",
+      "summary": "Interconnects analyzes why Hugging Face download counts have declined for popular open models. The main cause is a tooling change: Transformers and vLLM now pass a resolve_revision flag, so loading a cached model no longer counts as a download. Automated CI/CD traffic made this a meaningful drop, with the author reporting a 40-50% reduction per period in downloads for some popular models, and the change reached vLLM on August 10 and Transformers on September 30. A smaller factor is a Hugging Face web traffic cap that throttles heavy users. Meanwhile, downloads of local formats such as GGUF, MLX, AWQ, GPTQ, ONNX and LiteRT have surged, and the author expects December to set a record. The author says overall open model usage is still growing.",
+      "category": "research_trend",
+      "url": "https://interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "sources": [
+        {
+          "name": "Interconnects",
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T12:02:51Z",
+      "score": 3.5555,
+      "image": "img/cb4355d7a4e3.jpg"
     },
     {
       "id": "a23d8ac84e77",
@@ -100,12 +280,63 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893397",
-          "signal": "192 pts"
+          "signal": "222 pts"
         }
       ],
       "first_seen": "2026-12-14T17:25:06Z",
-      "score": 4.9611,
+      "score": 3.5137,
       "image": "img/a23d8ac84e77.jpg"
+    },
+    {
+      "id": "8361e6d14d4a",
+      "title": "Nvidia halts China shipments of several AI chips, opening market to Huawei and local rivals",
+      "summary": "Nvidia has halted China shipments of four AI chips that US rules still permit it to sell, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to Reuters sources. The company also cancelled small December deliveries of the RTX Pro 5500 and dropped plans for rack systems linking 256 cards. The move reverses a strategy since 2022 of designing cut-down chips to stay within US limits. Nvidia's China and Hong Kong revenue had reached $11.05bn in the quarter to October 25, nearly four times a year earlier. IDC data shows Huawei held 28% of China's data-centre AI accelerator market in the first half of 2026, against Nvidia's 34%. Chinese suppliers are not yet a like-for-like replacement for Nvidia's GPUs.",
+      "category": "industry",
+      "url": "https://intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-16T04:21:26Z",
+      "score": 3.407,
+      "image": "img/8361e6d14d4a.jpg"
+    },
+    {
+      "id": "ee9a46c1cdca",
+      "title": "Simon Willison finds GPT-6.3 Astra strong at animated video and 3D-style creation via code",
+      "summary": "Simon Willison reports that OpenAI's newly generally available GPT-6.3 Astra shows notable skill at 2D animation and 3D modeling. He tested the prompt \"Make the most AI-slop video you possibly can\" in ChatGPT's Work mode using Astra Ultra. Since OpenAI retired its Sora video model earlier this year, Astra produced the animation by writing a custom C++ animation engine, Python and JavaScript code, and six images generated with the image tool, which he believes is ChatGPT Images 2.6. The project totaled 1,635 lines of C++, 660 of Python and 158 of JavaScript, with narration, music and captions all produced programmatically. He also began testing it on a game project in Codex.",
+      "category": "model_release",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "signal": "910 pts"
+        }
+      ],
+      "first_seen": "2026-12-13T22:16:51Z",
+      "score": 3.3858,
+      "image": "img/ee9a46c1cdca.jpg"
+    },
+    {
+      "id": "d182020c8857",
+      "title": "ARK Simulations Rank SpaceX Ahead of OpenAI, Anthropic, Google in 80 of 81 Runs",
+      "summary": "Cathie Wood's ARK Investment Management ran 81 quarter-by-quarter simulations of the frontier AI race through 2036 and found SpaceX overtook OpenAI, Anthropic and Google in 80 of them, projecting nearly $42 trillion in annual AI software sales for SpaceX by 2036. The model has SpaceX's share of computing capacity rising from 24% in 2028 to 86% in 2036. ARK estimated the four companies' combined AI software sales at $11.8 trillion in 2031. ARK stressed that the firms are modeled actors, not company forecasts. SpaceX's Super Intelligence division reported $7.56 billion in third-quarter revenue, up 830% year-over-year.",
+      "category": "industry",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-16T01:46:39Z",
+      "score": 3.2419,
+      "image": "img/d182020c8857.jpg"
     },
     {
       "id": "27223cb455dd",
@@ -121,8 +352,92 @@
         }
       ],
       "first_seen": "2026-12-15T07:03:53Z",
-      "score": 4.7383,
+      "score": 3.2302,
       "image": "img/27223cb455dd.jpg"
+    },
+    {
+      "id": "ae32fbd774cb",
+      "title": "Google DeepMind Launches Lyria 4, a Music Model Built for Studio Co-Production",
+      "summary": "Google DeepMind introduced Lyria 4, its newest music generation model, designed to work as a studio collaborator rather than a one-shot clip generator. Lyria 4 analyzes audio into timestamped sections, plans a structured song outline with BPM, instrumentation, styling and lyrics before generating audio, and supports tracks from 45 seconds to five minutes at 48kHz. Users can upload their own recordings as anchors, edit specific sections or stems, swap genres, and translate lyrics across six languages while keeping the singer's timbre. It rolls out in Google Flow Music, the Gemini API, Google AI Studio and the Gemini app for eligible Google AI Ultra subscribers, with private preview in Gemini for business and YouTube Dream Track integration. Outputs carry an imperceptible SynthID audio watermark.",
+      "category": "model_release",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T18:01:30Z",
+      "score": 3.1913,
+      "image": "img/ae32fbd774cb.jpg"
+    },
+    {
+      "id": "4474ad40f155",
+      "title": "OpenAI Shows AI Can Make Hard-to-Exploit Vulnerabilities Reliably Exploitable",
+      "summary": "OpenAI describes dynamic weird machine programming, a technique in which a model customizes its exploit payload against a live target based on runtime state, such as disclosed heap memory contents. In tests against an NGINX HTTP/2 vulnerability, GPT-6 Cyber achieved code execution in every trial, where a conventional exploit consistently failed. OpenAI argues that this can change the real-world exploitability of bugs, so defenders should incorporate AI-assisted testing into vulnerability triage and revise CVSS scores where evidence shows higher exploitability. The work followed a discovery by Ikotas Labs, a Japanese security research firm, that used Codex to find the NGINX bug.",
+      "category": "research_trend",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T18:00:00Z",
+      "score": 3.1898,
+      "image": "img/4474ad40f155.jpg"
+    },
+    {
+      "id": "175c6ba53705",
+      "title": "Google DeepMind reports Gemini agents aiding quantum physics, AlphaFold and enzyme design research",
+      "summary": "Google DeepMind shared case studies of scientists using Gemini models in its Google Antigravity agent platform across quantum computing, protein structure prediction and enzyme engineering. Stanford physicist Patrick Hayden, working with Gemini, established an explicit family of 3D local quantum models that resist thermal noise and small imperfections, with the proof formally verified in Lean 4. On 15 CASP17 targets, Gemini lifted average TM-score with AlphaFold 3 from 0.66 to 0.84, doubling near-experimental predictions from 5 to 10. In enzyme work, more than 800 enzymes were designed and tested, with the best esterase increasing speed 1.6x. The company said more than 10,000 researchers are in a free access pilot.",
+      "category": "research_trend",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T17:53:30Z",
+      "score": 3.1831,
+      "image": "img/175c6ba53705.jpg"
+    },
+    {
+      "id": "85eb739d3d01",
+      "title": "Japan Chip Equipment Stocks Threatened by Possible US Export Curbs on China",
+      "summary": "Japanese semiconductor equipment stocks, which had begun a nascent recovery, face a new threat from the prospect of tighter US export controls on China. The article says the risk is prompting investors to become more selective and is dimming prospects for a broad-based rally in AI-related shares. The source article is brief and provides no further figures, company names or details on the specific measure beyond its reference to the Match Act.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T23:50:10Z",
+      "score": 3.123
+    },
+    {
+      "id": "8d295b7ed0b6",
+      "title": "Goodfire, an AI interpretability startup, raises $200M Series C at $2.1B valuation",
+      "summary": "Goodfire, an AI safety startup founded in June 2024 that helps AI labs interpret how their models behave, raised $200 million in a Series C round led by NEA. Investors valued the company at $2.1 billion, according to Semafor. The company embeds inside labs to audit model composition and behavior, aiming to explain why models act as they do and to improve alignment. In November, Goodfire was one of several auditors hired by OpenAI for its new safety procedures, alongside Apollo Research, METR, and Transluce. Other investors include Battery Ventures, Sound Ventures, Lightspeed, and Salesforce. CEO Eric Ho said solving interpretability would allow monitoring models through internal signals and debugging misalignment during training.",
+      "category": "industry",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T23:35:00Z",
+      "score": 3.1078,
+      "image": "img/8d295b7ed0b6.jpg"
     },
     {
       "id": "29cc152597bf",
@@ -134,11 +449,78 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50891739",
-          "signal": "71 pts"
+          "signal": "82 pts"
         }
       ],
       "first_seen": "2026-12-14T15:50:47Z",
-      "score": 4.3447
+      "score": 3.0523
+    },
+    {
+      "id": "6a475f4fd9b0",
+      "title": "AMD and Sabi to Show Thought-to-Text EEG Beanie with Ryzen AI MAX at CES 2027",
+      "summary": "AMD is partnering with brain-computer interface startup Sabi to convert EEG brain signals into embeddings that a large language model can read, enabling users to turn thoughts into text. The Sabi Cap uses custom neuroimaging sensors with a one-millimeter footprint and is designed to resemble a beanie for everyday use. The companies will jointly unveil the partnership at CES 2027 in January. The setup runs local AI inference on an AMD Ryzen AI MAX 400 Series chip, which the article says supports user privacy. Sabi decodes with its open-weight model Sabi Noema, based on Alibaba's Qwen. The article also compares the work with Meta's Brain2Qwerty v2 decoder and non-invasive and implant-based BCI hardware.",
+      "category": "deployment",
+      "url": "https://wccftech.com/amd-is-teaming-up-with-startup-sabi-on-a-thought-to-text-beanie-and-both-companies-will-show-it-together-at-ces-2027-in-january",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/amd-is-teaming-up-with-startup-sabi-on-a-thought-to-text-beanie-and-both-companies-will-show-it-together-at-ces-2027-in-january/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T22:26:05Z",
+      "score": 3.0398,
+      "image": "img/6a475f4fd9b0.jpg"
+    },
+    {
+      "id": "8e060ef90f72",
+      "title": "LSEG CEO Says Data, Not AI Models, Is the Long-Term Opportunity",
+      "summary": "LSEG CEO David Schwimmer told Bloomberg that the financial data company's long-term AI opportunity lies in its data rather than in building or owning AI models, which he described as increasingly commoditized. He said models depend on reliable, high-quality data, and that LSEG is investing in making its datasets structured and AI-ready. The company plans to make this data available to model companies and cloud providers through its \"LSEG Everywhere\" approach. The interview also covered the company's Octus and Reflexivity deals, according to the headline.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T22:10:54Z",
+      "score": 3.0251
+    },
+    {
+      "id": "174d15656c2d",
+      "title": "DeskDive: 16 MB open-source Rust desktop-control agent with sub-10 ms emergency stop",
+      "summary": "DeskDive is an open-source desktop automation tool written in native Rust, compiling to a 16.3 MB binary without Electron or Chromium. The project reports millisecond local operations, including 5.74 ms p50 for 1080p capture, 10.74 ms for emergency stop, and about 49 ms per step for full desktop control loops, roughly 20 actions per second. It works with models from DeepSeek, Gemini, Ollama, local CUDA workers, or any OpenAI-compatible endpoint, and exposes an MCP stdio server for coding agents such as Claude Code, Codex, Cursor, and OpenCode. Destructive clicks require a local Confirm button that MCP calls cannot bypass. Testing is primarily on Linux X11, while Wayland input control is still in development.",
+      "category": "deployment",
+      "url": "https://github.com/lymvista/DeskDive",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50905062",
+          "signal": "23 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T14:07:37Z",
+      "score": 3.0153,
+      "image": "img/174d15656c2d.jpg"
+    },
+    {
+      "id": "69595733d577",
+      "title": "Google makes Gemini's Mac computer use feature free for personal accounts",
+      "summary": "Google is now offering Gemini's computer use feature free in the macOS Gemini app, letting it handle repetitive desktop tasks in a background window with a live preview. The feature first launched last month for AI Plus, Pro, and Ultra subscribers and is now available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. The update also adds chat file creation, live Google Docs and Sheets editing, and direct connections to Apple Mail, Notes, Reminders, Calendar, and Messages. The article notes OpenAI announced a competing computer-use update for ChatGPT's macOS app the day before.",
+      "category": "deployment",
+      "url": "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-15T21:45:14Z",
+      "score": 3.0003,
+      "image": "img/69595733d577.jpg"
     },
     {
       "id": "fca28a214c1b",
@@ -154,7 +536,7 @@
         }
       ],
       "first_seen": "2026-12-13T19:06:06Z",
-      "score": 4.2401,
+      "score": 2.8905,
       "image": "img/fca28a214c1b.jpg"
     },
     {
@@ -171,7 +553,7 @@
         }
       ],
       "first_seen": "2026-12-14T20:58:22Z",
-      "score": 3.9683
+      "score": 2.7053
     },
     {
       "id": "d3946de35377",
@@ -187,7 +569,7 @@
         }
       ],
       "first_seen": "2026-12-14T12:19:50Z",
-      "score": 3.5495,
+      "score": 2.4198,
       "image": "img/d3946de35377.jpg"
     },
     {
@@ -204,7 +586,7 @@
         }
       ],
       "first_seen": "2026-12-15T09:25:11Z",
-      "score": 3.4707,
+      "score": 2.366,
       "image": "img/f3cf1d77eea7.jpg"
     },
     {
@@ -221,7 +603,7 @@
         }
       ],
       "first_seen": "2026-12-15T09:00:00Z",
-      "score": 3.4427,
+      "score": 2.347,
       "image": "img/91b9c98775ae.jpg"
     },
     {
@@ -238,7 +620,7 @@
         }
       ],
       "first_seen": "2026-12-15T08:24:23Z",
-      "score": 3.4036,
+      "score": 2.3203,
       "image": "img/1a4019df5835.jpg"
     },
     {
@@ -255,7 +637,7 @@
         }
       ],
       "first_seen": "2026-12-14T13:46:03Z",
-      "score": 3.3961,
+      "score": 2.3152,
       "image": "img/9dfd42f21d79.jpg"
     },
     {
@@ -272,7 +654,7 @@
         }
       ],
       "first_seen": "2026-12-15T07:44:53Z",
-      "score": 3.3607
+      "score": 2.2911
     },
     {
       "id": "0c1b0efc5dae",
@@ -288,192 +670,8 @@
         }
       ],
       "first_seen": "2026-12-15T07:42:00Z",
-      "score": 3.3576,
+      "score": 2.289,
       "image": "img/0c1b0efc5dae.jpg"
-    },
-    {
-      "id": "9b5140f983a4",
-      "title": "Standard fixes BitTorrent infohashes so independent tools produce identical torrents for open-weight models",
-      "summary": "A new packing spec for open-weight model distribution fixes every choice that makes BitTorrent tools produce different infohashes for the same model folder. Differences in piece size, file order, padding file names and layout can split a swarm, leaving each half with fewer seeders. The standard mandates a hybrid v1+v2 multi-file layout even for single files, byte-wise UTF-8 path sorting, piece size computed from total size alone (256 KiB to 256 MiB), BEP 47 zero padding so every file ends on a piece edge, and BEP 52 merkle roots built from 16 KiB blocks. Conformance is defined as byte-identical info dictionaries against a reference builder.",
-      "category": "optimization",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50876782",
-          "signal": "321 pts"
-        }
-      ],
-      "first_seen": "2026-12-13T14:26:20Z",
-      "score": 3.3374,
-      "image": "img/9b5140f983a4.jpg"
-    },
-    {
-      "id": "36ae62105a1c",
-      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
-      "summary": "Nvidia is giving Amazon up to 364 days to pay for deliveries of its most advanced GPUs, according to a Financial Times report citing unnamed sources. Meta reportedly secured a 90-day payment stay in a separate deal. The terms mark a shift from Nvidia's usual practice of collecting payment shortly after delivery and suggest customers are gaining bargaining power over the chipmaker. Nvidia's accounts receivable rose to $81 billion with 64 days sales outstanding in the latest quarter, up from $33.4 billion and 53 days a year earlier. Analysts see the move as a possible way to reduce hyperscalers' incentive to build in-house chips such as Amazon's Trainium.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-15T06:55:51Z",
-      "score": 3.3083,
-      "image": "img/36ae62105a1c.jpg"
-    },
-    {
-      "id": "b934ff30cfa4",
-      "title": "Safe C and Safe C++ subset adds compile-time memory safety checks to existing toolchains",
-      "summary": "The Safe C and Safe C++ project, made by Chad Smith, defines a subset of ISO C and C++ that can be checked for memory safety. The analyzer rejects footguns such as new/delete, pointer arithmetic, and dangling references, and suggests safe replacements like std::span or std::vector. It can run statically in CI without replacing the existing toolchain, or act as the compiler, adding run-time bounds checks with a reported 0% to 9% overhead for most ports. Code can be adopted one file at a time or opted out with __unsafe. The core logic is said to be proven sound in Lean, and the project builds on LLVM work such as Clang's lifetime analysis and -fbounds-safety.",
-      "category": "deployment",
-      "url": "https://safe-c-project.github.io/",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50873078",
-          "signal": "340 pts"
-        }
-      ],
-      "first_seen": "2026-12-13T05:21:47Z",
-      "score": 3.1244
-    },
-    {
-      "id": "b802c9540d92",
-      "title": "TableTop-Beamer: open-source projector mapping for board games with camera-driven effects",
-      "summary": "TableTop-Beamer is a hobby project that drives a ceiling-mounted short-throw projector to beam animations onto tabletop board games, controlled in real time from a phone. A Raspberry Pi runs the fullscreen output view while a USB board camera sends images to a PC for local processing. For Nemesis and Nemesis: Lockdown, a 24-class local EdgeCrafter detector recognizes miniatures, tokens and tracks so effects can fire automatically, and an optional AI-controlled Xeno Player is supported. Features include automatic projection calibration, pre-shipped board packages, and self-contained exportable board packages. The author notes that the recognition model was trained on their own setup and may miss pieces on other tables.",
-      "category": "deployment",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50867196",
-          "signal": "405 pts"
-        }
-      ],
-      "first_seen": "2026-12-12T17:02:50Z",
-      "score": 2.3623,
-      "image": "img/b802c9540d92.jpg"
-    },
-    {
-      "id": "682e7faecb2c",
-      "title": "ACE Music v1 Flash: open-weight local text-to-song model released",
-      "summary": "ACE Music v1 Flash is an open-weight text-to-song model trained for local inference, released as free, open-source software. It generates up to 10 minutes of 48 kHz stereo music sung in 30 languages or instrumental from a description and optional lyrics. It is built on Qwen3.5 2B modified into a looped transformer, and streams audio while the song is still being written. The authors report the highest SongBench score (6.582) and highest overall index (83.28) among open-weight models on WildSongBench, with only Mureka 9 scoring higher overall. Every measured machine writes songs faster than they play, from 8x real time on an RTX 5090 to 1.2x on a 16 GB Radeon. Installers cover macOS, Windows and Linux, with a command line and HTTP API also available.",
-      "category": "model_release",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50874344",
-          "signal": "41 pts"
-        }
-      ],
-      "first_seen": "2026-12-13T09:30:38Z",
-      "score": 2.2993,
-      "image": "img/682e7faecb2c.jpg"
-    },
-    {
-      "id": "293b2a9822ae",
-      "title": "Oracle and Micron earnings test AI spending and memory chip demand",
-      "summary": "Oracle reports earnings Monday after the close, followed by Micron later in the week, as investors reassess the AI boom amid concerns over financing costs, project delays and scrutiny of Nvidia. Oracle's stock has fallen roughly 68% from its September 2025 peak, and investors fear it is borrowing too much to fund AI data centers and has exposure to OpenAI. Analysts expect Oracle cloud infrastructure revenue to more than double to $9.06 billion. Micron's revenue is forecast to more than quadruple to about $62 billion, with investors watching guidance on memory demand and planned high-bandwidth memory price increases starting January 1.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-14T02:57:39Z",
-      "score": 1.9307,
-      "image": "img/293b2a9822ae.jpg"
-    },
-    {
-      "id": "10d1b7848d2e",
-      "title": "Anthropic's Amodei Says US Must Stay Ahead of China on AI",
-      "summary": "Anthropic CEO and cofounder Dario Amodei told ABC's 60 Minutes that the US must maintain its lead over China in artificial intelligence. He said authoritarian governments could use the technology for hacking, mass surveillance and military domination. The remarks come from a short Bloomberg video segment with commentary from Bloomberg reporters Yvonne Man and Annabelle Droulers. The piece is a statement of policy position rather than a new product or measured result.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-14T02:49:16Z",
-      "score": 1.9255
-    },
-    {
-      "id": "42971614263e",
-      "title": "Anthropic CEO Says None of Its Models Are Too Dangerous to Release",
-      "summary": "Anthropic PBC Chief Executive Officer Dario Amodei said the company currently has no models it considers too dangerous or unpredictable to release. He said the company continues to assess the risks posed by increasingly powerful AI systems. The statement addresses how a leading AI developer weighs safety against public availability as its models grow more capable.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-14T01:24:25Z",
-      "score": 1.8738
-    },
-    {
-      "id": "b3ebd71ccc01",
-      "title": "Safe C and Safe C++ alpha: compile-time memory safety checks for C and C++",
-      "summary": "Safe C and Safe C++ are an alpha static analyzer and compiler built on ISO C, ISO C++ and Clang that aims to catch memory bugs at compile time, with the stated goal that code it accepts is as safe as Rust. The tool checks a restricted subset of the languages, refusing constructs it cannot verify such as new, raw pointer arithmetic and unchecked casts, and suggests fixes for each error. C++ needs few annotations, C needs ownership annotations, and files can be checked incrementally with unchecked code placed in __unsafe blocks. Bounds are checked at run time while everything else is checked at compile time, and the project claims performance close to Rust. It can run as check-only via safec++ -fsyntax-only, and is available through Homebrew and release packages under Apache 2.0 with LLVM exceptions.",
-      "category": "deployment",
-      "url": "https://github.com/safe-c-project/safe-c",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50869995",
-          "signal": "51 pts"
-        }
-      ],
-      "first_seen": "2026-12-12T21:42:21Z",
-      "score": 1.8521,
-      "image": "img/b3ebd71ccc01.jpg"
-    },
-    {
-      "id": "abc2edad0d66",
-      "title": "TRACE Act Would Register Users of Foreign-Built Open AI Models; Nvidia and Meta Exposed",
-      "summary": "Reps. Josh Gottheimer and John Moolenaar introduced the TRACE Act on Dec. 9, which would require platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models built by foreign adversaries, such as Alibaba's Qwen. Chamath Palihapitiya said on the All-In podcast that a bill restricting open models would 'crater the stock market.' Former White House AI czar David Sacks said an outright ban won't pass but expects a new regulator with know-your-customer checks for open models. Nvidia, which agreed to buy Hugging Face for about $11.9 billion, and Meta, which releases open models, are cited as having the most to lose. Nvidia's revenue from AI clouds, industrial and enterprise buyers rose 195% in the quarter ended Oct. 25.",
-      "category": "policy",
-      "url": "https://tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?.tsrc=rss&ref=yahoofinance&tlnk=yf-261213-4gh8fjqm",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-14T00:21:19Z",
-      "score": 1.8362,
-      "image": "img/abc2edad0d66.jpg"
-    },
-    {
-      "id": "097f61e9d40c",
-      "title": "Developer Boots Qwen3.5-9B from a 16 GB USB Stick on RTX 3090 Without an OS or CUDA",
-      "summary": "Developer Alexey Fateev demonstrated Alibaba's Qwen3.5-9B model running at 105.4 tokens per second on an NVIDIA RTX 3090, booted from a bootable 16 GB USB drive with no Windows, Linux, or CUDA runtime. The open-source llm.asm project, written in assembly, boots through UEFI using a 704 KB executable, loads a compressed 5.3 GB model, and initializes the GPU with NVIDIA's R610 GPU firmware, bypassing the usual graphics driver. The demo supports a 64K-token context window. According to the project's GitHub documentation, earlier testing showed the larger Qwen4-35B-A3B running at around 150 tokens per second on a single RTX 3090. The project is experimental and released under the MIT license.",
-      "category": "deployment",
-      "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-13T22:53:33Z",
-      "score": 1.7852,
-      "image": "img/097f61e9d40c.jpg"
     }
   ]
 }

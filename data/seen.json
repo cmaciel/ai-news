@@ -5304,19 +5304,14 @@
     "reason_excluded": null,
     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
     "first_seen": "2026-12-13T22:16:51Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 7.410859002088877,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.3857775023348764,
     "sources": [
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "signal": ""
-      },
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50899404",
-        "signal": "602 pts"
+        "signal": "910 pts"
       }
     ],
     "urls": [
@@ -5735,14 +5730,14 @@
     "reason_excluded": "Consumer complaint about GitHub Sponsors payout delays; it concerns a developer funding platform, not AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://tadhglewis.dev/github-sponsors-not-paid",
     "first_seen": "2026-12-14T11:52:31Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 6.7086663151530415,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.594431837674897,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50888574",
-        "signal": "1712 pts"
+        "signal": "1762 pts"
       }
     ],
     "urls": [
@@ -5757,14 +5752,14 @@
     "reason_excluded": null,
     "url": "https://github.com/ds-kimi/keytremor",
     "first_seen": "2026-12-14T20:43:21Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 6.278857005858386,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.592031907921794,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50896804",
-        "signal": "327 pts"
+        "signal": "460 pts"
       }
     ],
     "urls": [
@@ -5780,14 +5775,14 @@
     "reason_excluded": "Personal reverse-engineering write-up about GTA Online loading times from 2021; it is a technical investigation of a game, not about AI models, architectures, optimization of AI, deployment or robotics.",
     "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70",
     "first_seen": "2026-12-14T18:00:33Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 6.153122063135966,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.331070542465995,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50893962",
-        "signal": "351 pts"
+        "signal": "412 pts"
       }
     ],
     "urls": [
@@ -5802,14 +5797,14 @@
     "reason_excluded": "Personal security post-mortem about a leaked API key and local secrets hygiene; it is not about AI models, architectures, optimization, deployment advances, or robotics, and reads as a personal anecdote rather than a newsworthy AI development.",
     "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
     "first_seen": "2026-12-14T19:14:50Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 6.106031038526986,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.482539982577032,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50895210",
-        "signal": "303 pts"
+        "signal": "423 pts"
       }
     ],
     "urls": [
@@ -5824,14 +5819,14 @@
     "reason_excluded": "Opinion/speculation tweet about AI scrutinizing humanities and social science papers with no new facts, releases, or measured findings.",
     "url": "https://twitter.com/paulg/status/2132515722815316160",
     "first_seen": "2026-12-14T18:25:33Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 5.944369435064869,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.533945898650136,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50894420",
-        "signal": "190 pts"
+        "signal": "327 pts"
       }
     ],
     "urls": [
@@ -5846,14 +5841,14 @@
     "reason_excluded": null,
     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
     "first_seen": "2026-12-14T10:40:24Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 5.739865678414703,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.9383709851166726,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50888073",
-        "signal": "530 pts"
+        "signal": "547 pts"
       }
     ],
     "urls": [
@@ -5869,14 +5864,14 @@
     "reason_excluded": null,
     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
     "first_seen": "2026-12-15T00:05:28Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 5.674349507199556,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.216444312176484,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50899093",
-        "signal": "105 pts"
+        "signal": "147 pts"
       }
     ],
     "urls": [
@@ -5892,14 +5887,14 @@
     "reason_excluded": "The fetched page is only GitHub navigation and an embedded PDF viewer with no paper text. The item is a number theory preprint (Beal's conjecture) and the text gives no sign that it is about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
     "first_seen": "2026-12-15T08:37:12Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 5.201373510214793,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.148477619935919,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50902382",
-        "signal": "41 pts"
+        "signal": "167 pts"
       }
     ],
     "urls": [
@@ -5914,14 +5909,14 @@
     "reason_excluded": null,
     "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
     "first_seen": "2026-12-14T14:04:36Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 5.117228530754331,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.5562257483136577,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50890140",
-        "signal": "228 pts"
+        "signal": "248 pts"
       }
     ],
     "urls": [
@@ -5937,14 +5932,14 @@
     "reason_excluded": null,
     "url": "https://github.com/gradiated/grad",
     "first_seen": "2026-12-14T17:25:06Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.961095981472366,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.5137567017759284,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50893397",
-        "signal": "192 pts"
+        "signal": "222 pts"
       }
     ],
     "urls": [
@@ -5960,9 +5955,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
     "first_seen": "2026-12-15T07:03:53Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.738326078295413,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.2302159105050308,
     "sources": [
       {
         "name": "Latent Space",
@@ -5983,14 +5978,14 @@
     "reason_excluded": "Tutorial-style explainer and calculator guide on estimating LLM inference memory; it is a how-to and educational material, not a new model, release, or measured finding.",
     "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
     "first_seen": "2026-12-14T16:01:18Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.452635639598041,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.2785038468174816,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50891904",
-        "signal": "118 pts"
+        "signal": "157 pts"
       }
     ],
     "urls": [
@@ -6005,14 +6000,14 @@
     "reason_excluded": null,
     "url": "https://news.ycombinator.com/item?id=50891739",
     "first_seen": "2026-12-14T15:50:47Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.344675776577399,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.0523001725646024,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50891739",
-        "signal": "71 pts"
+        "signal": "82 pts"
       }
     ],
     "urls": [
@@ -6028,14 +6023,14 @@
     "reason_excluded": "Programming language project announcement about a general-purpose systems language, not about AI models, architectures, optimization, deployment or robotics; it is a language compiler showcase with product-style promotion.",
     "url": "https://bbodi.github.io/pomarlang",
     "first_seen": "2026-12-14T15:18:16Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.333921000077648,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.026877845823422,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50891170",
-        "signal": "58 pts"
+        "signal": "64 pts"
       }
     ],
     "urls": [
@@ -6427,10 +6422,15 @@
     "reason_excluded": "Sponsored content (\"brought to you by TARSBOT\") that is primarily promotional, presenting company claims and vision about its own foundation model and deployment plans without independently verified new information.",
     "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
     "first_seen": "2026-12-15T09:00:02Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.442788272443317,
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.017598060504617,
     "sources": [
+      {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+        "signal": ""
+      },
       {
         "name": "IEEE Spectrum AI",
         "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
@@ -6644,5 +6644,920 @@
     "urls": [
       "https://openai.com/index/norad-tracks-santa-2026"
     ]
+  },
+  "9a14ba09816f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Ask HN discussion about whether AI use erodes learning and coding skills; opinion/discussion with no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=50906074",
+    "first_seen": "2026-12-15T15:26:14Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 11.325801824604937,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "signal": "595 pts"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50906074",
+      "https://simonwillison.net/2026/Dec/15/hn-50906511"
+    ]
+  },
+  "f5e94a339d7a": {
+    "include": true,
+    "category": "other",
+    "title": "Researcher releases unpatched iOS 15-27.3 sandbox escape after Apple gives no response",
+    "summary": "A security researcher published Hotd0g, a sandbox escape affecting iOS 15.0 through 27.3 (RC) that remains unpatched and is described as a zero-day. The exploit abuses siriactionsd, a mobile-privileged process that handles Shortcuts and exposes an XPC interface. Its resolveBookmarkData method lacks the allowFileBookmarksAccess check used by sibling methods, letting callers resolve bookmarks and obtain sandbox extensions. The blob integrity check also fails to validate provider and item fields, so the attacker can swap them. Chained with a path traversal in PhotosFileProvider, the exploit can read and write under /private/var/mobile/Containers, Media and Library, excluding Keychain, TCC and live Health data.",
+    "reason_excluded": null,
+    "url": "https://github.com/lostfnm/hotd0g",
+    "first_seen": "2026-12-15T16:03:32Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 8.492399143614069,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50906571",
+        "signal": "1974 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/lostfnm/hotd0g"
+    ],
+    "image": "img/f5e94a339d7a.jpg"
+  },
+  "99279744a8b4": {
+    "include": true,
+    "category": "policy",
+    "title": "Open letter urges Congress to protect open-source and open-weight AI from TRACE Act",
+    "summary": "An open letter and public petition calls on the U.S. Congress to protect open-source and open-weight AI. It objects to a group of pending measures, including the TRACE Act (H.R. 11301), which would require online platforms to collect personal identifying information from users uploading or downloading designated foreign-origin AI models. The letter argues this raises First Amendment concerns, citing court precedents on code as expression and the right to receive information. It also cites benefits of open models for consumers, researchers, students and small businesses, and urges Congress to reject the TRACE Act in its current form while ensuring proportionate, evidence-based regulation.",
+    "reason_excluded": null,
+    "url": "https://openintelligence.foundation/protect-open-models",
+    "first_seen": "2026-12-16T00:36:57Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 8.253832811466653,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50913048",
+        "signal": "593 pts"
+      }
+    ],
+    "urls": [
+      "https://openintelligence.foundation/protect-open-models"
+    ],
+    "image": null
+  },
+  "7ee7c86e8640": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Community discussion about Hacker News site slowdowns and bot traffic; not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://news.ycombinator.com/item?id=50910683",
+    "first_seen": "2026-12-15T21:02:43Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 6.654658951369909,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50910683",
+        "signal": "234 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50910683"
+    ]
+  },
+  "ee80c8b267d0": {
+    "include": true,
+    "category": "policy",
+    "title": "Go Project Says Human Review Must Stay as LLM Contributions Surge",
+    "summary": "The Go blog reports that LLM-generated code has become far more capable since early 2026, and that the Go project is seeing a flood of AI-assisted contributions. Total change lists have more than doubled over three months compared with the same period last year, and casual contributions have tripled while their landing rate fell to about 30%. The post argues that because Go may be used in security, banking, healthcare and industrial control software, human review remains essential. It also warns that unreviewed machine output placed on maintainers breaks the open-source social contract, and that contributors must review and stand behind their own submissions.",
+    "reason_excluded": null,
+    "url": "https://go.dev/blog/llm-era",
+    "first_seen": "2026-12-15T14:53:47Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 6.303771397986289,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50905666",
+        "signal": "380 pts"
+      }
+    ],
+    "urls": [
+      "https://go.dev/blog/llm-era"
+    ],
+    "image": "img/ee80c8b267d0.jpg"
+  },
+  "1137d186a2f0": {
+    "include": true,
+    "category": "optimization",
+    "title": "ilogs: LLM-based lossless text compression 26x faster than paq8px",
+    "summary": "Voyage AI built ilogs, a lossless text compressor that co-optimizes a small language model with a compression engine, using model pruning and speculative unzipping. On a mix of agent coding logs and Wikipedia, it reports a 26x speedup and 1.4x better compression than the best baseline, paq8px -8. The authors say the zipped output is byte-identical across devices, tested between an H100 and an M5 Max laptop, with checks for guaranteed lossless compression. The model is a pruned and healed version of Qwen3-0.6B-Base. The authors note that ilogs remains much slower than classical tools like gzip, so it suits cases where high compression ratios justify the compute cost.",
+    "reason_excluded": null,
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+    "first_seen": "2026-12-16T01:42:12Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.686395223766086,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50913660",
+        "signal": "83 pts"
+      }
+    ],
+    "urls": [
+      "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms"
+    ],
+    "image": "img/1137d186a2f0.jpg"
+  },
+  "cb6abc3bd12f": {
+    "include": true,
+    "category": "model_release",
+    "title": "ChatGPT merges Chat and Work, unifies usage limits with Codex, and rolls out GPT-6.3 Astra",
+    "summary": "OpenAI's ChatGPT release notes describe several updates. The separate Chat and Work tabs were removed, so users can handle quick questions and larger projects in one conversation, with automatic switching to higher reasoning for complex tasks. ChatGPT and Codex now share one usage allowance, while Instant text chats remain unlimited. GPT-6.3 Astra was rolled out with gains in coding, visual design and analysis, along with video and audio understanding in Work and Codex. Other notes cover a Skydive feature for Mac that can guide or perform actions on the screen, email for personal assistant 'dots' on ChatGPT Plus, and updated Read Aloud voices.",
+    "reason_excluded": null,
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "first_seen": "2026-12-15T16:30:49Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.663163627270812,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50906936",
+        "signal": "146 pts"
+      }
+    ],
+    "urls": [
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    ],
+    "image": "img/cb6abc3bd12f.jpg"
+  },
+  "fb3a44555b3f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Project README and setup documentation for a Ruby implementation in Zig; it is a software project and build guide rather than an AI model, architecture, optimization, or deployment news item.",
+    "url": "https://github.com/tenderlove/zruby",
+    "first_seen": "2026-12-15T15:31:05Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.554971730880991,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50906148",
+        "signal": "229 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/tenderlove/zruby"
+    ]
+  },
+  "9a048984816e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not AI-related: this is a general-purpose C++ memory allocator README, and most of it is installation and usage instructions, which the digest excludes.",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "first_seen": "2026-12-15T17:26:23Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.546835221090028,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50907779",
+        "signal": "159 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/rfgplk/fibmalloc"
+    ]
+  },
+  "e61b92195f94": {
+    "include": true,
+    "category": "deployment",
+    "title": "Dedalus Machines: sleeping, live-resizing VMs with object-storage-backed disks",
+    "summary": "Dedalus Machines (DMs) is a Show HN project offering a cloud compute primitive that sleeps when idle, wakes in milliseconds with files intact, and resizes CPU, RAM and storage live without rebooting. Each DM is a real VM with its own kernel, root access, Docker and /dev/kvm. The design separates compute from storage: writes land in a local journal and are checkpointed to object storage, using a POSIX filesystem called dedalusfs backed by S3, or a plain block device. The author says a host failure lets the DM restart on a new host from its last committed state, and that the box can move across availability zones, regions or clouds. The post criticizes existing AWS options such as Lambda, EC2, EBS and Fargate for fixed sizing, slow boots and billing for unused disk space.",
+    "reason_excluded": null,
+    "url": "https://news.ycombinator.com/item?id=50905886",
+    "first_seen": "2026-12-15T15:10:39Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.090393363194841,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50905886",
+        "signal": "113 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50905886"
+    ],
+    "image": null
+  },
+  "4b48bce299a4": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion piece about the difference between skilled programmers and 'vibecoders' using AI; contains no new model, deployment, optimization or robotics news, only personal commentary on AI-assisted coding practice.",
+    "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder",
+    "first_seen": "2026-12-15T15:02:28Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.0827149985205775,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50905789",
+        "signal": "74 pts"
+      }
+    ],
+    "urls": [
+      "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder"
+    ]
+  },
+  "45b3c68fe986": {
+    "include": true,
+    "category": "deployment",
+    "title": "AMDA: Open-Source Rust Runtime Runs Unmodified CUDA Binaries on AMD GPUs Without ROCm",
+    "summary": "AMDA is a 10.04 MiB, std-only Rust GPU runtime that runs unmodified CUDA binaries on AMD GPUs without ROCm, nvcc, or external crates. It talks directly to Linux /dev/kfd and provides drop-in CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL and NVML shims across CDNA and RDNA GPUs. The project reports Qwen2.5-0.5B decode at 1,007.3 tok/s on an MI300X, 1.28× stock ROCm on llama.cpp, and BF16 GEMM at 834.1 TFLOP/s on MI325X, about 1.01× hipBLASLt. These are self-reported benchmarks from the project's own documentation. The runtime aims to offer a lighter alternative to the HIP, CLR and ROCr stack for running CUDA-targeted software on AMD hardware.",
+    "reason_excluded": null,
+    "url": "https://github.com/cleett/amda",
+    "first_seen": "2026-12-15T15:21:50Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 5.065385273973255,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50906026",
+        "signal": "138 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/cleett/amda"
+    ],
+    "image": "img/45b3c68fe986.jpg"
+  },
+  "532c9cd43711": {
+    "include": true,
+    "category": "research_trend",
+    "title": "GPT-6.3 Astra Reassembles Four Cross-Cut Shredded Documents From One Overhead Scan",
+    "summary": "A Latent Space AI news roundup opens with a shredded-document demo: Thijs Simonian says GPT-6.3 Astra reassembled four cross-cut shredded documents (a W-9, a Social Security card, an invoice and a dog photo) from one overhead scan in 20 minutes, without being told what was shredded. The piece compares this to DARPA's 2011 Shredder Challenge, which took 33 days and nearly 600 person-hours, and traces computer vision jigsaw research back to 1964. It also cites ShredBench, an ACL 2026 benchmark of 756 documents where multimodal LLMs degrade as fragmentation rises. The issue additionally covers Gemini Decision 2, NVIDIA's open-weight Nemotron 3.5 Decision, and Amazon's Ora robotics action model.",
+    "reason_excluded": null,
+    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+    "first_seen": "2026-12-16T05:10:37Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.944617744222162,
+    "sources": [
+      {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123"
+    ],
+    "image": "img/532c9cd43711.jpg"
+  },
+  "4ff0dc14799f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal link blog post about a developer's own Datasette plugin demo using Fly Sprites sandboxing; it is tutorial-like, a product demo with sponsorship context, and offers no substantive AI model, architecture, optimization, or deployment news beyond a passing product update.",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+    "first_seen": "2026-12-15T23:54:07Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.46707728961678,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent"
+    ]
+  },
+  "cc4c4d38c43b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release note for a niche software package with only a one-line description and no substantive details about AI models, architectures, optimization, deployment or robotics; content is essentially a site page stub.",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+    "first_seen": "2026-12-15T22:50:58Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.377463366648595,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "signal": ""
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites"
+    ]
+  },
+  "1e933dd5a3b7": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release note for a Datasette plugin for storing secrets like API keys; it is general software tooling, not about AI models, architectures, optimization, deployment of AI, or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+    "first_seen": "2026-12-15T22:27:05Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.344041863856887,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/15/datasette-secrets"
+    ]
+  },
+  "54640eda3720": {
+    "include": true,
+    "category": "deployment",
+    "title": "Harbor Becomes a Standard Platform for AI Agent Evals, Backed by $60M Seed Round",
+    "summary": "Latent Space interviews Alex Shaw, cofounder of Manifest, the company behind Harbor, an open framework for running AI agent evaluations. Harbor grew out of the team behind Terminal-Bench and extends from single model calls and SWE-bench-style patches to full computer environments where agents work in isolated sandboxes checked by verifiers. The episode covers running hundreds of trials in parallel, testing graders by asking agents to cheat, and building rubrics for subjective tasks. Since recording, Manifest announced a $60M seed round and opened Harbor Hub to everyone. The article says Harbor's estimated usage reached 500 trillion tokens a week at recording and passed 600 trillion by launch.",
+    "reason_excluded": null,
+    "url": "https://latent.space/p/harbor",
+    "first_seen": "2026-12-15T21:51:03Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 4.294100354405904,
+    "sources": [
+      {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/harbor/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://latent.space/p/harbor"
+    ],
+    "image": "img/54640eda3720.jpg"
+  },
+  "b42192e280e6": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and speculative geopolitical commentary about 'technofeudalism' with no concrete AI model, architecture, optimization, deployment, robotics, or new factual information.",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html",
+    "first_seen": "2026-12-15T15:56:14Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.981039214970265,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50906472",
+        "signal": "49 pts"
+      }
+    ],
+    "urls": [
+      "https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html"
+    ]
+  },
+  "3c1ab42e2e54": {
+    "include": true,
+    "category": "policy",
+    "title": "Anthropic, OpenAI and Meta disrupt Russian deceptive recruitment operation using Claude",
+    "summary": "Anthropic, OpenAI and Meta each detected and disrupted activity on their services tied to a deceptive operation recruiting foreign nationals into Russia's armed forces for its war against Ukraine. Anthropic found at least 12 accounts linked to a team of at least 52 people working for a Moscow software company used as a front. The operation targeted economically vulnerable job seekers in countries such as Zimbabwe, the Democratic Republic of Congo and Ecuador, offering noncombat jobs with deceptive pay promises while recruits were meant to become frontline soldiers. Claude was used for back-office work, including recruit tracking software, recruiter scripts, travel routing and a monitoring app. The companies banned accounts and shared indicators with other platforms.",
+    "reason_excluded": null,
+    "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "first_seen": "2026-12-15T17:29:55Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.856366064466343,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50907830",
+        "signal": "43 pts"
+      }
+    ],
+    "urls": [
+      "https://anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    ],
+    "image": "img/3c1ab42e2e54.jpg"
+  },
+  "714dc2c9fa2f": {
+    "include": true,
+    "category": "architecture",
+    "title": "HarnessKG Evolves Hypergraph Memory to Improve LLM Context Engineering",
+    "summary": "HarnessKG is a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. An evolutionary loop modifies memory candidates, has the model evaluate them on validation data, and keeps changes only when there is empirical evidence of improvement. Across medical, chemical, and legal benchmarks, it improves accuracy over prompting the frozen model without memory, reports the highest observed accuracy among the retrieval methods evaluated, and the highest average among harness optimization methods under a shared protocol. Selected hypergraphs also raise a second frozen model's average accuracy when transferred unchanged.",
+    "reason_excluded": null,
+    "url": "https://arxiv.org/abs/2612.19018",
+    "first_seen": "2026-12-15T15:44:26Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.5748017716037532,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50906326",
+        "signal": "53 pts"
+      }
+    ],
+    "urls": [
+      "https://arxiv.org/abs/2612.19018"
+    ],
+    "image": "img/714dc2c9fa2f.jpg"
+  },
+  "cb4355d7a4e3": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Hugging Face download counts slow as resolve_revision caching change and local model formats rise",
+    "summary": "Interconnects analyzes why Hugging Face download counts have declined for popular open models. The main cause is a tooling change: Transformers and vLLM now pass a resolve_revision flag, so loading a cached model no longer counts as a download. Automated CI/CD traffic made this a meaningful drop, with the author reporting a 40-50% reduction per period in downloads for some popular models, and the change reached vLLM on August 10 and Transformers on September 30. A smaller factor is a Hugging Face web traffic cap that throttles heavy users. Meanwhile, downloads of local formats such as GGUF, MLX, AWQ, GPTQ, ONNX and LiteRT have surged, and the author expects December to set a record. The author says overall open model usage is still growing.",
+    "reason_excluded": null,
+    "url": "https://interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "first_seen": "2026-12-15T12:02:51Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.555471995473659,
+    "sources": [
+      {
+        "name": "Interconnects",
+        "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://interconnects.ai/p/can-you-trust-hugging-face-downloads"
+    ],
+    "image": "img/cb4355d7a4e3.jpg"
+  },
+  "bdbfca8fc4df": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion-style stock comparison and buy recommendation (Nvidia vs. Micron valuation and growth) with no new AI model, architecture, deployment, or robotics development; it is investment commentary.",
+    "url": "https://fool.com/investing/2026/12/16/nvidia-vs-micron-which-artificial-intelligence-ai-stock-is-the-better-buy-right-now?.tsrc=rss",
+    "first_seen": "2026-12-16T05:20:02Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.471707468816837,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/16/nvidia-vs-micron-which-artificial-intelligence-ai-stock-is-the-better-buy-right-now/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/16/nvidia-vs-micron-which-artificial-intelligence-ai-stock-is-the-better-buy-right-now?.tsrc=rss"
+    ]
+  },
+  "8361e6d14d4a": {
+    "include": true,
+    "category": "industry",
+    "title": "Nvidia halts China shipments of several AI chips, opening market to Huawei and local rivals",
+    "summary": "Nvidia has halted China shipments of four AI chips that US rules still permit it to sell, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to Reuters sources. The company also cancelled small December deliveries of the RTX Pro 5500 and dropped plans for rack systems linking 256 cards. The move reverses a strategy since 2022 of designing cut-down chips to stay within US limits. Nvidia's China and Hong Kong revenue had reached $11.05bn in the quarter to October 25, nearly four times a year earlier. IDC data shows Huawei held 28% of China's data-centre AI accelerator market in the first half of 2026, against Nvidia's 34%. Chinese suppliers are not yet a like-for-like replacement for Nvidia's GPUs.",
+    "reason_excluded": null,
+    "url": "https://intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals?.tsrc=rss",
+    "first_seen": "2026-12-16T04:21:26Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.4070326184648927,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals?.tsrc=rss"
+    ],
+    "image": "img/8361e6d14d4a.jpg"
+  },
+  "68f80353e977": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "General stock market futures commentary; the article does not substantively cover AI models, architectures, deployment, or robotics, and only mentions Nvidia and Anthropic stock moves without new AI information.",
+    "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
+    "first_seen": "2026-12-16T04:09:47Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.3943191990608503,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss"
+    ]
+  },
+  "c237ca979fa3": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "General market news about Asian stock moves and Fed policy; AI is mentioned only as a sentiment factor and the article contains no new AI model, architecture, optimization, deployment or robotics information.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html?.tsrc=rss",
+    "first_seen": "2026-12-16T04:03:12Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.387155924938453,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html?.tsrc=rss"
+    ]
+  },
+  "6a9c41ed490e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Video interview blurb about investment outlook for AI infrastructure in Asia; it provides no concrete new facts, figures, or releases about models, architectures, optimization, deployment or robotics, so it is mostly investment commentary.",
+    "url": "https://bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video",
+    "first_seen": "2026-12-16T02:12:06Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.2685238320598535,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video"
+    ]
+  },
+  "d65ed34dfd54": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article is a brief opinion-style business piece about a Japanese news aggregator's valuation cut; it gives no concrete AI model, architecture, optimization, deployment or robotics details, only vague framing.",
+    "url": "https://bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai",
+    "first_seen": "2026-12-16T01:47:39Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.2429792032042073,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai"
+    ]
+  },
+  "d182020c8857": {
+    "include": true,
+    "category": "industry",
+    "title": "ARK Simulations Rank SpaceX Ahead of OpenAI, Anthropic, Google in 80 of 81 Runs",
+    "summary": "Cathie Wood's ARK Investment Management ran 81 quarter-by-quarter simulations of the frontier AI race through 2036 and found SpaceX overtook OpenAI, Anthropic and Google in 80 of them, projecting nearly $42 trillion in annual AI software sales for SpaceX by 2036. The model has SpaceX's share of computing capacity rising from 24% in 2028 to 86% in 2036. ARK estimated the four companies' combined AI software sales at $11.8 trillion in 2031. ARK stressed that the firms are modeled actors, not company forecasts. SpaceX's Super Intelligence division reported $7.56 billion in third-quarter revenue, up 830% year-over-year.",
+    "reason_excluded": null,
+    "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+    "first_seen": "2026-12-16T01:46:39Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.2419386933621714,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss"
+    ],
+    "image": "img/d182020c8857.jpg"
+  },
+  "ae32fbd774cb": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google DeepMind Launches Lyria 4, a Music Model Built for Studio Co-Production",
+    "summary": "Google DeepMind introduced Lyria 4, its newest music generation model, designed to work as a studio collaborator rather than a one-shot clip generator. Lyria 4 analyzes audio into timestamped sections, plans a structured song outline with BPM, instrumentation, styling and lyrics before generating audio, and supports tracks from 45 seconds to five minutes at 48kHz. Users can upload their own recordings as anchors, edit specific sections or stems, swap genres, and translate lyrics across six languages while keeping the singer's timbre. It rolls out in Google Flow Music, the Gemini API, Google AI Studio and the Gemini app for eligible Google AI Ultra subscribers, with private preview in Gemini for business and YouTube Dream Track integration. Outputs carry an imperceptible SynthID audio watermark.",
+    "reason_excluded": null,
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "first_seen": "2026-12-15T18:01:30Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.191323068117802,
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+    ],
+    "image": "img/ae32fbd774cb.jpg"
+  },
+  "3234257a61f6": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion essay on the limits of AI advice and human judgement. It reports no new model, architecture, optimization, deployment, or robotics development, and offers no measured findings.",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "first_seen": "2026-12-15T18:00:00Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.1897872873655997,
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://openai.com/index/the-judgement-bubble"
+    ]
+  },
+  "4474ad40f155": {
+    "include": true,
+    "category": "research_trend",
+    "title": "OpenAI Shows AI Can Make Hard-to-Exploit Vulnerabilities Reliably Exploitable",
+    "summary": "OpenAI describes dynamic weird machine programming, a technique in which a model customizes its exploit payload against a live target based on runtime state, such as disclosed heap memory contents. In tests against an NGINX HTTP/2 vulnerability, GPT-6 Cyber achieved code execution in every trial, where a conventional exploit consistently failed. OpenAI argues that this can change the real-world exploitability of bugs, so defenders should incorporate AI-assisted testing into vulnerability triage and revise CVSS scores where evidence shows higher exploitability. The work followed a discovery by Ikotas Labs, a Japanese security research firm, that used Codex to find the NGINX bug.",
+    "reason_excluded": null,
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "first_seen": "2026-12-15T18:00:00Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.1897872873655997,
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://openai.com/index/dynamic-weird-machine-programming"
+    ],
+    "image": "img/4474ad40f155.jpg"
+  },
+  "175c6ba53705": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Google DeepMind reports Gemini agents aiding quantum physics, AlphaFold and enzyme design research",
+    "summary": "Google DeepMind shared case studies of scientists using Gemini models in its Google Antigravity agent platform across quantum computing, protein structure prediction and enzyme engineering. Stanford physicist Patrick Hayden, working with Gemini, established an explicit family of 3D local quantum models that resist thermal noise and small imperfections, with the proof formally verified in Lean 4. On 15 CASP17 targets, Gemini lifted average TM-score with AlphaFold 3 from 0.66 to 0.84, doubling near-experimental predictions from 5 to 10. In enzyme work, more than 800 enzymes were designed and tested, with the best esterase increasing speed 1.6x. The company said more than 10,000 researchers are in a free access pilot.",
+    "reason_excluded": null,
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "first_seen": "2026-12-15T17:53:30Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.1831407732797015,
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
+    ],
+    "image": "img/175c6ba53705.jpg"
+  },
+  "9887f7bc44ec": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Single unverified anecdotal tweet about a model named GPT 6.3 Astra; it gives no model details, method, or evaluation, so it adds no verifiable new information.",
+    "url": "https://twitter.com/thijs/status/2132926162313920640",
+    "first_seen": "2026-12-15T21:15:27Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.1647696313600853,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50910824",
+        "signal": "23 pts"
+      }
+    ],
+    "urls": [
+      "https://twitter.com/thijs/status/2132926162313920640"
+    ]
+  },
+  "85eb739d3d01": {
+    "include": true,
+    "category": "policy",
+    "title": "Japan Chip Equipment Stocks Threatened by Possible US Export Curbs on China",
+    "summary": "Japanese semiconductor equipment stocks, which had begun a nascent recovery, face a new threat from the prospect of tighter US export controls on China. The article says the risk is prompting investors to become more selective and is dimming prospects for a broad-based rally in AI-related shares. The source article is brief and provides no further figures, company names or details on the specific measure beyond its reference to the Match Act.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs",
+    "first_seen": "2026-12-15T23:50:10Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.122993009230566,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs"
+    ],
+    "image": null
+  },
+  "6e041aacb596": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article is a corporate cyberattack and outage story at an insurer; it reports AI-driven attacks only as an unverified attribution and is not about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+    "first_seen": "2026-12-15T23:48:41Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.1215068062792284,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+    ]
+  },
+  "8d295b7ed0b6": {
+    "include": true,
+    "category": "industry",
+    "title": "Goodfire, an AI interpretability startup, raises $200M Series C at $2.1B valuation",
+    "summary": "Goodfire, an AI safety startup founded in June 2024 that helps AI labs interpret how their models behave, raised $200 million in a Series C round led by NEA. Investors valued the company at $2.1 billion, according to Semafor. The company embeds inside labs to audit model composition and behavior, aiming to explain why models act as they do and to improve alignment. In November, Goodfire was one of several auditors hired by OpenAI for its new safety procedures, alongside Apollo Research, METR, and Transluce. Other investors include Battery Ventures, Sound Ventures, Lightspeed, and Salesforce. CEO Eric Ho said solving interpretability would allow monitoring models through internal signals and debugging misalignment during training.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+    "first_seen": "2026-12-15T23:35:00Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.1078303129550298,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+    ],
+    "image": "img/8d295b7ed0b6.jpg"
+  },
+  "6a475f4fd9b0": {
+    "include": true,
+    "category": "deployment",
+    "title": "AMD and Sabi to Show Thought-to-Text EEG Beanie with Ryzen AI MAX at CES 2027",
+    "summary": "AMD is partnering with brain-computer interface startup Sabi to convert EEG brain signals into embeddings that a large language model can read, enabling users to turn thoughts into text. The Sabi Cap uses custom neuroimaging sensors with a one-millimeter footprint and is designed to resemble a beanie for everyday use. The companies will jointly unveil the partnership at CES 2027 in January. The setup runs local AI inference on an AMD Ryzen AI MAX 400 Series chip, which the article says supports user privacy. Sabi decodes with its open-weight model Sabi Noema, based on Alibaba's Qwen. The article also compares the work with Meta's Brain2Qwerty v2 decoder and non-invasive and implant-based BCI hardware.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/amd-is-teaming-up-with-startup-sabi-on-a-thought-to-text-beanie-and-both-companies-will-show-it-together-at-ces-2027-in-january",
+    "first_seen": "2026-12-15T22:26:05Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.0398536546505195,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/amd-is-teaming-up-with-startup-sabi-on-a-thought-to-text-beanie-and-both-companies-will-show-it-together-at-ces-2027-in-january/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/amd-is-teaming-up-with-startup-sabi-on-a-thought-to-text-beanie-and-both-companies-will-show-it-together-at-ces-2027-in-january"
+    ],
+    "image": "img/6a475f4fd9b0.jpg"
+  },
+  "8e060ef90f72": {
+    "include": true,
+    "category": "industry",
+    "title": "LSEG CEO Says Data, Not AI Models, Is the Long-Term Opportunity",
+    "summary": "LSEG CEO David Schwimmer told Bloomberg that the financial data company's long-term AI opportunity lies in its data rather than in building or owning AI models, which he described as increasingly commoditized. He said models depend on reliable, high-quality data, and that LSEG is investing in making its datasets structured and AI-ready. The company plans to make this data available to model companies and cloud providers through its \"LSEG Everywhere\" approach. The interview also covered the company's Octus and Reflexivity deals, according to the headline.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
+    "first_seen": "2026-12-15T22:10:54Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.025078435743128,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video"
+    ],
+    "image": null
+  },
+  "174d15656c2d": {
+    "include": true,
+    "category": "deployment",
+    "title": "DeskDive: 16 MB open-source Rust desktop-control agent with sub-10 ms emergency stop",
+    "summary": "DeskDive is an open-source desktop automation tool written in native Rust, compiling to a 16.3 MB binary without Electron or Chromium. The project reports millisecond local operations, including 5.74 ms p50 for 1080p capture, 10.74 ms for emergency stop, and about 49 ms per step for full desktop control loops, roughly 20 actions per second. It works with models from DeepSeek, Gemini, Ollama, local CUDA workers, or any OpenAI-compatible endpoint, and exposes an MCP stdio server for coding agents such as Claude Code, Codex, Cursor, and OpenCode. Destructive clicks require a local Confirm button that MCP calls cannot bypass. Testing is primarily on Linux X11, while Wayland input control is still in development.",
+    "reason_excluded": null,
+    "url": "https://github.com/lymvista/DeskDive",
+    "first_seen": "2026-12-15T14:07:37Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.015292164471449,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50905062",
+        "signal": "23 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/lymvista/DeskDive"
+    ],
+    "image": "img/174d15656c2d.jpg"
+  },
+  "69595733d577": {
+    "include": true,
+    "category": "deployment",
+    "title": "Google makes Gemini's Mac computer use feature free for personal accounts",
+    "summary": "Google is now offering Gemini's computer use feature free in the macOS Gemini app, letting it handle repetitive desktop tasks in a background window with a live preview. The feature first launched last month for AI Plus, Pro, and Ultra subscribers and is now available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. The update also adds chat file creation, live Google Docs and Sheets editing, and direct connections to Apple Mail, Notes, Reminders, Calendar, and Messages. The article notes OpenAI announced a competing computer-use update for ChatGPT's macOS app the day before.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "first_seen": "2026-12-15T21:45:14Z",
+    "last_seen": "2026-12-16T05:45:19Z",
+    "scored_at": "2026-12-16T05:45:19Z",
+    "score": 3.000264793253617,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    ],
+    "image": "img/69595733d577.jpg"
   }
 }
