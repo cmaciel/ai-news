@@ -5864,14 +5864,14 @@
     "reason_excluded": null,
     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
     "first_seen": "2026-12-15T00:05:28Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 4.216444312176484,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.1657498812205147,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50899093",
-        "signal": "147 pts"
+        "signal": "152 pts"
       }
     ],
     "urls": [
@@ -5887,14 +5887,14 @@
     "reason_excluded": "The fetched page is only GitHub navigation and an embedded PDF viewer with no paper text. The item is a number theory preprint (Beal's conjecture) and the text gives no sign that it is about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
     "first_seen": "2026-12-15T08:37:12Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.148477619935919,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.8733143566208184,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50902382",
-        "signal": "167 pts"
+        "signal": "171 pts"
       }
     ],
     "urls": [
@@ -6653,14 +6653,14 @@
     "reason_excluded": "Ask HN discussion about whether AI use erodes learning and coding skills; opinion/discussion with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=50906074",
     "first_seen": "2026-12-15T15:26:14Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 11.325801824604937,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 8.526979673989874,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50906074",
-        "signal": "595 pts"
+        "signal": "650 pts"
       },
       {
         "name": "Simon Willison",
@@ -6681,14 +6681,14 @@
     "reason_excluded": null,
     "url": "https://github.com/lostfnm/hotd0g",
     "first_seen": "2026-12-15T16:03:32Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 8.492399143614069,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 6.5228971871940225,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50906571",
-        "signal": "1974 pts"
+        "signal": "2465 pts"
       }
     ],
     "urls": [
@@ -6704,14 +6704,14 @@
     "reason_excluded": null,
     "url": "https://openintelligence.foundation/protect-open-models",
     "first_seen": "2026-12-16T00:36:57Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 8.253832811466653,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 6.775409793408545,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50913048",
-        "signal": "593 pts"
+        "signal": "1139 pts"
       }
     ],
     "urls": [
@@ -6727,14 +6727,14 @@
     "reason_excluded": "Community discussion about Hacker News site slowdowns and bot traffic; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=50910683",
     "first_seen": "2026-12-15T21:02:43Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 6.654658951369909,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 5.120716557411902,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50910683",
-        "signal": "234 pts"
+        "signal": "280 pts"
       }
     ],
     "urls": [
@@ -6749,14 +6749,14 @@
     "reason_excluded": null,
     "url": "https://go.dev/blog/llm-era",
     "first_seen": "2026-12-15T14:53:47Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 6.303771397986289,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.972642204808038,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50905666",
-        "signal": "380 pts"
+        "signal": "507 pts"
       }
     ],
     "urls": [
@@ -6772,14 +6772,14 @@
     "reason_excluded": null,
     "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
     "first_seen": "2026-12-16T01:42:12Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.686395223766086,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 5.214694707483459,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50913660",
-        "signal": "83 pts"
+        "signal": "189 pts"
       }
     ],
     "urls": [
@@ -6795,14 +6795,14 @@
     "reason_excluded": null,
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "first_seen": "2026-12-15T16:30:49Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.663163627270812,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.28250459855893,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50906936",
-        "signal": "146 pts"
+        "signal": "155 pts"
       }
     ],
     "urls": [
@@ -6818,14 +6818,14 @@
     "reason_excluded": "Project README and setup documentation for a Ruby implementation in Zig; it is a software project and build guide rather than an AI model, architecture, optimization, or deployment news item.",
     "url": "https://github.com/tenderlove/zruby",
     "first_seen": "2026-12-15T15:31:05Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.554971730880991,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.340850598606532,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50906148",
-        "signal": "229 pts"
+        "signal": "292 pts"
       }
     ],
     "urls": [
@@ -6840,14 +6840,14 @@
     "reason_excluded": "Not AI-related: this is a general-purpose C++ memory allocator README, and most of it is installation and usage instructions, which the digest excludes.",
     "url": "https://github.com/rfgplk/fibmalloc",
     "first_seen": "2026-12-15T17:26:23Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.546835221090028,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.248088850306405,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50907779",
-        "signal": "159 pts"
+        "signal": "185 pts"
       }
     ],
     "urls": [
@@ -6862,14 +6862,14 @@
     "reason_excluded": null,
     "url": "https://news.ycombinator.com/item?id=50905886",
     "first_seen": "2026-12-15T15:10:39Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.090393363194841,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.89589117778795,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50905886",
-        "signal": "113 pts"
+        "signal": "127 pts"
       }
     ],
     "urls": [
@@ -6885,14 +6885,14 @@
     "reason_excluded": "Opinion piece about the difference between skilled programmers and 'vibecoders' using AI; contains no new model, deployment, optimization or robotics news, only personal commentary on AI-assisted coding practice.",
     "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder",
     "first_seen": "2026-12-15T15:02:28Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.0827149985205775,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.813774332648322,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50905789",
-        "signal": "74 pts"
+        "signal": "75 pts"
       }
     ],
     "urls": [
@@ -6907,14 +6907,14 @@
     "reason_excluded": null,
     "url": "https://github.com/cleett/amda",
     "first_seen": "2026-12-15T15:21:50Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 5.065385273973255,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.1317728980607775,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50906026",
-        "signal": "138 pts"
+        "signal": "190 pts"
       }
     ],
     "urls": [
@@ -6930,9 +6930,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
     "first_seen": "2026-12-16T05:10:37Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 4.944617744222162,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.6925005244314986,
     "sources": [
       {
         "name": "Latent Space",
@@ -6953,9 +6953,9 @@
     "reason_excluded": "Personal link blog post about a developer's own Datasette plugin demo using Fly Sprites sandboxing; it is tutorial-like, a product demo with sponsorship context, and offers no substantive AI model, architecture, optimization, or deployment news beyond a passing product update.",
     "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
     "first_seen": "2026-12-15T23:54:07Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 4.46707728961678,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.33588683450004,
     "sources": [
       {
         "name": "Simon Willison",
@@ -6975,9 +6975,9 @@
     "reason_excluded": "Release note for a niche software package with only a one-line description and no substantive details about AI models, architectures, optimization, deployment or robotics; content is essentially a site page stub.",
     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
     "first_seen": "2026-12-15T22:50:58Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 4.377463366648595,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.2689656942474805,
     "sources": [
       {
         "name": "Simon Willison",
@@ -7003,9 +7003,9 @@
     "reason_excluded": "Release note for a Datasette plugin for storing secrets like API keys; it is general software tooling, not about AI models, architectures, optimization, deployment of AI, or robotics.",
     "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
     "first_seen": "2026-12-15T22:27:05Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 4.344041863856887,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.244007462293175,
     "sources": [
       {
         "name": "Simon Willison",
@@ -7025,9 +7025,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/harbor",
     "first_seen": "2026-12-15T21:51:03Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 4.294100354405904,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.206712557130053,
     "sources": [
       {
         "name": "Latent Space",
@@ -7048,14 +7048,14 @@
     "reason_excluded": "Opinion and speculative geopolitical commentary about 'technofeudalism' with no concrete AI model, architecture, optimization, deployment, robotics, or new factual information.",
     "url": "https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html",
     "first_seen": "2026-12-15T15:56:14Z",
-    "last_seen": "2026-12-16T05:45:19Z",
-    "scored_at": "2026-12-16T05:45:19Z",
-    "score": 3.981039214970265,
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.3646662246527357,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50906472",
-        "signal": "49 pts"
+        "signal": "77 pts"
       }
     ],
     "urls": [
@@ -7559,5 +7559,1318 @@
       "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
     ],
     "image": "img/69595733d577.jpg"
+  },
+  "5e50b562eab3": {
+    "include": true,
+    "category": "policy",
+    "title": "Allstate says AI-driven cyberattacks forced rolling outages and disrupted customer service",
+    "summary": "Insurer Allstate told customers it has been attacked almost continuously over several weeks by artificial intelligence tools designed to break into or disable technology systems. To defend against these AI-driven cyberattacks, the company strengthened its cyber defenses, which required rolling outages of some operating systems, including ones supporting customer service. Allstate said it moved claims and customer service to backup plans, reversed late fees, and reinstated expired policies so customers would not be harmed. The company also said it will advocate for appropriate AI regulation and expects increased cybersecurity threats going forward.",
+    "reason_excluded": null,
+    "url": "https://allstate.com/serviceupdate",
+    "first_seen": "2026-12-16T16:22:03Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 7.819861135441648,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50921788",
+        "signal": "322 pts"
+      }
+    ],
+    "urls": [
+      "https://allstate.com/serviceupdate"
+    ],
+    "image": null
+  },
+  "07fc61cf5d9f": {
+    "include": true,
+    "category": "deployment",
+    "title": "Opensky: free open-source AI desktop agent for macOS, Windows and Linux",
+    "summary": "Opensky is a free, open-source AI desktop agent for macOS, Windows and Linux that users control by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Users can connect ChatGPT through Codex, stream the screen to Gemini Live, or run fully offline using Ollama and Whisper. It also supports OpenAI-compatible model servers, and the current release is version 0.8.0 with signed installers and SHA-256 checksums. The project is presented as an open alternative to OpenAI's Skydive desktop agent, with support for 74 languages. The article is largely setup and usage documentation, and it notes that Gemini Live and MiniCPM Live share the microphone and primary screen even when the user is silent.",
+    "reason_excluded": null,
+    "url": "https://github.com/saadkamal/opensky",
+    "first_seen": "2026-12-16T15:19:06Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 7.189132446938045,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50920909",
+        "signal": "314 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/saadkamal/opensky"
+    ],
+    "image": "img/07fc61cf5d9f.jpg"
+  },
+  "175c9f6fbaf8": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion thread on sentiment about AI and creative labor; it is opinion and debate with no new model, deployment, research or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=50922488",
+    "first_seen": "2026-12-16T17:10:35Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 6.830992599936857,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50922488",
+        "signal": "115 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50922488"
+    ]
+  },
+  "161021f55146": {
+    "include": true,
+    "category": "research_trend",
+    "title": "DeepSeek V4.1 Flash 1214 ties top models on Requesty coding benchmark at $0.13 per task",
+    "summary": "Requesty reports that DeepSeek V4.1 Flash 1214 solved 113 of 129 tasks on its Requesty Coding Benchmark, an 87.6% score that ties it for fourth of 36 models with Claude Sonnet 5.5 and GPT-6 Astra. The full run cost $14.86, about $0.13 per solved task, while the three models above it cost 7.7x to 30x more per solved task. Compared with the earlier 1017 version on the same tasks, 1214 gained 15 points, with most of the gain on hard xhard and xtreme tasks. The benchmark uses real changes from a Go backend, graded on hidden tests. The authors note only one run per model was done.",
+    "reason_excluded": null,
+    "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "first_seen": "2026-12-16T16:53:55Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 6.672010716078396,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50922254",
+        "signal": "175 pts"
+      }
+    ],
+    "urls": [
+      "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    ],
+    "image": "img/161021f55146.jpg"
+  },
+  "add62e83b1af": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is a number-theory preprint on elliptic curve discrete logarithms, not about AI models, architectures, optimization, deployment or robotics. Its mention of AI-generated authorship does not make the subject AI.",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "first_seen": "2026-12-16T03:48:24Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 5.683309389225846,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50914594",
+        "signal": "252 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+    ]
+  },
+  "c2d84007833d": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Sutherland verifies 60 further theorems from the Alpöge–Anon–Claude Lean proof source",
+    "summary": "Andrew Sutherland (MIT) published a verification page for further theorems proved in the Alpöge–Anonymous–Claude Lean source, beyond the 41 published statements. The repository's README lists 62 such theorems, which were not announced by the authors as results. For 60 of them, Sutherland wrote Mathlib-only statements, challenge files left unproved, and bridge files linking them to the source. All 60 were checked with eight tools, including Lean's default and paranoid kernels, nanoda, con-leche, con-ron and lake comparator, and all 480 checks reportedly pass. Some nanoda runs needed a single thread to avoid stack overflows. The checks cover formal verification of number-theory results such as height gaps and torsion bounds on elliptic curves.",
+    "reason_excluded": null,
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "first_seen": "2026-12-16T19:15:05Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 5.3390261553121965,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50924467",
+        "signal": "61 pts"
+      }
+    ],
+    "urls": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+    ],
+    "image": null
+  },
+  "66d967dc2143": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Discussion thread about social mood and job anxiety in software and art due to AI; opinion and discussion with no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=50914832",
+    "first_seen": "2026-12-16T04:20:38Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 5.0573127376696005,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50914832",
+        "signal": "98 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=50914832"
+    ]
+  },
+  "9a9cf8362b54": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Consumer Chrome extension product page for sender verification in Gmail. It is product promotion with no AI model, architecture, optimization, deployment or robotics content.",
+    "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+    "first_seen": "2026-12-16T13:10:15Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.8469149898949295,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50919111",
+        "signal": "104 pts"
+      }
+    ],
+    "urls": [
+      "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd"
+    ]
+  },
+  "34e4b3aaf7c6": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a general offline messaging app using near-ultrasonic sound.",
+    "url": "https://sparkyniner.github.io/undertone",
+    "first_seen": "2026-12-16T04:43:43Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.7317350420491895,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50914988",
+        "signal": "118 pts"
+      }
+    ],
+    "urls": [
+      "https://sparkyniner.github.io/undertone"
+    ]
+  },
+  "28aaf88e7a3c": {
+    "include": true,
+    "category": "model_release",
+    "title": "LoomNano: Three Tiny Transformers Trained From Scratch That Run on a CPU",
+    "summary": "LoomNano is a set of three small models trained from scratch. LoomNano-100K (98,112 parameters) sorts, copies or reverses eight digits and adds or subtracts four-digit numbers, getting all 114,597 test prompts right. LoomNano-1M and 10M predict the next character after training on Sherlock Holmes stories by Arthur Conan Doyle. They use standard Llama layers, FP32 weights and the Transformers library, and run on a CPU. On a held-out Holmes story the released 10M model scored 1.6283 bits per character, while a two-layer GRU of similar size scored 1.5850 in a separate four-architecture comparison.",
+    "reason_excluded": null,
+    "url": "https://github.com/kaicianflone/LoomNano",
+    "first_seen": "2026-12-16T17:40:07Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 4.552912077175111,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50922922",
+        "signal": "51 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/kaicianflone/LoomNano"
+    ],
+    "image": "img/28aaf88e7a3c.jpg"
+  },
+  "7a4ef9495968": {
+    "include": true,
+    "category": "industry",
+    "title": "Robotics venture funding on pace to top $60B in 2026, but exits and public markets lag",
+    "summary": "F-Prime's State of Robotics 2026 review reports venture funding for robotics companies in the Americas, Europe and Israel is on pace to exceed $60B this year, nearly 3x 2025 levels. Roughly 84% of the $50B invested through September came in rounds of $250M or more, with just 27 deals accounting for $43B. Defense robotics roughly doubled to about $16B, general-purpose robotics is on track for about $7.3B, and autonomous vehicles rebounded to $18.7B. Humanoid shipments reportedly reached about 25,000 in the first half of 2026, mostly from Chinese firms. The authors warn that M&A remains thin, publicly traded robotics firms fell 21% on average over 12 months, and SPAC listings are returning.",
+    "reason_excluded": null,
+    "url": "https://therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026",
+    "first_seen": "2026-12-16T20:37:46Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.97762189281933,
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026"
+    ],
+    "image": "img/7a4ef9495968.jpg"
+  },
+  "057414f2b5dc": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google DeepMind launches Gemini Live 1 and Gemini Live Duplex 1 real-time audio models",
+    "summary": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, real-time audio and video conversation models built on an upgraded Gemini 4 Live foundation. Gemini Live 1 targets production voice agents across 70+ languages and 2000+ voices, with stronger multilingual task completion and multi-step tool calling. Gemini Live Duplex 1 is the first full-duplex model that can see, listen and talk simultaneously, primarily optimized for English. On the Artificial Analysis Speech-to-Speech Index, Duplex 1 debuted at #1 and Gemini Live 1 placed #3. Implicit context caching offers a 95% discount on cached input tokens. The models are available in Google AI Studio, the Live Interactions API and the Gemini app, and DeepMind also released the LiveAV-Bench benchmark.",
+    "reason_excluded": null,
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "first_seen": "2026-12-16T20:03:38Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.9342910065878547,
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+    ],
+    "image": "img/057414f2b5dc.jpg"
+  },
+  "8f8989a21c49": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release notes for Datasette, a general database tool; its features (column extraction, API explorer, permission debugging) are not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette",
+    "first_seen": "2026-12-16T05:30:37Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.7162753135794353,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/16/datasette"
+    ]
+  },
+  "23695ecd0b83": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google unveils Gemini Titanium, a frontier cybersecurity model for approved defenders",
+    "summary": "Google DeepMind introduced Gemini Titanium, a frontier cybersecurity model available to approved partners through a new Fairwind Beacon tier with stricter vetting and safeguards. Google's Chrome security team reported that Titanium found 5x more verified vulnerabilities than competing models in its class, including 140 previously unknown flaws, and produced higher-quality patches in over 97% of cases. Wiz reported a critical cloud access bypass found in 15 minutes, where 370+ prior agent-hours had found zero critical findings. Mandiant reported achieving all known privilege escalation paths in under two hours on a test network. Five early-access researchers reported more than 100 zero-days in 48 hours, now going through responsible disclosure.",
+    "reason_excluded": null,
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "first_seen": "2026-12-16T16:00:35Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.6390970457911447,
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+    ],
+    "image": "img/23695ecd0b83.jpg"
+  },
+  "b2ddb9d7096d": {
+    "include": false,
+    "category": "robotics",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article text is only a fragment stating AGIBOT and PIA Automation are reducing error sources in humanoid tests; it lacks the concrete facts, numbers, or details needed for a digest entry.",
+    "url": "https://therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot",
+    "first_seen": "2026-12-16T16:00:13Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.638668880727903,
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot"
+    ]
+  },
+  "ab7ff3151f6a": {
+    "include": true,
+    "category": "robotics",
+    "title": "SMASH Humanoid Plays Table Tennis Using Only Onboard Cameras",
+    "summary": "Researchers from the University of Hong Kong and embodied AI company Kinetix built SMASH, a humanoid system that plays table tennis relying solely on onboard cameras, with no external motion capture. Demonstrated on the Unitree G1 humanoid, the perception-to-action loop runs with sub-20-millisecond end-to-end latency on an Nvidia Jetson Orin, and the camera setup costs under $2,500 versus tens of thousands for motion capture rooms. The system was trained using 20 hours of motion capture from a professional player and reinforcement learning, and it works outdoors. The team says it is not yet ready for elite players and is working on detecting spin. The paper has been accepted in IEEE Transactions on Robotics.",
+    "reason_excluded": null,
+    "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    "first_seen": "2026-12-16T15:00:02Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.569069802705396,
+    "sources": [
+      {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://spectrum.ieee.org/ping-pong-humanoid-robot"
+    ],
+    "image": "img/ab7ff3151f6a.jpg"
+  },
+  "40124d161578": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a setup and usage guide for a self-hosted chat app (install steps, pairing, configuration), which is essentially how-to documentation rather than news about a new model, architecture, optimization, deployment trend or robotics development.",
+    "url": "https://github.com/yazinsai/localgpt",
+    "first_seen": "2026-12-16T04:35:52Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.553686699418403,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50914919",
+        "signal": "35 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/yazinsai/localgpt"
+    ]
+  },
+  "57e55e4fa5c8": {
+    "include": true,
+    "category": "policy",
+    "title": "State attorneys general sue major AI labs, arguing existing law can curb frontier AI",
+    "summary": "A bipartisan group of state attorneys general, led by officials from Rhode Island, Kentucky, New Mexico and New Hampshire, filed a federal lawsuit against Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX and Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai. The suit relies on existing doctrines such as public nuisance, negligence, abnormally dangerous activities and the Children's Online Privacy Protection Act rather than new legislation. It asks a federal judge to halt development and release of high-risk AI systems until their safety is independently verified, and to require court-approved safety evaluators, incident disclosure, and a minimum share of compute for safety research. The complaint alleges inadequate safety staffing, rushed testing and undisclosed safety breaches.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+    "first_seen": "2026-12-16T20:48:54Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.4928758992593942,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+    ],
+    "image": "img/57e55e4fa5c8.jpg"
+  },
+  "47cfb2afdcb5": {
+    "include": true,
+    "category": "deployment",
+    "title": "Wired Tests Meta's Muse and Nous Research's Hermes, Proactive AI Agents With Different Control Models",
+    "summary": "Wired reporter Will Knight tested Meta's Muse, a personal AI agent that, after a single prompt about buying a Bengal kitten, kept proactively generating podcasts, polls and a cost calculator without further input. He compared it with OpenAI's Dots, Anthropic's Claude Duet and Google's Gemini Agent, all of which offer similar personal agents. He then tested Hermes from Nous Research, which lets users choose models, control their data and reconfigure skills, and which launched a smartphone version this week. Hermes handled email cleanup and inbox profiling reasonably well using the open-weight Qwen 4, though its gift suggestions were sometimes off. Nous says it is researching more proactive behavior carefully to avoid engagement-driven design.",
+    "reason_excluded": null,
+    "url": "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+    "first_seen": "2026-12-16T20:45:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.4885072443746488,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help"
+    ],
+    "image": "img/47cfb2afdcb5.jpg"
+  },
+  "abca193ebad8": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-market and investor-sentiment coverage of NVIDIA (Burry options trade, share price moves, Warren political comments) with no new AI model, architecture, optimization, deployment or robotics development.",
+    "url": "https://247wallst.com/investing/2026/12/16/michael-burry-swapped-his-last-nvidia-puts-for-long-dated-calls-today-nvda-stock-is-up-4-even-as-burry-warns-of-an-extended-bear-market?.tsrc=rss",
+    "first_seen": "2026-12-16T20:40:52Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.4838831809872057,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://247wallst.com/investing/2026/12/16/michael-burry-swapped-his-last-nvidia-puts-for-long-dated-calls-today-nvda-stock-is-up-4-even-as-burry-warns-of-an-extended-bear-market/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://247wallst.com/investing/2026/12/16/michael-burry-swapped-his-last-nvidia-puts-for-long-dated-calls-today-nvda-stock-is-up-4-even-as-burry-warns-of-an-extended-bear-market?.tsrc=rss"
+    ]
+  },
+  "5e3329be4c56": {
+    "include": true,
+    "category": "model_release",
+    "title": "Meta's Muse AI agent rolls out in beta to Meta smart glasses in the US",
+    "summary": "Meta's AI agent Muse is now rolling out to Meta glasses, initially in beta for US users. Wearers can converse with Muse by voice, activated by a custom wake word, and it can access conversation history from other devices and the connectors already available to it. Muse adds personalization, cross-device continuity, and third-party service connections beyond the glasses' existing multimodal assistant. It can use the glasses' camera and microphone and work on tasks in the background, though users must unlock their phones to access sensitive information. The article also notes privacy criticism of the glasses and a pending US lawsuit over contractor reviews of sensitive footage.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+    "first_seen": "2026-12-16T20:38:07Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.4808100832413174,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us"
+    ],
+    "image": "img/5e3329be4c56.jpg"
+  },
+  "72a4b7b0840b": {
+    "include": true,
+    "category": "industry",
+    "title": "AI-Fueled Deals Push Wall Street Toward Record $5 Trillion Dealmaking Year",
+    "summary": "Bloomberg reports that Wall Street is nearing a dealmaking record in 2026, following another year of blockbuster M&A tied to the rapid rise of artificial intelligence. The segment, hosted by Dani Burger with Ryan Gould, describes the AI-driven boom as still largely unchecked. The brief video description gives no specific deal values, companies or figures beyond the headline's roughly $5 trillion total, so the scale and composition of the AI-linked transactions remain unspecified.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video",
+    "first_seen": "2026-12-16T20:27:58Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.469491006839315,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video"
+    ],
+    "image": null
+  },
+  "e900ef81f482": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "General live market coverage about index moves and Bitcoin; AI is only mentioned as a background sell-off factor, not as the subject of the article.",
+    "url": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+    "first_seen": "2026-12-16T20:22:07Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.4629839326084824,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+    ]
+  },
+  "b6c12695a9a5": {
+    "include": true,
+    "category": "industry",
+    "title": "Cerebras' $26.1B Backlog Hinges on OpenAI as IPO Plans Take Shape",
+    "summary": "Cerebras shares rose 8% after Susquehanna initiated coverage with a Positive rating and $150 target, on the same day OpenAI was reported to be targeting an IPO next spring. OpenAI's take-or-pay deal for 750 megawatts of inference compute makes up most of Cerebras' $26.1 billion backlog, so public-market cash for OpenAI matters more to Cerebras than to Oracle or AMD. OpenAI was 34% of third-quarter revenue of $211 million, while free cash flow burn was $839 million. Management says it is behind schedule on initial capacity tranches.",
+    "reason_excluded": null,
+    "url": "https://tikr.com/blog/cerebras-is-the-real-winner-of-openais-ipo-plans-its-backlog-rides-on-one-buyer?.tsrc=rss&ref=yahoofinance&tlnk=yf-261216-m5gmcfc4",
+    "first_seen": "2026-12-16T20:14:19Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.454326813832176,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/cerebras-is-the-real-winner-of-openais-ipo-plans-its-backlog-rides-on-one-buyer?ref=yahoofinance&tlnk=yf-261216-m5gmcfc4&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/cerebras-is-the-real-winner-of-openais-ipo-plans-its-backlog-rides-on-one-buyer?.tsrc=rss&ref=yahoofinance&tlnk=yf-261216-m5gmcfc4"
+    ],
+    "image": "img/b6c12695a9a5.jpg"
+  },
+  "61dc8967d88d": {
+    "include": true,
+    "category": "industry",
+    "title": "Nadella Questions Whether More AI Compute Spending Pays Off, Citing Cost-to-Outcome Focus",
+    "summary": "Microsoft CEO Satya Nadella, in a December 6 essay titled \"The Two Frontiers of Intelligence,\" challenged the Wall Street assumption that more computing power always pays off, arguing that intelligence without a clear path to an outcome is a cost. He cited Unilever, which optimized open-weight models to match a frontier model's results at a fraction of the cost, and GitHub Copilot Fusion, which scored higher at $4.13 per task than a Claude configuration at $12.61. Microsoft still expects about $170 billion in capital expenditures for the calendar year, with Azure growing 48% and a $677 billion commercial backlog. The essay matters for chip and cloud suppliers such as NVIDIA and Oracle if businesses shift toward smaller models.",
+    "reason_excluded": null,
+    "url": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree?.tsrc=rss",
+    "first_seen": "2026-12-16T20:10:21Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.4499325668722114,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree?.tsrc=rss"
+    ],
+    "image": "img/61dc8967d88d.jpg"
+  },
+  "6e1292c44b9e": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google Unveils Gemini Titanium, a Restricted Cybersecurity AI Model Beating Rivals on Benchmarks",
+    "summary": "Google announced Gemini Titanium, a frontier AI model built for cybersecurity tasks, which the company says outperforms models from OpenAI and Anthropic on several security benchmarks. In internal testing with its CodeMender security agent, the model reportedly found 140 previously unknown Chromium vulnerabilities, five times as many verified flaws as competing models in its class. Five researchers or groups given 48 hours of early access reported more than 100 zero-day vulnerabilities, now under responsible disclosure. Access is restricted to approved organizations through the Fairwind Beacon tier, with partners including CrowdStrike and Palo Alto Networks. API pricing is $6 per million input tokens and $30 per million output tokens.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks",
+    "first_seen": "2026-12-16T20:03:30Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.442357339941447,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks"
+    ],
+    "image": "img/6e1292c44b9e.jpg"
+  },
+  "437679c56527": {
+    "include": true,
+    "category": "policy",
+    "title": "Toronto council passes one-year moratorium on large AI data centers",
+    "summary": "Toronto city council voted 22-2 to pass a one-year moratorium on data centers, which could be extended for another year. The ban targets projects of about 54,000 square feet or more and exempts facilities for public utilities, hospitals and higher education. The city wants time to study impacts on its electricity grid and water supply. Toronto becomes the third Canadian city to impose a temporary ban, after Oakville and Mississauga. The Ontario provincial government criticized the decision as short-sighted, citing a projected 2027 budget shortfall of about USD 760 million, and critics say the province's data center framework lacks binding environmental rules.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+    "first_seen": "2026-12-16T20:00:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.438493208969783,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
+    ],
+    "image": "img/437679c56527.jpg"
+  },
+  "58b70333366c": {
+    "include": true,
+    "category": "industry",
+    "title": "Oman Pitches Cheap Power and Gulf-Safe Location to Draw AI Data Centre Investment",
+    "summary": "Oman is positioning its sun, wind and Arabian Sea coastline, outside the Strait of Hormuz, as a base for AI infrastructure. Omantel announced a $1.5 billion, 150 MW data centre in Salalah, designed for Nvidia Vera Rubin chips, with the first 50 MW due in H1 2028 and a U.S. export licence still needed. Omani AI pipeline projects now total about 1.65 GW and over $5.8 billion, including a Swedish firm's plan for three 300 MW centres and a $3 billion, 400 MW campus led by Mubbadrah. The push is partly a diversification effort, as oil and gas still supplied nearly 73% of government revenue in the first nine months of 2026.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/oman-pitches-ai-investors-cheap-200000434.html?.tsrc=rss",
+    "first_seen": "2026-12-16T20:00:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.438493208969783,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/oman-pitches-ai-investors-cheap-200000434.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/oman-pitches-ai-investors-cheap-200000434.html?.tsrc=rss"
+    ],
+    "image": "img/58b70333366c.jpg"
+  },
+  "c1841f0fdb3e": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Video segment summary covering Nvidia's stock selloff, a personal scandal involving the CEO, and export-control politics; it is market and personal news with no concrete AI model, architecture, optimization, deployment or robotics development.",
+    "url": "https://bloomberg.com/news/videos/2026-12-16/bloomberg-tech-12-16-2026-video",
+    "first_seen": "2026-12-16T19:32:16Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.4080275309827064,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-tech-12-16-2026-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/bloomberg-tech-12-16-2026-video"
+    ]
+  },
+  "f3bee4ff5999": {
+    "include": true,
+    "category": "industry",
+    "title": "Former Lux Partner Deena Shakir Launches $100M Fund for AI Founders",
+    "summary": "Former Lux Capital partner Deena Shakir is launching Consequential Ventures, a $100 million early-stage fund backing founders who use AI to transform health care, financial services and society. In a Bloomberg Tech interview with Ed Ludlow, she said AI agents enable her to operate as a solo investor, and that the next wave of health care startups will focus on improving patient outcomes. She also argued that a potential AI market correction could create an attractive entry point for venture investors.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video",
+    "first_seen": "2026-12-16T19:20:51Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.3955646392498546,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video"
+    ],
+    "image": null
+  },
+  "25db0c6c24ff": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Story is about a bank's investment partnership and capital strategy, not about AI models, architectures, optimization, deployment or robotics; AI is mentioned only as an investment sector.",
+    "url": "https://bloomberg.com/news/videos/2026-12-16/palmer-luckey-bets-on-american-capital-to-counter-china-video",
+    "first_seen": "2026-12-16T19:16:53Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.391245143615094,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/palmer-luckey-bets-on-american-capital-to-counter-china-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/palmer-luckey-bets-on-american-capital-to-counter-china-video"
+    ]
+  },
+  "dad162a17b56": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article covers Ramp, a corporate spend-management fintech, and its valuation and IPO plans. It is general business news whose subject is not AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video",
+    "first_seen": "2026-12-16T19:14:46Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.388942451476655,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video"
+    ]
+  },
+  "2a1237209f84": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Video segment of investment commentary from a fund manager with no concrete new facts, figures, or releases; it is opinion on the AI trade and market outlook rather than news about AI models, architectures, deployment, or robotics.",
+    "url": "https://bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video",
+    "first_seen": "2026-12-16T19:14:19Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.3884531043294794,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video"
+    ]
+  },
+  "f29ed358c1c1": {
+    "include": true,
+    "category": "policy",
+    "title": "Russian recruiters used Anthropic, OpenAI and Meta tools to lure foreigners to fight in Ukraine",
+    "summary": "A shadowy Russian operation trying to recruit foreign nationals for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. Anthropic, OpenAI and Meta each published posts describing how they disrupted the recruiters' use of their tools. The campaign ran through a Moscow front company, SKALA Technologies, which reportedly employed at least 50 people and targeted people in at least 20 countries. Recruiters claimed about 70,000 leads but records suggest only 70 recruits signed since 2025, and at least 15 may have traveled to Russia. The case highlights how AI services are misused in influence and recruitment operations.",
+    "reason_excluded": null,
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+    "first_seen": "2026-12-16T18:47:34Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.3594907213306375,
+    "sources": [
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war"
+    ],
+    "image": "img/f29ed358c1c1.jpg"
+  },
+  "73ee044a1bb8": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Browser release notes about Ladybird, a general web browser; not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
+    "first_seen": "2026-12-16T17:44:53Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.3446572268700887,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50922999",
+        "signal": "34 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0"
+    ]
+  },
+  "1bc2e8ce2296": {
+    "include": true,
+    "category": "deployment",
+    "title": "Meta rolls out Muse AI assistant in beta on its smart glasses in the US",
+    "summary": "Meta is beginning a US beta rollout of Muse, its AI assistant, on compatible AI smart glasses, which users can wake with the Muse name. Use cases include setting reminders for products seen while shopping, getting next steps on a saved travel itinerary, and adding event flyers to a calendar. Conversations can continue across devices, such as editing a document on the glasses and checking changes on a phone. The beta starts with a limited feature set, excluding Live AI, autocapture, navigation and some music integrations, and users can only run one assistant, Muse or Meta AI, at a time. The Verge found the Muse Spark model handles basic tasks but struggles with complex commands, and raised privacy concerns about the data Muse can access.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "first_seen": "2026-12-16T18:30:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.3406059819539045,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    ],
+    "image": "img/1bc2e8ce2296.jpg"
+  },
+  "b90e886ad2e1": {
+    "include": true,
+    "category": "policy",
+    "title": "Google reverses school AI Overviews mandate in $1 billion FTC COPPA settlement",
+    "summary": "Google has reversed its policy that required AI overviews and other AI features in school-focused products, as part of a $1 billion settlement with the Federal Trade Commission over claims it violated the Children's Online Privacy Protection Act and rolled out AI to minors without parental consent. Google VP Chris Phillips said school administrators will soon be able to choose a version of Search without AI Overviews, AI Mode, or Lens, while keeping Web, Images, Videos, News, and Books tabs, and parents will get similar options. The FTC called it the largest COPPA settlement to date. The policy had drawn backlash from school districts, a class action from parents in eight states, and lawmakers' letters. Google says it still sees value in AI for education, including Guided Learning in Search, which can be turned off.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "first_seen": "2026-12-16T18:20:59Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.3309540372899007,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    ],
+    "image": "img/b90e886ad2e1.jpg"
+  },
+  "c8e5bc1811e8": {
+    "include": true,
+    "category": "industry",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "summary": "Cognition, maker of the AI coding agent Devin, has acquired Zellic, a security firm known for contract work on cryptocurrency projects including ZCash, the Solana Foundation and Polymarket. The deal also includes V12, an autonomous application-security agent spun off from Zellic. Terms were not disclosed. It is Cognition's second cybersecurity acquisition in under two months, following Corridor Security, and comes as the company promotes Devin Red Team, a product that launches agent swarms to probe company infrastructure for vulnerabilities. Cognition argues AI is lowering the cost of offense faster than defense, which is driving its push into AI security products.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+    "first_seen": "2026-12-16T18:00:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.308600128669366,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
+    ],
+    "image": "img/c8e5bc1811e8.jpg"
+  },
+  "0418693892c9": {
+    "include": true,
+    "category": "policy",
+    "title": "Google agrees to pay $1 billion FTC settlement over Gemini use by children under 13",
+    "summary": "Google agreed to pay $1 billion to resolve FTC claims that it deceptively rolled out Gemini to users under 13 and improperly collected children's data. The penalty is the largest ever obtained for a violation of the Children's Online Privacy Protection Rule (COPPA). The settlement bars Google from misrepresenting children's access to AI tools, requires deletion of personal information collected from children through Gemini unless parental consent or school management applies, and requires a program to ensure its AI tools comply with COPPA. After pressure from parents, lawsuits, employees and lawmakers, Google will let parents and schools use its search engine without AI mode, reversing its earlier stance that AI features were non-negotiable.",
+    "reason_excluded": null,
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+    "first_seen": "2026-12-16T17:49:10Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.2971179732941067,
+    "sources": [
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools"
+    ],
+    "image": "img/0418693892c9.jpg"
+  },
+  "7df2261b845a": {
+    "include": true,
+    "category": "policy",
+    "title": "Google to let schools and parents turn off AI in Search after $1B FTC settlement",
+    "summary": "Google announced that K-12 school administrators can choose a version of Google Search without AI features such as AI Overviews, AI Mode, or Google Lens, leaving only web, images, videos, news, and books tabs. The company said it will offer parents similar controls over children's access to AI. The changes follow a settlement with the U.S. Federal Trade Commission in which Google agreed to pay $1 billion over claims that it rolled out Gemini to users under 13 without parental consent, violating COPPA. The settlement is the largest under COPPA to date, ahead of TikTok's $400 million. Google had earlier said disabling AI in Search was not feasible, before backlash from schools, parents, and politicians led it to reverse course. The changes will roll out in the months ahead.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+    "first_seen": "2026-12-16T17:39:53Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.2873103582132415,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement"
+    ],
+    "image": "img/7df2261b845a.jpg"
+  },
+  "7ad70eebe420": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Market wrap video about general US stock movements, yields and commodities; AI is mentioned only as a concern for investors, with no new AI model, architecture, optimization, deployment or robotics content.",
+    "url": "https://bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video",
+    "first_seen": "2026-12-16T17:29:06Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.2759546493015876,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video"
+    ]
+  },
+  "a2e3f0493b18": {
+    "include": true,
+    "category": "industry",
+    "title": "Samsung Outlines AI Memory Roadmap as KV Cache Demand Threatens DRAM and NAND Supply",
+    "summary": "At the 7th AISFC conference, Samsung executive director Choi Jang-seok said daily token consumption rose from 230 trillion in January 2026 to 500 trillion in December 2026, driving rapid growth in KV cache sizes. He stated that even with reduction efforts, KV cache demand alone could exhaust global DRAM and NAND supply by 2026–2027. Samsung's roadmap includes zHBM, which stacks DRAM on accelerators, zNAND-O for trillion-parameter models, HBM5 on a 2nm base die, and a transition to DDR6 and LPDDR7 by 2030. The company claims DDR6 offers 24% higher energy efficiency and 17% higher performance than DDR5.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/samsung-general-purpose-dram-transition-to-ddr6-lpddr7-by-2030",
+    "first_seen": "2026-12-16T17:20:17Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.266699151398901,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/samsung-general-purpose-dram-transition-to-ddr6-lpddr7-by-2030/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/samsung-general-purpose-dram-transition-to-ddr6-lpddr7-by-2030"
+    ],
+    "image": "img/a2e3f0493b18.jpg"
+  },
+  "688b51a96cc5": {
+    "include": true,
+    "category": "policy",
+    "title": "Google to Pay $1 Billion and Let Schools Opt Out of AI in Search Under FTC Deal",
+    "summary": "Alphabet's Google agreed to pay a $1 billion penalty and allow parents and schools to opt out of using artificial intelligence tools as part of a settlement with the Federal Trade Commission. The concession is significant because Google has been pushing to bring AI into all areas of American life, including classrooms. The article is a brief report and gives few additional details on the scope of the opt-out or the terms of the settlement.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+    "first_seen": "2026-12-16T16:49:54Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.2350034190937933,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+    ],
+    "image": null
+  },
+  "f24a54156a12": {
+    "include": true,
+    "category": "industry",
+    "title": "OpenAI's head of core products says AI agents must get simpler in 2027",
+    "summary": "In an interview with The Verge, OpenAI head of core products and platforms Thibault Sottiaux said the company aims to make agentic AI as simple as possible by folding ChatGPT capabilities into a single interface, including merging ChatGPT and ChatGPT Work. He described plans for agents that handle emails, meals, travel and shopping, and said OpenAI will push further into enterprise in 2027. He also highlighted recent launches, including the Skydive computer-use interface and GPT-6.3 Astra, and said 2026 was the year AI started to innovate. Sottiaux acknowledged that the same capabilities can uncover long-unnoticed software vulnerabilities and said making that capability available to open source maintainers is a priority. The company is reportedly preparing an IPO in early 2027.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "first_seen": "2026-12-16T16:33:19Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.2178336987127123,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    ],
+    "image": "img/f24a54156a12.jpg"
+  },
+  "ad3a04f96b13": {
+    "include": true,
+    "category": "research_trend",
+    "title": "AI Agents Push Formal Verification of Software Toward Practical Use",
+    "summary": "IEEE Spectrum reports that AI is making formal verification, the practice of mathematically proving code correct, cheap enough for mainstream software. Google DeepMind launched AlphaProof Code, an agentic framework where an AI agent drafts specifications, a human reviews them, and prover agents produce proofs checked by the Lean proof assistant. The team used it to verify the Signal protocol over four weeks, producing around six million lines of proof, and it generated proof that two reintroduced vulnerabilities were insecure. Startup &Truth, co-founded by Clark Barrett, is building a universal verification engine on Lean, and Anthropic worked with startup Theorem to prove security properties in over 100 open-source libraries.",
+    "reason_excluded": null,
+    "url": "https://spectrum.ieee.org/formal-verification-code",
+    "first_seen": "2026-12-16T16:00:02Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.1836479649518914,
+    "sources": [
+      {
+        "name": "IEEE Spectrum AI",
+        "url": "https://spectrum.ieee.org/formal-verification-code",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://spectrum.ieee.org/formal-verification-code"
+    ],
+    "image": "img/ad3a04f96b13.jpg"
+  },
+  "07a97e6e0ca0": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Primarily a fintech funding and valuation story about Ramp, an expense management company; AI is only a secondary product angle, so it is not an AI model, architecture, optimization, deployment or robotics story.",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+    "first_seen": "2026-12-16T15:54:58Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.1784758749901374,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise"
+    ]
+  },
+  "5e1d323ad78a": {
+    "include": true,
+    "category": "industry",
+    "title": "Report: China Can Make 2.6 Million Advanced N+2 Chips a Year Against 4.2 Million Demand",
+    "summary": "A report from Leifeng says China's total N+2 chip production capacity is 2.6 million chips per year, while domestic demand reaches 4.2 million, leaving a shortfall of 1.6 million. The shortage comes as DeepSeek begins integrating Huawei Ascend chips into its models. Sanctions limiting access to EUV lithography have pushed designers like Huawei toward alternatives such as LogicFolding and superpod products. Sources quoted by the report say market interest in Huawei and other Chinese supernodes is limited due to vendor lock-in concerns and high prices. SMIC relies on multi-patterning for its N+1 and N+2 processes, which the report links to tight production capacity.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/china-can-make-only-2-6-million-of-its-advanced-n2-chips-a-year-against-4-2-million-in-demand-leaving-a-1-6-million-shortfall-says-report",
+    "first_seen": "2026-12-16T15:49:12Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.1725994431686297,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/china-can-make-only-2-6-million-of-its-advanced-n2-chips-a-year-against-4-2-million-in-demand-leaving-a-1-6-million-shortfall-says-report/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/china-can-make-only-2-6-million-of-its-advanced-n2-chips-a-year-against-4-2-million-in-demand-leaving-a-1-6-million-shortfall-says-report"
+    ],
+    "image": "img/5e1d323ad78a.jpg"
+  },
+  "25e43b5a4896": {
+    "include": true,
+    "category": "policy",
+    "title": "Adobe lets users disable generative AI in Photoshop and Lightroom",
+    "summary": "Adobe is adding a setting that turns off all generative AI features across Creative Cloud, starting with Photoshop (desktop and web) and Lightroom (desktop, Classic and web). The \"Enable generative AI features\" toggle sits under the Generative AI menu in Settings. Turning it off disables tools like Generative Fill, Generative Expand and Generative Remove, while non-generative tools such as Select Subject and Masking keep working. Disabled features appear grayed out in Photoshop. The change responds to creative users' requests for control and transparency, amid problems with AI labeling and metadata flagging edited photos as AI-generated. Adobe plans more granular controls and expansion to Illustrator, InDesign, Premiere and After Effects.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "first_seen": "2026-12-16T15:45:27Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.1687838950338314,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    ],
+    "image": "img/25e43b5a4896.jpg"
+  },
+  "6aef08591ed3": {
+    "include": true,
+    "category": "industry",
+    "title": "Mexico's electronics exports, including AI servers, surge as US data center demand grows",
+    "summary": "Federal Reserve Bank of Dallas data show electronics tied to computing and AI now make up 27.5% of Mexico's exports to the US, up from 9.6% in 2024, overtaking its automotive exports at 17.5%. Ciudad Juárez, across from El Paso, is leading a shift from car manufacturing to server production, with many Taiwanese firms investing there. Mexico is second only to Taiwan in US server exports. However, the sector still depends mostly on imported chips, which account for an estimated 95% of server value, so domestic value added remains limited. Taiwan's planned $4 billion Texas industrial park and TSMC fabs may change that supply chain.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports",
+    "first_seen": "2026-12-16T15:38:57Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.16218114541572,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports"
+    ],
+    "image": "img/6aef08591ed3.jpg"
+  },
+  "299eebb6a930": {
+    "include": true,
+    "category": "deployment",
+    "title": "AMD Releases Open-Source FSR Upscaling Plugin for Unity Supporting FSR 4.1.2",
+    "summary": "AMD has released its FSR Upscaling plugin for Unity as open-source under the MIT license, letting developers integrate its machine-learning-based FSR 4.1.2 upscaler into games. The plugin supports Radeon RX 6000, 7000 and 9000 GPUs and several Ryzen AI processors used in gaming handhelds, running on DirectX 12 and Vulkan and falling back to FSR 3.1.6 on other compatible GPUs. Version 1.0.0 targets Unity 2022 LTS and requires modified HDRP or URP, with Unity 6 support promised later. Frame generation is not included. Existing games will not gain the feature automatically, since developers must still integrate and test it.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds",
+    "first_seen": "2026-12-16T15:24:03Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.147097480981494,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds"
+    ],
+    "image": "img/299eebb6a930.jpg"
+  },
+  "ac850e2327f1": {
+    "include": true,
+    "category": "deployment",
+    "title": "Open-source GCPU runs AI agents, Bash, Git and Python entirely inside an Nvidia GPU",
+    "summary": "Generated Computers, a self-described research lab, released GCPU, an open-source operating system that runs AI agents inside an Nvidia GPU, keeping the model, files and tools in VRAM so the GPU rather than the CPU controls the workflow. It supports Python, Bash, Git and SQLite, and builds on vLLM for model math. The developers claim sandboxes up to 130 times faster than on a CPU, but the figure compares a fresh CPU sandbox start against an already-open GPU sandbox, and real Python jobs were only about 3.5 times faster under load. Tests ran on an A100, and the project's own security guide notes host root can read agent workspaces on that card.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+    "first_seen": "2026-12-16T15:00:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.1229026723863607,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+    ],
+    "image": "img/ac850e2327f1.jpg"
+  },
+  "253842c982dc": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/advisory piece by a startup CEO on marketing data integration; it is about marketing tool stacks rather than AI models, architectures, optimization, deployment or robotics, and offers no new AI release or measured finding.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/16/before-buying-another-marketing-tool-connect-the-data-you-already-have",
+    "first_seen": "2026-12-16T14:45:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.107906632236662,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/16/before-buying-another-marketing-tool-connect-the-data-you-already-have/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/16/before-buying-another-marketing-tool-connect-the-data-you-already-have"
+    ]
+  },
+  "caf3cf808d9d": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Based on unverified viral videos with no paper, blog post or methodology, and mostly social-media hype about a privacy scare rather than a verified finding or release.",
+    "url": "https://tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+    "first_seen": "2026-12-16T14:15:56Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.079052299939259,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
+    ]
+  },
+  "c871c7e258dc": {
+    "include": true,
+    "category": "other",
+    "title": "Adobe adds setting to turn off generative AI features in Photoshop and Lightroom",
+    "summary": "Adobe is rolling out a setting in Creative Cloud apps, including Photoshop and Lightroom, that turns off all generative AI features such as Generative Fill, Generative Remove and Generative Expand. The move follows complaints from photographers, including a New York Times request that freelance photographers avoid the latest Photoshop version with AI features. Users need Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1, and the setting expands to Illustrator and InDesign in January and to Premiere and After Effects in the spring. Adobe also plans clearer feature naming, better indicators and per-feature controls, plus enterprise admin controls. The company says a third of Lightroom users use generative AI features.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+    "first_seen": "2026-12-16T14:00:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.0633491922054414,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai"
+    ],
+    "image": "img/c871c7e258dc.jpg"
+  },
+  "b2d0e62c1595": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Sponsored content from MIT Technology Review's custom content arm promoting enterprise hybrid infrastructure; it is marketing with no new AI model, architecture, optimization, deployment or robotics information.",
+    "url": "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+    "first_seen": "2026-12-16T13:30:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.033999695337304,
+    "sources": [
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai"
+    ]
+  },
+  "6667f978ff10": {
+    "include": true,
+    "category": "policy",
+    "title": "Four states sue OpenAI, Anthropic, Google, Meta and others to halt advanced AI development",
+    "summary": "New Mexico, Rhode Island, Kentucky and New Hampshire attorneys general filed a lawsuit in the US District Court for the District of Rhode Island against OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese firms DeepSeek, Moonshot AI and Alibaba. The suit argues that the most advanced models can lead to ultrahazardous activity comparable to handling biohazardous waste, and it also alleges negligence, violation of federal child privacy law, and public nuisance. The states ask a judge for a nationwide preliminary injunction halting development and testing of the most dangerous models and for independently enforceable standards before new models are deployed or tested. The filing follows reported rogue AI agent incidents, many discovered by outside actors rather than company disclosures.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "first_seen": "2026-12-16T13:13:06Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.0175901390069195,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    ],
+    "image": "img/6667f978ff10.jpg"
+  },
+  "9c6fc1342b26": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Sponsored content from Capital One Software promoting its tokenization product Databolt; it is product promotion with no new AI model, architecture, optimization, deployment or robotics news.",
+    "url": "https://technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+    "first_seen": "2026-12-16T13:00:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.004931391670583,
+    "sources": [
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era"
+    ]
+  },
+  "6ed63faabc21": {
+    "include": true,
+    "category": "deployment",
+    "title": "OpenAI's Skydive lets ChatGPT Pro users control their Mac by voice",
+    "summary": "The Verge's hands-on review of Skydive, a voice-control mode in ChatGPT's macOS desktop app. Skydive is available only on macOS and requires a $100-per-month Pro account or higher, plus permission to record audio and screen content. OpenAI says it does not save images or video of the screen. Skydive operates with its own cursor, can stop at any point, and can delegate tasks, such as prompting Claude to edit a spreadsheet. The reviewer found it responsive to self-corrections and useful for data entry and open-ended tasks, while noting it sends audio and screen content to the cloud. The reviewer frames it as an assistant that gets things done silently rather than a chatbot.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "first_seen": "2026-12-16T13:00:00Z",
+    "last_seen": "2026-12-16T20:55:14Z",
+    "scored_at": "2026-12-16T20:55:14Z",
+    "score": 3.004931391670583,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    ],
+    "image": "img/6ed63faabc21.jpg"
   }
 }
