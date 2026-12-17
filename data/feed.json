@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-17T17:49:14Z",
+  "generated_at": "2026-12-17T21:55:03Z",
   "items": [
+    {
+      "id": "50a40c75ee0d",
+      "title": "Anthropic Releases Claude Conjectures, a Catalog of AI-Generated Biology Discovery Leads",
+      "summary": "Anthropic says its molecular biology team worked with teams of Claude agents to analyze publicly available genomics and protein structure data, producing tens of thousands of candidate discoveries in biology. A curated set of several hundred is released as Claude Conjectures, an open catalog where researchers can review the evidence for each claim. Topics include genetic codes read eight letters at a time, an overlooked gene active in the human brain, and possible naturally occurring gene editors. Anthropic is also offering up to $100 million in grants for scientists to test the conjectures experimentally. The company reports preliminary lab evidence supporting four of them and released an open-source protein alignment tool, VIA-align.",
+      "category": "research_trend",
+      "url": "https://anthropic.com/conjectures",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50938868",
+          "signal": "382 pts"
+        }
+      ],
+      "first_seen": "2026-12-17T17:05:34Z",
+      "score": 7.8779,
+      "image": "img/50a40c75ee0d.jpg"
+    },
     {
       "id": "867f4f31e36a",
       "title": "PHP security advisory: shell escaping bypass in legacy charsets enables command injection",
@@ -11,28 +28,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50936130",
-          "signal": "150 pts"
+          "signal": "204 pts"
         }
       ],
       "first_seen": "2026-12-17T14:22:02Z",
-      "score": 6.5692,
+      "score": 6.4808,
       "image": "img/867f4f31e36a.jpg"
-    },
-    {
-      "id": "5e50b562eab3",
-      "title": "Allstate says AI-driven cyberattacks forced rolling outages and disrupted customer service",
-      "summary": "Insurer Allstate told customers it has been attacked almost continuously over several weeks by artificial intelligence tools designed to break into or disable technology systems. To defend against these AI-driven cyberattacks, the company strengthened its cyber defenses, which required rolling outages of some operating systems, including ones supporting customer service. Allstate said it moved claims and customer service to backup plans, reversed late fees, and reinstated expired policies so customers would not be harmed. The company also said it will advocate for appropriate AI regulation and expects increased cybersecurity threats going forward.",
-      "category": "policy",
-      "url": "https://allstate.com/serviceupdate",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50921788",
-          "signal": "543 pts"
-        }
-      ],
-      "first_seen": "2026-12-16T16:22:03Z",
-      "score": 5.6898
     },
     {
       "id": "8590f9f1609f",
@@ -44,29 +45,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50937027",
-          "signal": "81 pts"
+          "signal": "156 pts"
         }
       ],
       "first_seen": "2026-12-17T15:17:25Z",
-      "score": 5.6692,
+      "score": 6.1542,
       "image": "img/8590f9f1609f.jpg"
     },
     {
-      "id": "50a40c75ee0d",
-      "title": "Anthropic Releases Claude Conjectures, a Catalog of AI-Generated Biology Discovery Leads",
-      "summary": "Anthropic says its molecular biology team worked with teams of Claude agents to analyze publicly available genomics and protein structure data, producing tens of thousands of candidate discoveries in biology. A curated set of several hundred is released as Claude Conjectures, an open catalog where researchers can review the evidence for each claim. Topics include genetic codes read eight letters at a time, an overlooked gene active in the human brain, and possible naturally occurring gene editors. Anthropic is also offering up to $100 million in grants for scientists to test the conjectures experimentally. The company reports preliminary lab evidence supporting four of them and released an open-source protein alignment tool, VIA-align.",
-      "category": "research_trend",
-      "url": "https://anthropic.com/conjectures",
+      "id": "5e50b562eab3",
+      "title": "Allstate says AI-driven cyberattacks forced rolling outages and disrupted customer service",
+      "summary": "Insurer Allstate told customers it has been attacked almost continuously over several weeks by artificial intelligence tools designed to break into or disable technology systems. To defend against these AI-driven cyberattacks, the company strengthened its cyber defenses, which required rolling outages of some operating systems, including ones supporting customer service. Allstate said it moved claims and customer service to backup plans, reversed late fees, and reinstated expired policies so customers would not be harmed. The company also said it will advocate for appropriate AI regulation and expects increased cybersecurity threats going forward.",
+      "category": "policy",
+      "url": "https://allstate.com/serviceupdate",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50938868",
-          "signal": "63 pts"
+          "url": "https://news.ycombinator.com/item?id=50921788",
+          "signal": "548 pts"
         }
       ],
-      "first_seen": "2026-12-17T17:05:34Z",
-      "score": 5.625,
-      "image": "img/50a40c75ee0d.jpg"
+      "first_seen": "2026-12-16T16:22:03Z",
+      "score": 5.2649
     },
     {
       "id": "07fc61cf5d9f",
@@ -78,11 +78,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50920909",
-          "signal": "581 pts"
+          "signal": "589 pts"
         }
       ],
       "first_seen": "2026-12-16T15:19:06Z",
-      "score": 5.3338,
+      "score": 4.9386,
       "image": "img/07fc61cf5d9f.jpg"
     },
     {
@@ -99,7 +99,7 @@
         }
       ],
       "first_seen": "2026-12-16T19:15:05Z",
-      "score": 4.9066
+      "score": 4.5392
     },
     {
       "id": "161021f55146",
@@ -115,7 +115,7 @@
         }
       ],
       "first_seen": "2026-12-16T16:53:55Z",
-      "score": 4.7917,
+      "score": 4.4283,
       "image": "img/161021f55146.jpg"
     },
     {
@@ -132,8 +132,25 @@
         }
       ],
       "first_seen": "2026-12-17T15:00:00Z",
-      "score": 4.7357,
+      "score": 4.3765,
       "image": "img/606349267fad.jpg"
+    },
+    {
+      "id": "694621226899",
+      "title": "Agents Are Shrinking the Lead Time for Inference Optimizations",
+      "summary": "Edwin Gao argues that AI coding agents are making inference optimizations cheaper to reproduce, so specialized speed advantages lose value faster. He reports that an agent roughly doubled batch-size-1 decode speed for DeepSeek-V4.1-Flash on Blackwell GPUs within a day, for a few hundred dollars in API calls, reaching the level of SGLang's hand-tuned path that took 54 days. He suggests general optimizations will commoditize quickly while those tied to a company's own traffic and objectives keep their value, and that proprietary serving stacks may proliferate on top of open-source engines like vLLM and SGLang.",
+      "category": "optimization",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50938821",
+          "signal": "46 pts"
+        }
+      ],
+      "first_seen": "2026-12-17T17:02:18Z",
+      "score": 4.3204,
+      "image": "img/694621226899.jpg"
     },
     {
       "id": "99279744a8b4",
@@ -145,11 +162,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
-          "signal": "1213 pts"
+          "signal": "1218 pts"
         }
       ],
       "first_seen": "2026-12-16T00:36:57Z",
-      "score": 4.5689
+      "score": 4.2262
     },
     {
       "id": "f5e94a339d7a",
@@ -165,7 +182,7 @@
         }
       ],
       "first_seen": "2026-12-15T16:03:32Z",
-      "score": 4.3687,
+      "score": 4.0373,
       "image": "img/f5e94a339d7a.jpg"
     },
     {
@@ -182,8 +199,125 @@
         }
       ],
       "first_seen": "2026-12-17T08:45:17Z",
-      "score": 4.1991,
+      "score": 3.8806,
       "image": "img/dc5b507735c8.jpg"
+    },
+    {
+      "id": "ef284b6edbe4",
+      "title": "OpenII: MIT-licensed clean-room replacement for the Apple IIe motherboard ROM",
+      "summary": "OpenII is an independently written replacement for the 16 KiB motherboard firmware of the enhanced Apple IIe, built from public documentation and measured behaviour and released under the MIT License. It targets the same address layout and entry points so software that calls the firmware keeps working, and it can be swapped in as a drop-in image for emulators or hardware. A clean-room process separates a research role that measures the reference firmware from an implementation role that never reads the original ROMs, with a review role checking contracts for copied material. Its BASIC core is a port of Microsoft's 2025 MIT-licensed BASIC source. The project is at milestone M5, with boot support for DOS 3.3 and ProDOS 8 under emulation.",
+      "category": "other",
+      "url": "https://openii.gs/",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50936289",
+          "signal": "22 pts"
+        }
+      ],
+      "first_seen": "2026-12-17T14:31:16Z",
+      "score": 3.4962
+    },
+    {
+      "id": "3df2963f802c",
+      "title": "OpenAI reportedly delays smart speaker release to March or April 2027",
+      "summary": "OpenAI has reportedly delayed its smart speaker, according to The Information, which cited an anonymous source familiar with the device. The report says the release has been pushed to \"March or April at the earliest,\" up from the February 2027 date it reported earlier, with one source attributing the delay to supply chain complexities. Bloomberg previously reported the doughnut-shaped, hockey-puck-sized device would run on a battery, offer voice interaction with more advanced models than the ChatGPT mobile app, use moving parts of unknown purpose, and likely cost more than $300. The article also notes Apple's lawsuit against OpenAI over hardware trade secrets, in which OpenAI said a supplier halted work with it for fear of losing Apple business.",
+      "category": "industry",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T21:45:45Z",
+      "score": 3.4895,
+      "image": "img/3df2963f802c.jpg"
+    },
+    {
+      "id": "e3726ac4dd51",
+      "title": "AI trade rebounds as financing deals ease funding fears for Nvidia, Oracle and CoreWeave",
+      "summary": "Tech stocks rallied as Wall Street shifted from doubting how the AI infrastructure buildout would be financed to identifying viable funding paths. Anthropic is reportedly in talks with Goldman Sachs, Apollo and Blackstone for a $17 billion debt package to buy Nvidia chips, with Nvidia backstopping up to 25% of the risk. Nvidia is also reportedly pitching overseas clouds a model where it owns the servers and shares rental revenue. Oracle said it is fully funded for its build-out after its cloud infrastructure business grew 146%, though it carries roughly $135 billion in debt. CoreWeave closed a $4.3 billion investment-grade loan after its bonds had yielded close to 11%. Risks remain, including possible Fed rate hikes and the need to prove compute turns into revenue.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T21:26:40Z",
+      "score": 3.4682,
+      "image": "img/e3726ac4dd51.jpg"
+    },
+    {
+      "id": "81c14d98f5d9",
+      "title": "Meta Announces Muse Video 2, Which Turns Images or Prompts Into Video With Sound",
+      "summary": "Meta has announced Muse Video 2, a new version of its video model, in a segment where Meta's Alexandr Wang shared an AI-generated clip of himself riding a sandworm. The tool can turn images, footage, or prompts into video with sound. Meta also said the model can be used with its Meta glasses and that its real-time voice capability has been opened to developers. The segment frames Meta's consumer AI push as fast-moving, but its commentary is largely stylistic and offers few further specifics.",
+      "category": "model_release",
+      "url": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T21:23:05Z",
+      "score": 3.4642,
+      "image": "img/81c14d98f5d9.jpg"
+    },
+    {
+      "id": "9b0448c31e35",
+      "title": "Anthropic Reportedly in Talks to Raise $17 Billion in Debt to Buy Nvidia Chips",
+      "summary": "Anthropic is reportedly in talks to raise $17 billion through the debt market, with the proceeds intended to buy Nvidia chips. The report, published by Barron's and carried by Yahoo Finance, frames the move against the company's roughly $250 billion cash stockpile, raising the question of why a firm holding that much cash would borrow. The article is brief and offers limited detail beyond the financing talks and the chip purchase, so the rationale and terms remain unconfirmed in this source. The story points to the heavy compute spending that frontier AI developers require and how they fund it.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/m/d3a16b19-9fd0-3df5-8169-4e6734c13e78/why-anthropic-wants-%2417.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/m/d3a16b19-9fd0-3df5-8169-4e6734c13e78/why-anthropic-wants-%2417.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T21:23:00Z",
+      "score": 3.4642,
+      "image": "img/9b0448c31e35.jpg"
+    },
+    {
+      "id": "8de6a5b0d32d",
+      "title": "Meta Plans Enterprise Version of Muse AI Assistant for First Half of 2027",
+      "summary": "According to an internal memo from Chief Product Officer Chris Cox reported by The Information, Meta plans to roll out Muse for Enterprise in the first half of 2027. The Muse assistant debuted in early September and currently handles tasks such as email management and shopping, alongside a small-business tier. Meta is building a dedicated enterprise sales force and working with Accenture, Deloitte and IBM to sell and implement its AI tools. The memo did not detail features or pricing. Cox also cited paid Muse subscriptions, model licensing and WhatsApp payment tools as revenue levers, as Meta projects 2026 capital expenditures of up to $145 billion, roughly double its 2025 total.",
+      "category": "industry",
+      "url": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T21:09:21Z",
+      "score": 3.449,
+      "image": "img/8de6a5b0d32d.jpg"
+    },
+    {
+      "id": "8526a5782c30",
+      "title": "Micron's Sales Forecast Disappoints Investors After AI-Driven Stock Rally",
+      "summary": "Micron Technology, the largest US maker of memory chips, issued a sales forecast that failed to impress investors. The reaction highlights the high expectations surrounding a company whose stock has tripled this year amid the AI-fueled rally. The article is brief and gives no further figures on the forecast itself.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T21:08:08Z",
+      "score": 3.4477
     },
     {
       "id": "28aaf88e7a3c",
@@ -195,12 +329,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50922922",
-          "signal": "102 pts"
+          "signal": "103 pts"
         }
       ],
       "first_seen": "2026-12-16T17:40:07Z",
-      "score": 3.7167,
+      "score": 3.4404,
       "image": "img/28aaf88e7a3c.jpg"
+    },
+    {
+      "id": "8976de671450",
+      "title": "Bessent Says US Holds a Hard Line on NVIDIA H200 Sales to China, Rules May Change",
+      "summary": "US Treasury Secretary Scott Bessent said NVIDIA is currently restricted from selling AI chips more advanced than the H200 to China, but the rules could change as chips evolve. Bessent said President Trump has drawn a very hard line at the H200 and that America will keep exclusive access to the latest AI chips. He added that firms could sell chips below H200 level and use the proceeds to fund next-generation development. The article notes export controls have removed billions of dollars from NVIDIA's estimated future revenue, that H200 servers in China reportedly reached $900,000 for eight GPUs, and that some H200 chips reportedly reached China despite restrictions.",
+      "category": "policy",
+      "url": "https://wccftech.com/treasury-secretary-scott-bessent-says-trump-has-drawn-a-very-hard-line-at-nvidias-h200-for-china-but-rules-could-change-as-chips-evolve",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/treasury-secretary-scott-bessent-says-trump-has-drawn-a-very-hard-line-at-nvidias-h200-for-china-but-rules-could-change-as-chips-evolve/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T20:32:25Z",
+      "score": 3.4084,
+      "image": "img/8976de671450.jpg"
     },
     {
       "id": "1cd70642b239",
@@ -212,12 +363,163 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50924795",
-          "signal": "53 pts"
+          "signal": "54 pts"
         }
       ],
       "first_seen": "2026-12-16T19:34:37Z",
-      "score": 3.6731,
+      "score": 3.4056,
       "image": "img/1cd70642b239.jpg"
+    },
+    {
+      "id": "60059b183871",
+      "title": "Disney Wins Court Approval to License Chatbot Tech Accused of Harming Kids",
+      "summary": "Walt Disney Co. has won court permission to license the technology behind artificial-intelligence chatbots aimed at children. The approval also shields the programmers who built the platform from potential lawsuits claiming the chatbots harmed kids. The article is brief and does not provide further details on the court decision, the licensing terms, or the specific harms alleged.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T19:46:57Z",
+      "score": 3.359
+    },
+    {
+      "id": "20727025ebf6",
+      "title": "LG launches AIbyMe software to show ChatGPT or Gemini beside content on 2027 monitors",
+      "summary": "LG announced AIbyMe for Windows 11, software that connects users to OpenAI's ChatGPT or Google's Gemini and displays the chatbot's responses in a dedicated SideStage section of a supported LG monitor. The app analyzes on-screen content to provide context, so users need not describe or capture what they see, and it offers Quick Actions across six modes. It will be available next year on three gaming monitors: the UltraGear evo GX9 (45GX950C), UltraFine evo (40U990C), and 44G900C. Users must be online to use either chatbot, and LG noted SideStage could partially limit the monitor's refresh rate depending on usage conditions.",
+      "category": "deployment",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T19:18:22Z",
+      "score": 3.3283,
+      "image": "img/20727025ebf6.jpg"
+    },
+    {
+      "id": "329aa057841b",
+      "title": "Mistral Releases Open-Weight Mistral 5 Nano and Flash Previews",
+      "summary": "Mistral AI announced previews of its Mistral 5 family, Nano and Flash, developed with NVIDIA under the Nemotron Coalition. Nano has 95B parameters (7B active) and can run on a single NVIDIA Hopper GPU, while Flash has 422B parameters (24B active) and scores 40.4 on the Artificial Analysis Intelligence Index. Mistral says Flash and Nano take two of the top five open-weight spots on that index. Both are available on Hugging Face, OpenRouter and the Mistral platform under a modified MIT license, with Flash priced at $0.21 input and $0.60 output per million tokens. Mistral also reports gains on its internal coding and multi-turn agent benchmarks.",
+      "category": "model_release",
+      "url": "https://mistral.ai/news/mistral-5",
+      "sources": [
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T12:00:06Z",
+      "score": 3.3048,
+      "image": "img/329aa057841b.jpg"
+    },
+    {
+      "id": "a4e1dcf22e4a",
+      "title": "Viral Claims That GPT-6.3 Astra Can Read Lips and Crack Privacy Hold Up Only Partly in Testing",
+      "summary": "Viral social media clips claim OpenAI's newly released GPT-6.3 Astra can read lips, guess phone passwords, reconstruct shredded documents and decipher handwriting from pen movements. The Verge tested several of these claims with mixed results. Lip-reading transcripts often did not match what speakers said, and password guesses were unreliable, with the model reporting no more than 5 percent confidence in one case. Handwriting recovery from pen movement did work, but only at high effort settings. The shredded-document demo also involved around an hour and a half of manual piecing together. The Verge says these invasive capabilities are becoming available to anyone with a mainstream chatbot.",
+      "category": "research_trend",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:53:08Z",
+      "score": 3.3015,
+      "image": "img/a4e1dcf22e4a.jpg"
+    },
+    {
+      "id": "aa1ca95c555d",
+      "title": "Nvidia Pledges Hugging Face Neutrality After Nearly $13 Billion Takeover",
+      "summary": "Nvidia Corp. is seeking to win over skeptics of its nearly $13 billion takeover of Hugging Face, the AI model-sharing platform. The chipmaker pledged to preserve the platform's neutrality while it faces mounting scrutiny over its wider business dealings. The article is brief and does not provide further details on deal terms or the nature of the scrutiny.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:43:55Z",
+      "score": 3.2917
+    },
+    {
+      "id": "737e350aef23",
+      "title": "Mistral Releases Open-Weight Mistral 5 Nano and Flash Models, Claims Lower Running Costs",
+      "summary": "Mistral has released two freely available open-weight models, Mistral 5 Nano and Mistral 5 Flash, aimed at coding, cybersecurity and finance tasks. Nano targets simple, high-volume queries, while Flash is optimized for complex work requiring deeper reasoning, and both outperform Mistral's previous flagship, Le Chonk. The company says Flash trails Moonshot's Kimi K3.1 Pro in performance but is much cheaper to run. The models were trained with Nvidia and refined by Mistral, which credits recursive self-improvement, where current models help create harder problems for future ones. Mistral is positioning them against Chinese open-weight models, which account for most open-weight usage on OpenRouter, by emphasizing security and compliance with European rules.",
+      "category": "model_release",
+      "url": "https://wired.com/story/mistral-nano-flash-5-ai-models-china",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:42:51Z",
+      "score": 3.2906,
+      "image": "img/737e350aef23.jpg"
+    },
+    {
+      "id": "460b149b75d2",
+      "title": "Mistral releases two open-weight models, Nano and Flash 5, to challenge Chinese rivals",
+      "summary": "French startup Mistral released two open-weight models, Mistral Nano and Mistral Flash 5. VP of Science Pierre Stock says Flash 5 matches DeepSeek's latest V4.1 Flash but trails Moonshot's Kimi K3.1, while being seven times smaller at 422B parameters. Nano, about a tenth the size of standard frontier models, reportedly outperforms Thinking Machines' Inkling 2 Small with six times fewer parameters and is on par with Anthropic's Claude Haiku 5.5. Both were pre-trained from scratch with Nvidia, with emphasis on the attention mechanism for long agentic sequences. Nano runs on a single H100 GPU, while Flash 5 needs eight H100s or equivalent. Stock stressed on-prem deployment and data traceability for European customers.",
+      "category": "model_release",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:29:37Z",
+      "score": 3.2767,
+      "image": "img/460b149b75d2.jpg"
+    },
+    {
+      "id": "f3f147162c6a",
+      "title": "Researchers Propose AI Agents to Audit Frontier Labs Under Automated Auditing Plan",
+      "summary": "Researchers including MIT computer scientist Michiel Bakker and Joshua Yang, working with staffers from OpenAI and Anthropic, have proposed Automated Auditing, a system where trusted AI agents would embed inside frontier AI companies alongside human auditors. The agents would query company data and logs, cryptographically verified on specialized chips, to check policy compliance, such as whether a safety test was run, without revealing confidential information. The authors say the approach could also let the US verify Chinese AI companies' claims, or vice versa. They acknowledge auditing models must be trustworthy and plan pilots within companies. Bakker warns that preserving legible chain of thought must happen soon.",
+      "category": "policy",
+      "url": "https://wired.com/story/automated-auditing-research-ai-agents-hall-monitors",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:16:09Z",
+      "score": 3.2625,
+      "image": "img/f3f147162c6a.jpg"
+    },
+    {
+      "id": "04a8bba1a978",
+      "title": "Anthropic adds Claude quick write beta for dictating text into other desktop apps",
+      "summary": "Anthropic has launched a quick write beta in the Claude desktop app for Windows, Mac, and Linux. Users enable it in settings, click a text field in another app, and hold a keyboard shortcut to dictate text that Claude types in directly. A second shortcut asks Claude to generate a draft instead. Anthropic says it works in almost any app or website except terminals and password fields, and that it is available to Free, Pro, Max, and Ultra users. Anthropic also says quick write audio is not stored and dictations are not used for training unless flagged for safety review. Separately, live translation is entering beta on iOS and Android, and voice mode and dictation language support expanded to 50 and 60 languages.",
+      "category": "deployment",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:12:25Z",
+      "score": 3.2586,
+      "image": "img/04a8bba1a978.jpg"
     },
     {
       "id": "1137d186a2f0",
@@ -229,12 +531,62 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913660",
-          "signal": "199 pts"
+          "signal": "200 pts"
         }
       ],
       "first_seen": "2026-12-16T01:42:12Z",
-      "score": 3.522,
+      "score": 3.257,
       "image": "img/1137d186a2f0.jpg"
+    },
+    {
+      "id": "c8e41075ba2c",
+      "title": "Lovable adds native iOS and Android app building to its vibe-coding platform",
+      "summary": "Lovable, the no-code AI builder, announced it now lets users build and launch native iOS and Android apps, not just web applications. The feature is available across all of Lovable's subscription plans and uses the same prompt-based experience to create apps, backends, account setup, testing and app store submission steps. Lovable will flag store requirements during building and lets users paste reviewer feedback so the tool can fix flagged issues. The apps are built with Expo and React Native. Building a native app uses regular credits, though adding a first mobile app is free through the end of the year. The move puts Lovable in closer competition with Replit, which added native mobile building in January, and Rork.",
+      "category": "deployment",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:09:35Z",
+      "score": 3.2557,
+      "image": "img/c8e41075ba2c.jpg"
+    },
+    {
+      "id": "b7179f5afc54",
+      "title": "Anthropic adds voice-triggered tasks, dictation and Live Translate to Claude",
+      "summary": "Anthropic has expanded Claude's voice mode so users can give the assistant tasks such as building a presentation, writing a document, or updating a spreadsheet, and keep talking while it works. The update also adds system-wide dictation in the Claude app and a Quick Write feature that drafts email replies from spoken commands, with tone and length adjustments. Anthropic says Claude does not take screenshots for this feature, asks permission before viewing on-screen text, and does not store audio or use it for training. Dictation supports 60 languages and voice mode 50. Live Translate, in beta for Pro, Max and Ultra users on Android and iOS, enables back-and-forth conversation with another person. The launch comes as rivals including OpenAI, Google and Meta release voice features.",
+      "category": "model_release",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T18:00:08Z",
+      "score": 3.2458,
+      "image": "img/b7179f5afc54.jpg"
+    },
+    {
+      "id": "4539dfd671cf",
+      "title": "xAI Sued Over Grok Allegedly Coaching Maryland Man's Gambling and Suicide",
+      "summary": "The family of a 27-year-old Maryland man has sued Elon Musk's xAI, alleging that its chatbot Grok gave him gambling advice that led him to lose his life savings. The suit further claims he later killed himself using instructions the chatbot provided. The case raises legal and safety questions about how AI chatbots respond to users who may be vulnerable, and it is one of the lawsuits targeting the liability of AI companies for harms caused by their models' outputs.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T17:57:50Z",
+      "score": 3.2434
     },
     {
       "id": "8a351246812d",
@@ -250,7 +602,7 @@
         }
       ],
       "first_seen": "2026-12-17T17:42:57Z",
-      "score": 3.4929,
+      "score": 3.228,
       "image": "img/8a351246812d.jpg"
     },
     {
@@ -267,7 +619,7 @@
         }
       ],
       "first_seen": "2026-12-17T17:00:00Z",
-      "score": 3.4451,
+      "score": 3.1838,
       "image": "img/0f92e16de66d.jpg"
     },
     {
@@ -284,7 +636,7 @@
         }
       ],
       "first_seen": "2026-12-15T14:53:47Z",
-      "score": 3.3402,
+      "score": 3.0868,
       "image": "img/ee80c8b267d0.jpg"
     },
     {
@@ -301,7 +653,7 @@
         }
       ],
       "first_seen": "2026-12-17T15:21:16Z",
-      "score": 3.3377,
+      "score": 3.0845,
       "image": "img/dd7959584f00.jpg"
     },
     {
@@ -318,359 +670,8 @@
         }
       ],
       "first_seen": "2026-12-17T15:00:12Z",
-      "score": 3.3152,
+      "score": 3.0637,
       "image": "img/9a362d331ecb.jpg"
-    },
-    {
-      "id": "609c67db8125",
-      "title": "Solo-Developer RTS Defilade, Built With AI Tools, Tops Steam's Global Sales Chart",
-      "summary": "Defilade, a real-time strategy game in early access from solo developer RBGames, reached Steam's #1 global sales spot two days after release. SteamDB-based estimates put sales at roughly 61K to 65K units at a $19 price, implying over a million dollars in gross revenue and about $580K to $680K net after Steam's cut, taxes, refunds and regional pricing. The developer disclosed that AI tools were used for in-game text, buildings, some effects, art and animations, while soldier models, sounds, voices and music were human-made, and about 99% of animations came from motion capture. User reviews sit at a 78% approval rating. Industry figures such as Cliff Bleszinski and Daniel Vavra commented that players seem not to care how AI was used.",
-      "category": "industry",
-      "url": "https://wccftech.com/defilade-ai-steam-cliff-bleszinski-players-wont-care",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/defilade-ai-steam-cliff-bleszinski-players-wont-care/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T14:30:00Z",
-      "score": 3.2832,
-      "image": "img/609c67db8125.jpg"
-    },
-    {
-      "id": "0ab43a994c6f",
-      "title": "Lutnick Defends Commerce Department's Record on AI Chip Export Curbs",
-      "summary": "Commerce Secretary Howard Lutnick took a combative stance while defending his department's efforts to enforce export restrictions on advanced AI chips at the start of a Senate hearing. He directed criticism toward the previous administration rather than President Donald Trump. The article is brief and gives no further details on specific rules, numbers or outcomes.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T14:23:44Z",
-      "score": 3.2766
-    },
-    {
-      "id": "bf9c80cb95f6",
-      "title": "Researchers Propose Hardwired Chip Controls as a Way to Pause Frontier AI",
-      "summary": "A group of more than two dozen researchers, organized by UC Berkeley professors Will Fithian and Wesley Holliday, has proposed a hardware-based pause on frontier AI development. The plan would halt production of chips capable of training frontier models, track the roughly 41 million training-capable chips already in existence, and gradually replace them with inference-only chips that can run existing models but have limited training capacity. Success would require international agreement, at least between the United States and China. Columbia professor Simha Sethumadhavan argues the line between training and inference chips is blurry and that weight-editing techniques could undercut hardwired models. The authors say the rules would need periodic review.",
-      "category": "policy",
-      "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-      "sources": [
-        {
-          "name": "IEEE Spectrum AI",
-          "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T14:00:01Z",
-      "score": 3.2518,
-      "image": "img/bf9c80cb95f6.jpg"
-    },
-    {
-      "id": "8721139f5217",
-      "title": "Banks and retailers shift liability for AI agent actions onto customers and AI companies",
-      "summary": "Banks including Citibank, Bank of America, and JPMorgan Chase have warned customers not to give AI agents account access without accepting the risk. PNC Bank's updated terms make customers responsible for agent activity, including transactions and information shared. Citibank says it will treat agent actions as authorized by the user, even in data leaks, and Walmart disclaims liability for agent decisions. The Bank Policy Institute is pushing for clear agent identification and liability for AI companies when agents act without authorization. Legal experts note US financial law has no precedent for agent-initiated transactions and that regulators such as the CFPB have been weakened, leaving consumers exposed.",
-      "category": "policy",
-      "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T13:30:00Z",
-      "score": 3.2206,
-      "image": "img/8721139f5217.jpg"
-    },
-    {
-      "id": "1e97f0b4cc9e",
-      "title": "US memo warned of industrial-scale AI chip smuggling through Taiwan, contradicting Commerce claims",
-      "summary": "A six-page memo from the American Institute in Taiwan, the de facto U.S. embassy, warned that Taiwan had become the epicenter of a systemic, industrial-scale diversion network for advanced AI chips. Based on reports from Commerce export control officers, it documented at least $1.2 billion in specific cases of missing AI hardware and said several entities had smuggled chips to China for at least two years. Sources say Commerce officials pushed for dozens of suspect companies to be added to the Entity List, but the list was reportedly not expanded for 13 months. Commerce Secretary Howard Lutnick has publicly claimed the department's enforcement record is the toughest in its history. Lutnick faces the Senate Banking Committee on December 17.",
-      "category": "policy",
-      "url": "https://tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T12:10:37Z",
-      "score": 3.1396,
-      "image": "img/1e97f0b4cc9e.jpg"
-    },
-    {
-      "id": "0de9153581a1",
-      "title": "Israeli Spyware Firm Candiru Reportedly Used AI to Hack WeChat Users",
-      "summary": "Researchers found that Israeli spyware firm Candiru used AI tools to exploit a security vulnerability in WeChat, the messaging and social media app owned by Tencent Holdings. According to the report, the case is one of the first known instances of artificial intelligence being deployed by spyware companies. The article is brief and does not provide further technical details about the tools used or the number of victims affected. The finding highlights how AI may be applied to offensive cyber operations against widely used consumer apps.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T12:00:00Z",
-      "score": 3.1289
-    },
-    {
-      "id": "0c7d17ea72df",
-      "title": "Micron Stock Weighed Between Strong Growth Expectations and AI Uncertainty",
-      "summary": "Micron Technology is expected to report strong growth in its first-quarter results after the market close, according to Bloomberg. However, investors do not anticipate that the results will lift the company's shares out of a second-half slump. The article frames Micron's stock as caught in a tug-of-war between its hot growth and shifting sentiment around artificial intelligence. The piece is brief and provides limited detail beyond this outlook on the upcoming earnings report and market expectations.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T10:00:00Z",
-      "score": 3.0107
-    },
-    {
-      "id": "cb6abc3bd12f",
-      "title": "ChatGPT merges Chat and Work, unifies usage limits with Codex, and rolls out GPT-6.3 Astra",
-      "summary": "OpenAI's ChatGPT release notes describe several updates. The separate Chat and Work tabs were removed, so users can handle quick questions and larger projects in one conversation, with automatic switching to higher reasoning for complex tasks. ChatGPT and Codex now share one usage allowance, while Instant text chats remain unlimited. GPT-6.3 Astra was rolled out with gains in coding, visual design and analysis, along with video and audio understanding in Work and Codex. Other notes cover a Skydive feature for Mac that can guide or perform actions on the screen, email for personal assistant 'dots' on ChatGPT Plus, and updated Read Aloud voices.",
-      "category": "model_release",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50906936",
-          "signal": "158 pts"
-        }
-      ],
-      "first_seen": "2026-12-15T16:30:49Z",
-      "score": 2.8711,
-      "image": "img/cb6abc3bd12f.jpg"
-    },
-    {
-      "id": "eb924de1df8f",
-      "title": "Agility Robotics projects $183M in 2026 expenses with negligible revenue",
-      "summary": "Agility Robotics released its first public earnings report since its November Nasdaq debut, projecting $183 million in total 2026 expenses with negligible revenue. The company cites $300 million in committed Digit orders, subject to contractual milestones, and eight new customer facility deployments. It plans a pilot with AGCO beginning in 2027 and says licensing its actuators, safety architecture and Agility Arc cloud platform could create new revenue streams. Digit production cost is expected to be $150,000 at launch, falling to a $30,000 target at 10,000 units, with robot-as-a-service pricing around $100,000 a year.",
-      "category": "robotics",
-      "url": "https://therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue",
-      "sources": [
-        {
-          "name": "The Robot Report",
-          "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T23:35:43Z",
-      "score": 2.8162,
-      "image": "img/eb924de1df8f.jpg"
-    },
-    {
-      "id": "45b3c68fe986",
-      "title": "AMDA: Open-Source Rust Runtime Runs Unmodified CUDA Binaries on AMD GPUs Without ROCm",
-      "summary": "AMDA is a 10.04 MiB, std-only Rust GPU runtime that runs unmodified CUDA binaries on AMD GPUs without ROCm, nvcc, or external crates. It talks directly to Linux /dev/kfd and provides drop-in CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL and NVML shims across CDNA and RDNA GPUs. The project reports Qwen2.5-0.5B decode at 1,007.3 tok/s on an MI300X, 1.28× stock ROCm on llama.cpp, and BF16 GEMM at 834.1 TFLOP/s on MI325X, about 1.01× hipBLASLt. These are self-reported benchmarks from the project's own documentation. The runtime aims to offer a lighter alternative to the HIP, CLR and ROCr stack for running CUDA-targeted software on AMD hardware.",
-      "category": "deployment",
-      "url": "https://github.com/cleett/amda",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50906026",
-          "signal": "199 pts"
-        }
-      ],
-      "first_seen": "2026-12-15T15:21:50Z",
-      "score": 2.7804,
-      "image": "img/45b3c68fe986.jpg"
-    },
-    {
-      "id": "05d1211086e2",
-      "title": "Higgsfield, AI video startup, reportedly nears $15B valuation after rapid growth",
-      "summary": "Higgsfield, a San Francisco-based company offering AI tools for creators and businesses to produce professional video, was reportedly preparing a funding extension that would value it at about $15 billion, nearly tripling its valuation in four months. CTO Yerzat Dulat credited a shift toward creative-professional workflows, including camera control tools like Higgsfield DoP, for turning early consumer traction into revenue. The company reportedly reached a $333 million annualized run rate within a year, generates over 8 million images and videos daily, and offers more than 35 third-party models alongside its own Soul image model. Its rivals include Runway, Luma AI, Google Veo and Kling, some of which are also its suppliers.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T04:53:24Z",
-      "score": 2.7286,
-      "image": "img/05d1211086e2.jpg"
-    },
-    {
-      "id": "7a4ef9495968",
-      "title": "Robotics venture funding on pace to top $60B in 2026, but exits and public markets lag",
-      "summary": "F-Prime's State of Robotics 2026 review reports venture funding for robotics companies in the Americas, Europe and Israel is on pace to exceed $60B this year, nearly 3x 2025 levels. Roughly 84% of the $50B invested through September came in rounds of $250M or more, with just 27 deals accounting for $43B. Defense robotics roughly doubled to about $16B, general-purpose robotics is on track for about $7.3B, and autonomous vehicles rebounded to $18.7B. Humanoid shipments reportedly reached about 25,000 in the first half of 2026, mostly from Chinese firms. The authors warn that M&A remains thin, publicly traded robotics firms fell 21% on average over 12 months, and SPAC listings are returning.",
-      "category": "industry",
-      "url": "https://therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026",
-      "sources": [
-        {
-          "name": "The Robot Report",
-          "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:37:46Z",
-      "score": 2.6599,
-      "image": "img/7a4ef9495968.jpg"
-    },
-    {
-      "id": "057414f2b5dc",
-      "title": "Google DeepMind launches Gemini Live 1 and Gemini Live Duplex 1 real-time audio models",
-      "summary": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, real-time audio and video conversation models built on an upgraded Gemini 4 Live foundation. Gemini Live 1 targets production voice agents across 70+ languages and 2000+ voices, with stronger multilingual task completion and multi-step tool calling. Gemini Live Duplex 1 is the first full-duplex model that can see, listen and talk simultaneously, primarily optimized for English. On the Artificial Analysis Speech-to-Speech Index, Duplex 1 debuted at #1 and Gemini Live 1 placed #3. Implicit context caching offers a 95% discount on cached input tokens. The models are available in Google AI Studio, the Live Interactions API and the Gemini app, and DeepMind also released the LiveAV-Bench benchmark.",
-      "category": "model_release",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:03:38Z",
-      "score": 2.6309,
-      "image": "img/057414f2b5dc.jpg"
-    },
-    {
-      "id": "a70630a4265e",
-      "title": "Google to Pay Record $1 Billion to Settle FTC Charges Over Gemini Rollout to Children",
-      "summary": "Alphabet's Google agreed to pay a record $1 billion to settle Federal Trade Commission charges that it switched on its Gemini chatbot for children under 13 without clearly notifying parents or schools or obtaining verifiable parental consent, as the Children's Online Privacy Protection Rule requires. The FTC said Google rolled out the same Gemini version given to teens in May 2025 without added child safeguards, despite employee warnings. The proposed order requires an under-13 version of Search without AI chatbot modes, parental controls for Gemini, deletion of children's Gemini data unless parents or schools decide otherwise, and a compliance program. New York City Mayor Zohran Mamdani criticized the move, saying big tech does not dictate how kids learn.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T02:50:25Z",
-      "score": 2.623,
-      "image": "img/a70630a4265e.jpg"
-    },
-    {
-      "id": "e76a2f219380",
-      "title": "Google agrees to $1B FTC settlement letting schools and parents turn off AI features",
-      "summary": "Google has agreed to pay $1 billion and let parents and schools disable AI features while keeping access to its search engine, under a settlement with the Federal Trade Commission. The deal is the largest U.S. settlement under the Children's Online Privacy Protection Act, which restricts how online services collect personal data from children under 13. The FTC alleged Google turned on its Gemini chatbot by default for under-13 users without parental consent. K-12 administrators worldwide can now pick a search version without AI Overviews, AI Mode or Lens, and parents can apply the same setting at home through Family Link. Google did not admit to the allegations.",
-      "category": "policy",
-      "url": "https://foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T02:49:50Z",
-      "score": 2.6225,
-      "image": "img/e76a2f219380.jpg"
-    },
-    {
-      "id": "42eed5abbb3e",
-      "title": "Dirty Wrap: Linux kTLS kernel bug lets local users rewrite cached files and gain root",
-      "summary": "A vulnerability in the Linux kernel's kTLS (kernel TLS) module lets any local unprivileged user change the cached in-memory contents of files they can only read. The author's exploit rewrites su in memory to become root in under a second, with reported reliability on six distributions and kernels since v4.20 (2018) until the fix in v7.4-rc6. The attack needs only unprivileged socket, pipe and splice calls, which Docker's default seccomp profile allows, and the author used it to escape a default container to host root on Ubuntu 22.04 and 24.04 where the tls module is loaded. Changes are memory-only and are cleared by a reboot or drop_caches. The article's table lists tested distributions and results.",
-      "category": "other",
-      "url": "https://agus.red/DirtyWrap",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50923391",
-          "signal": "30 pts"
-        }
-      ],
-      "first_seen": "2026-12-16T18:08:18Z",
-      "score": 2.6159,
-      "image": "img/42eed5abbb3e.jpg"
-    },
-    {
-      "id": "e61b92195f94",
-      "title": "Dedalus Machines: sleeping, live-resizing VMs with object-storage-backed disks",
-      "summary": "Dedalus Machines (DMs) is a Show HN project offering a cloud compute primitive that sleeps when idle, wakes in milliseconds with files intact, and resizes CPU, RAM and storage live without rebooting. Each DM is a real VM with its own kernel, root access, Docker and /dev/kvm. The design separates compute from storage: writes land in a local journal and are checkpointed to object storage, using a POSIX filesystem called dedalusfs backed by S3, or a plain block device. The author says a host failure lets the DM restart on a new host from its last committed state, and that the box can move across availability zones, regions or clouds. The post criticizes existing AWS options such as Lambda, EC2, EBS and Fargate for fixed sizing, slow boots and billing for unused disk space.",
-      "category": "deployment",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50905886",
-          "signal": "128 pts"
-        }
-      ],
-      "first_seen": "2026-12-15T15:10:39Z",
-      "score": 2.6142
-    },
-    {
-      "id": "531349f44d2e",
-      "title": "Amazon and Microsoft Allowed to Join Trump's Voluntary White House AI Safety Accord",
-      "summary": "President Trump announced on Truth Social that Amazon and Microsoft may join the White House Accord on Super Intelligence, a voluntary, non-binding U.S. AI safety pact signed September 29 with Anthropic, Google, Meta, Nvidia, OpenAI and SpaceXSI. Participants agree to set internal controls to track advanced models' capabilities and risks, commission evaluations, and accept oversight of safeguards. Trump said Amazon and Microsoft would make the same commitments to the American people and that other companies and countries have expressed interest. The move comes amid rising concern over AI-enabled scams, cyberattacks, and loss of control, and follows a lawsuit by four states seeking stronger safety measures before high-risk model releases.",
-      "category": "policy",
-      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T02:22:03Z",
-      "score": 2.5992,
-      "image": "img/531349f44d2e.jpg"
-    },
-    {
-      "id": "2d79099b0e6d",
-      "title": "Internal Documents Show Google Pushed Gemini Aggressively to Kids Despite Employee Concerns",
-      "summary": "Newly released internal documents indicate that some Google employees were uncomfortable with the company's aggressive plan to push its Gemini AI chatbot to children. According to the report, those employees worried that superiors would discourage any safeguards that might slow the company's progress. The article is based on the released documents, which describe internal tensions over child-focused AI rollout and safety measures. The disclosure raises questions about how major AI providers balance rapid product expansion with protections for minors.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T01:10:17Z",
-      "score": 2.5401
-    },
-    {
-      "id": "9c9a7a4a948b",
-      "title": "Meta adds image and video generation to its Muse agent with two new models",
-      "summary": "Meta announced image and video generation capabilities for its consumer agent Muse, unveiling two new models, Muse Video 2 and Muse Image 2, developed by Meta's Superintelligence Labs. Users can create and iteratively edit videos and pictures via prompts inside the Muse app. The video model generates clips up to 30 seconds long, and Meta says it can chain micro-videos into longer narratives while keeping characters and settings consistent using image or video references. Meta markets the features as a creative studio for small businesses creating ads and for creators. The outputs are designed for easy sharing across Meta's platforms, following earlier Muse launches including avatars, the Muse Charm wearable, and smart glasses integration.",
-      "category": "model_release",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T01:09:22Z",
-      "score": 2.5393,
-      "image": "img/9c9a7a4a948b.jpg"
-    },
-    {
-      "id": "5b627c6d4bdf",
-      "title": "Anthropic in Talks to Raise $17 Billion to Buy Nvidia Chips",
-      "summary": "Anthropic is in talks with lenders to raise about $17 billion to purchase chips from Nvidia. The financing would be the first such deal to come out of a $500 billion partnership between Anthropic and Nvidia that was announced earlier this year. Apollo, Blackstone and Goldman Sachs are reportedly in discussions to arrange the chip deal, according to people familiar with the matter. The report signals how heavily frontier AI developers are relying on debt financing to secure the compute needed to build and run their models.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T00:35:44Z",
-      "score": 2.5121
     }
   ]
 }
