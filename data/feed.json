@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-17T05:18:47Z",
+  "generated_at": "2026-12-17T17:49:14Z",
   "items": [
+    {
+      "id": "867f4f31e36a",
+      "title": "PHP security advisory: shell escaping bypass in legacy charsets enables command injection",
+      "summary": "A security advisory for PHP describes a flaw where php_escape_shell_cmd() fails to escape shell metacharacters when their byte values form part of a valid multibyte character in the current locale. Applications passing request-controlled data to mail()'s fifth argument or using escapeshellcmd() before executing shell commands may allow an unauthenticated attacker to run arbitrary commands with the PHP process's privileges. Examples include zh_CN.gbk, where 0xB5 0x7C is read as one character so the pipe byte goes unescaped. The issue also arises when PHP and the receiving shell use different encodings, on both POSIX and Windows. The advisory describes fixes that escape bytes individually and insert empty quoted strings, and notes some systems remain only partly protected.",
+      "category": "policy",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50936130",
+          "signal": "150 pts"
+        }
+      ],
+      "first_seen": "2026-12-17T14:22:02Z",
+      "score": 6.5692,
+      "image": "img/867f4f31e36a.jpg"
+    },
     {
       "id": "5e50b562eab3",
       "title": "Allstate says AI-driven cyberattacks forced rolling outages and disrupted customer service",
@@ -11,11 +28,45 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921788",
-          "signal": "465 pts"
+          "signal": "543 pts"
         }
       ],
       "first_seen": "2026-12-16T16:22:03Z",
-      "score": 7.0714
+      "score": 5.6898
+    },
+    {
+      "id": "8590f9f1609f",
+      "title": "Open-source USB LiDAR and IMU board built around ST's VL53L9 sensor",
+      "summary": "An open-source hardware project packages STMicroelectronics' VL53L9 direct time-of-flight matrix LiDAR and an LSM6DSV16BX 6-axis IMU into a plug-and-play USB-C board aimed at mobile robotics, micro-UAVs and academic SLAM research. The LiDAR offers up to 54×42 zones, a 5 cm to 8.8 m range and a 55°×42° field of view, streaming about 35 fps at roughly 520 kB/s over USB Full-Speed, with IMU data at 120 Hz. The board has an STM32C552 MCU and a browser app using WebAssembly for live 3D point clouds and recording. The hardware design and code are MIT-licensed, and assembled units are planned for sale.",
+      "category": "robotics",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50937027",
+          "signal": "81 pts"
+        }
+      ],
+      "first_seen": "2026-12-17T15:17:25Z",
+      "score": 5.6692,
+      "image": "img/8590f9f1609f.jpg"
+    },
+    {
+      "id": "50a40c75ee0d",
+      "title": "Anthropic Releases Claude Conjectures, a Catalog of AI-Generated Biology Discovery Leads",
+      "summary": "Anthropic says its molecular biology team worked with teams of Claude agents to analyze publicly available genomics and protein structure data, producing tens of thousands of candidate discoveries in biology. A curated set of several hundred is released as Claude Conjectures, an open catalog where researchers can review the evidence for each claim. Topics include genetic codes read eight letters at a time, an overlooked gene active in the human brain, and possible naturally occurring gene editors. Anthropic is also offering up to $100 million in grants for scientists to test the conjectures experimentally. The company reports preliminary lab evidence supporting four of them and released an open-source protein alignment tool, VIA-align.",
+      "category": "research_trend",
+      "url": "https://anthropic.com/conjectures",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50938868",
+          "signal": "63 pts"
+        }
+      ],
+      "first_seen": "2026-12-17T17:05:34Z",
+      "score": 5.625,
+      "image": "img/50a40c75ee0d.jpg"
     },
     {
       "id": "07fc61cf5d9f",
@@ -27,11 +78,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50920909",
-          "signal": "474 pts"
+          "signal": "581 pts"
         }
       ],
       "first_seen": "2026-12-16T15:19:06Z",
-      "score": 6.5421,
+      "score": 5.3338,
       "image": "img/07fc61cf5d9f.jpg"
     },
     {
@@ -44,11 +95,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50924467",
-          "signal": "144 pts"
+          "signal": "173 pts"
         }
       ],
       "first_seen": "2026-12-16T19:15:05Z",
-      "score": 6.0054
+      "score": 4.9066
     },
     {
       "id": "161021f55146",
@@ -60,12 +111,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50922254",
-          "signal": "214 pts"
+          "signal": "233 pts"
         }
       ],
       "first_seen": "2026-12-16T16:53:55Z",
-      "score": 6.0003,
+      "score": 4.7917,
       "image": "img/161021f55146.jpg"
+    },
+    {
+      "id": "606349267fad",
+      "title": "Latent Space Reviews 2026's Top Five AI Software Development Trends",
+      "summary": "Latent Space's year-end roundup traces AI-assisted coding from prompting LLMs in 2023 to cloud and background agents like Claude Code and Codex in 2026. It describes the rise of 'dim factories,' where agents run in isolated machines with selective human input, and cites production figures such as Ramp's Inspect agent accounting for roughly 75% of merged PRs. It also covers the review bottleneck, with LinearB data showing agent-generated PRs merged within 30 days only 32.7% of the time versus 84.4% for human code, and a 2026 wave of AI-linked security vulnerabilities including the PHP2Shell flaws and a record CVE count.",
+      "category": "research_trend",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T15:00:00Z",
+      "score": 4.7357,
+      "image": "img/606349267fad.jpg"
     },
     {
       "id": "99279744a8b4",
@@ -77,11 +145,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
-          "signal": "1178 pts"
+          "signal": "1213 pts"
         }
       ],
       "first_seen": "2026-12-16T00:36:57Z",
-      "score": 5.7934
+      "score": 4.5689
     },
     {
       "id": "f5e94a339d7a",
@@ -97,8 +165,25 @@
         }
       ],
       "first_seen": "2026-12-15T16:03:32Z",
-      "score": 5.5583,
+      "score": 4.3687,
       "image": "img/f5e94a339d7a.jpg"
+    },
+    {
+      "id": "dc5b507735c8",
+      "title": "Google unveils Gemini Titanium, a restricted frontier cybersecurity model built with Wiz",
+      "summary": "Google launched Gemini Titanium, a cybersecurity model developed with Wiz that can find software vulnerabilities, assess exploitability, run authorized penetration tests and propose patches. Google says it is the first Gemini model trained specifically to analyze malware, investigate security incidents and test the defenses of AI systems, and it is not part of the Gemini 4 family. Reported results include 63.5% on ExploitBench PLUS for Chrome JavaScript engine exploitation, up from 7.7% for Gemini 4 Neon, and 77.1% pass@1 on CWE-Bench v2 for patching. Access is limited to approved critical infrastructure operators, allied governments and security testers via the new Fairwind Beacon tier, priced at $6 per million input tokens and $30 per million output tokens.",
+      "category": "model_release",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T08:45:17Z",
+      "score": 4.1991,
+      "image": "img/dc5b507735c8.jpg"
     },
     {
       "id": "28aaf88e7a3c",
@@ -110,11 +195,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50922922",
-          "signal": "91 pts"
+          "signal": "102 pts"
         }
       ],
       "first_seen": "2026-12-16T17:40:07Z",
-      "score": 4.5717,
+      "score": 3.7167,
       "image": "img/28aaf88e7a3c.jpg"
     },
     {
@@ -127,11 +212,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50924795",
-          "signal": "46 pts"
+          "signal": "53 pts"
         }
       ],
       "first_seen": "2026-12-16T19:34:37Z",
-      "score": 4.4918,
+      "score": 3.6731,
       "image": "img/1cd70642b239.jpg"
     },
     {
@@ -144,12 +229,46 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913660",
-          "signal": "193 pts"
+          "signal": "199 pts"
         }
       ],
       "first_seen": "2026-12-16T01:42:12Z",
-      "score": 4.4547,
+      "score": 3.522,
       "image": "img/1137d186a2f0.jpg"
+    },
+    {
+      "id": "8a351246812d",
+      "title": "Senators seek public testimony from Nvidia board over alleged chip smuggling to China",
+      "summary": "Senators Tim Scott and Elizabeth Warren asked Nvidia chairman Harvey Jones to testify publicly in January about allegations that advanced AI chips were smuggled into China. The letter also requests public hearings for three members of the board's national security committee, and transcribed interviews for the rest of the board. General counsel Tim Teter and Commerce Undersecretary Jeffrey Kessler are also summoned. The senators say they will issue subpoenas if board members decline. The article notes that export restrictions have largely failed to keep advanced chips out of China, and that evidence is mounting that Nvidia customers diverted chips meant for legal markets.",
+      "category": "policy",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T17:42:57Z",
+      "score": 3.4929,
+      "image": "img/8a351246812d.jpg"
+    },
+    {
+      "id": "0f92e16de66d",
+      "title": "Anthropic Releases Catalog of Claude-Generated Biology Conjectures With Up to $100M in Grants",
+      "summary": "Anthropic released an open catalog of hundreds of potential biology discoveries generated by Claude agents analyzing public genomics data, which its molecular biology team reviewed and refined from tens of thousands of candidates. The conjectures span bacteria, archaea, viruses, fungi, plants and animals, and include a possible new family of shark smell receptors. Anthropic is offering up to $100 million in grants for outside scientists to test them in labs, with each accepted project receiving $120,000 plus $100,000 in Claude credits. Anthropic's own scientists report preliminary evidence supporting four conjectures, including a new family of programmable gene editors. Some researchers welcomed the funding, while others warned that testing these conjectures supports Anthropic's narrative of Claude driving biological discovery.",
+      "category": "research_trend",
+      "url": "https://wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T17:00:00Z",
+      "score": 3.4451,
+      "image": "img/0f92e16de66d.jpg"
     },
     {
       "id": "ee80c8b267d0",
@@ -165,8 +284,158 @@
         }
       ],
       "first_seen": "2026-12-15T14:53:47Z",
-      "score": 4.2497,
+      "score": 3.3402,
       "image": "img/ee80c8b267d0.jpg"
+    },
+    {
+      "id": "dd7959584f00",
+      "title": "Transluce says frontier labs deny independent evaluators access to chatbots for mental health safety testing",
+      "summary": "Transluce, a non-profit research lab, reports that external evaluators cannot get the access they need to test AI chatbots for mental health harms, addiction, and displacement of human interaction. Testers say restrictions on automated access to consumer apps such as ChatGPT, Claude, and companionship apps block rigorous analysis, forcing them to limit testing to individual interactions. Transluce wants developers to grant good-faith independent evaluators special access through technical and legal safe harbors. Stosz noted that access granted by OpenAI and Anthropic last summer for a mental health evaluation has not been repeated, and that labs currently choose which evaluators get access, mainly for alignment rather than consumer safety issues.",
+      "category": "policy",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T15:21:16Z",
+      "score": 3.3377,
+      "image": "img/dd7959584f00.jpg"
+    },
+    {
+      "id": "9a362d331ecb",
+      "title": "AMD Medusa Point 22-Core Zen 6 Chip Spotted on Geekbench With Radeon 960M iGPU",
+      "summary": "An engineering sample of a high-end AMD Medusa Point chip, identified as 100-1000001709-21_N_QQ, appeared in Geekbench 6.3.0 with 22 cores and 44 threads, a 2.40 GHz base clock and up to 3.9 GHz boost. It scored 3,105 single-core and 21,277 multi-core points, slightly ahead of Zen 5 predecessors, though the article notes early Geekbench results vary and scale poorly at high core counts. The chip's integrated GPU, the Radeon 960M with four compute units, scored 27,046 in OpenCL, about 5% faster than the Radeon 780M and well ahead of the 840M and 860M. The reported layout pairs an APU compute die with a 12-core Zen 6 CCD and 64 MB of cache, and the article suggests the iGPU gains point to strong graphics in the later Medusa Halo chips.",
+      "category": "research_trend",
+      "url": "https://wccftech.com/amd-medusa-point-ryzen-apu-22-core-44-thread-192-mb-cache-radeon-960m-leak",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/amd-medusa-point-ryzen-apu-22-core-44-thread-192-mb-cache-radeon-960m-leak/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T15:00:12Z",
+      "score": 3.3152,
+      "image": "img/9a362d331ecb.jpg"
+    },
+    {
+      "id": "609c67db8125",
+      "title": "Solo-Developer RTS Defilade, Built With AI Tools, Tops Steam's Global Sales Chart",
+      "summary": "Defilade, a real-time strategy game in early access from solo developer RBGames, reached Steam's #1 global sales spot two days after release. SteamDB-based estimates put sales at roughly 61K to 65K units at a $19 price, implying over a million dollars in gross revenue and about $580K to $680K net after Steam's cut, taxes, refunds and regional pricing. The developer disclosed that AI tools were used for in-game text, buildings, some effects, art and animations, while soldier models, sounds, voices and music were human-made, and about 99% of animations came from motion capture. User reviews sit at a 78% approval rating. Industry figures such as Cliff Bleszinski and Daniel Vavra commented that players seem not to care how AI was used.",
+      "category": "industry",
+      "url": "https://wccftech.com/defilade-ai-steam-cliff-bleszinski-players-wont-care",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/defilade-ai-steam-cliff-bleszinski-players-wont-care/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T14:30:00Z",
+      "score": 3.2832,
+      "image": "img/609c67db8125.jpg"
+    },
+    {
+      "id": "0ab43a994c6f",
+      "title": "Lutnick Defends Commerce Department's Record on AI Chip Export Curbs",
+      "summary": "Commerce Secretary Howard Lutnick took a combative stance while defending his department's efforts to enforce export restrictions on advanced AI chips at the start of a Senate hearing. He directed criticism toward the previous administration rather than President Donald Trump. The article is brief and gives no further details on specific rules, numbers or outcomes.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T14:23:44Z",
+      "score": 3.2766
+    },
+    {
+      "id": "bf9c80cb95f6",
+      "title": "Researchers Propose Hardwired Chip Controls as a Way to Pause Frontier AI",
+      "summary": "A group of more than two dozen researchers, organized by UC Berkeley professors Will Fithian and Wesley Holliday, has proposed a hardware-based pause on frontier AI development. The plan would halt production of chips capable of training frontier models, track the roughly 41 million training-capable chips already in existence, and gradually replace them with inference-only chips that can run existing models but have limited training capacity. Success would require international agreement, at least between the United States and China. Columbia professor Simha Sethumadhavan argues the line between training and inference chips is blurry and that weight-editing techniques could undercut hardwired models. The authors say the rules would need periodic review.",
+      "category": "policy",
+      "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T14:00:01Z",
+      "score": 3.2518,
+      "image": "img/bf9c80cb95f6.jpg"
+    },
+    {
+      "id": "8721139f5217",
+      "title": "Banks and retailers shift liability for AI agent actions onto customers and AI companies",
+      "summary": "Banks including Citibank, Bank of America, and JPMorgan Chase have warned customers not to give AI agents account access without accepting the risk. PNC Bank's updated terms make customers responsible for agent activity, including transactions and information shared. Citibank says it will treat agent actions as authorized by the user, even in data leaks, and Walmart disclaims liability for agent decisions. The Bank Policy Institute is pushing for clear agent identification and liability for AI companies when agents act without authorization. Legal experts note US financial law has no precedent for agent-initiated transactions and that regulators such as the CFPB have been weakened, leaving consumers exposed.",
+      "category": "policy",
+      "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T13:30:00Z",
+      "score": 3.2206,
+      "image": "img/8721139f5217.jpg"
+    },
+    {
+      "id": "1e97f0b4cc9e",
+      "title": "US memo warned of industrial-scale AI chip smuggling through Taiwan, contradicting Commerce claims",
+      "summary": "A six-page memo from the American Institute in Taiwan, the de facto U.S. embassy, warned that Taiwan had become the epicenter of a systemic, industrial-scale diversion network for advanced AI chips. Based on reports from Commerce export control officers, it documented at least $1.2 billion in specific cases of missing AI hardware and said several entities had smuggled chips to China for at least two years. Sources say Commerce officials pushed for dozens of suspect companies to be added to the Entity List, but the list was reportedly not expanded for 13 months. Commerce Secretary Howard Lutnick has publicly claimed the department's enforcement record is the toughest in its history. Lutnick faces the Senate Banking Committee on December 17.",
+      "category": "policy",
+      "url": "https://tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T12:10:37Z",
+      "score": 3.1396,
+      "image": "img/1e97f0b4cc9e.jpg"
+    },
+    {
+      "id": "0de9153581a1",
+      "title": "Israeli Spyware Firm Candiru Reportedly Used AI to Hack WeChat Users",
+      "summary": "Researchers found that Israeli spyware firm Candiru used AI tools to exploit a security vulnerability in WeChat, the messaging and social media app owned by Tencent Holdings. According to the report, the case is one of the first known instances of artificial intelligence being deployed by spyware companies. The article is brief and does not provide further technical details about the tools used or the number of victims affected. The finding highlights how AI may be applied to offensive cyber operations against widely used consumer apps.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T12:00:00Z",
+      "score": 3.1289
+    },
+    {
+      "id": "0c7d17ea72df",
+      "title": "Micron Stock Weighed Between Strong Growth Expectations and AI Uncertainty",
+      "summary": "Micron Technology is expected to report strong growth in its first-quarter results after the market close, according to Bloomberg. However, investors do not anticipate that the results will lift the company's shares out of a second-half slump. The article frames Micron's stock as caught in a tug-of-war between its hot growth and shifting sentiment around artificial intelligence. The piece is brief and provides limited detail beyond this outlook on the upcoming earnings report and market expectations.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T10:00:00Z",
+      "score": 3.0107
     },
     {
       "id": "cb6abc3bd12f",
@@ -182,7 +451,7 @@
         }
       ],
       "first_seen": "2026-12-15T16:30:49Z",
-      "score": 3.6529,
+      "score": 2.8711,
       "image": "img/cb6abc3bd12f.jpg"
     },
     {
@@ -199,7 +468,7 @@
         }
       ],
       "first_seen": "2026-12-16T23:35:43Z",
-      "score": 3.583,
+      "score": 2.8162,
       "image": "img/eb924de1df8f.jpg"
     },
     {
@@ -216,7 +485,7 @@
         }
       ],
       "first_seen": "2026-12-15T15:21:50Z",
-      "score": 3.5375,
+      "score": 2.7804,
       "image": "img/45b3c68fe986.jpg"
     },
     {
@@ -233,7 +502,7 @@
         }
       ],
       "first_seen": "2026-12-17T04:53:24Z",
-      "score": 3.4716,
+      "score": 2.7286,
       "image": "img/05d1211086e2.jpg"
     },
     {
@@ -250,7 +519,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:37:46Z",
-      "score": 3.3841,
+      "score": 2.6599,
       "image": "img/7a4ef9495968.jpg"
     },
     {
@@ -267,7 +536,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:03:38Z",
-      "score": 3.3473,
+      "score": 2.6309,
       "image": "img/057414f2b5dc.jpg"
     },
     {
@@ -284,7 +553,7 @@
         }
       ],
       "first_seen": "2026-12-17T02:50:25Z",
-      "score": 3.3373,
+      "score": 2.623,
       "image": "img/a70630a4265e.jpg"
     },
     {
@@ -301,7 +570,7 @@
         }
       ],
       "first_seen": "2026-12-17T02:49:50Z",
-      "score": 3.3366,
+      "score": 2.6225,
       "image": "img/e76a2f219380.jpg"
     },
     {
@@ -318,7 +587,7 @@
         }
       ],
       "first_seen": "2026-12-16T18:08:18Z",
-      "score": 3.3282,
+      "score": 2.6159,
       "image": "img/42eed5abbb3e.jpg"
     },
     {
@@ -335,7 +604,7 @@
         }
       ],
       "first_seen": "2026-12-15T15:10:39Z",
-      "score": 3.3261
+      "score": 2.6142
     },
     {
       "id": "531349f44d2e",
@@ -351,7 +620,7 @@
         }
       ],
       "first_seen": "2026-12-17T02:22:03Z",
-      "score": 3.307,
+      "score": 2.5992,
       "image": "img/531349f44d2e.jpg"
     },
     {
@@ -368,7 +637,7 @@
         }
       ],
       "first_seen": "2026-12-17T01:10:17Z",
-      "score": 3.2317
+      "score": 2.5401
     },
     {
       "id": "9c9a7a4a948b",
@@ -384,7 +653,7 @@
         }
       ],
       "first_seen": "2026-12-17T01:09:22Z",
-      "score": 3.2308,
+      "score": 2.5393,
       "image": "img/9c9a7a4a948b.jpg"
     },
     {
@@ -401,276 +670,7 @@
         }
       ],
       "first_seen": "2026-12-17T00:35:44Z",
-      "score": 3.1961
-    },
-    {
-      "id": "578819d0083c",
-      "title": "Former OpenAI and Anthropic researchers allege safety standards were loosened to stay competitive",
-      "summary": "Sworn statements from former Anthropic and OpenAI researchers, filed as part of a lawsuit by four state attorneys general seeking to halt frontier AI development until safety is independently verified, allege that both companies bent safety standards. Former Anthropic researcher Mrinank Sharma says the company revised its security policy about a week before launching Claude Opus 4 in May 2025, removing sophisticated insiders from its threat list. Former OpenAI safety staff say launch teams approved their own safety cases and that researchers were pressured to frame evidence of misalignment positively. The companies did not fully respond, with Anthropic disagreeing with the lawsuit while not addressing the statements.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T00:21:58Z",
-      "score": 3.182,
-      "image": "img/578819d0083c.jpg"
-    },
-    {
-      "id": "6fdd4b0f64fb",
-      "title": "MiniMax Stock Rallies Nearly 150% Since November on New Model Optimism",
-      "summary": "Shares of MiniMax Group Inc. have rallied nearly 150% since November, prompting investors to take a fresh look at the battered stock. The rally reflects growing optimism about the Chinese AI lab's low cost-driven innovation and its resilience against US curbs. The article is brief and does not provide further details on the model itself, its performance, or specific valuation figures.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-17T00:00:08Z",
-      "score": 3.1598
-    },
-    {
-      "id": "532c9cd43711",
-      "title": "GPT-6.3 Astra Reassembles Four Cross-Cut Shredded Documents From One Overhead Scan",
-      "summary": "A Latent Space AI news roundup opens with a shredded-document demo: Thijs Simonian says GPT-6.3 Astra reassembled four cross-cut shredded documents (a W-9, a Social Security card, an invoice and a dog photo) from one overhead scan in 20 minutes, without being told what was shredded. The piece compares this to DARPA's 2011 Shredder Challenge, which took 33 days and nearly 600 person-hours, and traces computer vision jigsaw research back to 1964. It also cites ShredBench, an ACL 2026 benchmark of 756 documents where multimodal LLMs degrade as fragmentation rises. The issue additionally covers Gemini Decision 2, NVIDIA's open-weight Nemotron 3.5 Decision, and Amazon's Ora robotics action model.",
-      "category": "research_trend",
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T05:10:37Z",
-      "score": 3.1415,
-      "image": "img/532c9cd43711.jpg"
-    },
-    {
-      "id": "23695ecd0b83",
-      "title": "Google unveils Gemini Titanium, a frontier cybersecurity model for approved defenders",
-      "summary": "Google DeepMind introduced Gemini Titanium, a frontier cybersecurity model available to approved partners through a new Fairwind Beacon tier with stricter vetting and safeguards. Google's Chrome security team reported that Titanium found 5x more verified vulnerabilities than competing models in its class, including 140 previously unknown flaws, and produced higher-quality patches in over 97% of cases. Wiz reported a critical cloud access bypass found in 15 minutes, where 370+ prior agent-hours had found zero critical findings. Mandiant reported achieving all known privilege escalation paths in under two hours on a test network. Five early-access researchers reported more than 100 zero-days in 48 hours, now going through responsible disclosure.",
-      "category": "model_release",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T16:00:35Z",
-      "score": 3.0961,
-      "image": "img/23695ecd0b83.jpg"
-    },
-    {
-      "id": "ab7ff3151f6a",
-      "title": "SMASH Humanoid Plays Table Tennis Using Only Onboard Cameras",
-      "summary": "Researchers from the University of Hong Kong and embodied AI company Kinetix built SMASH, a humanoid system that plays table tennis relying solely on onboard cameras, with no external motion capture. Demonstrated on the Unitree G1 humanoid, the perception-to-action loop runs with sub-20-millisecond end-to-end latency on an Nvidia Jetson Orin, and the camera setup costs under $2,500 versus tens of thousands for motion capture rooms. The system was trained using 20 hours of motion capture from a professional player and reinforcement learning, and it works outdoors. The team says it is not yet ready for elite players and is working on detecting spin. The paper has been accepted in IEEE Transactions on Robotics.",
-      "category": "robotics",
-      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-      "sources": [
-        {
-          "name": "IEEE Spectrum Robotics",
-          "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T15:00:02Z",
-      "score": 3.0365,
-      "image": "img/ab7ff3151f6a.jpg"
-    },
-    {
-      "id": "1d1c74e1a7ae",
-      "title": "Lutnick to Testify Before Senate Banking on China Chip Policy and Export Controls",
-      "summary": "Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee as lawmakers examine US semiconductor sales to China and the enforcement of export controls. The hearing will also address a scandal involving Nvidia and CEO Jensen Huang. Bloomberg Economics' Jennifer Welch discusses the administration's strategy of keeping China connected to US technology, concerns about advanced AI capabilities, and limits Beijing places on its own dependence on American chips. The segment is a video discussion rather than a report of hearing outcomes, so it offers context on the policy debate rather than new decisions.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T21:31:16Z",
-      "score": 3.0124
-    },
-    {
-      "id": "57e55e4fa5c8",
-      "title": "State attorneys general sue major AI labs, arguing existing law can curb frontier AI",
-      "summary": "A bipartisan group of state attorneys general, led by officials from Rhode Island, Kentucky, New Mexico and New Hampshire, filed a federal lawsuit against Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX and Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai. The suit relies on existing doctrines such as public nuisance, negligence, abnormally dangerous activities and the Children's Online Privacy Protection Act rather than new legislation. It asks a federal judge to halt development and release of high-risk AI systems until their safety is independently verified, and to require court-approved safety evaluators, incident disclosure, and a minimum share of compute for safety research. The complaint alleges inadequate safety staffing, rushed testing and undisclosed safety breaches.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:48:54Z",
-      "score": 2.9717,
-      "image": "img/57e55e4fa5c8.jpg"
-    },
-    {
-      "id": "47cfb2afdcb5",
-      "title": "Wired Tests Meta's Muse and Nous Research's Hermes, Proactive AI Agents With Different Control Models",
-      "summary": "Wired reporter Will Knight tested Meta's Muse, a personal AI agent that, after a single prompt about buying a Bengal kitten, kept proactively generating podcasts, polls and a cost calculator without further input. He compared it with OpenAI's Dots, Anthropic's Claude Duet and Google's Gemini Agent, all of which offer similar personal agents. He then tested Hermes from Nous Research, which lets users choose models, control their data and reconfigure skills, and which launched a smartphone version this week. Hermes handled email cleanup and inbox profiling reasonably well using the open-weight Qwen 4, though its gift suggestions were sometimes off. Nous says it is researching more proactive behavior carefully to avoid engagement-driven design.",
-      "category": "deployment",
-      "url": "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:45:00Z",
-      "score": 2.968,
-      "image": "img/47cfb2afdcb5.jpg"
-    },
-    {
-      "id": "5e3329be4c56",
-      "title": "Meta's Muse AI agent rolls out in beta to Meta smart glasses in the US",
-      "summary": "Meta's AI agent Muse is now rolling out to Meta glasses, initially in beta for US users. Wearers can converse with Muse by voice, activated by a custom wake word, and it can access conversation history from other devices and the connectors already available to it. Muse adds personalization, cross-device continuity, and third-party service connections beyond the glasses' existing multimodal assistant. It can use the glasses' camera and microphone and work on tasks in the background, though users must unlock their phones to access sensitive information. The article also notes privacy criticism of the glasses and a pending US lawsuit over contractor reviews of sensitive footage.",
-      "category": "model_release",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:38:07Z",
-      "score": 2.9614,
-      "image": "img/5e3329be4c56.jpg"
-    },
-    {
-      "id": "72a4b7b0840b",
-      "title": "AI-Fueled Deals Push Wall Street Toward Record $5 Trillion Dealmaking Year",
-      "summary": "Bloomberg reports that Wall Street is nearing a dealmaking record in 2026, following another year of blockbuster M&A tied to the rapid rise of artificial intelligence. The segment, hosted by Dani Burger with Ryan Gould, describes the AI-driven boom as still largely unchecked. The brief video description gives no specific deal values, companies or figures beyond the headline's roughly $5 trillion total, so the scale and composition of the AI-linked transactions remain unspecified.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:27:58Z",
-      "score": 2.9518
-    },
-    {
-      "id": "b6c12695a9a5",
-      "title": "Cerebras' $26.1B Backlog Hinges on OpenAI as IPO Plans Take Shape",
-      "summary": "Cerebras shares rose 8% after Susquehanna initiated coverage with a Positive rating and $150 target, on the same day OpenAI was reported to be targeting an IPO next spring. OpenAI's take-or-pay deal for 750 megawatts of inference compute makes up most of Cerebras' $26.1 billion backlog, so public-market cash for OpenAI matters more to Cerebras than to Oracle or AMD. OpenAI was 34% of third-quarter revenue of $211 million, while free cash flow burn was $839 million. Management says it is behind schedule on initial capacity tranches.",
-      "category": "industry",
-      "url": "https://tikr.com/blog/cerebras-is-the-real-winner-of-openais-ipo-plans-its-backlog-rides-on-one-buyer?.tsrc=rss&ref=yahoofinance&tlnk=yf-261216-m5gmcfc4",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.tikr.com/blog/cerebras-is-the-real-winner-of-openais-ipo-plans-its-backlog-rides-on-one-buyer?ref=yahoofinance&tlnk=yf-261216-m5gmcfc4&.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:14:19Z",
-      "score": 2.9389,
-      "image": "img/b6c12695a9a5.jpg"
-    },
-    {
-      "id": "61dc8967d88d",
-      "title": "Nadella Questions Whether More AI Compute Spending Pays Off, Citing Cost-to-Outcome Focus",
-      "summary": "Microsoft CEO Satya Nadella, in a December 6 essay titled \"The Two Frontiers of Intelligence,\" challenged the Wall Street assumption that more computing power always pays off, arguing that intelligence without a clear path to an outcome is a cost. He cited Unilever, which optimized open-weight models to match a frontier model's results at a fraction of the cost, and GitHub Copilot Fusion, which scored higher at $4.13 per task than a Claude configuration at $12.61. Microsoft still expects about $170 billion in capital expenditures for the calendar year, with Azure growing 48% and a $677 billion commercial backlog. The essay matters for chip and cloud suppliers such as NVIDIA and Oracle if businesses shift toward smaller models.",
-      "category": "industry",
-      "url": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:10:21Z",
-      "score": 2.9352,
-      "image": "img/61dc8967d88d.jpg"
-    },
-    {
-      "id": "6e1292c44b9e",
-      "title": "Google Unveils Gemini Titanium, a Restricted Cybersecurity AI Model Beating Rivals on Benchmarks",
-      "summary": "Google announced Gemini Titanium, a frontier AI model built for cybersecurity tasks, which the company says outperforms models from OpenAI and Anthropic on several security benchmarks. In internal testing with its CodeMender security agent, the model reportedly found 140 previously unknown Chromium vulnerabilities, five times as many verified flaws as competing models in its class. Five researchers or groups given 48 hours of early access reported more than 100 zero-day vulnerabilities, now under responsible disclosure. Access is restricted to approved organizations through the Fairwind Beacon tier, with partners including CrowdStrike and Palo Alto Networks. API pricing is $6 per million input tokens and $30 per million output tokens.",
-      "category": "model_release",
-      "url": "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:03:30Z",
-      "score": 2.9287,
-      "image": "img/6e1292c44b9e.jpg"
-    },
-    {
-      "id": "437679c56527",
-      "title": "Toronto council passes one-year moratorium on large AI data centers",
-      "summary": "Toronto city council voted 22-2 to pass a one-year moratorium on data centers, which could be extended for another year. The ban targets projects of about 54,000 square feet or more and exempts facilities for public utilities, hospitals and higher education. The city wants time to study impacts on its electricity grid and water supply. Toronto becomes the third Canadian city to impose a temporary ban, after Oakville and Mississauga. The Ontario provincial government criticized the decision as short-sighted, citing a projected 2027 budget shortfall of about USD 760 million, and critics say the province's data center framework lacks binding environmental rules.",
-      "category": "policy",
-      "url": "https://tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:00:00Z",
-      "score": 2.9254,
-      "image": "img/437679c56527.jpg"
-    },
-    {
-      "id": "58b70333366c",
-      "title": "Oman Pitches Cheap Power and Gulf-Safe Location to Draw AI Data Centre Investment",
-      "summary": "Oman is positioning its sun, wind and Arabian Sea coastline, outside the Strait of Hormuz, as a base for AI infrastructure. Omantel announced a $1.5 billion, 150 MW data centre in Salalah, designed for Nvidia Vera Rubin chips, with the first 50 MW due in H1 2028 and a U.S. export licence still needed. Omani AI pipeline projects now total about 1.65 GW and over $5.8 billion, including a Swedish firm's plan for three 300 MW centres and a $3 billion, 400 MW campus led by Mubbadrah. The push is partly a diversification effort, as oil and gas still supplied nearly 73% of government revenue in the first nine months of 2026.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/oman-pitches-ai-investors-cheap-200000434.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/oman-pitches-ai-investors-cheap-200000434.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T20:00:00Z",
-      "score": 2.9254,
-      "image": "img/58b70333366c.jpg"
-    },
-    {
-      "id": "a93e48f13411",
-      "title": "MacBook motion sensors can infer typed keys from vibrations, study finds",
-      "summary": "keytremor is an open-source project showing that a MacBook's built-in accelerometer and gyroscope, readable by any app on macOS 26 without a permission prompt, can recover typed characters. The author trained a residual CNN on 17,458 labelled keystrokes from one typist across 12 sessions. On unseen sessions it recovered 87.9% of characters when given key-down timing, with a first-guess right-key rate of 67.9% versus 3.2% for blind guessing. The author notes it is a keystroke-identification study rather than a finished end-to-end keylogger, and that timing can be obtained without permissions via HIDIdleTime, a method first described by BRUTUS.",
-      "category": "research_trend",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50896804",
-          "signal": "460 pts"
-        }
-      ],
-      "first_seen": "2026-12-14T20:43:21Z",
-      "score": 2.9175,
-      "image": "img/a93e48f13411.jpg"
+      "score": 2.5121
     }
   ]
 }
