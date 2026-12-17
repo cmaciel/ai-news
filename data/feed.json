@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:55:14Z",
+  "generated_at": "2026-12-17T05:18:47Z",
   "items": [
     {
       "id": "5e50b562eab3",
@@ -11,11 +11,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921788",
-          "signal": "322 pts"
+          "signal": "465 pts"
         }
       ],
       "first_seen": "2026-12-16T16:22:03Z",
-      "score": 7.8198
+      "score": 7.0714
     },
     {
       "id": "07fc61cf5d9f",
@@ -27,62 +27,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50920909",
-          "signal": "314 pts"
+          "signal": "474 pts"
         }
       ],
       "first_seen": "2026-12-16T15:19:06Z",
-      "score": 7.1891,
+      "score": 6.5421,
       "image": "img/07fc61cf5d9f.jpg"
-    },
-    {
-      "id": "99279744a8b4",
-      "title": "Open letter urges Congress to protect open-source and open-weight AI from TRACE Act",
-      "summary": "An open letter and public petition calls on the U.S. Congress to protect open-source and open-weight AI. It objects to a group of pending measures, including the TRACE Act (H.R. 11301), which would require online platforms to collect personal identifying information from users uploading or downloading designated foreign-origin AI models. The letter argues this raises First Amendment concerns, citing court precedents on code as expression and the right to receive information. It also cites benefits of open models for consumers, researchers, students and small businesses, and urges Congress to reject the TRACE Act in its current form while ensuring proportionate, evidence-based regulation.",
-      "category": "policy",
-      "url": "https://openintelligence.foundation/protect-open-models",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50913048",
-          "signal": "1139 pts"
-        }
-      ],
-      "first_seen": "2026-12-16T00:36:57Z",
-      "score": 6.7754
-    },
-    {
-      "id": "161021f55146",
-      "title": "DeepSeek V4.1 Flash 1214 ties top models on Requesty coding benchmark at $0.13 per task",
-      "summary": "Requesty reports that DeepSeek V4.1 Flash 1214 solved 113 of 129 tasks on its Requesty Coding Benchmark, an 87.6% score that ties it for fourth of 36 models with Claude Sonnet 5.5 and GPT-6 Astra. The full run cost $14.86, about $0.13 per solved task, while the three models above it cost 7.7x to 30x more per solved task. Compared with the earlier 1017 version on the same tasks, 1214 gained 15 points, with most of the gain on hard xhard and xtreme tasks. The benchmark uses real changes from a Go backend, graded on hidden tests. The authors note only one run per model was done.",
-      "category": "research_trend",
-      "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50922254",
-          "signal": "175 pts"
-        }
-      ],
-      "first_seen": "2026-12-16T16:53:55Z",
-      "score": 6.672,
-      "image": "img/161021f55146.jpg"
-    },
-    {
-      "id": "f5e94a339d7a",
-      "title": "Researcher releases unpatched iOS 15-27.3 sandbox escape after Apple gives no response",
-      "summary": "A security researcher published Hotd0g, a sandbox escape affecting iOS 15.0 through 27.3 (RC) that remains unpatched and is described as a zero-day. The exploit abuses siriactionsd, a mobile-privileged process that handles Shortcuts and exposes an XPC interface. Its resolveBookmarkData method lacks the allowFileBookmarksAccess check used by sibling methods, letting callers resolve bookmarks and obtain sandbox extensions. The blob integrity check also fails to validate provider and item fields, so the attacker can swap them. Chained with a path traversal in PhotosFileProvider, the exploit can read and write under /private/var/mobile/Containers, Media and Library, excluding Keychain, TCC and live Health data.",
-      "category": "other",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50906571",
-          "signal": "2465 pts"
-        }
-      ],
-      "first_seen": "2026-12-15T16:03:32Z",
-      "score": 6.5229,
-      "image": "img/f5e94a339d7a.jpg"
     },
     {
       "id": "c2d84007833d",
@@ -94,11 +44,95 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50924467",
-          "signal": "61 pts"
+          "signal": "144 pts"
         }
       ],
       "first_seen": "2026-12-16T19:15:05Z",
-      "score": 5.339
+      "score": 6.0054
+    },
+    {
+      "id": "161021f55146",
+      "title": "DeepSeek V4.1 Flash 1214 ties top models on Requesty coding benchmark at $0.13 per task",
+      "summary": "Requesty reports that DeepSeek V4.1 Flash 1214 solved 113 of 129 tasks on its Requesty Coding Benchmark, an 87.6% score that ties it for fourth of 36 models with Claude Sonnet 5.5 and GPT-6 Astra. The full run cost $14.86, about $0.13 per solved task, while the three models above it cost 7.7x to 30x more per solved task. Compared with the earlier 1017 version on the same tasks, 1214 gained 15 points, with most of the gain on hard xhard and xtreme tasks. The benchmark uses real changes from a Go backend, graded on hidden tests. The authors note only one run per model was done.",
+      "category": "research_trend",
+      "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50922254",
+          "signal": "214 pts"
+        }
+      ],
+      "first_seen": "2026-12-16T16:53:55Z",
+      "score": 6.0003,
+      "image": "img/161021f55146.jpg"
+    },
+    {
+      "id": "99279744a8b4",
+      "title": "Open letter urges Congress to protect open-source and open-weight AI from TRACE Act",
+      "summary": "An open letter and public petition calls on the U.S. Congress to protect open-source and open-weight AI. It objects to a group of pending measures, including the TRACE Act (H.R. 11301), which would require online platforms to collect personal identifying information from users uploading or downloading designated foreign-origin AI models. The letter argues this raises First Amendment concerns, citing court precedents on code as expression and the right to receive information. It also cites benefits of open models for consumers, researchers, students and small businesses, and urges Congress to reject the TRACE Act in its current form while ensuring proportionate, evidence-based regulation.",
+      "category": "policy",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50913048",
+          "signal": "1178 pts"
+        }
+      ],
+      "first_seen": "2026-12-16T00:36:57Z",
+      "score": 5.7934
+    },
+    {
+      "id": "f5e94a339d7a",
+      "title": "Researcher releases unpatched iOS 15-27.3 sandbox escape after Apple gives no response",
+      "summary": "A security researcher published Hotd0g, a sandbox escape affecting iOS 15.0 through 27.3 (RC) that remains unpatched and is described as a zero-day. The exploit abuses siriactionsd, a mobile-privileged process that handles Shortcuts and exposes an XPC interface. Its resolveBookmarkData method lacks the allowFileBookmarksAccess check used by sibling methods, letting callers resolve bookmarks and obtain sandbox extensions. The blob integrity check also fails to validate provider and item fields, so the attacker can swap them. Chained with a path traversal in PhotosFileProvider, the exploit can read and write under /private/var/mobile/Containers, Media and Library, excluding Keychain, TCC and live Health data.",
+      "category": "other",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906571",
+          "signal": "2489 pts"
+        }
+      ],
+      "first_seen": "2026-12-15T16:03:32Z",
+      "score": 5.5583,
+      "image": "img/f5e94a339d7a.jpg"
+    },
+    {
+      "id": "28aaf88e7a3c",
+      "title": "LoomNano: Three Tiny Transformers Trained From Scratch That Run on a CPU",
+      "summary": "LoomNano is a set of three small models trained from scratch. LoomNano-100K (98,112 parameters) sorts, copies or reverses eight digits and adds or subtracts four-digit numbers, getting all 114,597 test prompts right. LoomNano-1M and 10M predict the next character after training on Sherlock Holmes stories by Arthur Conan Doyle. They use standard Llama layers, FP32 weights and the Transformers library, and run on a CPU. On a held-out Holmes story the released 10M model scored 1.6283 bits per character, while a two-layer GRU of similar size scored 1.5850 in a separate four-architecture comparison.",
+      "category": "model_release",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50922922",
+          "signal": "91 pts"
+        }
+      ],
+      "first_seen": "2026-12-16T17:40:07Z",
+      "score": 4.5717,
+      "image": "img/28aaf88e7a3c.jpg"
+    },
+    {
+      "id": "1cd70642b239",
+      "title": "ClickHouse adds experimental KDB table engine and kdb table function for kdb+ files",
+      "summary": "A pull request to ClickHouse adds a KDB table engine and a kdb table function that read and write the on-disk tables of kdb+ and KDB-X, including splayed tables, partitioned and segmented databases, and serialized tables. ClickHouse handles the files itself with no dependency on kdb+ libraries. Supported features include vectors of all types, enumerations over symbol lists, columns of lists, attributes, and compressed files using q IPC, gzip, snappy, lz4 and zstd. INSERT can create tables and partitions or append to existing ones, preserving file formats and types. The feature is experimental and enabled with the setting enable_kdb. The source access type is FILE, and paths on a server must sit inside user_files_path. The review also covers fixes to null handling for small integers and partition pruning.",
+      "category": "deployment",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50924795",
+          "signal": "46 pts"
+        }
+      ],
+      "first_seen": "2026-12-16T19:34:37Z",
+      "score": 4.4918,
+      "image": "img/1cd70642b239.jpg"
     },
     {
       "id": "1137d186a2f0",
@@ -110,11 +144,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913660",
-          "signal": "189 pts"
+          "signal": "193 pts"
         }
       ],
       "first_seen": "2026-12-16T01:42:12Z",
-      "score": 5.2147,
+      "score": 4.4547,
       "image": "img/1137d186a2f0.jpg"
     },
     {
@@ -127,29 +161,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "signal": "507 pts"
+          "signal": "521 pts"
         }
       ],
       "first_seen": "2026-12-15T14:53:47Z",
-      "score": 4.9726,
+      "score": 4.2497,
       "image": "img/ee80c8b267d0.jpg"
-    },
-    {
-      "id": "28aaf88e7a3c",
-      "title": "LoomNano: Three Tiny Transformers Trained From Scratch That Run on a CPU",
-      "summary": "LoomNano is a set of three small models trained from scratch. LoomNano-100K (98,112 parameters) sorts, copies or reverses eight digits and adds or subtracts four-digit numbers, getting all 114,597 test prompts right. LoomNano-1M and 10M predict the next character after training on Sherlock Holmes stories by Arthur Conan Doyle. They use standard Llama layers, FP32 weights and the Transformers library, and run on a CPU. On a held-out Holmes story the released 10M model scored 1.6283 bits per character, while a two-layer GRU of similar size scored 1.5850 in a separate four-architecture comparison.",
-      "category": "model_release",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50922922",
-          "signal": "51 pts"
-        }
-      ],
-      "first_seen": "2026-12-16T17:40:07Z",
-      "score": 4.5529,
-      "image": "img/28aaf88e7a3c.jpg"
     },
     {
       "id": "cb6abc3bd12f",
@@ -161,12 +178,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50906936",
-          "signal": "155 pts"
+          "signal": "158 pts"
         }
       ],
       "first_seen": "2026-12-15T16:30:49Z",
-      "score": 4.2825,
+      "score": 3.6529,
       "image": "img/cb6abc3bd12f.jpg"
+    },
+    {
+      "id": "eb924de1df8f",
+      "title": "Agility Robotics projects $183M in 2026 expenses with negligible revenue",
+      "summary": "Agility Robotics released its first public earnings report since its November Nasdaq debut, projecting $183 million in total 2026 expenses with negligible revenue. The company cites $300 million in committed Digit orders, subject to contractual milestones, and eight new customer facility deployments. It plans a pilot with AGCO beginning in 2027 and says licensing its actuators, safety architecture and Agility Arc cloud platform could create new revenue streams. Digit production cost is expected to be $150,000 at launch, falling to a $30,000 target at 10,000 units, with robot-as-a-service pricing around $100,000 a year.",
+      "category": "robotics",
+      "url": "https://therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue",
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-16T23:35:43Z",
+      "score": 3.583,
+      "image": "img/eb924de1df8f.jpg"
     },
     {
       "id": "45b3c68fe986",
@@ -178,12 +212,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50906026",
-          "signal": "190 pts"
+          "signal": "199 pts"
         }
       ],
       "first_seen": "2026-12-15T15:21:50Z",
-      "score": 4.1318,
+      "score": 3.5375,
       "image": "img/45b3c68fe986.jpg"
+    },
+    {
+      "id": "05d1211086e2",
+      "title": "Higgsfield, AI video startup, reportedly nears $15B valuation after rapid growth",
+      "summary": "Higgsfield, a San Francisco-based company offering AI tools for creators and businesses to produce professional video, was reportedly preparing a funding extension that would value it at about $15 billion, nearly tripling its valuation in four months. CTO Yerzat Dulat credited a shift toward creative-professional workflows, including camera control tools like Higgsfield DoP, for turning early consumer traction into revenue. The company reportedly reached a $333 million annualized run rate within a year, generates over 8 million images and videos daily, and offers more than 35 third-party models alongside its own Soul image model. Its rivals include Runway, Luma AI, Google Veo and Kling, some of which are also its suppliers.",
+      "category": "industry",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T04:53:24Z",
+      "score": 3.4716,
+      "image": "img/05d1211086e2.jpg"
     },
     {
       "id": "7a4ef9495968",
@@ -199,7 +250,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:37:46Z",
-      "score": 3.9776,
+      "score": 3.3841,
       "image": "img/7a4ef9495968.jpg"
     },
     {
@@ -216,8 +267,59 @@
         }
       ],
       "first_seen": "2026-12-16T20:03:38Z",
-      "score": 3.9343,
+      "score": 3.3473,
       "image": "img/057414f2b5dc.jpg"
+    },
+    {
+      "id": "a70630a4265e",
+      "title": "Google to Pay Record $1 Billion to Settle FTC Charges Over Gemini Rollout to Children",
+      "summary": "Alphabet's Google agreed to pay a record $1 billion to settle Federal Trade Commission charges that it switched on its Gemini chatbot for children under 13 without clearly notifying parents or schools or obtaining verifiable parental consent, as the Children's Online Privacy Protection Rule requires. The FTC said Google rolled out the same Gemini version given to teens in May 2025 without added child safeguards, despite employee warnings. The proposed order requires an under-13 version of Search without AI chatbot modes, parental controls for Gemini, deletion of children's Gemini data unless parents or schools decide otherwise, and a compliance program. New York City Mayor Zohran Mamdani criticized the move, saying big tech does not dictate how kids learn.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T02:50:25Z",
+      "score": 3.3373,
+      "image": "img/a70630a4265e.jpg"
+    },
+    {
+      "id": "e76a2f219380",
+      "title": "Google agrees to $1B FTC settlement letting schools and parents turn off AI features",
+      "summary": "Google has agreed to pay $1 billion and let parents and schools disable AI features while keeping access to its search engine, under a settlement with the Federal Trade Commission. The deal is the largest U.S. settlement under the Children's Online Privacy Protection Act, which restricts how online services collect personal data from children under 13. The FTC alleged Google turned on its Gemini chatbot by default for under-13 users without parental consent. K-12 administrators worldwide can now pick a search version without AI Overviews, AI Mode or Lens, and parents can apply the same setting at home through Family Link. Google did not admit to the allegations.",
+      "category": "policy",
+      "url": "https://foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T02:49:50Z",
+      "score": 3.3366,
+      "image": "img/e76a2f219380.jpg"
+    },
+    {
+      "id": "42eed5abbb3e",
+      "title": "Dirty Wrap: Linux kTLS kernel bug lets local users rewrite cached files and gain root",
+      "summary": "A vulnerability in the Linux kernel's kTLS (kernel TLS) module lets any local unprivileged user change the cached in-memory contents of files they can only read. The author's exploit rewrites su in memory to become root in under a second, with reported reliability on six distributions and kernels since v4.20 (2018) until the fix in v7.4-rc6. The attack needs only unprivileged socket, pipe and splice calls, which Docker's default seccomp profile allows, and the author used it to escape a default container to host root on Ubuntu 22.04 and 24.04 where the tls module is loaded. Changes are memory-only and are cleared by a reboot or drop_caches. The article's table lists tested distributions and results.",
+      "category": "other",
+      "url": "https://agus.red/DirtyWrap",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50923391",
+          "signal": "30 pts"
+        }
+      ],
+      "first_seen": "2026-12-16T18:08:18Z",
+      "score": 3.3282,
+      "image": "img/42eed5abbb3e.jpg"
     },
     {
       "id": "e61b92195f94",
@@ -229,11 +331,110 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905886",
-          "signal": "127 pts"
+          "signal": "128 pts"
         }
       ],
       "first_seen": "2026-12-15T15:10:39Z",
-      "score": 3.8959
+      "score": 3.3261
+    },
+    {
+      "id": "531349f44d2e",
+      "title": "Amazon and Microsoft Allowed to Join Trump's Voluntary White House AI Safety Accord",
+      "summary": "President Trump announced on Truth Social that Amazon and Microsoft may join the White House Accord on Super Intelligence, a voluntary, non-binding U.S. AI safety pact signed September 29 with Anthropic, Google, Meta, Nvidia, OpenAI and SpaceXSI. Participants agree to set internal controls to track advanced models' capabilities and risks, commission evaluations, and accept oversight of safeguards. Trump said Amazon and Microsoft would make the same commitments to the American people and that other companies and countries have expressed interest. The move comes amid rising concern over AI-enabled scams, cyberattacks, and loss of control, and follows a lawsuit by four states seeking stronger safety measures before high-risk model releases.",
+      "category": "policy",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T02:22:03Z",
+      "score": 3.307,
+      "image": "img/531349f44d2e.jpg"
+    },
+    {
+      "id": "2d79099b0e6d",
+      "title": "Internal Documents Show Google Pushed Gemini Aggressively to Kids Despite Employee Concerns",
+      "summary": "Newly released internal documents indicate that some Google employees were uncomfortable with the company's aggressive plan to push its Gemini AI chatbot to children. According to the report, those employees worried that superiors would discourage any safeguards that might slow the company's progress. The article is based on the released documents, which describe internal tensions over child-focused AI rollout and safety measures. The disclosure raises questions about how major AI providers balance rapid product expansion with protections for minors.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T01:10:17Z",
+      "score": 3.2317
+    },
+    {
+      "id": "9c9a7a4a948b",
+      "title": "Meta adds image and video generation to its Muse agent with two new models",
+      "summary": "Meta announced image and video generation capabilities for its consumer agent Muse, unveiling two new models, Muse Video 2 and Muse Image 2, developed by Meta's Superintelligence Labs. Users can create and iteratively edit videos and pictures via prompts inside the Muse app. The video model generates clips up to 30 seconds long, and Meta says it can chain micro-videos into longer narratives while keeping characters and settings consistent using image or video references. Meta markets the features as a creative studio for small businesses creating ads and for creators. The outputs are designed for easy sharing across Meta's platforms, following earlier Muse launches including avatars, the Muse Charm wearable, and smart glasses integration.",
+      "category": "model_release",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T01:09:22Z",
+      "score": 3.2308,
+      "image": "img/9c9a7a4a948b.jpg"
+    },
+    {
+      "id": "5b627c6d4bdf",
+      "title": "Anthropic in Talks to Raise $17 Billion to Buy Nvidia Chips",
+      "summary": "Anthropic is in talks with lenders to raise about $17 billion to purchase chips from Nvidia. The financing would be the first such deal to come out of a $500 billion partnership between Anthropic and Nvidia that was announced earlier this year. Apollo, Blackstone and Goldman Sachs are reportedly in discussions to arrange the chip deal, according to people familiar with the matter. The report signals how heavily frontier AI developers are relying on debt financing to secure the compute needed to build and run their models.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T00:35:44Z",
+      "score": 3.1961
+    },
+    {
+      "id": "578819d0083c",
+      "title": "Former OpenAI and Anthropic researchers allege safety standards were loosened to stay competitive",
+      "summary": "Sworn statements from former Anthropic and OpenAI researchers, filed as part of a lawsuit by four state attorneys general seeking to halt frontier AI development until safety is independently verified, allege that both companies bent safety standards. Former Anthropic researcher Mrinank Sharma says the company revised its security policy about a week before launching Claude Opus 4 in May 2025, removing sophisticated insiders from its threat list. Former OpenAI safety staff say launch teams approved their own safety cases and that researchers were pressured to frame evidence of misalignment positively. The companies did not fully respond, with Anthropic disagreeing with the lawsuit while not addressing the statements.",
+      "category": "policy",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T00:21:58Z",
+      "score": 3.182,
+      "image": "img/578819d0083c.jpg"
+    },
+    {
+      "id": "6fdd4b0f64fb",
+      "title": "MiniMax Stock Rallies Nearly 150% Since November on New Model Optimism",
+      "summary": "Shares of MiniMax Group Inc. have rallied nearly 150% since November, prompting investors to take a fresh look at the battered stock. The rally reflects growing optimism about the Chinese AI lab's low cost-driven innovation and its resilience against US curbs. The article is brief and does not provide further details on the model itself, its performance, or specific valuation figures.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-17T00:00:08Z",
+      "score": 3.1598
     },
     {
       "id": "532c9cd43711",
@@ -249,7 +450,7 @@
         }
       ],
       "first_seen": "2026-12-16T05:10:37Z",
-      "score": 3.6925,
+      "score": 3.1415,
       "image": "img/532c9cd43711.jpg"
     },
     {
@@ -266,7 +467,7 @@
         }
       ],
       "first_seen": "2026-12-16T16:00:35Z",
-      "score": 3.6391,
+      "score": 3.0961,
       "image": "img/23695ecd0b83.jpg"
     },
     {
@@ -283,8 +484,24 @@
         }
       ],
       "first_seen": "2026-12-16T15:00:02Z",
-      "score": 3.5691,
+      "score": 3.0365,
       "image": "img/ab7ff3151f6a.jpg"
+    },
+    {
+      "id": "1d1c74e1a7ae",
+      "title": "Lutnick to Testify Before Senate Banking on China Chip Policy and Export Controls",
+      "summary": "Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee as lawmakers examine US semiconductor sales to China and the enforcement of export controls. The hearing will also address a scandal involving Nvidia and CEO Jensen Huang. Bloomberg Economics' Jennifer Welch discusses the administration's strategy of keeping China connected to US technology, concerns about advanced AI capabilities, and limits Beijing places on its own dependence on American chips. The segment is a video discussion rather than a report of hearing outcomes, so it offers context on the policy debate rather than new decisions.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-16T21:31:16Z",
+      "score": 3.0124
     },
     {
       "id": "57e55e4fa5c8",
@@ -300,7 +517,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:48:54Z",
-      "score": 3.4929,
+      "score": 2.9717,
       "image": "img/57e55e4fa5c8.jpg"
     },
     {
@@ -317,7 +534,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:45:00Z",
-      "score": 3.4885,
+      "score": 2.968,
       "image": "img/47cfb2afdcb5.jpg"
     },
     {
@@ -334,7 +551,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:38:07Z",
-      "score": 3.4808,
+      "score": 2.9614,
       "image": "img/5e3329be4c56.jpg"
     },
     {
@@ -351,7 +568,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:27:58Z",
-      "score": 3.4695
+      "score": 2.9518
     },
     {
       "id": "b6c12695a9a5",
@@ -367,7 +584,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:14:19Z",
-      "score": 3.4543,
+      "score": 2.9389,
       "image": "img/b6c12695a9a5.jpg"
     },
     {
@@ -384,7 +601,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:10:21Z",
-      "score": 3.4499,
+      "score": 2.9352,
       "image": "img/61dc8967d88d.jpg"
     },
     {
@@ -401,7 +618,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:03:30Z",
-      "score": 3.4423,
+      "score": 2.9287,
       "image": "img/6e1292c44b9e.jpg"
     },
     {
@@ -418,7 +635,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:00:00Z",
-      "score": 3.4385,
+      "score": 2.9254,
       "image": "img/437679c56527.jpg"
     },
     {
@@ -435,7 +652,7 @@
         }
       ],
       "first_seen": "2026-12-16T20:00:00Z",
-      "score": 3.4385,
+      "score": 2.9254,
       "image": "img/58b70333366c.jpg"
     },
     {
@@ -452,227 +669,8 @@
         }
       ],
       "first_seen": "2026-12-14T20:43:21Z",
-      "score": 3.4292,
+      "score": 2.9175,
       "image": "img/a93e48f13411.jpg"
-    },
-    {
-      "id": "f3bee4ff5999",
-      "title": "Former Lux Partner Deena Shakir Launches $100M Fund for AI Founders",
-      "summary": "Former Lux Capital partner Deena Shakir is launching Consequential Ventures, a $100 million early-stage fund backing founders who use AI to transform health care, financial services and society. In a Bloomberg Tech interview with Ed Ludlow, she said AI agents enable her to operate as a solo investor, and that the next wave of health care startups will focus on improving patient outcomes. She also argued that a potential AI market correction could create an attractive entry point for venture investors.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T19:20:51Z",
-      "score": 3.3955
-    },
-    {
-      "id": "f29ed358c1c1",
-      "title": "Russian recruiters used Anthropic, OpenAI and Meta tools to lure foreigners to fight in Ukraine",
-      "summary": "A shadowy Russian operation trying to recruit foreign nationals for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. Anthropic, OpenAI and Meta each published posts describing how they disrupted the recruiters' use of their tools. The campaign ran through a Moscow front company, SKALA Technologies, which reportedly employed at least 50 people and targeted people in at least 20 countries. Recruiters claimed about 70,000 leads but records suggest only 70 recruits signed since 2025, and at least 15 may have traveled to Russia. The case highlights how AI services are misused in influence and recruitment operations.",
-      "category": "policy",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T18:47:34Z",
-      "score": 3.3595,
-      "image": "img/f29ed358c1c1.jpg"
-    },
-    {
-      "id": "1bc2e8ce2296",
-      "title": "Meta rolls out Muse AI assistant in beta on its smart glasses in the US",
-      "summary": "Meta is beginning a US beta rollout of Muse, its AI assistant, on compatible AI smart glasses, which users can wake with the Muse name. Use cases include setting reminders for products seen while shopping, getting next steps on a saved travel itinerary, and adding event flyers to a calendar. Conversations can continue across devices, such as editing a document on the glasses and checking changes on a phone. The beta starts with a limited feature set, excluding Live AI, autocapture, navigation and some music integrations, and users can only run one assistant, Muse or Meta AI, at a time. The Verge found the Muse Spark model handles basic tasks but struggles with complex commands, and raised privacy concerns about the data Muse can access.",
-      "category": "deployment",
-      "url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T18:30:00Z",
-      "score": 3.3406,
-      "image": "img/1bc2e8ce2296.jpg"
-    },
-    {
-      "id": "b90e886ad2e1",
-      "title": "Google reverses school AI Overviews mandate in $1 billion FTC COPPA settlement",
-      "summary": "Google has reversed its policy that required AI overviews and other AI features in school-focused products, as part of a $1 billion settlement with the Federal Trade Commission over claims it violated the Children's Online Privacy Protection Act and rolled out AI to minors without parental consent. Google VP Chris Phillips said school administrators will soon be able to choose a version of Search without AI Overviews, AI Mode, or Lens, while keeping Web, Images, Videos, News, and Books tabs, and parents will get similar options. The FTC called it the largest COPPA settlement to date. The policy had drawn backlash from school districts, a class action from parents in eight states, and lawmakers' letters. Google says it still sees value in AI for education, including Guided Learning in Search, which can be turned off.",
-      "category": "policy",
-      "url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T18:20:59Z",
-      "score": 3.3309,
-      "image": "img/b90e886ad2e1.jpg"
-    },
-    {
-      "id": "c8e5bc1811e8",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "Cognition, maker of the AI coding agent Devin, has acquired Zellic, a security firm known for contract work on cryptocurrency projects including ZCash, the Solana Foundation and Polymarket. The deal also includes V12, an autonomous application-security agent spun off from Zellic. Terms were not disclosed. It is Cognition's second cybersecurity acquisition in under two months, following Corridor Security, and comes as the company promotes Devin Red Team, a product that launches agent swarms to probe company infrastructure for vulnerabilities. Cognition argues AI is lowering the cost of offense faster than defense, which is driving its push into AI security products.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T18:00:00Z",
-      "score": 3.3086,
-      "image": "img/c8e5bc1811e8.jpg"
-    },
-    {
-      "id": "0418693892c9",
-      "title": "Google agrees to pay $1 billion FTC settlement over Gemini use by children under 13",
-      "summary": "Google agreed to pay $1 billion to resolve FTC claims that it deceptively rolled out Gemini to users under 13 and improperly collected children's data. The penalty is the largest ever obtained for a violation of the Children's Online Privacy Protection Rule (COPPA). The settlement bars Google from misrepresenting children's access to AI tools, requires deletion of personal information collected from children through Gemini unless parental consent or school management applies, and requires a program to ensure its AI tools comply with COPPA. After pressure from parents, lawsuits, employees and lawmakers, Google will let parents and schools use its search engine without AI mode, reversing its earlier stance that AI features were non-negotiable.",
-      "category": "policy",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T17:49:10Z",
-      "score": 3.2971,
-      "image": "img/0418693892c9.jpg"
-    },
-    {
-      "id": "7df2261b845a",
-      "title": "Google to let schools and parents turn off AI in Search after $1B FTC settlement",
-      "summary": "Google announced that K-12 school administrators can choose a version of Google Search without AI features such as AI Overviews, AI Mode, or Google Lens, leaving only web, images, videos, news, and books tabs. The company said it will offer parents similar controls over children's access to AI. The changes follow a settlement with the U.S. Federal Trade Commission in which Google agreed to pay $1 billion over claims that it rolled out Gemini to users under 13 without parental consent, violating COPPA. The settlement is the largest under COPPA to date, ahead of TikTok's $400 million. Google had earlier said disabling AI in Search was not feasible, before backlash from schools, parents, and politicians led it to reverse course. The changes will roll out in the months ahead.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T17:39:53Z",
-      "score": 3.2873,
-      "image": "img/7df2261b845a.jpg"
-    },
-    {
-      "id": "a2e3f0493b18",
-      "title": "Samsung Outlines AI Memory Roadmap as KV Cache Demand Threatens DRAM and NAND Supply",
-      "summary": "At the 7th AISFC conference, Samsung executive director Choi Jang-seok said daily token consumption rose from 230 trillion in January 2026 to 500 trillion in December 2026, driving rapid growth in KV cache sizes. He stated that even with reduction efforts, KV cache demand alone could exhaust global DRAM and NAND supply by 2026–2027. Samsung's roadmap includes zHBM, which stacks DRAM on accelerators, zNAND-O for trillion-parameter models, HBM5 on a 2nm base die, and a transition to DDR6 and LPDDR7 by 2030. The company claims DDR6 offers 24% higher energy efficiency and 17% higher performance than DDR5.",
-      "category": "industry",
-      "url": "https://wccftech.com/samsung-general-purpose-dram-transition-to-ddr6-lpddr7-by-2030",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/samsung-general-purpose-dram-transition-to-ddr6-lpddr7-by-2030/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T17:20:17Z",
-      "score": 3.2667,
-      "image": "img/a2e3f0493b18.jpg"
-    },
-    {
-      "id": "688b51a96cc5",
-      "title": "Google to Pay $1 Billion and Let Schools Opt Out of AI in Search Under FTC Deal",
-      "summary": "Alphabet's Google agreed to pay a $1 billion penalty and allow parents and schools to opt out of using artificial intelligence tools as part of a settlement with the Federal Trade Commission. The concession is significant because Google has been pushing to bring AI into all areas of American life, including classrooms. The article is a brief report and gives few additional details on the scope of the opt-out or the terms of the settlement.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T16:49:54Z",
-      "score": 3.235
-    },
-    {
-      "id": "f24a54156a12",
-      "title": "OpenAI's head of core products says AI agents must get simpler in 2027",
-      "summary": "In an interview with The Verge, OpenAI head of core products and platforms Thibault Sottiaux said the company aims to make agentic AI as simple as possible by folding ChatGPT capabilities into a single interface, including merging ChatGPT and ChatGPT Work. He described plans for agents that handle emails, meals, travel and shopping, and said OpenAI will push further into enterprise in 2027. He also highlighted recent launches, including the Skydive computer-use interface and GPT-6.3 Astra, and said 2026 was the year AI started to innovate. Sottiaux acknowledged that the same capabilities can uncover long-unnoticed software vulnerabilities and said making that capability available to open source maintainers is a priority. The company is reportedly preparing an IPO in early 2027.",
-      "category": "industry",
-      "url": "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T16:33:19Z",
-      "score": 3.2178,
-      "image": "img/f24a54156a12.jpg"
-    },
-    {
-      "id": "54640eda3720",
-      "title": "Harbor Becomes a Standard Platform for AI Agent Evals, Backed by $60M Seed Round",
-      "summary": "Latent Space interviews Alex Shaw, cofounder of Manifest, the company behind Harbor, an open framework for running AI agent evaluations. Harbor grew out of the team behind Terminal-Bench and extends from single model calls and SWE-bench-style patches to full computer environments where agents work in isolated sandboxes checked by verifiers. The episode covers running hundreds of trials in parallel, testing graders by asking agents to cheat, and building rubrics for subjective tasks. Since recording, Manifest announced a $60M seed round and opened Harbor Hub to everyone. The article says Harbor's estimated usage reached 500 trillion tokens a week at recording and passed 600 trillion by launch.",
-      "category": "deployment",
-      "url": "https://latent.space/p/harbor",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/harbor/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-15T21:51:03Z",
-      "score": 3.2067,
-      "image": "img/54640eda3720.jpg"
-    },
-    {
-      "id": "ad3a04f96b13",
-      "title": "AI Agents Push Formal Verification of Software Toward Practical Use",
-      "summary": "IEEE Spectrum reports that AI is making formal verification, the practice of mathematically proving code correct, cheap enough for mainstream software. Google DeepMind launched AlphaProof Code, an agentic framework where an AI agent drafts specifications, a human reviews them, and prover agents produce proofs checked by the Lean proof assistant. The team used it to verify the Signal protocol over four weeks, producing around six million lines of proof, and it generated proof that two reintroduced vulnerabilities were insecure. Startup &Truth, co-founded by Clark Barrett, is building a universal verification engine on Lean, and Anthropic worked with startup Theorem to prove security properties in over 100 open-source libraries.",
-      "category": "research_trend",
-      "url": "https://spectrum.ieee.org/formal-verification-code",
-      "sources": [
-        {
-          "name": "IEEE Spectrum AI",
-          "url": "https://spectrum.ieee.org/formal-verification-code",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T16:00:02Z",
-      "score": 3.1836,
-      "image": "img/ad3a04f96b13.jpg"
-    },
-    {
-      "id": "5e1d323ad78a",
-      "title": "Report: China Can Make 2.6 Million Advanced N+2 Chips a Year Against 4.2 Million Demand",
-      "summary": "A report from Leifeng says China's total N+2 chip production capacity is 2.6 million chips per year, while domestic demand reaches 4.2 million, leaving a shortfall of 1.6 million. The shortage comes as DeepSeek begins integrating Huawei Ascend chips into its models. Sanctions limiting access to EUV lithography have pushed designers like Huawei toward alternatives such as LogicFolding and superpod products. Sources quoted by the report say market interest in Huawei and other Chinese supernodes is limited due to vendor lock-in concerns and high prices. SMIC relies on multi-patterning for its N+1 and N+2 processes, which the report links to tight production capacity.",
-      "category": "industry",
-      "url": "https://wccftech.com/china-can-make-only-2-6-million-of-its-advanced-n2-chips-a-year-against-4-2-million-in-demand-leaving-a-1-6-million-shortfall-says-report",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/china-can-make-only-2-6-million-of-its-advanced-n2-chips-a-year-against-4-2-million-in-demand-leaving-a-1-6-million-shortfall-says-report/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-16T15:49:12Z",
-      "score": 3.1726,
-      "image": "img/5e1d323ad78a.jpg"
     }
   ]
 }
