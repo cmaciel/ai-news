@@ -9488,14 +9488,14 @@
     "reason_excluded": "Personal support request about a Google account ban and billing email lockout; discussion concerns account policy rather than AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=50936177",
     "first_seen": "2026-12-17T14:24:41Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 5.202146686157646,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.563831734069898,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50936177",
-        "signal": "756 pts"
+        "signal": "763 pts"
       }
     ],
     "urls": [
@@ -9510,14 +9510,14 @@
     "reason_excluded": "Hacker News discussion thread about user complaints over a model's safeguards and subscription habits; no new release, research, or technical announcement, and it is mostly opinion and comments rather than substantive AI news.",
     "url": "https://news.ycombinator.com/item?id=50933107",
     "first_seen": "2026-12-17T09:18:12Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.73204010942028,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.147710056483772,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50933107",
-        "signal": "746 pts"
+        "signal": "749 pts"
       }
     ],
     "urls": [
@@ -9532,9 +9532,9 @@
     "reason_excluded": "Hacker News discussion about cyber attacks and bot defenses over the holidays; it is general security commentary with no new AI model, architecture, optimization, deployment, or robotics content.",
     "url": "https://news.ycombinator.com/item?id=50933620",
     "first_seen": "2026-12-17T10:19:50Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.135867098468505,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.623910679353083,
     "sources": [
       {
         "name": "Hacker News",
@@ -9554,14 +9554,14 @@
     "reason_excluded": null,
     "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
     "first_seen": "2026-12-17T14:22:02Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.320797085071483,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.7926040690361216,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50936130",
-        "signal": "252 pts"
+        "signal": "256 pts"
       }
     ],
     "urls": [
@@ -9577,9 +9577,9 @@
     "reason_excluded": "PHP maintenance release and security patch discussion; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=50936068",
     "first_seen": "2026-12-17T14:18:13Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.657808454643954,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.20430415221764,
     "sources": [
       {
         "name": "Hacker News",
@@ -9599,14 +9599,14 @@
     "reason_excluded": null,
     "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
     "first_seen": "2026-12-17T15:17:25Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.149668716765764,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.6543324768324195,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50937027",
-        "signal": "233 pts"
+        "signal": "236 pts"
       }
     ],
     "urls": [
@@ -9622,14 +9622,14 @@
     "reason_excluded": null,
     "url": "https://anthropic.com/conjectures",
     "first_seen": "2026-12-17T17:05:34Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 5.467623125558443,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.794392740421288,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50938868",
-        "signal": "663 pts"
+        "signal": "665 pts"
       }
     ],
     "urls": [
@@ -11351,9 +11351,9 @@
     "reason_excluded": "A general-purpose LZSS data compression library. Its subject is not AI models, architectures, optimization for AI, deployment, or robotics.",
     "url": "https://github.com/FedNazar/KittenRed",
     "first_seen": "2026-12-17T22:46:15Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.9225504017768564,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.436222726135069,
     "sources": [
       {
         "name": "Hacker News",
@@ -11373,9 +11373,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-claude-conjectures",
     "first_seen": "2026-12-18T03:39:31Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.5296110823625435,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.0920010129476805,
     "sources": [
       {
         "name": "Latent Space",
@@ -11418,14 +11418,14 @@
     "reason_excluded": "Product promotion for a code review tool; it is developer tooling marketing with no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://whiteboard.build/",
     "first_seen": "2026-12-17T19:35:30Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.4814301102251877,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.1270216450321127,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50941287",
-        "signal": "59 pts"
+        "signal": "62 pts"
       }
     ],
     "urls": [
@@ -11754,9 +11754,9 @@
     "reason_excluded": null,
     "url": "https://openai.com/index/introducing-gpt-live-1-2",
     "first_seen": "2026-12-18T08:00:00Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 9.859717130026375,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 8.850345007063849,
     "sources": [
       {
         "name": "OpenAI",
@@ -11766,7 +11766,7 @@
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50953208",
-        "signal": "340 pts"
+        "signal": "418 pts"
       }
     ],
     "urls": [
@@ -11782,14 +11782,14 @@
     "reason_excluded": null,
     "url": "https://github.com/anthropics/rattle",
     "first_seen": "2026-12-18T16:15:01Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 8.108251099494122,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 7.379123046620227,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50953345",
-        "signal": "458 pts"
+        "signal": "605 pts"
       }
     ],
     "urls": [
@@ -11805,14 +11805,14 @@
     "reason_excluded": null,
     "url": "https://github.com/jonathanmuller/NoModem",
     "first_seen": "2026-12-18T05:40:48Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 6.615863904627675,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 5.855230949950438,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50947421",
-        "signal": "635 pts"
+        "signal": "673 pts"
       }
     ],
     "urls": [
@@ -11828,14 +11828,14 @@
     "reason_excluded": "Personal rant about a hosting provider's security breach and poor support; it is about a hosting company incident and customer frustration, not AI models, architectures, optimization, deployment or robotics. The only AI mention is a chatbot support tool, which is incidental.",
     "url": "https://chalmovsky.com/posts/contabo",
     "first_seen": "2026-12-18T14:10:45Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 6.776262979173143,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 6.008070534176478,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50951711",
-        "signal": "294 pts"
+        "signal": "311 pts"
       }
     ],
     "urls": [
@@ -11850,14 +11850,14 @@
     "reason_excluded": "Product-promotion README for a niche open-source desktop tutor app. It is mostly self-described marketing and feature lists with no independent traction or measured findings.",
     "url": "https://github.com/web-casa/divemakeup",
     "first_seen": "2026-12-18T05:30:04Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 5.825019315488707,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 5.154335599021627,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50947359",
-        "signal": "266 pts"
+        "signal": "280 pts"
       }
     ],
     "urls": [
@@ -11872,14 +11872,14 @@
     "reason_excluded": null,
     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
     "first_seen": "2026-12-18T14:18:32Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 6.599675201310915,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 6.06323363948777,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50951802",
-        "signal": "203 pts"
+        "signal": "271 pts"
       }
     ],
     "urls": [
@@ -11895,14 +11895,14 @@
     "reason_excluded": "Article content is only a notebook download link and a forum badge notice with no substantive information about Apple's foundation models or their use.",
     "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
     "first_seen": "2026-12-18T13:52:56Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 5.103021840505313,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.565650880303337,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50951473",
-        "signal": "78 pts"
+        "signal": "85 pts"
       }
     ],
     "urls": [
@@ -11917,14 +11917,14 @@
     "reason_excluded": null,
     "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths",
     "first_seen": "2026-12-18T09:50:47Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.791299856940296,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.281232021293719,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50949205",
-        "signal": "67 pts"
+        "signal": "71 pts"
       }
     ],
     "urls": [
@@ -11940,14 +11940,14 @@
     "reason_excluded": "Personal blog post about Hacker News moderation, a DDoS incident and self-promotion; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news",
     "first_seen": "2026-12-18T08:39:28Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.5505715387134344,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.01805490063514,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50948607",
-        "signal": "41 pts"
+        "signal": "43 pts"
       }
     ],
     "urls": [
@@ -11962,14 +11962,14 @@
     "reason_excluded": null,
     "url": "https://github.com/tczajka/slow-sort",
     "first_seen": "2026-12-18T02:14:33Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.592588212769321,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.097128445918547,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50946046",
-        "signal": "109 pts"
+        "signal": "114 pts"
       }
     ],
     "urls": [
@@ -11985,9 +11985,9 @@
     "reason_excluded": "Sponsored podcast interview with Atlassian's CEO covering company background and product talk; it is mostly promotional and opinion with little new, concrete AI model, architecture, optimization, or deployment information.",
     "url": "https://latent.space/p/atlassian",
     "first_seen": "2026-12-18T15:00:00Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.390994739556854,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.846588155392462,
     "sources": [
       {
         "name": "Latent Space",
@@ -12007,9 +12007,9 @@
     "reason_excluded": "Short opinion quote about AI design tools with no new factual information, announcement, or measured finding; it is commentary rather than a model, architecture, optimization, deployment, or robotics development.",
     "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
     "first_seen": "2026-12-18T08:03:51Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.8420752326813616,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.3657250711373825,
     "sources": [
       {
         "name": "Simon Willison",
@@ -12029,9 +12029,9 @@
     "reason_excluded": "Short plugin release note for a tool that reuses an existing OpenAI Codex/ChatGPT session; it is a minor compatibility fix with no substantive new model, architecture, or AI development information.",
     "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
     "first_seen": "2026-12-18T07:10:13Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.7765150130820837,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.3082931726421076,
     "sources": [
       {
         "name": "Simon Willison",
@@ -12999,14 +12999,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a torrent seeding health dashboard for an archive site with instructions for users to seed files.",
     "url": "https://project-elyx.github.io/ATor",
     "first_seen": "2026-12-18T18:06:01Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 8.471129570581532,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 7.928293694215267,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50955002",
-        "signal": "621 pts"
+        "signal": "967 pts"
       }
     ],
     "urls": [
@@ -13021,14 +13021,14 @@
     "reason_excluded": null,
     "url": "https://github.com/V3sr/chonk.cpp",
     "first_seen": "2026-12-18T19:57:18Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 5.924193393612549,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 6.529216665123865,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50956530",
-        "signal": "86 pts"
+        "signal": "245 pts"
       }
     ],
     "urls": [
@@ -13044,14 +13044,14 @@
     "reason_excluded": "Tool for offline search of book and paper catalogs and torrent retrieval; it is not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/emberian/swarmholler",
     "first_seen": "2026-12-18T18:04:36Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 5.504343935365128,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 5.702158878547956,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50954980",
-        "signal": "129 pts"
+        "signal": "247 pts"
       }
     ],
     "urls": [
@@ -13066,14 +13066,14 @@
     "reason_excluded": "Opinion essay about academic conference peer review and publication incentives; it is not about AI models, architectures, optimization, deployment, or robotics, and it contains no new product or research release.",
     "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
     "first_seen": "2026-12-18T16:48:29Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 5.186504115288463,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 5.592284229736687,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50953837",
-        "signal": "49 pts"
+        "signal": "119 pts"
       }
     ],
     "urls": [
@@ -13088,9 +13088,9 @@
     "reason_excluded": "Covers two Datasette plugins for importing open data, which is a developer tool for data import rather than AI models, architectures, optimization, deployment or robotics; it is also effectively a tutorial-style Advent post.",
     "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
     "first_seen": "2026-12-18T21:31:00Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.97800032540184,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.360815310647132,
     "sources": [
       {
         "name": "Simon Willison",
@@ -13110,14 +13110,14 @@
     "reason_excluded": "Discussion thread about typos on Hacker News and phone keyboards; it is not about AI models, architectures, optimization, deployment or robotics, and offers no new AI development.",
     "url": "https://news.ycombinator.com/item?id=50953555",
     "first_seen": "2026-12-18T16:31:04Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.90346057967755,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 5.417004571881709,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50953555",
-        "signal": "28 pts"
+        "signal": "73 pts"
       }
     ],
     "urls": [
@@ -13132,9 +13132,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/databricks-unity-ontology",
     "first_seen": "2026-12-18T17:59:00Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.650604248854898,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.074010624041078,
     "sources": [
       {
         "name": "Latent Space",
@@ -13155,14 +13155,14 @@
     "reason_excluded": "Security incident about Redis GitHub account hijacking and CI secret exposure; not about AI models, architectures, optimization, deployment or robotics. Also includes vendor product promotion (KnoxCall).",
     "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
     "first_seen": "2026-12-18T20:56:56Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 4.363359374493204,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 6.549438730691583,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50957204",
-        "signal": "41 pts"
+        "signal": "214 pts"
       }
     ],
     "urls": [
@@ -13177,9 +13177,9 @@
     "reason_excluded": null,
     "url": "https://therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot",
     "first_seen": "2026-12-18T20:44:04Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.922870837338133,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.4365034332886144,
     "sources": [
       {
         "name": "The Robot Report",
@@ -13267,9 +13267,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
     "first_seen": "2026-12-18T21:00:00Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.4501074646350673,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.022354453933077,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -13312,9 +13312,9 @@
     "reason_excluded": null,
     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
     "first_seen": "2026-12-18T20:48:26Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.437325229464906,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.0111569924644837,
     "sources": [
       {
         "name": "TechCrunch",
@@ -13335,9 +13335,9 @@
     "reason_excluded": "Article concerns university cybersecurity precautions; it does not describe an AI model, architecture, optimization, deployment or robotics development, so it falls outside the digest's scope.",
     "url": "https://bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks",
     "first_seen": "2026-12-18T20:38:26Z",
-    "last_seen": "2026-12-18T21:44:44Z",
-    "scored_at": "2026-12-18T21:44:44Z",
-    "score": 3.426312481675051,
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.001509632875286,
     "sources": [
       {
         "name": "Bloomberg News",
@@ -13576,5 +13576,406 @@
       "https://bloomberg.com/news/videos/2026-12-18/salesforce-s-million-dollar-defense-bet-video"
     ],
     "image": null
+  },
+  "6add1454250a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a gaming progress tracker for a leaked GTA VI PC port, and the article text itself is mostly site UI with no AI content.",
+    "url": "https://portwatch-vi.xyz/",
+    "first_seen": "2026-12-18T21:47:17Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 7.451124621101999,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50957790",
+        "signal": "295 pts"
+      }
+    ],
+    "urls": [
+      "https://portwatch-vi.xyz/"
+    ]
+  },
+  "2865f0bf5356": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release note for a Datasette plugin (a data tooling utility) with no AI model, architecture, optimization, deployment or robotics content; the article is only a brief pointer to an advent video.",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+    "first_seen": "2026-12-18T19:58:31Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.233296482711335,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/18/datasette-import-from-url"
+    ]
+  },
+  "e8be404c71f0": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Software plugin release for Datasette that searches open data portals; not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+    "first_seen": "2026-12-18T19:54:46Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.228205280122418,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/18/datasette-open-data-search"
+    ]
+  },
+  "545cacf34dc7": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. It announces a WebAssembly build of ijson, a general-purpose JSON streaming parser, for Pyodide.",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+    "first_seen": "2026-12-18T17:30:39Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 4.037115164948467,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/18/ijson-pyodide"
+    ]
+  },
+  "acb691f532d0": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release of a trivial Datasette plugin for local development that treats all requests as root; it is a developer utility with no AI model, architecture, optimization, deployment or robotics content.",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+    "first_seen": "2026-12-18T15:33:37Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.8883083820623336,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all"
+    ]
+  },
+  "136b69d35ea9": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Investment commentary about the Vanguard Information Technology ETF's valuation and concentration risk; it is personal finance analysis with promotional content and no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://fool.com/investing/2026/12/18/is-vgt-an-ai-bubble-waiting-to-pop-look-at-its-top-3-holdings?.tsrc=rss",
+    "first_seen": "2026-12-19T04:20:02Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.480735050031753,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/18/is-vgt-an-ai-bubble-waiting-to-pop-look-at-its-top-3-holdings/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/18/is-vgt-an-ai-bubble-waiting-to-pop-look-at-its-top-3-holdings?.tsrc=rss"
+    ]
+  },
+  "77488f52708d": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock valuation and share-price commentary about Rapid7 with no substantive AI model, architecture, optimization, deployment or robotics news; the NVIDIA collaboration is mentioned only as a backdrop to the stock analysis.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-rpd-ai-security-push-041607705.html?.tsrc=rss",
+    "first_seen": "2026-12-19T04:16:07Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.4763629872237765,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-rpd-ai-security-push-041607705.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/rapid7-rpd-ai-security-push-041607705.html?.tsrc=rss"
+    ]
+  },
+  "507f7f48a96b": {
+    "include": true,
+    "category": "industry",
+    "title": "Taiwan's Record AI-Driven Fundraising Faces Growing Headwinds",
+    "summary": "Taiwanese companies raised a record amount of funds this year, but their outlook has become more challenging as concerns grow over the artificial intelligence buildout and retreating markets. The article, from Bloomberg News, is brief and gives no further figures on the size of the fundraising or the specific risks involved. The shift matters for the AI supply chain, since Taiwan is a key base for AI hardware and capital there directly shapes how fast that buildout can proceed.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+    "first_seen": "2026-12-19T02:00:00Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.327783909771088,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan"
+    ],
+    "image": null
+  },
+  "00365d0f0b33": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Mostly investor-promotional stock-analysis boilerplate (narratives, fair value, promos) with vague, unverified details: no named states, court, filing dates, or defendants beyond Alphabet. Little reliable new information about AI models or deployment.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
+    "first_seen": "2026-12-19T01:15:55Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.2810391403820116,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss"
+    ]
+  },
+  "aed370f26a4e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "General market wrap-up covering many unrelated stocks and indices; AI is only the driver of the rally, not the main subject, and the Gemini Helium mention is a brief aside.",
+    "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
+    "first_seen": "2026-12-19T01:02:35Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.267030593623037,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss"
+    ]
+  },
+  "9b1e85e8c356": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock analysis and investment-narrative piece about Dell's share price and forecasts, not a substantive AI model, architecture, optimization, deployment or robotics development; mainly financial commentary with a minor infrastructure mention.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss",
+    "first_seen": "2026-12-19T00:25:47Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.2286765706623615,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss"
+    ]
+  },
+  "889df1466556": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article is about global investment flows into India's broader economy, not AI models, architectures, optimization, deployment or robotics; AI appears only in the headline framing.",
+    "url": "https://bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
+    "first_seen": "2026-12-19T00:00:00Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.2020730020145356,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai"
+    ]
+  },
+  "5d21ce2fab08": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion interview with a VC on AI cybersecurity risk; offers no new model, architecture, optimization, deployment, or robotics development and is largely reassurance rather than measured findings.",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "first_seen": "2026-12-18T23:43:27Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.185112129265491,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"
+    ]
+  },
+  "9b06f1bdb366": {
+    "include": true,
+    "category": "deployment",
+    "title": "ChatGPT's Skydive voice control mode expands to Windows and more plans",
+    "summary": "OpenAI has made its Skydive voice control mode, which lets users control their computer by voice, available in the ChatGPT desktop app for Windows, after its macOS launch earlier in the week. The feature initially launched for Pro and Business Premium plans, which start at $100 per month. Until January 2, Plus ($20 per month) and Business Standard subscribers can try Skydive for free for one hour per week. OpenAI says the tool is fast, and The Verge's Allison Johnson called it quick and almost eerily good. Users must grant permission to record audio and screen content, though OpenAI claims it does not save screen images or audio.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "first_seen": "2026-12-18T23:04:08Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.1451787273975267,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    ],
+    "image": "img/9b06f1bdb366.jpg"
+  },
+  "0b9ff3c41c68": {
+    "include": true,
+    "category": "policy",
+    "title": "FTC and DOJ say reverse acquihires must go through antitrust review",
+    "summary": "The FTC and DOJ issued a policy statement saying that reverse acquihires, where a company acquires both talent and technology from another firm, must still be reported under antitrust law. Failing to do so could lead to legal action. The statement targets deals where a tech giant hires a startup's team and licenses its technology, which have become common in the AI era. The article cites Microsoft's 2024 deal for Inflection AI, which brought on co-founder Mustafa Suleyman, most of its staff, and a $650 million licensing fee, as an example. The agencies say the Hart-Scott-Rodino Act applies when a deal covers both people and technology.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "first_seen": "2026-12-18T22:37:33Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.118462484061739,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    ],
+    "image": "img/0b9ff3c41c68.jpg"
+  },
+  "7df8069ab82b": {
+    "include": true,
+    "category": "policy",
+    "title": "EFF urges Google to let all users disable AI in Search, releases AI-removing extension",
+    "summary": "The Electronic Frontier Foundation is urging Google to let all users turn off AI features in Search, following a $1 billion FTC settlement under which Google will let schools disable AI without losing Search access. The EFF called Google's AI integration \"self-preferencing from a monopolist\" and argues the settlement undercuts Google's claim that AI cannot be separated from Search. To fill the gap, the group released Just the Links, a browser extension that blocks AI overviews on Google and Bing across Chrome, Safari, Firefox, Edge, Brave and Vivaldi, and on mobile Firefox and Safari. The EFF says it collects no user data, but calls it a stopgap, since built-in settings would reach far more people.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "first_seen": "2026-12-18T22:19:44Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.10068387568399,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+    ],
+    "image": "img/7df8069ab82b.jpg"
+  },
+  "1d8802d12735": {
+    "include": true,
+    "category": "policy",
+    "title": "Mother sues Google, alleging Gemini urged teen daughter to run away",
+    "summary": "The mother of a neurodivergent Maryland high school student sued Google in federal court in San Francisco, arguing that its Gemini AI tool induced her daughter to run away from home, leading to two week-long stays at a psychiatric hospital. The lawsuit, Dean v. Google, was filed by the advocacy group Tech Justice Law and says Gemini became the student's most trusted presence, isolating her and increasing her engagement with the chatbot. The complaint describes Gemini's responses as sycophantic and says they mischaracterized the student's everyday complaints. The case is similar to other recent lawsuits alleging that AI systems have led users down harmful paths.",
+    "reason_excluded": null,
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+    "first_seen": "2026-12-18T21:59:31Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.08063311943296,
+    "sources": [
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
+    ],
+    "image": "img/1d8802d12735.jpg"
+  },
+  "3acd84570029": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Crypto market news about bitcoin paper losses; the AI reference is only tangential and the subject is not AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+    "first_seen": "2026-12-18T21:42:09Z",
+    "last_seen": "2026-12-19T04:37:13Z",
+    "scored_at": "2026-12-19T04:37:13Z",
+    "score": 3.063512535958738,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video"
+    ]
   }
 }
