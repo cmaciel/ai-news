@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:37:13Z",
+  "generated_at": "2026-12-19T16:47:52Z",
   "items": [
     {
       "id": "3aeade938fba",
@@ -16,11 +16,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953208",
-          "signal": "418 pts"
+          "signal": "462 pts"
         }
       ],
       "first_seen": "2026-12-18T08:00:00Z",
-      "score": 8.8503,
+      "score": 7.0725,
       "image": "img/3aeade938fba.jpg"
     },
     {
@@ -33,11 +33,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953345",
-          "signal": "605 pts"
+          "signal": "754 pts"
         }
       ],
       "first_seen": "2026-12-18T16:15:01Z",
-      "score": 7.3791,
+      "score": 6.0104,
       "image": "img/5a77f8cdd42c.jpg"
     },
     {
@@ -50,11 +50,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "signal": "245 pts"
+          "signal": "381 pts"
         }
       ],
       "first_seen": "2026-12-18T19:57:18Z",
-      "score": 6.5292,
+      "score": 5.5565,
       "image": "img/4dd9438ca941.jpg"
     },
     {
@@ -67,12 +67,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50951802",
-          "signal": "271 pts"
+          "signal": "327 pts"
         }
       ],
       "first_seen": "2026-12-18T14:18:32Z",
-      "score": 6.0632,
+      "score": 4.9623,
       "image": "img/7dff58e606bf.jpg"
+    },
+    {
+      "id": "947910fc3df9",
+      "title": "Anthropic Blocks Some LLM Research Work, Drawing Criticism Over Open Science",
+      "summary": "Anthropic co-founder and Responsible Scaling Officer Sam McCandlish posted an update expanding the company's safeguards on AI research. Starting with its next Opus model, Anthropic will block research on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling at all model sizes, and it has made targeted changes to how it trains publicly released models to slow their improvement at LLM R&D. Anthropic says most reinforcement learning and kernel work will not be blocked for now, though blocks may catch unintended work and users can fall back to an earlier Claude model. The author argues the measures are a crude, narrow-minded approach to safety that will cause collateral damage and erode trust among ML researchers, and that they risk concentrating understanding of AI in one company.",
+      "category": "policy",
+      "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
+      "sources": [
+        {
+          "name": "Interconnects",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T14:24:43Z",
+      "score": 4.7755,
+      "image": "img/947910fc3df9.jpg"
     },
     {
       "id": "df185622f887",
@@ -84,12 +101,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50947421",
-          "signal": "673 pts"
+          "signal": "703 pts"
         }
       ],
       "first_seen": "2026-12-18T05:40:48Z",
-      "score": 5.8552,
+      "score": 4.6647,
       "image": "img/df185622f887.jpg"
+    },
+    {
+      "id": "6ec7d4fe5998",
+      "title": "OpenAI releases GPT-Live-1.2, extending full-duplex live audio to video",
+      "summary": "OpenAI's GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video, using a frontend that sees, listens and speaks while handing off requests to a backend reasoning model. The frontend has no direct tool access. Developers get a speech_eagerness setting to control how readily the model intervenes. The API supports up to 8 sampled video frames and 15 seconds of opt-in recent audio per delegation, plus voice context compaction at 90% of a 128K window. Base session pricing is listed at $3/hour for audio and $4.20/hour with video. On Artificial Analysis's benchmark, it outperforms competing live models from Google and Thinking Machines, though it costs $7.50 per hour of input audio versus $3.59 to $8.12 for Google's models.",
+      "category": "model_release",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T06:17:33Z",
+      "score": 4.0844,
+      "image": "img/6ec7d4fe5998.jpg"
     },
     {
       "id": "50a40c75ee0d",
@@ -101,12 +135,63 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
-          "signal": "665 pts"
+          "signal": "671 pts"
         }
       ],
       "first_seen": "2026-12-17T17:05:34Z",
-      "score": 4.7944,
+      "score": 3.7969,
       "image": "img/50a40c75ee0d.jpg"
+    },
+    {
+      "id": "be746a72cdf2",
+      "title": "Junie Local runs Qwen4-35B-A3B on 12 GB GPUs with FP8-level coding quality",
+      "summary": "JetBrains' Junie Local team reports running Qwen4-35B-A3B, a 35B-parameter Mixture-of-Experts model with 3B active parameters, on 12 GB NVIDIA GPUs with up to a 500K-token context window. They report up to 4,410 prefill and 167 decode tokens/s on an RTX 4070 SUPER, and 321 tokens/s decode on a 24 GB RTX 3090, while keeping system RAM under 20 GiB. The approach combines an adaptive expert cache built on a Strata fork, a 3-bit Unsloth quantization chosen after testing 67 builds on coding sessions, and background backup of cold experts. The early preview is available in Junie Local on NVIDIA GPUs and macOS.",
+      "category": "optimization",
+      "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50964502",
+          "signal": "25 pts"
+        }
+      ],
+      "first_seen": "2026-12-19T12:49:47Z",
+      "score": 3.5273,
+      "image": "img/be746a72cdf2.jpg"
+    },
+    {
+      "id": "a55f93f1c74f",
+      "title": "UK CMA Opens Antitrust Probe into Meta's WhatsApp Access for Rival AI Agents",
+      "summary": "The UK Competition and Markets Authority has opened an antitrust investigation into whether Meta restricts third-party AI assistants from integrating with WhatsApp while expanding its own Muse AI agent. The inquiry examines access terms for rival agents as Meta rolls out Muse through partnerships with platforms including Prisjakt and Trivago across commerce, travel and shopping. The article notes that regulatory scrutiny could constrain how Meta monetizes Muse and business AIs over time, and that investors should watch for interim measures and alignment with parallel European Commission actions. The piece is a financial commentary generated with AI automation rather than an independent report.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T16:07:58Z",
+      "score": 3.4555,
+      "image": "img/a55f93f1c74f.jpg"
+    },
+    {
+      "id": "2f59ab2a56b7",
+      "title": "Nvidia requires AI cloud providers to verify end users of rented GPUs under export rules",
+      "summary": "Nvidia has added compliance requirements for AI cloud service providers, known as neoclouds, to stop Chinese entities from remotely accessing its advanced AI accelerators. Cloud operators must verify the identities of downstream clients who procure compute through their immediate customers, keep documentation, disclose it to Nvidia on request, and report discovered or potential breaches of U.S. export rules. The rules were distributed after the U.S. government introduced the restrictions on November 19. Sources told CNBC that neoclouds expect delays in Nvidia hardware deliveries because of the added obligations. The move also comes as Nvidia reportedly plans to retain ownership of Vera Rubin 200-based servers at select cloud providers.",
+      "category": "policy",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T15:50:00Z",
+      "score": 3.4356,
+      "image": "img/2f59ab2a56b7.jpg"
     },
     {
       "id": "e9aa80ce53e9",
@@ -118,12 +203,63 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50949205",
-          "signal": "71 pts"
+          "signal": "72 pts"
         }
       ],
       "first_seen": "2026-12-18T09:50:47Z",
-      "score": 4.2812,
+      "score": 3.4005,
       "image": "img/e9aa80ce53e9.jpg"
+    },
+    {
+      "id": "0d665b43b9c3",
+      "title": "Trump Administration Seeks $50 Billion in Extra Pentagon Funding for AI Compute",
+      "summary": "The Trump administration has asked Congress for about $50 billion in extra Pentagon funding, mostly for AI computing power, according to The Washington Post. The money could cover more AI cloud credits, access to AI models, and classified data centers built with advanced chips at 19 military bases. Amazon, Microsoft, Oracle and Alphabet already hold Pentagon cloud contracts through the JWCC program and would compete first for the funds. Congress has not approved the request, and it faces delays alongside a broader $1.5 trillion defense budget proposal.",
+      "category": "industry",
+      "url": "https://tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?.tsrc=rss&ref=yahoofinance&tlnk=yf-261219-j654wqc7",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7&.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T15:06:28Z",
+      "score": 3.3879,
+      "image": "img/0d665b43b9c3.jpg"
+    },
+    {
+      "id": "09572c254cb8",
+      "title": "Huawei Targets More Than 2 Million AI Chip Shipments in 2027, Double 2026",
+      "summary": "Three people familiar with the matter said Huawei is targeting shipments of more than 2 million AI chips in 2027, double its 2026 level, and has given the goal to suppliers as planning guidance. Huawei chairman Eric Xu said Ascend AI chip shipments exceeded 1 million units in 2026. Analysts at Morgan Stanley estimate China's domestic HBM3E supply could support only about 800,000 AI accelerators in 2027, making the target hard to reach. In the first half of 2026, Nvidia held 34% of China's data-center AI chip market and Huawei held 28%. Nvidia has stopped shipping its H200 chip to China, and its outlook assumes no China data-center compute revenue.",
+      "category": "industry",
+      "url": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments/?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T14:52:40Z",
+      "score": 3.373,
+      "image": "img/09572c254cb8.jpg"
+    },
+    {
+      "id": "d76c19917d98",
+      "title": "Meta Releases Muse Glimmer 1.5, a 30B Open-Weight Model That Runs on a Single Gaming GPU",
+      "summary": "Meta released Muse Glimmer 1.5, an open-weight 30-billion-parameter dense model under the Apache 2.0 license, designed to run on consumer hardware. Artificial Analysis scored it 31 on its Intelligence Index v5.1, ahead of Alibaba's Qwen 4-35B-A3B at 24. Meta's own benchmarks show gains over Qwen 4 on agentic and coding tasks, and under the previous index the model used roughly 68% fewer output tokens per task. Meta released INT4 and NVFP4 quantized weights that fit on 24 GB cards, and it says an RTX 5090 reaches about 272 tokens per second with speculative decoding. The model is available on Hugging Face alongside a new open-source local inference engine, muse-inference.",
+      "category": "model_release",
+      "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T13:59:16Z",
+      "score": 3.3157,
+      "image": "img/d76c19917d98.jpg"
     },
     {
       "id": "2f65b8932453",
@@ -135,11 +271,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50946046",
-          "signal": "114 pts"
+          "signal": "116 pts"
         }
       ],
       "first_seen": "2026-12-18T02:14:33Z",
-      "score": 4.0971,
+      "score": 3.2603,
       "image": "img/2f65b8932453.jpg"
     },
     {
@@ -156,8 +292,41 @@
         }
       ],
       "first_seen": "2026-12-18T17:59:00Z",
-      "score": 4.074,
+      "score": 3.2225,
       "image": "img/b060433a3bc0.jpg"
+    },
+    {
+      "id": "1bd4733913b5",
+      "title": "Prime Group Holdings and Microsoft plan 347 self-storage sites as small AI data centers",
+      "summary": "Private equity firm Prime Group Holdings, the largest U.S. self-storage operator, has partnered with Microsoft to convert 347 of its storage sites into small low-latency data centers for AI inference. Semafor reports that similar conversions are being explored by Verizon, which is retrofitting offices, and Nvidia, which is considering 130 old telco buildings. A planned Marietta, Georgia site would support 18 megawatts of inference and is expected to begin operating soon, using a closed-loop cooling system and fans. Prime Group estimates about 10 years to finish all projects, though residents in several jurisdictions have protested proposed zoning changes, and community opposition could cause delays.",
+      "category": "industry",
+      "url": "https://tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T12:20:00Z",
+      "score": 3.2117,
+      "image": "img/1bd4733913b5.jpg"
+    },
+    {
+      "id": "cff73a7000e0",
+      "title": "China's Wang Yi Warns Against Unchecked AI Development and Competition",
+      "summary": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition. He called for stronger international safeguards to address the risks posed by the technology. The remarks frame AI governance as a diplomatic priority, signaling China's push for multilateral guardrails alongside its own AI race. The source article is brief and provides no further details on specific measures, venues, or commitments.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-19T11:03:54Z",
+      "score": 3.1342
     },
     {
       "id": "867f4f31e36a",
@@ -173,7 +342,7 @@
         }
       ],
       "first_seen": "2026-12-17T14:22:02Z",
-      "score": 3.7926,
+      "score": 2.9999,
       "image": "img/867f4f31e36a.jpg"
     },
     {
@@ -190,7 +359,7 @@
         }
       ],
       "first_seen": "2026-12-17T15:17:25Z",
-      "score": 3.6543,
+      "score": 2.8905,
       "image": "img/8590f9f1609f.jpg"
     },
     {
@@ -207,7 +376,7 @@
         }
       ],
       "first_seen": "2026-12-18T20:44:04Z",
-      "score": 3.4365,
+      "score": 2.7182,
       "image": "img/9304db4d63a8.jpg"
     },
     {
@@ -224,7 +393,7 @@
         }
       ],
       "first_seen": "2026-12-19T02:00:00Z",
-      "score": 3.3278
+      "score": 2.6322
     },
     {
       "id": "9b06f1bdb366",
@@ -240,7 +409,7 @@
         }
       ],
       "first_seen": "2026-12-18T23:04:08Z",
-      "score": 3.1452,
+      "score": 2.4878,
       "image": "img/9b06f1bdb366.jpg"
     },
     {
@@ -257,7 +426,7 @@
         }
       ],
       "first_seen": "2026-12-18T22:37:33Z",
-      "score": 3.1184,
+      "score": 2.4667,
       "image": "img/0b9ff3c41c68.jpg"
     },
     {
@@ -274,7 +443,7 @@
         }
       ],
       "first_seen": "2026-12-18T22:19:44Z",
-      "score": 3.1007,
+      "score": 2.4526,
       "image": "img/7df8069ab82b.jpg"
     },
     {
@@ -291,7 +460,7 @@
         }
       ],
       "first_seen": "2026-12-18T03:39:31Z",
-      "score": 3.092,
+      "score": 2.4457,
       "image": "img/1222a7e2b195.jpg"
     },
     {
@@ -308,7 +477,7 @@
         }
       ],
       "first_seen": "2026-12-18T21:59:31Z",
-      "score": 3.0806,
+      "score": 2.4368,
       "image": "img/1d8802d12735.jpg"
     },
     {
@@ -325,7 +494,7 @@
         }
       ],
       "first_seen": "2026-12-18T21:12:43Z",
-      "score": 3.0347,
+      "score": 2.4004,
       "image": "img/2635515900a7.jpg"
     },
     {
@@ -342,7 +511,7 @@
         }
       ],
       "first_seen": "2026-12-18T21:00:00Z",
-      "score": 3.0223,
+      "score": 2.3907,
       "image": "img/ec87f0e476cd.jpg"
     },
     {
@@ -359,7 +528,7 @@
         }
       ],
       "first_seen": "2026-12-18T20:48:26Z",
-      "score": 3.0111,
+      "score": 2.3818,
       "image": "img/3b7112032653.jpg"
     },
     {
@@ -376,7 +545,7 @@
         }
       ],
       "first_seen": "2026-12-18T20:30:00Z",
-      "score": 2.9934,
+      "score": 2.3678,
       "image": "img/bea7d0704ed9.jpg"
     },
     {
@@ -393,7 +562,7 @@
         }
       ],
       "first_seen": "2026-12-18T19:14:23Z",
-      "score": 2.9216
+      "score": 2.311
     },
     {
       "id": "5e50b562eab3",
@@ -409,7 +578,7 @@
         }
       ],
       "first_seen": "2026-12-16T16:22:03Z",
-      "score": 2.919
+      "score": 2.3089
     },
     {
       "id": "0625d5373a03",
@@ -425,7 +594,7 @@
         }
       ],
       "first_seen": "2026-12-18T19:11:25Z",
-      "score": 2.9188
+      "score": 2.3088
     },
     {
       "id": "3b04af950d25",
@@ -441,7 +610,7 @@
         }
       ],
       "first_seen": "2026-12-18T19:06:35Z",
-      "score": 2.9143
+      "score": 2.3052
     },
     {
       "id": "9204aeffa6c5",
@@ -457,7 +626,7 @@
         }
       ],
       "first_seen": "2026-12-18T19:04:40Z",
-      "score": 2.9125
+      "score": 2.3038
     },
     {
       "id": "a9a6cc959855",
@@ -473,7 +642,7 @@
         }
       ],
       "first_seen": "2026-12-18T19:03:43Z",
-      "score": 2.9116
+      "score": 2.3031
     },
     {
       "id": "7937d54a3be5",
@@ -489,7 +658,7 @@
         }
       ],
       "first_seen": "2026-12-18T11:30:00Z",
-      "score": 2.8767,
+      "score": 2.2755,
       "image": "img/7937d54a3be5.jpg"
     },
     {
@@ -506,175 +675,7 @@
         }
       ],
       "first_seen": "2026-12-18T18:12:20Z",
-      "score": 2.864
-    },
-    {
-      "id": "3f0282a22c5c",
-      "title": "OpenAI Rolls Out ChatGPT Feature for Voice-Controlled Computer Use",
-      "summary": "OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at human speed. Bloomberg's Mark Gurman discussed his hands-on experience trying the tool, called Skydive, on the Power On podcast with Chris Welch. The source material is brief, so details on capabilities, availability and performance are limited. The launch extends ChatGPT from conversation into direct control of a user's computer, a shift in how AI products run tasks on personal devices.",
-      "category": "deployment",
-      "url": "https://bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T17:25:50Z",
-      "score": 2.8216
-    },
-    {
-      "id": "e335b20c1359",
-      "title": "Nvidia's $1 Trillion Blackwell and Vera Rubin Demand Forecast Nears Realization",
-      "summary": "Nvidia CEO Jensen Huang's projection of $1 trillion in demand for Blackwell and Vera Rubin platforms through the end of 2027 is getting closer, with data center sales reaching about $466 billion over seven quarters. Huang first cited a $500 billion opportunity through 2026 before raising the estimate and extending the timeline by a year. Nvidia does not report a formal order backlog, so the figure reflects management's demand projection rather than signed contracts. Data center revenue was $193.7 billion in fiscal 2026 and $271.8 billion in the first three quarters of fiscal 2027, while supplier and capacity commitments rose to $390 billion by October from $119 billion six months earlier. Nvidia has warned that some neocloud customers face delays raising capital.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/articles/nvda-jensen-huangs-1-trillion-172218372.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/articles/nvda-jensen-huangs-1-trillion-172218372.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T17:22:18Z",
-      "score": 2.8184,
-      "image": "img/e335b20c1359.jpg"
-    },
-    {
-      "id": "6c2de61a0fa9",
-      "title": "Google Launches Gemini Helium, a Lower-Cost Model for Coding and Office Workflows",
-      "summary": "Google introduced Gemini Helium, a high-speed model designed for heavy, repetitive workloads such as bug fixing, business tasks and background operations. Google's internal benchmarks against its everyday model, Gemini Hydrogen, show 20% to 30% lower estimated live coding costs, turns up to twice as fast at higher reasoning settings, and over 40% fewer output tokens to match Hydrogen's top intelligence score. Priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1-million-token context window, Helium costs 25% less than comparable OpenAI and Anthropic offerings. It rolls out across the Gemini API, Google AI Studio, Antigravity, Workspace and the Gemini app.",
-      "category": "model_release",
-      "url": "https://stocktwits.com/news-articles/markets/equity/google-launches-gemini-helium-as-a-lower-cost-ai-model-amid-pricing-war-with-open-ai-anthropic/cNdduIkRa5k?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://stocktwits.com/news-articles/markets/equity/google-launches-gemini-helium-as-a-lower-cost-ai-model-amid-pricing-war-with-open-ai-anthropic/cNdduIkRa5k?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T17:12:53Z",
-      "score": 2.8099,
-      "image": "img/6c2de61a0fa9.jpg"
-    },
-    {
-      "id": "a4a9b624077e",
-      "title": "Custom ASICs Pose a Growing Margin Threat to Nvidia's GPU Business",
-      "summary": "A Motley Fool analysis argues that hyperscalers including Google, Microsoft, Amazon and Meta are building custom ASICs for simpler, cheaper AI tasks, which could threaten Nvidia's GPU sales and margins. Broadcom's AI chip revenue more than tripled year over year to $22.3 billion in its latest quarter, and Marvell works on Amazon's Trainium and reportedly Microsoft's Maia. The author notes ASICs cannot fully replace GPUs, and Meta and Microsoft say they will keep using Nvidia chips. Nvidia guided gross margin to 71% to 72%, down from 74.8%, which the author says investors should watch closely.",
-      "category": "industry",
-      "url": "https://fool.com/investing/2026/12/18/4-letters-destroy-nvidia-hint-not-about-jensen-huang-asic?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.fool.com/investing/2026/12/18/4-letters-destroy-nvidia-hint-not-about-jensen-huang-asic/?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T17:04:02Z",
-      "score": 2.8019,
-      "image": "img/a4a9b624077e.jpg"
-    },
-    {
-      "id": "a396ccfadb51",
-      "title": "Wells Fargo Sets $650 AMD Price Target on AI Accelerator and Server CPU Growth",
-      "summary": "Wells Fargo analyst Joe Quatrochi set a $650 price target on Advanced Micro Devices, citing opportunities to capture a larger share of the AI computing market. Key drivers include expected growth of AMD's MI400 accelerator family and possible share gains in server and data center CPUs. Wells Fargo projects worldwide semiconductor sales will rise almost 42% to $2.3 trillion in 2027. The article notes that Nvidia's established hardware and software ecosystem remains a serious competitive threat to AMD.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-sets-650-amd-170313571.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-sets-650-amd-170313571.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T17:03:13Z",
-      "score": 2.8012,
-      "image": "img/a396ccfadb51.jpg"
-    },
-    {
-      "id": "5c0f47032fed",
-      "title": "Nvidia may earn more renting its AI chips than selling them, Bernstein says",
-      "summary": "Bernstein analysts led by Stacy Rasgon say Nvidia could earn considerably more by keeping ownership of servers housing its advanced AI chips and collecting a share of rental fees, rather than selling hardware outright. Bernstein estimates Nvidia's production cost is about 25 cents per dollar a cloud provider spends on a GPU system, and expects little extra financing cost. Bloomberg reported Nvidia is seeking multiyear commitments for its Vera Rubin 200 chips outside the U.S., with proposed terms giving Nvidia the first $5 or so of each hourly GPU rent. The model shifts idle-capacity risk and cash tied up in equipment onto Nvidia, and would put it in competition with customers like CoreWeave.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-could-more-money-renting-164721683.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-could-more-money-renting-164721683.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T16:47:21Z",
-      "score": 2.787,
-      "image": "img/5c0f47032fed.jpg"
-    },
-    {
-      "id": "28e16f79c12a",
-      "title": "Reported SpaceX Custom AI Chip With Broadcom Disputed by Musk",
-      "summary": "Reuters reported that SpaceX is developing its own AI chip with Broadcom, which Elon Musk denied on X with the words \"Not true.\" Analysts at Susquehanna and JPMorgan suspect SpaceX's xAI division is the unnamed fifth customer of Broadcom's five leading AI model developers, which together account for more than 80% of AI workloads. The Reuters report says the chip could enter production as early as mid-2028, with design possibly not ready for fabrication until 2029. SpaceX's AI segment accounts for more than half its revenue and 84% of capital expenditures, and it recently finalized leases of up to $51.3 billion in Nvidia Vera Rubin chips. Broadcom's AI semiconductor revenue reached $22.3 billion last quarter.",
-      "category": "industry",
-      "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T16:37:31Z",
-      "score": 2.7782,
-      "image": "img/28e16f79c12a.jpg"
-    },
-    {
-      "id": "06d6426bd3ad",
-      "title": "Google releases Gemini Helium, a lightweight successor to Gemini 4 Hydrogen",
-      "summary": "Google has released Gemini Helium, a new lightweight model that will eventually replace Gemini 4 Hydrogen, launched only a month earlier, across its AI ecosystem. Google says Helium modestly improves on Hydrogen while using fewer tokens, at the same pricing. It scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen, and completes coding tasks up to twice as fast. On Zapier AutomationBench v1.5, a multi-step tool-calling test, it reaches 52 percent versus Hydrogen's 44 percent. Developers also get finer control over thinking levels, including a new minimal mode for latency-sensitive queries.",
-      "category": "model_release",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T16:33:45Z",
-      "score": 2.7748,
-      "image": "img/06d6426bd3ad.jpg"
-    },
-    {
-      "id": "07e9a3caed18",
-      "title": "Lutnick Blames Other Officials for Export Control Gaps on Nvidia Chip Diversion",
-      "summary": "Commerce Secretary Howard Lutnick defended his department against accusations that it allowed Nvidia AI chips to be diverted to China, blaming Treasury Secretary Scott Bessent and other Trump administration officials for gaps in US export controls. Analyst Dan Ives of Yorkville Ives & Co discussed the testimony and what it could mean for Jensen Huang's position as Nvidia CEO and for the broader tech landscape. The item is a short Bloomberg video segment, so it offers limited detail beyond the testimony itself.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/videos/2026-12-18/huang-safety-as-nvidia-ceo-holds-for-now-says-ives-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/huang-safety-as-nvidia-ceo-holds-for-now-says-ives-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T16:01:18Z",
-      "score": 2.7461
-    },
-    {
-      "id": "d714817ae2f9",
-      "title": "OpenAI launches GPT-Live-1.2 with live video and screen sharing in ChatGPT",
-      "summary": "OpenAI launched GPT-Live-1.2, a new version of its full-duplex model that can understand video, letting users show ChatGPT their surroundings through a phone camera or share their phone screen for answers. Use cases include translating menus, identifying appliance spare parts, and getting step-by-step furniture assembly guidance. A companion GPT-Live-1.2-Quip variant comes with improved intelligence, audio perception and instruction following. GPT-Live-1.2 becomes the default voice mode for Plus, Pro, Business and Enterprise users, while Quip is the default for Free and Go users. OpenAI also added 15 new voices and made the model available through an API, with testing by Be My Eyes. The launch puts ChatGPT in more direct competition with Google's Gemini Live.",
-      "category": "model_release",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T16:00:00Z",
-      "score": 2.745,
-      "image": "img/d714817ae2f9.jpg"
+      "score": 2.2654
     }
   ]
 }
