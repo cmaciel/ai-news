@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:02:20Z",
+  "generated_at": "2026-12-20T04:25:48Z",
   "items": [
     {
       "id": "dbac23fc743d",
@@ -11,11 +11,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50968353",
-          "signal": "506 pts"
+          "signal": "1220 pts"
         }
       ],
       "first_seen": "2026-12-19T18:29:30Z",
-      "score": 8.448
+      "score": 8.3466
+    },
+    {
+      "id": "7bbd39d1de25",
+      "title": "Claude API costs far more per task than rivals at similar intelligence scores",
+      "summary": "The author compares Anthropic's Claude API pricing against rival models using Artificial Analysis's Intelligence Index, which aggregates many task-focused benchmarks. In cost-versus-score plots, Claude Fable 5.2 is the only Anthropic model on the Pareto frontier, and it adds 0.74 index points for 4.3 times the cost of GPT-6.3 Astra. OpenAI and Anthropic charge the same per-token prices, so the gap comes from Claude using many more tokens per task. The author argues that per-task cost on a linear scale is a better basis for choosing models than logarithmic token-price charts.",
+      "category": "research_trend",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50971112",
+          "signal": "562 pts"
+        }
+      ],
+      "first_seen": "2026-12-19T22:47:07Z",
+      "score": 8.1852,
+      "image": "img/7bbd39d1de25.jpg"
     },
     {
       "id": "3aeade938fba",
@@ -32,11 +49,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953208",
-          "signal": "468 pts"
+          "signal": "474 pts"
         }
       ],
       "first_seen": "2026-12-18T08:00:00Z",
-      "score": 6.5242,
+      "score": 5.6683,
       "image": "img/3aeade938fba.jpg"
     },
     {
@@ -49,11 +66,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953345",
-          "signal": "789 pts"
+          "signal": "799 pts"
         }
       ],
       "first_seen": "2026-12-18T16:15:01Z",
-      "score": 5.5786,
+      "score": 4.8516,
       "image": "img/5a77f8cdd42c.jpg"
     },
     {
@@ -66,11 +83,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "signal": "406 pts"
+          "signal": "413 pts"
         }
       ],
       "first_seen": "2026-12-18T19:57:18Z",
-      "score": 5.1761,
+      "score": 4.4986,
       "image": "img/4dd9438ca941.jpg"
     },
     {
@@ -83,11 +100,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50951802",
-          "signal": "332 pts"
+          "signal": "336 pts"
         }
       ],
       "first_seen": "2026-12-18T14:18:32Z",
-      "score": 4.5815,
+      "score": 3.9846,
       "image": "img/7dff58e606bf.jpg"
     },
     {
@@ -104,7 +121,7 @@
         }
       ],
       "first_seen": "2026-12-19T14:24:43Z",
-      "score": 4.401,
+      "score": 3.8172,
       "image": "img/947910fc3df9.jpg"
     },
     {
@@ -117,12 +134,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50947421",
-          "signal": "712 pts"
+          "signal": "717 pts"
         }
       ],
       "first_seen": "2026-12-18T05:40:48Z",
-      "score": 4.3061,
+      "score": 3.7388,
       "image": "img/df185622f887.jpg"
+    },
+    {
+      "id": "be746a72cdf2",
+      "title": "Junie Local runs Qwen4-35B-A3B on 12 GB GPUs with FP8-level coding quality",
+      "summary": "JetBrains' Junie Local team reports running Qwen4-35B-A3B, a 35B-parameter Mixture-of-Experts model with 3B active parameters, on 12 GB NVIDIA GPUs with up to a 500K-token context window. They report up to 4,410 prefill and 167 decode tokens/s on an RTX 4070 SUPER, and 321 tokens/s decode on a 24 GB RTX 3090, while keeping system RAM under 20 GiB. The approach combines an adaptive expert cache built on a Strata fork, a 3-bit Unsloth quantization chosen after testing 67 builds on coding sessions, and background backup of cold experts. The early preview is available in Junie Local on NVIDIA GPUs and macOS.",
+      "category": "optimization",
+      "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50964502",
+          "signal": "37 pts"
+        }
+      ],
+      "first_seen": "2026-12-19T12:49:47Z",
+      "score": 3.3572,
+      "image": "img/be746a72cdf2.jpg"
     },
     {
       "id": "6ec7d4fe5998",
@@ -138,25 +172,59 @@
         }
       ],
       "first_seen": "2026-12-19T06:17:33Z",
-      "score": 3.7641,
+      "score": 3.2648,
       "image": "img/6ec7d4fe5998.jpg"
     },
     {
-      "id": "be746a72cdf2",
-      "title": "Junie Local runs Qwen4-35B-A3B on 12 GB GPUs with FP8-level coding quality",
-      "summary": "JetBrains' Junie Local team reports running Qwen4-35B-A3B, a 35B-parameter Mixture-of-Experts model with 3B active parameters, on 12 GB NVIDIA GPUs with up to a 500K-token context window. They report up to 4,410 prefill and 167 decode tokens/s on an RTX 4070 SUPER, and 321 tokens/s decode on a 24 GB RTX 3090, while keeping system RAM under 20 GiB. The approach combines an adaptive expert cache built on a Strata fork, a 3-bit Unsloth quantization chosen after testing 67 builds on coding sessions, and background backup of cold experts. The early preview is available in Junie Local on NVIDIA GPUs and macOS.",
-      "category": "optimization",
-      "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local",
+      "id": "b86fbbb55489",
+      "title": "Yorkville Stays Bullish on AI Stocks Despite Infrastructure and Regulatory Worries",
+      "summary": "Yorkville Ives & Co. says markets are pricing in an overly pessimistic outlook for AI demand heading into 2027. It cites solid Micron earnings and guidance as evidence of a gap between corporate performance and investor fears over memory prices and data center rules. The firm notes that 800 to 1,000 planned data center projects face scrutiny, power and water limits, and local opposition, with roughly 20% possibly delayed, scaled back, or canceled in 2027. That could ease overcapacity worries and raise the value of existing hyperscaler infrastructure, which the firm sees as underappreciated in Microsoft, Alphabet, Amazon and Meta shares. Nvidia's CEO uncertainty and export controls remain risks.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-20T00:25:00Z",
+      "score": 3.2397,
+      "image": "img/b86fbbb55489.jpg"
+    },
+    {
+      "id": "f3c31bf2fbd7",
+      "title": "Micron Says High-End Humanoid Robots Need Over 100GB of DRAM",
+      "summary": "Micron CEO Sanjay Mehrotra said on the company's Dec. 17 earnings call that high-end humanoid robots need more than 100GB of DRAM and multiple terabytes of storage, and that customers project multiple millions of humanoid and advanced industrial robots annually by 2030. Analyst Shay Boloor estimated about $2,100 of memory per robot, which would add roughly $10 billion a year in demand competing with AI servers for wafers. Micron said on Dec. 10 it had shipped the first qualified samples of automotive-grade LPDDR6, and Tesla said early Optimus production had started in Fremont. The article argues that even full capture of that market would add only about 3% to Micron's expected fiscal 2028 revenue.",
+      "category": "industry",
+      "url": "https://tikr.com/blog/micron-says-one-humanoid-could-need-over-100gb-of-dram-robot-fleets-would-compete-with-ai-servers-for-its-wafers?.tsrc=rss&ref=yahoofinance&tlnk=yf-261219-mvjxj69c",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.tikr.com/blog/micron-says-one-humanoid-could-need-over-100gb-of-dram-robot-fleets-would-compete-with-ai-servers-for-its-wafers?ref=yahoofinance&tlnk=yf-261219-mvjxj69c&.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-20T00:06:22Z",
+      "score": 3.2204,
+      "image": "img/f3c31bf2fbd7.jpg"
+    },
+    {
+      "id": "28c77ab7fed2",
+      "title": "Patchbay: open-source live dashboard for monitoring Claude Code and Codex agents",
+      "summary": "Patchbay is a dependency-free Node.js tool that shows live Claude Code and Codex sessions in the browser, including subagents, the tools and commands each agent runs, and whether a session is waiting for user input. It reads the transcripts these agents already write locally, never starts or changes agents, and makes no network requests. Users can replay each prompt as an animation, jump to the relevant terminal on macOS, and run a Patterns scan over 60 days of history to find repeated corrections, errors and prompts. It is aimed at developers who run multiple coding agents and want visibility into their activity.",
+      "category": "deployment",
+      "url": "https://github.com/ktataa/patchbay",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50964502",
-          "signal": "34 pts"
+          "url": "https://news.ycombinator.com/item?id=50964416",
+          "signal": "24 pts"
         }
       ],
-      "first_seen": "2026-12-19T12:49:47Z",
-      "score": 3.7226,
-      "image": "img/be746a72cdf2.jpg"
+      "first_seen": "2026-12-19T12:36:07Z",
+      "score": 3.1399,
+      "image": "img/28c77ab7fed2.jpg"
     },
     {
       "id": "50a40c75ee0d",
@@ -172,7 +240,7 @@
         }
       ],
       "first_seen": "2026-12-17T17:05:34Z",
-      "score": 3.4992,
+      "score": 3.035,
       "image": "img/50a40c75ee0d.jpg"
     },
     {
@@ -189,7 +257,7 @@
         }
       ],
       "first_seen": "2026-12-19T20:43:28Z",
-      "score": 3.4789,
+      "score": 3.0174,
       "image": "img/db3842156396.jpg"
     },
     {
@@ -206,7 +274,7 @@
         }
       ],
       "first_seen": "2026-12-19T20:05:57Z",
-      "score": 3.4372,
+      "score": 2.9813,
       "image": "img/a0810aa18a74.jpg"
     },
     {
@@ -223,7 +291,7 @@
         }
       ],
       "first_seen": "2026-12-19T19:36:44Z",
-      "score": 3.4052,
+      "score": 2.9535,
       "image": "img/110503362309.jpg"
     },
     {
@@ -240,7 +308,7 @@
         }
       ],
       "first_seen": "2026-12-19T19:30:05Z",
-      "score": 3.3979,
+      "score": 2.9472,
       "image": "img/5135a7009025.jpg"
     },
     {
@@ -257,7 +325,7 @@
         }
       ],
       "first_seen": "2026-12-19T17:20:38Z",
-      "score": 3.2596
+      "score": 2.8272
     },
     {
       "id": "a55f93f1c74f",
@@ -273,7 +341,7 @@
         }
       ],
       "first_seen": "2026-12-19T16:07:58Z",
-      "score": 3.1845,
+      "score": 2.7621,
       "image": "img/a55f93f1c74f.jpg"
     },
     {
@@ -290,7 +358,7 @@
         }
       ],
       "first_seen": "2026-12-19T15:50:00Z",
-      "score": 3.1662,
+      "score": 2.7462,
       "image": "img/2f59ab2a56b7.jpg"
     },
     {
@@ -307,7 +375,7 @@
         }
       ],
       "first_seen": "2026-12-18T09:50:47Z",
-      "score": 3.1466,
+      "score": 2.7292,
       "image": "img/e9aa80ce53e9.jpg"
     },
     {
@@ -324,7 +392,7 @@
         }
       ],
       "first_seen": "2026-12-19T15:06:28Z",
-      "score": 3.1223,
+      "score": 2.7081,
       "image": "img/0d665b43b9c3.jpg"
     },
     {
@@ -341,7 +409,7 @@
         }
       ],
       "first_seen": "2026-12-19T14:52:40Z",
-      "score": 3.1085,
+      "score": 2.6961,
       "image": "img/09572c254cb8.jpg"
     },
     {
@@ -358,7 +426,7 @@
         }
       ],
       "first_seen": "2026-12-19T13:59:16Z",
-      "score": 3.0557,
+      "score": 2.6503,
       "image": "img/d76c19917d98.jpg"
     },
     {
@@ -375,7 +443,7 @@
         }
       ],
       "first_seen": "2026-12-18T02:14:33Z",
-      "score": 3.0046,
+      "score": 2.6061,
       "image": "img/2f65b8932453.jpg"
     },
     {
@@ -392,7 +460,7 @@
         }
       ],
       "first_seen": "2026-12-18T17:59:00Z",
-      "score": 2.9698,
+      "score": 2.5759,
       "image": "img/b060433a3bc0.jpg"
     },
     {
@@ -409,7 +477,7 @@
         }
       ],
       "first_seen": "2026-12-19T12:20:00Z",
-      "score": 2.9599,
+      "score": 2.5672,
       "image": "img/1bd4733913b5.jpg"
     },
     {
@@ -426,7 +494,7 @@
         }
       ],
       "first_seen": "2026-12-19T11:03:54Z",
-      "score": 2.8885
+      "score": 2.5053
     },
     {
       "id": "867f4f31e36a",
@@ -442,7 +510,7 @@
         }
       ],
       "first_seen": "2026-12-17T14:22:02Z",
-      "score": 2.7647,
+      "score": 2.3979,
       "image": "img/867f4f31e36a.jpg"
     },
     {
@@ -459,7 +527,7 @@
         }
       ],
       "first_seen": "2026-12-17T15:17:25Z",
-      "score": 2.6639,
+      "score": 2.3105,
       "image": "img/8590f9f1609f.jpg"
     },
     {
@@ -476,7 +544,7 @@
         }
       ],
       "first_seen": "2026-12-18T20:44:04Z",
-      "score": 2.5051,
+      "score": 2.1728,
       "image": "img/9304db4d63a8.jpg"
     },
     {
@@ -493,7 +561,7 @@
         }
       ],
       "first_seen": "2026-12-19T02:00:00Z",
-      "score": 2.4258
+      "score": 2.1041
     },
     {
       "id": "9b06f1bdb366",
@@ -509,7 +577,7 @@
         }
       ],
       "first_seen": "2026-12-18T23:04:08Z",
-      "score": 2.2927,
+      "score": 1.9886,
       "image": "img/9b06f1bdb366.jpg"
     },
     {
@@ -526,7 +594,7 @@
         }
       ],
       "first_seen": "2026-12-18T22:37:33Z",
-      "score": 2.2733,
+      "score": 1.9717,
       "image": "img/0b9ff3c41c68.jpg"
     },
     {
@@ -543,7 +611,7 @@
         }
       ],
       "first_seen": "2026-12-18T22:19:44Z",
-      "score": 2.2603,
+      "score": 1.9605,
       "image": "img/7df8069ab82b.jpg"
     },
     {
@@ -560,7 +628,7 @@
         }
       ],
       "first_seen": "2026-12-18T03:39:31Z",
-      "score": 2.254,
+      "score": 1.955,
       "image": "img/1222a7e2b195.jpg"
     },
     {
@@ -577,7 +645,7 @@
         }
       ],
       "first_seen": "2026-12-18T21:59:31Z",
-      "score": 2.2457,
+      "score": 1.9478,
       "image": "img/1d8802d12735.jpg"
     },
     {
@@ -594,7 +662,7 @@
         }
       ],
       "first_seen": "2026-12-18T21:12:43Z",
-      "score": 2.2122,
+      "score": 1.9188,
       "image": "img/2635515900a7.jpg"
     },
     {
@@ -611,74 +679,8 @@
         }
       ],
       "first_seen": "2026-12-18T21:00:00Z",
-      "score": 2.2032,
+      "score": 1.9109,
       "image": "img/ec87f0e476cd.jpg"
-    },
-    {
-      "id": "3b7112032653",
-      "title": "Wall Street analysts bet on Anthropic's acceleration as safety pressure mounts",
-      "summary": "Two analyst reports from JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting it could generate over $1 trillion in annual revenue by 2031. Wells Fargo projects $400 billion yearly compute spending for training and R&D by 2031, while JPMorgan cites a METR report finding over 90% of September codebase contributions were written by Claude. The article contrasts this with Anthropic's own pacing steps, including a delay of at least six weeks in pre-training its next frontier model, and with California's SB 27 bill and a state attorneys general lawsuit seeking limits on frontier AI development.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T20:48:26Z",
-      "score": 2.195,
-      "image": "img/3b7112032653.jpg"
-    },
-    {
-      "id": "bea7d0704ed9",
-      "title": "Nintendo patent describes AI-based lossless compression for shrinking game files",
-      "summary": "A recently published Nintendo patent application, filed June 9, 2025 and still pending, describes lossless data compression that trains a small neural network per file or file chunk to predict the next byte. The models are reportedly 1KB to 40KB, with Nintendo favoring under 20KB, and use weights rounded to powers of two so they run cheaply on low-power chips. The stated goals are lower cartridge storage costs and faster decompression to cut loading times. The filing gives no compression ratios or speed figures, so it cannot yet be compared with Zstd or 7-Zip. Its inventors are Alexandre Delattre and Mickaël Corroyer, and the approach resembles Nvidia's lossy neural texture compression.",
-      "category": "research_trend",
-      "url": "https://tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T20:30:00Z",
-      "score": 2.1821,
-      "image": "img/bea7d0704ed9.jpg"
-    },
-    {
-      "id": "6ba8ffba8bd9",
-      "title": "Chinese AI Advances Test the Effectiveness of US Chip Export Controls",
-      "summary": "A Bloomberg Tech video interview with Decoding Discontinuity CEO Raphaelle D'Ornano examines whether US chip export controls are working, following Commerce Secretary Howard Lutnick's congressional testimony. She explains that Chinese AI developers are using architectural innovations to overcome compute constraints, while China still faces significant gaps in chip performance and production capacity. She also argues that access to Nvidia's technology remains a bargaining tool in US-China trade relations. The piece is a short video discussion with limited quantitative detail.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T19:14:23Z",
-      "score": 2.1298
-    },
-    {
-      "id": "5e50b562eab3",
-      "title": "Allstate says AI-driven cyberattacks forced rolling outages and disrupted customer service",
-      "summary": "Insurer Allstate told customers it has been attacked almost continuously over several weeks by artificial intelligence tools designed to break into or disable technology systems. To defend against these AI-driven cyberattacks, the company strengthened its cyber defenses, which required rolling outages of some operating systems, including ones supporting customer service. Allstate said it moved claims and customer service to backup plans, reversed late fees, and reinstated expired policies so customers would not be harmed. The company also said it will advocate for appropriate AI regulation and expects increased cybersecurity threats going forward.",
-      "category": "policy",
-      "url": "https://allstate.com/serviceupdate",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50921788",
-          "signal": "550 pts"
-        }
-      ],
-      "first_seen": "2026-12-16T16:22:03Z",
-      "score": 2.1278
     }
   ]
 }
