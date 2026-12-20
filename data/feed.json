@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-20T17:03:52Z",
+  "generated_at": "2026-12-20T21:19:23Z",
   "items": [
+    {
+      "id": "dc955f0de454",
+      "title": "DeepSeek Open-Sources 3FS, a Distributed File System for AI Training and Inference",
+      "summary": "3FS (Fire-Flyer File System) is a high-performance distributed filesystem from DeepSeek designed for AI training and inference workloads. It uses SSDs and RDMA networks, provides strong consistency via CRAQ chain replication, and offers FUSE and USRBIO interfaces. The README reports a 240-node production cluster averaging 0.96 TiB/s reads, and a 300-node KVCache deployment storing about 100 PiB with a 14.7 ms median read latency and KVCache hit rates near 95 to 97.6%. The vnext branch adds erasure coding and a dedicated KVCache client that uses the chunk API directly.",
+      "category": "deployment",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50979897",
+          "signal": "175 pts"
+        }
+      ],
+      "first_seen": "2026-12-20T18:22:56Z",
+      "score": 6.6287,
+      "image": "img/dc955f0de454.jpg"
+    },
     {
       "id": "7bbd39d1de25",
       "title": "Claude API costs far more per task than rivals at similar intelligence scores",
@@ -11,11 +28,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "signal": "923 pts"
+          "signal": "948 pts"
         }
       ],
       "first_seen": "2026-12-19T22:47:07Z",
-      "score": 6.9192,
+      "score": 6.4057,
       "image": "img/7bbd39d1de25.jpg"
     },
     {
@@ -28,11 +45,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50968353",
-          "signal": "1712 pts"
+          "signal": "1776 pts"
         }
       ],
       "first_seen": "2026-12-19T18:29:30Z",
-      "score": 6.8404
+      "score": 6.3358
+    },
+    {
+      "id": "a0e914825c36",
+      "title": "Researcher Found Signed-Out Gemini Feed Leaked Chat Titles Across Accounts, Google Fixed It",
+      "summary": "A security researcher found that Google's Gemini app sent a live feed of chat titles and chat IDs belonging to other users through Google's Punctual update service. The watch subscription accepted a filter containing a user ID and worked even when the browser was signed out, because per-user notifications were set to an owner of is_public. Each event carried a stable pseudonymous identifier that linked updates from the same user, and titles appeared while tasks were still in progress. The researcher reported the issue to Google, which filed a bug 3 days later and marked it fixed 70 days later. A retest on November 28 showed the watch still accepted, but no conversation events arrived after the fix.",
+      "category": "policy",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50980867",
+          "signal": "62 pts"
+        }
+      ],
+      "first_seen": "2026-12-20T19:52:05Z",
+      "score": 5.4061,
+      "image": "img/a0e914825c36.jpg"
     },
     {
       "id": "a9a8f0b66970",
@@ -44,11 +78,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972864",
-          "signal": "140 pts"
+          "signal": "145 pts"
         }
       ],
       "first_seen": "2026-12-20T02:43:03Z",
-      "score": 5.2147,
+      "score": 4.8431,
       "image": "img/a9a8f0b66970.jpg"
     },
     {
@@ -70,7 +104,7 @@
         }
       ],
       "first_seen": "2026-12-18T08:00:00Z",
-      "score": 4.4443,
+      "score": 4.0944,
       "image": "img/3aeade938fba.jpg"
     },
     {
@@ -87,8 +121,41 @@
         }
       ],
       "first_seen": "2026-12-18T16:15:01Z",
-      "score": 3.804,
+      "score": 3.5045,
       "image": "img/5a77f8cdd42c.jpg"
+    },
+    {
+      "id": "f277b365a1ba",
+      "title": "Musk Says Grok 4.9 Due in About a Month, Citing Early Training Loss Results",
+      "summary": "Elon Musk said on X that Grok 4.9, based on a 1.8T model, finishes training next week, moves to reinforcement learning, and should release in about three to four weeks, adding that \"all signs suggest it will be strong.\" On Dec. 14 he said the 1.8T model beats the 1.7T's final loss about 50% into training. Musk also called the 1.7T, which is Grok 4.8, SpaceX's best model so far. The article notes that Musk's timelines often slip and that a strong Grok 4.9 would test SpaceX's AI against Anthropic's and Alphabet's models, while also affecting compute SpaceX rents to Anthropic.",
+      "category": "model_release",
+      "url": "https://tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?.tsrc=rss&ref=yahoofinance&tlnk=yf-261220-jhr3xwjw",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-20T21:04:55Z",
+      "score": 3.4838,
+      "image": "img/f277b365a1ba.jpg"
+    },
+    {
+      "id": "4863ae1a355d",
+      "title": "Nadella Urges Early, Low-Cost AI Access for Cyber Defenders",
+      "summary": "Microsoft CEO Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial intelligence capabilities and lowering the cost of using them. He warned that AI is exposing software vulnerabilities faster than companies can fix them. The remarks frame AI access for defenders as a security priority, with the source article providing no further details on specific programs, figures or timelines.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-20T18:46:35Z",
+      "score": 3.3325
     },
     {
       "id": "4dd9438ca941",
@@ -104,7 +171,7 @@
         }
       ],
       "first_seen": "2026-12-18T19:57:18Z",
-      "score": 3.5313,
+      "score": 3.2533,
       "image": "img/4dd9438ca941.jpg"
     },
     {
@@ -121,7 +188,7 @@
         }
       ],
       "first_seen": "2026-12-20T16:51:04Z",
-      "score": 3.4856,
+      "score": 3.2112,
       "image": "img/ca0bcf89d5c4.jpg"
     },
     {
@@ -138,7 +205,7 @@
         }
       ],
       "first_seen": "2026-12-20T16:43:01Z",
-      "score": 3.4767,
+      "score": 3.2029,
       "image": "img/29f81466badc.jpg"
     },
     {
@@ -155,7 +222,7 @@
         }
       ],
       "first_seen": "2026-12-20T16:31:45Z",
-      "score": 3.4641,
+      "score": 3.1914,
       "image": "img/d7561feecfc5.jpg"
     },
     {
@@ -172,7 +239,7 @@
         }
       ],
       "first_seen": "2026-12-20T16:05:00Z",
-      "score": 3.4345,
+      "score": 3.1641,
       "image": "img/3a32f3b6922e.jpg"
     },
     {
@@ -189,7 +256,7 @@
         }
       ],
       "first_seen": "2026-12-20T15:38:30Z",
-      "score": 3.4054,
+      "score": 3.1373,
       "image": "img/56ebfc0e7892.jpg"
     },
     {
@@ -206,7 +273,7 @@
         }
       ],
       "first_seen": "2026-12-20T15:23:03Z",
-      "score": 3.3886,
+      "score": 3.1218,
       "image": "img/117704af74df.jpg"
     },
     {
@@ -223,7 +290,7 @@
         }
       ],
       "first_seen": "2026-12-20T15:10:00Z",
-      "score": 3.3744,
+      "score": 3.1087,
       "image": "img/23943d15796b.jpg"
     },
     {
@@ -240,7 +307,7 @@
         }
       ],
       "first_seen": "2026-12-20T12:50:00Z",
-      "score": 3.2262,
+      "score": 2.9722,
       "image": "img/168051561d15.jpg"
     },
     {
@@ -257,7 +324,7 @@
         }
       ],
       "first_seen": "2026-12-20T11:59:15Z",
-      "score": 3.1741,
+      "score": 2.9242,
       "image": "img/78227ba9ce8c.jpg"
     },
     {
@@ -274,7 +341,7 @@
         }
       ],
       "first_seen": "2026-12-20T11:50:00Z",
-      "score": 3.1646,
+      "score": 2.9155,
       "image": "img/26fee3e7193d.jpg"
     },
     {
@@ -291,7 +358,7 @@
         }
       ],
       "first_seen": "2026-12-18T14:18:32Z",
-      "score": 3.1242,
+      "score": 2.8782,
       "image": "img/7dff58e606bf.jpg"
     },
     {
@@ -308,7 +375,7 @@
         }
       ],
       "first_seen": "2026-12-20T10:30:00Z",
-      "score": 3.0844,
+      "score": 2.8416,
       "image": "img/aba737fd492e.jpg"
     },
     {
@@ -325,7 +392,7 @@
         }
       ],
       "first_seen": "2026-12-19T14:24:43Z",
-      "score": 2.993,
+      "score": 2.7573,
       "image": "img/947910fc3df9.jpg"
     },
     {
@@ -342,7 +409,7 @@
         }
       ],
       "first_seen": "2026-12-18T05:40:48Z",
-      "score": 2.9315,
+      "score": 2.7007,
       "image": "img/df185622f887.jpg"
     },
     {
@@ -359,7 +426,7 @@
         }
       ],
       "first_seen": "2026-12-19T12:49:47Z",
-      "score": 2.6323,
+      "score": 2.425,
       "image": "img/be746a72cdf2.jpg"
     },
     {
@@ -376,7 +443,7 @@
         }
       ],
       "first_seen": "2026-12-19T06:17:33Z",
-      "score": 2.5598,
+      "score": 2.3583,
       "image": "img/6ec7d4fe5998.jpg"
     },
     {
@@ -393,7 +460,7 @@
         }
       ],
       "first_seen": "2026-12-20T00:25:00Z",
-      "score": 2.5401,
+      "score": 2.3402,
       "image": "img/b86fbbb55489.jpg"
     },
     {
@@ -410,7 +477,7 @@
         }
       ],
       "first_seen": "2026-12-20T00:06:22Z",
-      "score": 2.525,
+      "score": 2.3262,
       "image": "img/f3c31bf2fbd7.jpg"
     },
     {
@@ -427,7 +494,7 @@
         }
       ],
       "first_seen": "2026-12-19T12:36:07Z",
-      "score": 2.4619,
+      "score": 2.268,
       "image": "img/28c77ab7fed2.jpg"
     },
     {
@@ -444,7 +511,7 @@
         }
       ],
       "first_seen": "2026-12-17T17:05:34Z",
-      "score": 2.3797,
+      "score": 2.1923,
       "image": "img/50a40c75ee0d.jpg"
     },
     {
@@ -461,7 +528,7 @@
         }
       ],
       "first_seen": "2026-12-19T20:43:28Z",
-      "score": 2.3658,
+      "score": 2.1796,
       "image": "img/db3842156396.jpg"
     },
     {
@@ -478,7 +545,7 @@
         }
       ],
       "first_seen": "2026-12-19T20:05:57Z",
-      "score": 2.3375,
+      "score": 2.1535,
       "image": "img/a0810aa18a74.jpg"
     },
     {
@@ -495,7 +562,7 @@
         }
       ],
       "first_seen": "2026-12-19T19:36:44Z",
-      "score": 2.3157,
+      "score": 2.1334,
       "image": "img/110503362309.jpg"
     },
     {
@@ -512,7 +579,7 @@
         }
       ],
       "first_seen": "2026-12-19T19:30:05Z",
-      "score": 2.3108,
+      "score": 2.1289,
       "image": "img/5135a7009025.jpg"
     },
     {
@@ -529,7 +596,7 @@
         }
       ],
       "first_seen": "2026-12-19T17:20:38Z",
-      "score": 2.2168
+      "score": 2.0422
     },
     {
       "id": "a55f93f1c74f",
@@ -545,7 +612,7 @@
         }
       ],
       "first_seen": "2026-12-19T16:07:58Z",
-      "score": 2.1657,
+      "score": 1.9952,
       "image": "img/a55f93f1c74f.jpg"
     },
     {
@@ -562,7 +629,7 @@
         }
       ],
       "first_seen": "2026-12-19T15:50:00Z",
-      "score": 2.1532,
+      "score": 1.9837,
       "image": "img/2f59ab2a56b7.jpg"
     },
     {
@@ -579,7 +646,7 @@
         }
       ],
       "first_seen": "2026-12-18T09:50:47Z",
-      "score": 2.1399,
+      "score": 1.9714,
       "image": "img/e9aa80ce53e9.jpg"
     },
     {
@@ -596,7 +663,7 @@
         }
       ],
       "first_seen": "2026-12-19T15:06:28Z",
-      "score": 2.1233,
+      "score": 1.9562,
       "image": "img/0d665b43b9c3.jpg"
     },
     {
@@ -613,76 +680,8 @@
         }
       ],
       "first_seen": "2026-12-19T14:52:40Z",
-      "score": 2.114,
+      "score": 1.9475,
       "image": "img/09572c254cb8.jpg"
-    },
-    {
-      "id": "d76c19917d98",
-      "title": "Meta Releases Muse Glimmer 1.5, a 30B Open-Weight Model That Runs on a Single Gaming GPU",
-      "summary": "Meta released Muse Glimmer 1.5, an open-weight 30-billion-parameter dense model under the Apache 2.0 license, designed to run on consumer hardware. Artificial Analysis scored it 31 on its Intelligence Index v5.1, ahead of Alibaba's Qwen 4-35B-A3B at 24. Meta's own benchmarks show gains over Qwen 4 on agentic and coding tasks, and under the previous index the model used roughly 68% fewer output tokens per task. Meta released INT4 and NVFP4 quantized weights that fit on 24 GB cards, and it says an RTX 5090 reaches about 272 tokens per second with speculative decoding. The model is available on Hugging Face alongside a new open-source local inference engine, muse-inference.",
-      "category": "model_release",
-      "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-19T13:59:16Z",
-      "score": 2.078,
-      "image": "img/d76c19917d98.jpg"
-    },
-    {
-      "id": "2f65b8932453",
-      "title": "Standard C++ and Rust string sorts go quadratic on crafted 100 MB inputs",
-      "summary": "A repository shows that std::sort in libstdc++ and libc++ and Rust's sort_unstable can take hours to sort specially crafted 100 MB text files, while GNU sort handles the same inputs in seconds. On the tested machine, libstdc++ std::sort took 4 hours 1 minute, libc++ std::sort took 8 hours 27 minutes, and Rust sort_unstable took 1 hour 10 minutes on their respective inputs. On a random 100 MB file, all three sorters finished in about 6 to 7 seconds, and GNU sort took 21 seconds on one CPU. The inputs are generated by the repository's Makefile, and the author reports the behavior on a specific machine with pinned compiler versions.",
-      "category": "research_trend",
-      "url": "https://github.com/tczajka/slow-sort",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50946046",
-          "signal": "116 pts"
-        }
-      ],
-      "first_seen": "2026-12-18T02:14:33Z",
-      "score": 2.0433,
-      "image": "img/2f65b8932453.jpg"
-    },
-    {
-      "id": "b060433a3bc0",
-      "title": "Databricks Open-Sources Unity Ontology Context Layer for Enterprise Agents",
-      "summary": "Databricks announced the open-sourcing of Unity Ontology, a context layer for data previously called Genie Ontology, with an initial implementation released on a branch in Unity Catalog OSS. The ontology includes Ontology Manager, an MCP server and APIs, and plans to support import and export in RDF, OWL, OKF and Apache Ossie. Its OntoRank system ranks information by how often it is referenced and by organizational hierarchy. Any agent can connect via MCP, not only Genie. Databricks also announced $4 billion in strategic funding at a $236B valuation, with an $8 billion revenue run-rate growing over 70% year-over-year, and said the funds will advance Genie and Unity Ontology. Competitors named include Snowflake, Palantir, Microsoft and NVIDIA.",
-      "category": "deployment",
-      "url": "https://latent.space/p/databricks-unity-ontology",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/databricks-unity-ontology/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-18T17:59:00Z",
-      "score": 2.0197,
-      "image": "img/b060433a3bc0.jpg"
-    },
-    {
-      "id": "1bd4733913b5",
-      "title": "Prime Group Holdings and Microsoft plan 347 self-storage sites as small AI data centers",
-      "summary": "Private equity firm Prime Group Holdings, the largest U.S. self-storage operator, has partnered with Microsoft to convert 347 of its storage sites into small low-latency data centers for AI inference. Semafor reports that similar conversions are being explored by Verizon, which is retrofitting offices, and Nvidia, which is considering 130 old telco buildings. A planned Marietta, Georgia site would support 18 megawatts of inference and is expected to begin operating soon, using a closed-loop cooling system and fans. Prime Group estimates about 10 years to finish all projects, though residents in several jurisdictions have protested proposed zoning changes, and community opposition could cause delays.",
-      "category": "industry",
-      "url": "https://tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-19T12:20:00Z",
-      "score": 2.0129,
-      "image": "img/1bd4733913b5.jpg"
     }
   ]
 }
