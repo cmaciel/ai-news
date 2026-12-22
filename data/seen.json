@@ -15282,14 +15282,14 @@
     "reason_excluded": "This is a how-to/tooling guide for blocking Anthropic network traffic with nftables or Cloudflare rules, not a news item about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/LEXUGE/robotic",
     "first_seen": "2026-12-20T12:37:23Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 5.706128822423939,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.78679244860899,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50976255",
-        "signal": "1619 pts"
+        "signal": "1638 pts"
       }
     ],
     "urls": [
@@ -15304,14 +15304,14 @@
     "reason_excluded": "Show HN discussion about a non-AI web browser with an infinite canvas UI; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://news.ycombinator.com/item?id=50975131",
     "first_seen": "2026-12-20T09:50:06Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.499010381080667,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.7739681190950516,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50975131",
-        "signal": "477 pts"
+        "signal": "480 pts"
       }
     ],
     "urls": [
@@ -15349,14 +15349,14 @@
     "reason_excluded": "Opinion and hype piece about AI's economic implications and criticism of Anthropic, with no new verifiable facts about models, architectures, optimization, deployment or robotics.",
     "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
     "first_seen": "2026-12-20T16:41:00Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 5.888885449479569,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.947771981567674,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50978627",
-        "signal": "887 pts"
+        "signal": "904 pts"
       }
     ],
     "urls": [
@@ -15371,14 +15371,14 @@
     "reason_excluded": "Consumer guide to subscription cancellation links and refund scripts, with promotional links and how-to playbooks; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/hitxueliang/cancel-without-pain",
     "first_seen": "2026-12-20T14:40:15Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 3.5713839169679167,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.0110224427028562,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50977377",
-        "signal": "154 pts"
+        "signal": "155 pts"
       }
     ],
     "urls": [
@@ -15393,9 +15393,9 @@
     "reason_excluded": "Article content is only a JavaScript-disabled notice from x.com with no actual text about the claimed Claude incident, so there is nothing verifiable to summarize.",
     "url": "https://twitter.com/coldniko/status/2134318279757865235",
     "first_seen": "2026-12-20T06:17:48Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 3.9576908322674518,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.3762228243038175,
     "sources": [
       {
         "name": "Hacker News",
@@ -15405,7 +15405,7 @@
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50994725",
-        "signal": "381 pts"
+        "signal": "401 pts"
       }
     ],
     "urls": [
@@ -15938,14 +15938,14 @@
     "reason_excluded": null,
     "url": "https://github.com/deepseek-ai/3fs",
     "first_seen": "2026-12-20T18:22:56Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.665994985755828,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.909790708311929,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50979897",
-        "signal": "294 pts"
+        "signal": "296 pts"
       }
     ],
     "urls": [
@@ -15961,14 +15961,14 @@
     "reason_excluded": null,
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "first_seen": "2026-12-20T19:52:05Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 5.842917788878097,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.904523365053729,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50980867",
-        "signal": "841 pts"
+        "signal": "847 pts"
       }
     ],
     "urls": [
@@ -15984,14 +15984,14 @@
     "reason_excluded": "Satirical GitHub issue framed as an opinion piece asking for restrictions on a compiler repository. It offers no verifiable new information about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/anthropics/rattle/issues/1307",
     "first_seen": "2026-12-20T17:55:52Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 3.625441740538556,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.0429410227896128,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50979555",
-        "signal": "104 pts"
+        "signal": "105 pts"
       }
     ],
     "urls": [
@@ -16206,14 +16206,14 @@
     "reason_excluded": "The provided text is only an X.com JavaScript-disabled notice with no article content, so there is no substantive AI news to summarize.",
     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
     "first_seen": "2026-12-21T00:50:08Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 6.200157964211306,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 5.216237224160826,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50983734",
-        "signal": "565 pts"
+        "signal": "577 pts"
       }
     ],
     "urls": [
@@ -16228,14 +16228,14 @@
     "reason_excluded": null,
     "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
     "first_seen": "2026-12-21T01:30:52Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 6.023990579011313,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 5.05903443405905,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50984048",
-        "signal": "561 pts"
+        "signal": "565 pts"
       }
     ],
     "urls": [
@@ -16251,14 +16251,14 @@
     "reason_excluded": null,
     "url": "https://octopus-os.si/experiments/silent-earth",
     "first_seen": "2026-12-20T18:09:31Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.137058445642114,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.4877314449646226,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50979732",
-        "signal": "117 pts"
+        "signal": "122 pts"
       }
     ],
     "urls": [
@@ -16274,14 +16274,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a retro Windows NT 4.0 Easter egg discussion.",
     "url": "https://news.ycombinator.com/item?id=50983558",
     "first_seen": "2026-12-21T00:30:04Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.515226132459703,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.7886136127094057,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50983558",
-        "signal": "118 pts"
+        "signal": "119 pts"
       }
     ],
     "urls": [
@@ -16318,14 +16318,14 @@
     "reason_excluded": null,
     "url": "https://github.com/wojfil/iskierka",
     "first_seen": "2026-12-20T20:53:11Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 3.694649693893941,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.133739015083414,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50981562",
-        "signal": "106 pts"
+        "signal": "109 pts"
       }
     ],
     "urls": [
@@ -16341,14 +16341,14 @@
     "reason_excluded": null,
     "url": "https://arxiv.org/abs/2611.34923",
     "first_seen": "2026-12-20T22:37:03Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.109472316622659,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.4471049484962846,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50982646",
-        "signal": "166 pts"
+        "signal": "167 pts"
       }
     ],
     "urls": [
@@ -16679,9 +16679,9 @@
     "reason_excluded": null,
     "url": "https://openai.com/index/gpt-ada-physics",
     "first_seen": "2026-12-21T06:00:00Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 9.404917711593956,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 8.124647807452765,
     "sources": [
       {
         "name": "OpenAI",
@@ -16691,7 +16691,7 @@
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50990663",
-        "signal": "285 pts"
+        "signal": "354 pts"
       }
     ],
     "urls": [
@@ -16707,14 +16707,14 @@
     "reason_excluded": null,
     "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "first_seen": "2026-12-21T19:36:02Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 8.955078947346902,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 8.632143232666664,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50995718",
-        "signal": "479 pts"
+        "signal": "1105 pts"
       }
     ],
     "urls": [
@@ -16730,14 +16730,14 @@
     "reason_excluded": "Discussion thread asking why products haven't improved, consisting of opinions and anecdotes with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=50993690",
     "first_seen": "2026-12-21T17:27:26Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 7.870311705925901,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 6.802213372574578,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "signal": "256 pts"
+        "signal": "300 pts"
       }
     ],
     "urls": [
@@ -16752,14 +16752,14 @@
     "reason_excluded": null,
     "url": "https://cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "first_seen": "2026-12-21T12:54:46Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 6.810400186722331,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 5.96567206918257,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50989948",
-        "signal": "277 pts"
+        "signal": "350 pts"
       }
     ],
     "urls": [
@@ -16775,9 +16775,9 @@
     "reason_excluded": "Describes a Datasette plugin for file storage and management, which is a general data tooling item rather than an AI model, architecture, optimization, deployment or robotics story, and reads like a project announcement.",
     "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
     "first_seen": "2026-12-21T20:27:51Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.953701374939911,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.151337183316258,
     "sources": [
       {
         "name": "Simon Willison",
@@ -16797,9 +16797,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
     "first_seen": "2026-12-21T19:58:55Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.907920361214608,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.112971442189994,
     "sources": [
       {
         "name": "Latent Space",
@@ -16820,9 +16820,9 @@
     "reason_excluded": "Podcast promo page with a chapter list and no substantive facts, numbers or findings beyond topic headings; mainly about YC's internal reinvention rather than AI models, architectures, optimization, deployment or robotics.",
     "url": "https://latent.space/p/yc-ai",
     "first_seen": "2026-12-21T16:00:00Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 4.545699359465924,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.809420339827547,
     "sources": [
       {
         "name": "Latent Space",
@@ -16842,14 +16842,14 @@
     "reason_excluded": "This is a support/how-to page explaining how to cancel a Claude subscription; it is a guide with no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
     "first_seen": "2026-12-21T16:28:38Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 3.791999183980242,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.6811832357002157,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50992860",
-        "signal": "35 pts"
+        "signal": "59 pts"
       }
     ],
     "urls": [
@@ -17314,14 +17314,19 @@
     "reason_excluded": null,
     "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "first_seen": "2026-12-21T19:00:00Z",
-    "last_seen": "2026-12-21T20:56:50Z",
-    "scored_at": "2026-12-21T20:56:50Z",
-    "score": 3.3712004965847835,
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 6.386490438632323,
     "sources": [
       {
         "name": "The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
         "signal": ""
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50995188",
+        "signal": "24 pts"
       }
     ],
     "urls": [
@@ -17942,5 +17947,695 @@
       "https://tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
     ],
     "image": "img/89d6e81a2452.jpg"
+  },
+  "7f261ffd7950": {
+    "include": true,
+    "category": "model_release",
+    "title": "Anthropic releases Claude Sonnet 5.6 and Opus 5.6 with 2x usage limits",
+    "summary": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, priced the same as their predecessors but described as major capability upgrades. Subscribers get a 2x usage limit and a free usage reset over the holiday period. Simon Willison reports that Sonnet 5.6 is now the free tier for the consumer Claude product, which he believes makes it the strongest freely available model. The release comes alongside Anthropic's announced restriction that its next Opus model will block research on LLM pretraining, framed as a safety measure against compute-multiplier discoveries. Willison ran informal creative tests, including SVG pelican generation and an airport mech animation, but notes he has not spent much time with Sonnet 5.6 yet.",
+    "reason_excluded": null,
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+    "first_seen": "2026-12-21T23:47:39Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 11.553957585375809,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "signal": ""
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50999634",
+        "signal": "271 pts"
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/21/claude-5-6"
+    ],
+    "image": "img/7f261ffd7950.jpg"
+  },
+  "93b81fb35a5e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is only a Korean-language corporate footer (business registration, address, contact details) from a Claude share link, with no substantive AI model, architecture, optimization, deployment, or robotics content.",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "first_seen": "2026-12-21T23:34:20Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 9.154790826451235,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50999227",
+        "signal": "1503 pts"
+      }
+    ],
+    "urls": [
+      "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+    ]
+  },
+  "73ecc1a3f729": {
+    "include": true,
+    "category": "policy",
+    "title": "Commentary argues DeepSeek's low prices drive Anthropic toward regulatory capture",
+    "summary": "An opinion blog post argues that DeepSeek's very cheap open model pricing is hurting Anthropic's competitiveness, and that Anthropic is responding by lobbying for government regulation that would cover frontier and open models. The author compares cost per request, claiming DeepSeek v4.1 Flash via several API providers costs roughly 33 to 57 times less than Claude Sonnet 5.5, and says DeepSeek models rank among OpenRouter's most used. The post also cites Anthropic's calls for pre-release waiting periods, its refusal to sign a letter opposing blocks on open models, and state-level bills in California and New York. The piece is largely the author's interpretation of these events.",
+    "reason_excluded": null,
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+    "first_seen": "2026-12-22T02:18:16Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 7.732915149618897,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51000839",
+        "signal": "341 pts"
+      }
+    ],
+    "urls": [
+      "https://mutable.cc/blog/deepseek-is-crushing-anthropic"
+    ],
+    "image": null
+  },
+  "27cc86e273ba": {
+    "include": true,
+    "category": "industry",
+    "title": "commontraces: Crowdsourced CC0 Coding-Agent Traces for Open-Source LLM Research",
+    "summary": "commontraces is a crowdsourced, open-source collection of real coding agent traces that contributors upload under CC0 public-domain terms, so anyone can download and use them for free. The project argues that closed-source AI labs mine large volumes of real user sessions for training data, while open-source and open-weight labs have almost none. Its upload CLI redacts keys and personal details locally, contributors can flag sessions to exclude, and anonymous publishing without email is supported. The site lists recent contributions such as coding sessions using Claude Sonnet models via Claude Code and Copilot CLI.",
+    "reason_excluded": null,
+    "url": "https://commontraces.org/",
+    "first_seen": "2026-12-21T19:52:37Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 7.502488288806208,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50996047",
+        "signal": "609 pts"
+      }
+    ],
+    "urls": [
+      "https://commontraces.org/"
+    ],
+    "image": "img/27cc86e273ba.jpg"
+  },
+  "dabee13d6878": {
+    "include": true,
+    "category": "policy",
+    "title": "Analysis finds 459 of 533 sitting members tied to Anthropic's network through gifts and records",
+    "summary": "A data analysis published on GitHub maps ties between Anthropic's network and sitting members of Congress, finding 459 of 533 members appear in at least one record. Records include employee and PAC gifts, which reached 202 members by September 2026, totaling $6.3M across 1,073 employee gifts and 96 PAC gifts. Anthropic announced $40.0M for Public First Action, a political nonprofit, whose paid committees spent $6.7M for six members and against one. Anthropic employee or PAC gifts reached 19 of 23 sitting sponsors of stand-alone bills named in its lobbying reports. The analysis also counts 66 people who moved from Congress to the network. The author notes that records do not establish any effect on votes.",
+    "reason_excluded": null,
+    "url": "https://kevinnbass.github.io/anthropic-network-money-congress",
+    "first_seen": "2026-12-22T03:33:41Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 7.110958500562172,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51001448",
+        "signal": "222 pts"
+      }
+    ],
+    "urls": [
+      "https://kevinnbass.github.io/anthropic-network-money-congress"
+    ],
+    "image": null
+  },
+  "beabcd4d735e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Forum discussion of user complaints about Anthropic model safeguards blocking family tree research; no concrete new model, architecture, optimization, deployment, or robotics information, mostly anecdotal opinion and speculation.",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "first_seen": "2026-12-22T02:25:42Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 6.383876876612798,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51000903",
+        "signal": "185 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51000903"
+    ]
+  },
+  "ccc439177718": {
+    "include": true,
+    "category": "deployment",
+    "title": "Apple Releases 'container', a Swift Tool for Running Linux Containers as VMs on Mac",
+    "summary": "Apple's open-source container tool, written in Swift and optimized for Apple silicon, creates and runs Linux containers as lightweight virtual machines on a Mac. It consumes and produces OCI-compatible images, so users can pull images from standard registries, push their own builds, and run them in other OCI-compatible applications. The tool is built on the Containerization Swift package and requires an Apple silicon Mac running macOS 26 or later, which it relies on for newer virtualization and networking features. Installation is via a signed installer package from GitHub, with scripts for upgrading and uninstalling.",
+    "reason_excluded": null,
+    "url": "https://github.com/apple/container",
+    "first_seen": "2026-12-21T23:42:42Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 6.1431850139868835,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50999318",
+        "signal": "178 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/apple/container"
+    ],
+    "image": "img/ccc439177718.jpg"
+  },
+  "5b4a6bc07f51": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Apple macOS security update notice listing patches; not about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://support.apple.com/en-us/150285",
+    "first_seen": "2026-12-21T20:56:46Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 6.0498746728180715,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50997263",
+        "signal": "148 pts"
+      }
+    ],
+    "urls": [
+      "https://support.apple.com/en-us/150285"
+    ]
+  },
+  "db3041f91433": {
+    "include": true,
+    "category": "deployment",
+    "title": "Git 2.98 speeds up pushes into large repositories with new connectivity check",
+    "summary": "Git 2.98 has been released with 707 non-merge commits from 161 contributors, skipping version numbers to signal that Git 3.0 is approaching. The release adds a new transfer.connectivityCheck setting with an incremental mode that compares each incoming commit's tree with its parents' trees, descending only into changed entries, so pushes to large repositories no longer scale with total repository size. An auto mode uses the incremental check for up to 1,000 commits and the full check otherwise, and it is off by default. On a synthetic 200,000-file repository, a one-file push dropped from 68-72 ms to 19-20 ms. GitHub reports CPU spent on connectivity checks fell 68% to 98% across eleven large monorepos after deployment.",
+    "reason_excluded": null,
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+    "first_seen": "2026-12-21T18:24:44Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 5.773670079312157,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50994523",
+        "signal": "181 pts"
+      }
+    ],
+    "urls": [
+      "https://blog.github.com/open-source/git/highlights-from-git-2-98"
+    ],
+    "image": "img/db3041f91433.jpg"
+  },
+  "12229b52f80f": {
+    "include": true,
+    "category": "architecture",
+    "title": "Anthropic's 2026 Claude constitution sets out values, judgment and safety priorities",
+    "summary": "Anthropic has published a constitution describing its vision for Claude's character and behavior, aiming for Claude to be safe, to hold good values and to act well as an AI collaborator. It says Anthropic mainly cultivates Claude's values and judgment rather than strict rules, reserving rules for a few high-stakes hard constraints. The stated reasons are that judgment adapts better to nuance and may lower the risk of training rigid behaviors that generalize badly. Safety and trustworthiness from a human perspective are given the highest priority, and the constitution has final authority over other training guidelines.",
+    "reason_excluded": null,
+    "url": "https://anthwopic.com/constitution-2026",
+    "first_seen": "2026-12-22T01:20:32Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 5.54397497869202,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51000311",
+        "signal": "83 pts"
+      }
+    ],
+    "urls": [
+      "https://anthwopic.com/constitution-2026"
+    ],
+    "image": "img/12229b52f80f.jpg"
+  },
+  "ee0624683589": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google releases GNM, an open-source 3D parametric digital human head and body model",
+    "summary": "Google has released GNM, an open-source ecosystem of parametric statistical 3D human models and an associated perception stack. The GNM Head models identity, expression and pose with disentangled control, including articulated eyes, teeth and tongue. The GNM Body, currently in preview, combines facial geometry, articulated hands and body shape and pose, and the Head and Body share the same API and expression space. A perception stack of computer vision and machine learning modules aims to reconstruct and predict GNM parameters from real images and video. Code and model assets are on GitHub under the Apache 2.0 license, which permits commercial use.",
+    "reason_excluded": null,
+    "url": "https://google.github.io/GNM",
+    "first_seen": "2026-12-21T20:41:55Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 5.11032797293821,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50997015",
+        "signal": "107 pts"
+      }
+    ],
+    "urls": [
+      "https://google.github.io/GNM"
+    ],
+    "image": null
+  },
+  "409c445a1e67": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Data-forensics blog post about affine transformations relating figure data in biology papers; it is not about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations",
+    "first_seen": "2026-12-21T22:14:26Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.775806151009936,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50998337",
+        "signal": "66 pts"
+      }
+    ],
+    "urls": [
+      "https://liorpachter.wordpress.com/2026/12/21/affine-transformations"
+    ]
+  },
+  "47ee5c7a801b": {
+    "include": true,
+    "category": "model_release",
+    "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices amid developer backlash",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with a 1M-token context window and unchanged list prices of $4/$20 and $2/$10 per million input/output tokens. Opus 5.6 ranked first on the Artificial Analysis Intelligence Index at 65, and at matched intelligence it cost far less per task than prior generations, such as $1.42 versus $12.22 for Opus 5.5 at max effort. Anthropic said Opus 5.6 corresponds to its internal Model 6. The launch came amid a developer boycott over new restrictions on using the models for external AI pretraining research, which blocks independent ML work. The release also added mandatory 30-day retention for Opus 5.6 and removed strict JSON schema guarantees for structured outputs.",
+    "reason_excluded": null,
+    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+    "first_seen": "2026-12-22T03:18:21Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.735846802645442,
+    "sources": [
+      {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://latent.space/p/ainews-claude-opus-sonnet-5-6"
+    ],
+    "image": "img/47ee5c7a801b.jpg"
+  },
+  "cc61d6e21455": {
+    "include": true,
+    "category": "model_release",
+    "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 topping Intelligence Index",
+    "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6. According to Artificial Analysis, Claude Opus 5.6 (max) scores 65 on the Intelligence Index, taking the #1 spot. That is 3 points above the previous top scorer, Fable 5.2, and 10 points above Opus 5.5. Opus 5.6 also costs less than half as much per task as Fable 5.2. The model performs strongly at every effort level: Opus 5.6 (low) scores 59, higher than Opus 5.5 at max effort (55).",
+    "reason_excluded": null,
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+    "first_seen": "2026-12-21T23:59:32Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.443134023353231,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/21/artificial-analysis"
+    ],
+    "image": null
+  },
+  "996a2b0ffaad": {
+    "include": true,
+    "category": "model_release",
+    "title": "OpenAI Introduces GPT-6.2 Cyber and Expands Cyber-Critical Model Access via Daybreak",
+    "summary": "OpenAI introduced GPT-6.2 Cyber, a model it describes as its strongest for finding exploits, patching bugs, and red-teaming its own patches, and expanded access to three general-purpose models with fewer refusals for cybersecurity tasks. Daybreak Red customers get GPT-6.2 Cyber, including through Amazon Bedrock, plus GPT-6.3 Astra with fewer refusals. On ExploitBench Plus, GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of cases, versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2. OpenAI also reported that on RemoteExploitBench, GPT-6.2 Cyber completed 100% of tasks at maximum reasoning effort, compared with 0% for GPT-6.3 Astra. Access is limited to approved defenders with added safeguards.",
+    "reason_excluded": null,
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "first_seen": "2026-12-21T00:00:00Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 4.25010053257475,
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "signal": ""
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50996913",
+        "signal": "21 pts"
+      }
+    ],
+    "urls": [
+      "https://openai.com/index/introducing-gpt-6-2-cyber"
+    ],
+    "image": "img/996a2b0ffaad.jpg"
+  },
+  "0a59669c855c": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a developer documentation page with how-to steps and code examples for handling schema-enforcement failures, which falls under excluded tutorials/how-tos rather than new model, architecture, or release news.",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+    "first_seen": "2026-12-22T01:24:01Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.7512103875237295,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51000342",
+        "signal": "22 pts"
+      }
+    ],
+    "urls": [
+      "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches"
+    ]
+  },
+  "802dbc082499": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-market analysis piece about NVIDIA share price and investor narratives, with no new AI model, architecture, optimization, deployment or robotics information; it mainly recycles financial figures and promotes a stock-analysis platform.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/caught-nvidias-fall-heres-bears-051021009.html?.tsrc=rss",
+    "first_seen": "2026-12-22T05:10:21Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.4364074186511124,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/caught-nvidias-fall-heres-bears-051021009.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/caught-nvidias-fall-heres-bears-051021009.html?.tsrc=rss"
+    ]
+  },
+  "afeeac372a6e": {
+    "include": true,
+    "category": "industry",
+    "title": "Nvidia Supplier Ibiden Says Substrate Capacity Nearly Fully Booked Through 2035",
+    "summary": "Koji Kawashima, President and CEO of Nvidia supplier Ibiden, says the substrate maker has only a little capacity left available for 2035. He discussed the company's AI demand outlook in an interview on Bloomberg's The China Show. The comments suggest strong, sustained demand for the advanced chip packaging substrates used in AI hardware. The source is a short video segment, so few further details are provided.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-22/japan-s-ibiden-says-production-capacity-all-taken-up-video",
+    "first_seen": "2026-12-22T04:52:54Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.4172182398088053,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/japan-s-ibiden-says-production-capacity-all-taken-up-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-22/japan-s-ibiden-says-production-capacity-all-taken-up-video"
+    ],
+    "image": null
+  },
+  "962c91303153": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Investment opinion piece on stock risks for Nvidia, Anthropic and SpaceX with no new product, model, or technical release; it is speculative commentary plus promotional content.",
+    "url": "https://fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027?.tsrc=rss",
+    "first_seen": "2026-12-22T04:44:01Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.4074907336324043,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027?.tsrc=rss"
+    ]
+  },
+  "34ea1fa977bb": {
+    "include": true,
+    "category": "policy",
+    "title": "Anthropic Publishes Updated Constitution (v2) for Claude",
+    "summary": "Anthropic has published v2 of Claude's constitution, the document describing the character and behavior it aims to instill through training. The update is broadly similar to the January 2026 v1 and is not expected to significantly change everyday Claude behavior. Key changes include a significantly shortened document, a new section on autonomous work with many other AI agents including copies of itself, and a reorganization around Claude's role and character rather than four ranked values. The revision also reframes the priority on broad safety around remaining trustworthy from a human perspective, regardless of Claude's own ethical confidence. The constitution is released under a CC0 1.0 license, so anyone can use it freely.",
+    "reason_excluded": null,
+    "url": "https://anthropic.com/news/updating-claudes-constitution",
+    "first_seen": "2026-12-21T18:00:19Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.3413248250586975,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50994192",
+        "signal": "33 pts"
+      }
+    ],
+    "urls": [
+      "https://anthropic.com/news/updating-claudes-constitution"
+    ],
+    "image": "img/34ea1fa977bb.jpg"
+  },
+  "245fbd45e7bc": {
+    "include": true,
+    "category": "policy",
+    "title": "AI Is Making Cyberattacks Cheaper and Easier to Scale, Researcher Warns",
+    "summary": "University of Melbourne researcher Cory Alpert says AI-driven cyberattacks are exposing vulnerabilities across Australia. According to Alpert, AI makes attacks cheaper and easier, potentially allowing a single individual to target many organizations at once. The short Bloomberg video piece offers little beyond this claim, with no specific incidents, figures or data provided. The point matters for security planning as AI lowers the cost of offensive operations against organizations.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video",
+    "first_seen": "2026-12-22T03:14:11Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.31066314828703,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video"
+    ],
+    "image": null
+  },
+  "822ee5388411": {
+    "include": true,
+    "category": "model_release",
+    "title": "Moonshot AI Unveils Kimi K3.2 Flash, Focused on Speed and Affordability",
+    "summary": "China's Moonshot AI unveiled Kimi K3.2 Flash, a new flash AI model designed to be faster and more affordable than other AI offerings. The Beijing-based lab says the model is better at processing documents, conducting research and video editing, among other tasks. It is the company's first release following US moves to restrict China's remote access to Nvidia chips. The launch follows Moonshot's July debut of its flagship Kimi K3, which climbed industry benchmarks to rival top offerings from OpenAI and Anthropic. Bloomberg Intelligence expects American AI labs to widen their lead over Chinese rivals in 2027, partly due to additional US trade controls.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss",
+    "first_seen": "2026-12-22T02:21:30Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.2551630188251752,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss"
+    ],
+    "image": "img/822ee5388411.jpg"
+  },
+  "288c759ebeab": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Primarily a stock-picking and investment-analyst piece about Morningstar's 2027 picks (Broadcom, L3Harris, Clorox, LPL, Devon). It is finance/market commentary rather than AI model, architecture, optimization, deployment or robotics news, and the AI content is opinion about Broadcom's market position.",
+    "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
+    "first_seen": "2026-12-22T02:15:43Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.2491274286860983,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss"
+    ]
+  },
+  "82b5f697b1f8": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-analysis piece on Microsoft investor sentiment with promotional stock-screening content and no new AI model, architecture, optimization, deployment or robotics news beyond restated CEO comments.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
+    "first_seen": "2026-12-22T02:09:10Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.242305244953886,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss"
+    ]
+  },
+  "930a0448e4f3": {
+    "include": true,
+    "category": "policy",
+    "title": "Congress Passes Sweeping Bill Tightening Chip Export Controls to China",
+    "summary": "The US House voted 331-0 to pass legislation tightening controls on advanced semiconductor exports to China, after the Senate unanimously approved it. The bill combines the AI Overwatch Act, the Chip Security Act and the MATCH Act, strengthening congressional oversight of chip exports, requiring businesses to track semiconductor shipments to prevent smuggling, and pushing US allies to adopt tougher limits on chipmaking equipment sales to China. It now goes to President Donald Trump. Dutch chipmaker ASML could be affected, including its deep ultraviolet lithography tools. European Commission President Ursula von der Leyen and the Dutch government criticized the measure, with the Dutch calling it unnecessary and ill-advised.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html?.tsrc=rss",
+    "first_seen": "2026-12-22T02:07:42Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.240779595236327,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html?.tsrc=rss"
+    ],
+    "image": "img/930a0448e4f3.jpg"
+  },
+  "d7f150e11822": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google's Gemini Helium Matches Claude Opus 5.5 on Intelligence Index at About a Third of the Cost",
+    "summary": "Google introduced Gemini Helium, a model designed for high-volume, low-cost work. Independent firm Artificial Analysis gave Helium and Anthropic's Claude Opus 5.5 an Intelligence Index score of 55 at their highest settings, but the cost per task was $3.80 for Helium versus $11.99 for Opus. Google kept per-token prices unchanged from its predecessor, Gemini 4 Hydrogen, while Helium used over 40% fewer output tokens at its default setting. Helium's factual recall accuracy rose from 50% to 56%, but its hallucination rate more than doubled, from 8% to 18%. Google's API volume reportedly grew from 16 billion tokens per minute in Q1 to nearly 32 billion in Q3.",
+    "reason_excluded": null,
+    "url": "https://fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost?.tsrc=rss",
+    "first_seen": "2026-12-22T01:43:02Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.2152282387985665,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost?.tsrc=rss"
+    ],
+    "image": "img/d7f150e11822.jpg"
+  },
+  "8570bd1007d2": {
+    "include": true,
+    "category": "policy",
+    "title": "China Warns Against AI 'Silicon Curtain' as Congress Passes Tougher Chip Curbs",
+    "summary": "US Congress has passed tougher restrictions on China's access to artificial intelligence chips and advanced chipmaking equipment, sending the measure to President Donald Trump. The bill marks a major escalation of US export controls and risks reprisal from Beijing. China has warned against an AI 'silicon curtain' in response to the expected curbs. The article is a short video summary with limited detail beyond these points.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video",
+    "first_seen": "2026-12-22T01:13:49Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.18522418934329,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video"
+    ],
+    "image": null
+  },
+  "fd53a814b1e8": {
+    "include": true,
+    "category": "deployment",
+    "title": "unrefuse: plugin that reroutes refused AI replies to another model",
+    "summary": "unrefuse is an open-source plugin for the pi, opencode, and Claude Code coding agents that detects when a model refuses a request and reruns the turn on a different model. A free regex flags refusal-like replies, and a cheap model confirms them before the user picks a replacement. Refused turns are dropped from context, and the switch costs one uncached resend of context, with the estimate shown first. In Claude Code, which only calls Anthropic models, the /elsewhere command routes requests to OpenRouter, DeepSeek, OpenAI, or any OpenAI-compatible endpoint. An auto mode switches down the model list until one answers. The author warns that requests are sent to another company and should be used for over-refusals only.",
+    "reason_excluded": null,
+    "url": "https://github.com/day50-dev/unrefuse",
+    "first_seen": "2026-12-22T03:39:25Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.1428910027537764,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51001491",
+        "signal": "26 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/day50-dev/unrefuse"
+    ],
+    "image": "img/fd53a814b1e8.jpg"
+  },
+  "298cfa8058b3": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release notes for libgit2, a Git library. The subject is not AI models, architectures, optimization, deployment or robotics, so it falls outside the digest.",
+    "url": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+    "first_seen": "2026-12-21T19:11:53Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.0632827179731983,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50995262",
+        "signal": "30 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/libgit2/libgit2/releases/tag/v2.0.0"
+    ]
+  },
+  "fac3ad5b6d62": {
+    "include": true,
+    "category": "policy",
+    "title": "Congress sends AI chip export control bills to Trump after Nvidia scandal",
+    "summary": "Congress has sent three chip export control bills, the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act, to President Donald Trump. The House voted 331-0 to pass a package including them, after the Senate approved the legislation by unanimous consent. The bills would give Congress stronger oversight of chip exports, tighten restrictions on chip manufacturing equipment, and require advanced chips to have location-verification mechanisms before export. The push followed a security scandal involving Nvidia CEO Jensen Huang and a Singaporean data center executive suspected of chip smuggling links. It is unclear whether Trump will sign the package, though lawmakers appear to have votes to override a veto.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "first_seen": "2026-12-21T23:05:26Z",
+    "last_seen": "2026-12-22T06:07:29Z",
+    "scored_at": "2026-12-22T06:07:29Z",
+    "score": 3.056664457787757,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    ],
+    "image": "img/fac3ad5b6d62.jpg"
   }
 }
