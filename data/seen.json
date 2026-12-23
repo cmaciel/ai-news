@@ -16679,9 +16679,9 @@
     "reason_excluded": null,
     "url": "https://openai.com/index/gpt-ada-physics",
     "first_seen": "2026-12-21T06:00:00Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 6.356744913281923,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 5.194124021614754,
     "sources": [
       {
         "name": "OpenAI",
@@ -16691,7 +16691,7 @@
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50990663",
-        "signal": "359 pts"
+        "signal": "361 pts"
       }
     ],
     "urls": [
@@ -16707,14 +16707,14 @@
     "reason_excluded": null,
     "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "first_seen": "2026-12-21T19:36:02Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 6.858773734639245,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 5.610823193284267,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50995718",
-        "signal": "1273 pts"
+        "signal": "1286 pts"
       }
     ],
     "urls": [
@@ -16730,14 +16730,14 @@
     "reason_excluded": "Discussion thread asking why products haven't improved, consisting of opinions and anecdotes with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=50993690",
     "first_seen": "2026-12-21T17:27:26Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 5.375744676202002,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.401834141596577,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50993690",
-        "signal": "324 pts"
+        "signal": "325 pts"
       }
     ],
     "urls": [
@@ -16752,9 +16752,9 @@
     "reason_excluded": null,
     "url": "https://cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "first_seen": "2026-12-21T12:54:46Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.686307321115644,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.829242314140783,
     "sources": [
       {
         "name": "Hacker News",
@@ -17314,9 +17314,9 @@
     "reason_excluded": null,
     "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "first_seen": "2026-12-21T19:00:00Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.9856902649787145,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.0720881222502925,
     "sources": [
       {
         "name": "The Verge",
@@ -17956,9 +17956,9 @@
     "reason_excluded": null,
     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
     "first_seen": "2026-12-21T23:47:39Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 9.938134538442199,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 8.141100075438509,
     "sources": [
       {
         "name": "Simon Willison",
@@ -17968,7 +17968,7 @@
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50999634",
-        "signal": "691 pts"
+        "signal": "705 pts"
       }
     ],
     "urls": [
@@ -17984,14 +17984,14 @@
     "reason_excluded": "The article is only a Korean-language corporate footer (business registration, address, contact details) from a Claude share link, with no substantive AI model, architecture, optimization, deployment, or robotics content.",
     "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "first_seen": "2026-12-21T23:34:20Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 7.723977706975124,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.342052487379994,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50999227",
-        "signal": "2745 pts"
+        "signal": "2840 pts"
       }
     ],
     "urls": [
@@ -18006,14 +18006,14 @@
     "reason_excluded": null,
     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
     "first_seen": "2026-12-22T02:18:16Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 7.413431987892147,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.1097173664666355,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51000839",
-        "signal": "1143 pts"
+        "signal": "1197 pts"
       }
     ],
     "urls": [
@@ -18029,14 +18029,14 @@
     "reason_excluded": null,
     "url": "https://commontraces.org/",
     "first_seen": "2026-12-21T19:52:37Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 6.158363496720458,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 5.042717767128663,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50996047",
-        "signal": "918 pts"
+        "signal": "932 pts"
       }
     ],
     "urls": [
@@ -18052,14 +18052,14 @@
     "reason_excluded": null,
     "url": "https://kevinnbass.github.io/anthropic-network-money-congress",
     "first_seen": "2026-12-22T03:33:41Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 5.777221050692076,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.7429678294511515,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51001448",
-        "signal": "272 pts"
+        "signal": "276 pts"
       }
     ],
     "urls": [
@@ -18075,14 +18075,14 @@
     "reason_excluded": "Forum discussion of user complaints about Anthropic model safeguards blocking family tree research; no concrete new model, architecture, optimization, deployment, or robotics information, mostly anecdotal opinion and speculation.",
     "url": "https://news.ycombinator.com/item?id=51000903",
     "first_seen": "2026-12-22T02:25:42Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 6.625913354313534,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 5.451710366411763,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51000903",
-        "signal": "811 pts"
+        "signal": "841 pts"
       }
     ],
     "urls": [
@@ -18097,14 +18097,14 @@
     "reason_excluded": null,
     "url": "https://github.com/apple/container",
     "first_seen": "2026-12-21T23:42:42Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 5.281373634272735,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.3304457817579785,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50999318",
-        "signal": "253 pts"
+        "signal": "257 pts"
       }
     ],
     "urls": [
@@ -18120,14 +18120,14 @@
     "reason_excluded": "Apple macOS security update notice listing patches; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://support.apple.com/en-us/150285",
     "first_seen": "2026-12-21T20:56:46Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.988110159492279,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.092019067155543,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50997263",
-        "signal": "190 pts"
+        "signal": "194 pts"
       }
     ],
     "urls": [
@@ -18142,14 +18142,14 @@
     "reason_excluded": null,
     "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "first_seen": "2026-12-21T18:24:44Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.91252395591363,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.0453228736370965,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50994523",
-        "signal": "262 pts"
+        "signal": "268 pts"
       }
     ],
     "urls": [
@@ -18165,14 +18165,14 @@
     "reason_excluded": null,
     "url": "https://anthwopic.com/constitution-2026",
     "first_seen": "2026-12-22T01:20:32Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.430421027626988,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.6420679833428546,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51000311",
-        "signal": "96 pts"
+        "signal": "100 pts"
       }
     ],
     "urls": [
@@ -18188,14 +18188,14 @@
     "reason_excluded": null,
     "url": "https://google.github.io/GNM",
     "first_seen": "2026-12-21T20:41:55Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.3451787011527285,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.5679412335008016,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50997015",
-        "signal": "164 pts"
+        "signal": "170 pts"
       }
     ],
     "urls": [
@@ -18211,9 +18211,9 @@
     "reason_excluded": "Data-forensics blog post about affine transformations relating figure data in biology papers; it is not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations",
     "first_seen": "2026-12-21T22:14:26Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 3.9750105083315384,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.2466102418149445,
     "sources": [
       {
         "name": "Hacker News",
@@ -18233,9 +18233,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
     "first_seen": "2026-12-22T03:18:21Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 3.697095537410118,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.0196217623993498,
     "sources": [
       {
         "name": "Latent Space",
@@ -18307,9 +18307,9 @@
     "reason_excluded": "This is a developer documentation page with how-to steps and code examples for handling schema-enforcement failures, which falls under excluded tutorials/how-tos rather than new model, architecture, or release news.",
     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
     "first_seen": "2026-12-22T01:24:01Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 3.9621520704959408,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.2548941803029363,
     "sources": [
       {
         "name": "Hacker News",
@@ -18578,14 +18578,14 @@
     "reason_excluded": null,
     "url": "https://github.com/day50-dev/unrefuse",
     "first_seen": "2026-12-22T03:39:25Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.806488678894956,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.990758731711096,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51001491",
-        "signal": "129 pts"
+        "signal": "138 pts"
       }
     ],
     "urls": [
@@ -18646,14 +18646,14 @@
     "reason_excluded": null,
     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
     "first_seen": "2026-12-22T17:21:32Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 8.268502444448925,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 7.334701573298532,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51009951",
-        "signal": "366 pts"
+        "signal": "640 pts"
       }
     ],
     "urls": [
@@ -18669,14 +18669,14 @@
     "reason_excluded": "Anecdotal user complaint about Claude refusing a security audit; no new model release, research finding, or substantive AI news, just a brief opinion post.",
     "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "first_seen": "2026-12-22T06:05:14Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 8.111769324652608,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.728580991422154,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51002442",
-        "signal": "1527 pts"
+        "signal": "1699 pts"
       }
     ],
     "urls": [
@@ -18691,14 +18691,14 @@
     "reason_excluded": "Forum discussion asking users where they moved from Claude Code; it is community Q&A opinion and anecdotes rather than a new model, release, or measured finding.",
     "url": "https://news.ycombinator.com/item?id=51002896",
     "first_seen": "2026-12-22T07:21:28Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 7.973528667007225,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.730584191972647,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51002896",
-        "signal": "1020 pts"
+        "signal": "1305 pts"
       }
     ],
     "urls": [
@@ -18713,14 +18713,14 @@
     "reason_excluded": "Hacker News discussion thread anecdotally complaining about an AI assistant refusing a coding task, mostly opinion and debate about model lockdowns with no new verifiable facts, model release, or technical finding.",
     "url": "https://news.ycombinator.com/item?id=51004152",
     "first_seen": "2026-12-22T09:46:26Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 6.9402456062737885,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 5.752176277535235,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51004152",
-        "signal": "330 pts"
+        "signal": "355 pts"
       }
     ],
     "urls": [
@@ -18735,14 +18735,14 @@
     "reason_excluded": "Forum discussion thread of user opinions about whether they will stop using Claude at work; contains no new model, release, or measured finding, only opinion and anecdote.",
     "url": "https://news.ycombinator.com/item?id=51010756",
     "first_seen": "2026-12-22T18:13:58Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 5.555836656955718,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 7.49936547808257,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51010756",
-        "signal": "53 pts"
+        "signal": "495 pts"
       }
     ],
     "urls": [
@@ -18757,14 +18757,14 @@
     "reason_excluded": null,
     "url": "https://vals.ai/research/hand-built-language-model",
     "first_seen": "2026-12-22T11:50:33Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 5.378402963095664,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.506877749019217,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51005287",
-        "signal": "85 pts"
+        "signal": "94 pts"
       }
     ],
     "urls": [
@@ -18780,14 +18780,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment, or robotics; it is a data visualization and history piece on US place-name changes.",
     "url": "https://beautifulpublicdata.com/places-renamed",
     "first_seen": "2026-12-22T02:39:45Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.996004540810634,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.353298964313165,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51001011",
-        "signal": "89 pts"
+        "signal": "123 pts"
       }
     ],
     "urls": [
@@ -18802,14 +18802,14 @@
     "reason_excluded": "Hacker News discussion thread about personal motivations for hand-coding versus using AI agents; it contains anecdotes but no new model, tool, or measured finding, so it is opinion rather than AI news.",
     "url": "https://news.ycombinator.com/item?id=51005488",
     "first_seen": "2026-12-22T12:07:06Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.601426423579892,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.168289850004912,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51005488",
-        "signal": "26 pts"
+        "signal": "41 pts"
       }
     ],
     "urls": [
@@ -18824,14 +18824,14 @@
     "reason_excluded": "Opinion piece about Tesla's car lineup and Musk's strategy; it offers little new AI, model, or robotics information beyond commentary on Optimus and robotaxi ambitions, so it does not fit the digest.",
     "url": "https://theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
     "first_seen": "2026-12-22T15:44:29Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 4.3004739750462315,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.8085961132758306,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51008388",
-        "signal": "25 pts"
+        "signal": "31 pts"
       }
     ],
     "urls": [
@@ -18846,14 +18846,14 @@
     "reason_excluded": "Product launch of a conventional SVG editor. AI is only mentioned as a coding aid during development, so the piece is not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51003559",
     "first_seen": "2026-12-22T08:44:37Z",
-    "last_seen": "2026-12-22T18:59:06Z",
-    "scored_at": "2026-12-22T18:59:06Z",
-    "score": 3.8874405141331345,
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.460672537493915,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51003559",
-        "signal": "35 pts"
+        "signal": "44 pts"
       }
     ],
     "urls": [
@@ -19739,6 +19739,702 @@
     ],
     "urls": [
       "https://wired.com/story/expired-tired-wired-hollywood-ai"
+    ]
+  },
+  "c38f326ed670": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Programming language documentation and tutorial-style README for Blood, a systems language; it is not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/anomalyco/blood",
+    "first_seen": "2026-12-22T20:37:35Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 7.300597041424103,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51013015",
+        "signal": "405 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/anomalyco/blood"
+    ]
+  },
+  "bc5ac5f251f8": {
+    "include": true,
+    "category": "model_release",
+    "title": "Google's Melvin Johnson on how Gemini returned to the frontier with Neon and Helium",
+    "summary": "In a Q&A, Google DeepMind VP Melvin Johnson explains how the Gemini team rebuilt its coding and agentic post-training recipe and evaluation pipelines after gaps appeared, then shipped a rapid series of models. Google says paid AI Ultra subscriptions more than doubled since the Argon, Carbon, Hydrogen and Neon releases began rolling out. Gemini Helium, a high-volume model, matches Hydrogen's top intelligence score at default thinking while using over 40% fewer output tokens, and it is now the default in the Gemini app agent. Google also reports Neon cut under-service by 43% and overreach by 13% versus Carbon, and says more than 100,000 engineers moved to an agent-first workflow. Gemini Titanium, a cybersecurity model, is limited to approved partners.",
+    "reason_excluded": null,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+    "first_seen": "2026-12-22T19:47:35Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.889891938024574,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51012173",
+        "signal": "335 pts"
+      }
+    ],
+    "urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+    ],
+    "image": "img/bc5ac5f251f8.jpg"
+  },
+  "1f2a872a86ba": {
+    "include": true,
+    "category": "policy",
+    "title": "Cloudflare removes 'we don't train LLMs on your data' line from Responsible AI page",
+    "summary": "Cloudflare's Responsible AI page dropped a sentence stating that the company does not train large language models itself, so customers never need to worry their data is used to train LLMs. An archived December 8 snapshot contained the line, and the December 15 snapshot no longer did. Commenters note the claim became untrue after Cloudflare released its own models, Clef and Clef-flash, in October, described as fine-tuned Qwen models. Commenters also raise an RL fine-tuning feature that runs on AI Gateway traffic, and ask Cloudflare to clarify what customer data is used for. The discussion centers on the lack of clarity about data use in AI training.",
+    "reason_excluded": null,
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "first_seen": "2026-12-23T00:28:03Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.756664104186788,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "signal": "306 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51016411"
+    ],
+    "image": null
+  },
+  "cec3d1baed06": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Community discussion about upvoting on Hacker News /newest and the /pool page; it is about HN site features and curation, not AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://news.ycombinator.com/item?id=51008888",
+    "first_seen": "2026-12-22T16:16:01Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.715652579044579,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51008888",
+        "signal": "659 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51008888"
+    ]
+  },
+  "7b480c91428f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and discussion thread about Anthropic's trust and guardrails; contains no new factual announcement, release, or measured finding about AI models, architecture, optimization, deployment or robotics.",
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "first_seen": "2026-12-22T18:00:00Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.655691866690718,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "signal": "311 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51010557"
+    ]
+  },
+  "cb810989b9de": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is a README for a repo of rough cryptography research notes; it is not about AI models, architectures, optimization, deployment, or robotics, and contains no AI-specific content.",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "first_seen": "2026-12-22T19:56:29Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.130878616970322,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51012335",
+        "signal": "186 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/anthropics/crypto-notes"
+    ]
+  },
+  "ca38dfe0e5b2": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a Hacker News discussion thread of opinions and speculation about AI labs' culture, bunkers, and safety, with no new verifiable AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51017485",
+    "first_seen": "2026-12-23T02:26:06Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 6.053669244865797,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51017485",
+        "signal": "70 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51017485"
+    ]
+  },
+  "e5c9fa02cd55": {
+    "include": true,
+    "category": "robotics",
+    "title": "CIA's 1970s Insectothopter: A Dragonfly-Sized Spy Robot That Never Went Operational",
+    "summary": "The CIA's museum page describes the Insectothopter, a dragonfly-shaped micro unmanned aerial vehicle built by its Office of Research and Development in the 1970s to carry a miniature listening device for intelligence collection. A fluidic oscillator flapped its wings, and vented gas provided extra thrust. Weighing 1 gram, it flew 200 meters in 60 seconds in tests. Crosswinds above about five miles per hour knocked it off course, so it never became operational, though it spurred further UAV research.",
+    "reason_excluded": null,
+    "url": "https://cia.gov/legacy/museum/artifact/insectothopter",
+    "first_seen": "2026-12-22T23:19:13Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 5.012196050852982,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51015578",
+        "signal": "58 pts"
+      }
+    ],
+    "urls": [
+      "https://cia.gov/legacy/museum/artifact/insectothopter"
+    ],
+    "image": "img/e5c9fa02cd55.jpg"
+  },
+  "6e480cd9ce56": {
+    "include": true,
+    "category": "other",
+    "title": "Tiny Hat Linux: a lightweight Arch-based distro for old computers",
+    "summary": "Tiny Hat is a Linux distribution based on Arch Linux, archlinux32 and Arch Linux ARM, with custom packages added on top. It uses about 100MB of RAM after booting and can run from a 1GB USB stick. It targets retro gaming and retro game development, shipping emulators such as ScummVM, DOSBox-X and ZSNES, plus tools like LibreSprite, SDL3, Raylib and cc65. It supports i486, i686, x86_64 and x86_64_v3, as well as aarch64 and Raspberry Pi 3, 4 and 5. Its stack uses dwl, Wayland, SDL3 and GTK4, and releases come with signed SHA256 checksums and reproducible builds.",
+    "reason_excluded": null,
+    "url": "https://github.com/xyproto/tinyhat",
+    "first_seen": "2026-12-23T01:16:36Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.8750276014739775,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51016887",
+        "signal": "47 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/xyproto/tinyhat"
+    ],
+    "image": "img/6e480cd9ce56.jpg"
+  },
+  "bbf3cbf02c39": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and discussion thread about CS professors' morale and university enrollment; contains no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51017363",
+    "first_seen": "2026-12-23T02:15:53Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.5996035172268,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51017363",
+        "signal": "23 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51017363"
+    ]
+  },
+  "90ff70746455": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Tutorial-style video walkthrough on using OpenTelemetry traces in Datasette to fix a slow SQL query; it is a how-to about database debugging rather than AI models, architectures, optimization of models, deployment, or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+    "first_seen": "2026-12-22T23:58:27Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.4955206743395575,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/22/opentelemetry-traces"
+    ]
+  },
+  "2b54b79156e8": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release note for a minor Datasette plugin version fixing a security bug; it is a software changelog entry about a database export tool, not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+    "first_seen": "2026-12-22T23:57:20Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.493910038156697,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/22/datasette-export-database"
+    ]
+  },
+  "8301f0fa3472": {
+    "include": true,
+    "category": "deployment",
+    "title": "llm-anthropic 0.32 adds support for claude-opus-5.6 and claude-sonnet-5.6",
+    "summary": "Version 0.32 of the llm-anthropic plugin, dated 22 December 2026, adds two models: claude-opus-5.6 and claude-sonnet-5.6. The change is logged as pull request #110. The release note gives no further details on capabilities, pricing or benchmarks. It is a small update, but it shows the two Claude 5.6 models being wired into the llm tooling for use by developers.",
+    "reason_excluded": null,
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+    "first_seen": "2026-12-22T23:53:09Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.487881290846978,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/22/llm-anthropic"
+    ],
+    "image": null
+  },
+  "0528f9c21a41": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Small release note for a Python gzip-compatibility library unrelated to AI models, architectures, optimization, deployment or robotics; it concerns ASGI web middleware.",
+    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+    "first_seen": "2026-12-22T23:49:26Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.482531858232837,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/22/asgi-gzip"
+    ]
+  },
+  "9e7d3ec98b66": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Self-hosted collaborative Markdown editor, a general productivity tool rather than an AI model, architecture, optimization, deployment or robotics story; AI agent support is only a minor feature.",
+    "url": "https://github.com/mr-karan/paraph",
+    "first_seen": "2026-12-22T17:33:23Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.240583802618713,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51010129",
+        "signal": "59 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/mr-karan/paraph"
+    ]
+  },
+  "35a6d876e160": {
+    "include": true,
+    "category": "other",
+    "title": "Lone: a freestanding Lisp interpreter that runs directly on the Linux kernel",
+    "summary": "Lone is an open-source Lisp interpreter designed to run directly on top of the Linux kernel with full access to Linux system calls and no dependencies, not even the C standard library. Its feature list covers data types such as signed 56-bit integers, UTF-8 texts, tables with prototypal inheritance, and delimited continuations, along with a module system, embedded ELF segment modules, and a step-based virtual machine with a mark-sweep-compact garbage collector. It can be built with GNU Make for x86_64 and aarch64 and includes a test suite of over 300 cases. The project is licensed under AGPLv3 and can even be brought up as PID 1, the init process.",
+    "reason_excluded": null,
+    "url": "https://github.com/lone-lang/lone",
+    "first_seen": "2026-12-22T18:58:47Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.137793947459867,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51011417",
+        "signal": "43 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/lone-lang/lone"
+    ],
+    "image": "img/35a6d876e160.jpg"
+  },
+  "f5ba3c758e70": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article content is only an X.com JavaScript-disabled notice with no substantive information about the headline's subject; cannot be assessed as AI news.",
+    "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+    "first_seen": "2026-12-23T02:59:32Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 4.13582013976914,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51017772",
+        "signal": "28 pts"
+      }
+    ],
+    "urls": [
+      "https://twitter.com/hanoverr56/status/2135361927698071914"
+    ]
+  },
+  "a5524676bec3": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Self-hosted web scraping and CAPTCHA-bypass tool that is not about AI models, architectures, optimization, deployment of AI, or robotics. The AI-agent mention is incidental, and the text is largely product promotion with proxy-provider discount codes.",
+    "url": "https://github.com/germondai/trawl",
+    "first_seen": "2026-12-22T21:10:54Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.860716489639478,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51013633",
+        "signal": "27 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/germondai/trawl"
+    ]
+  },
+  "ef14fd98a5be": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hardware memory specification news about DDR6 RAM form factor and bandwidth; not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://tomshardware.com/pc-components/ram/ddr6-ram-shrinks-by-44-percent-while-delivering-4x-ddr5s-baseline-bandwidth-jedec-previews-12-8-gt-s-modules-with-up-to-1-terabyte-of-capacity-per-slot",
+    "first_seen": "2026-12-23T03:18:15Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.573194088947064,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51017910",
+        "signal": "23 pts"
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/pc-components/ram/ddr6-ram-shrinks-by-44-percent-while-delivering-4x-ddr5s-baseline-bandwidth-jedec-previews-12-8-gt-s-modules-with-up-to-1-terabyte-of-capacity-per-slot"
+    ]
+  },
+  "015dbae6ceff": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-price and valuation commentary about AMD's share performance with promotional framing; it offers no new AI model, architecture, optimization, deployment, or robotics development beyond already-reported quarterly financials.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html?.tsrc=rss",
+    "first_seen": "2026-12-23T05:10:44Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.4785611056295105,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html?.tsrc=rss"
+    ]
+  },
+  "5cdb70cc51da": {
+    "include": true,
+    "category": "policy",
+    "title": "White House Directs Agencies to Police AI Using Existing Laws Rather Than New Rules",
+    "summary": "The White House ordered federal agencies to police artificial intelligence using existing criminal, civil and regulatory authorities rather than new regulations. A memo from the administration's Super Intelligence Force warns against unduly burdensome regulation, says developers and users remain responsible when AI breaks the law, and tells agencies to focus on protecting children, fighting fraud, guarding critical infrastructure and stopping advanced chips reaching foreign adversaries. The move comes as Democrats prepare to take control of Congress and as Microsoft, OpenAI and Anthropic call for tougher AI rules. Anthropic wants independent evaluators inside frontier AI companies, while Democrats such as incoming Speaker Hakeem Jeffries back mandatory independent safety testing.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss",
+    "first_seen": "2026-12-23T03:10:38Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.347047004974956,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss"
+    ],
+    "image": "img/5cdb70cc51da.jpg"
+  },
+  "aeb6ccc70b9b": {
+    "include": true,
+    "category": "deployment",
+    "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra and new tools",
+    "summary": "OpenAI updated ChatGPT for Financial Services with its recently released GPT-6.3 Astra model, which brings stronger financial reasoning and judgment. On 56 internal investment banking tasks, the model scored 50.9% on average versus 46.8% for Claude Fable 5.2, at roughly 70% lower cost per task. The update adds a new financial search index built on ChatGPT's web search infrastructure, Company Screeners, Email with ChatGPT for term sheet comparisons, Office add-in integration, and earnings call replay. New data sources include LSEG consensus estimates and Grata Intelligence private company data. Partners named include BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z.",
+    "reason_excluded": null,
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "first_seen": "2026-12-22T19:00:00Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.267956609596604,
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://openai.com/index/chatgpt-financial-services-updates"
+    ],
+    "image": "img/aeb6ccc70b9b.jpg"
+  },
+  "43625d4b0002": {
+    "include": false,
+    "category": "policy",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Market recap focused on stock futures movements; the AI chip export legislation is only a secondary driver and the article is general financial market news rather than AI model, architecture, optimization, deployment or robotics content.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+    "first_seen": "2026-12-23T00:58:01Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.2075954724224465,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss"
+    ]
+  },
+  "e48a41b007e3": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking and investment commentary about Marvell (a stock recommendation list) with no substantive new AI model, architecture, optimization, deployment or robotics development; it is promotional/opinion content.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
+    "first_seen": "2026-12-23T00:44:49Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.19403715667139,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss"
+    ]
+  },
+  "0ec3c7ae131e": {
+    "include": true,
+    "category": "policy",
+    "title": "Anthropic requires 30-day data retention for covered Claude models on ZDR plans",
+    "summary": "Anthropic is requiring limited data retention for covered models, including Mythos-class models and Claude Opus 5.6, effective June 9, 2026. Prompts and outputs from these models are retained for 30 days on every platform where they are offered, to support safety work. The company says the retention lets it detect multi-request misuse such as state-sponsored espionage and data extortion campaigns. Consumer plans are unaffected, and only organizations with legacy zero data retention setups are affected. Human review is limited to a small set of approved reviewers, with access logged in a tamper-proof record, and data is deleted after 30 days unless flagged or legally required.",
+    "reason_excluded": null,
+    "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+    "first_seen": "2026-12-22T20:26:33Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.17566455119761,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51012824",
+        "signal": "30 pts"
+      }
+    ],
+    "urls": [
+      "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+    ],
+    "image": "img/0ec3c7ae131e.jpg"
+  },
+  "0bf6c092b8c6": {
+    "include": true,
+    "category": "model_release",
+    "title": "Nvidia Releases Dory2.0 4B, a Looped Language Model That Scales Accuracy With Loop Count",
+    "summary": "Nvidia's Nemotron-Labs introduced Dory2.0 4B, a looped language model whose accuracy rises with inference compute as the number of loops grows from one to four, letting one checkpoint serve multiple compute budgets. Reported gains include AIME25 rising from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5 going from one to four loops. The model reuses a shared block of layers without adding parameters, and it is a hybrid of attention and Gated DeltaProduct layers supporting contexts up to 256K tokens. Open weights are offered in BF16, NVFP4 and GGUF formats, and the model reportedly generates 44% fewer output tokens at four loops than at one.",
+    "reason_excluded": null,
+    "url": "https://research.nvidia.com/labs/nemotron/dory2.0",
+    "first_seen": "2026-12-23T00:55:07Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.104898982072836,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51016703",
+        "signal": "20 pts"
+      }
+    ],
+    "urls": [
+      "https://research.nvidia.com/labs/nemotron/dory2.0"
+    ],
+    "image": "img/0bf6c092b8c6.jpg"
+  },
+  "2a37ba5cedea": {
+    "include": true,
+    "category": "policy",
+    "title": "Grammarly parent Superhuman settles lawsuit over AI Expert Review feature",
+    "summary": "Grammarly parent Superhuman agreed to pay $3 million to $3.5 million to settle a class-action lawsuit over its AI 'Expert Review' feature, which used the names of Verge staff and other experts without permission. Journalist Julia Angwin filed the suit, alleging violations of privacy and publicity rights and of New York and California likeness protection laws. Grammarly disabled the feature in March after The Verge's reporting. The settlement requires expert consent and advance compensation for any future feature that names experts, a 45-day review of complaints, and an expert advisory panel for at least three years.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "first_seen": "2026-12-22T22:54:35Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.083026190535777,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    ],
+    "image": "img/2a37ba5cedea.jpg"
+  },
+  "be28d9300bc4": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Harvard and Stanford Researchers Rebut Anthropic's Claude Conjecture #163 on Biology Flaws",
+    "summary": "Harvard PhD researcher Haoxuan Tang and co-authors from Harvard and Stanford published a technical audit disputing Conjecture #163, one of 270 AI-generated biological hypotheses released by Anthropic on December 17 as part of a $100 million life sciences push. The critics argue the hypothesis, that the E. coli enzyme YgiC attaches a polymer chain to the protein YgiB, violates basic cell biology: YgiC is cytoplasmic while YgiB is an outer-membrane lipoprotein, and YgiC is too small to carry out the multi-step assembly alone. They also say Claude's own preliminary notes listed the compartment limitation but were ignored. Stanford bioengineer Michael Lin backed the findings. The critique covers only one of 270 entries.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws",
+    "first_seen": "2026-12-22T22:23:07Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.052051368413912,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws"
+    ],
+    "image": "img/be28d9300bc4.jpg"
+  },
+  "5d3c8ae5726a": {
+    "include": true,
+    "category": "optimization",
+    "title": "Qualcomm Adreno 32.0.187.1 Driver Restores LLM Speeds, With One Test Showing 350% Gain",
+    "summary": "Qualcomm's Adreno 32.0.187.1 driver fixes an LLM performance regression introduced in the previous 32.0.181.0 release, which Qualcomm acknowledged in its release notes without disclosing the root cause. A Reddit user testing a Snapdragon X2 Elite Surface Laptop reported Qwen3-0.6B token generation recovering from 12.8 to 95.2 tokens per second, and Qwen3-Coder-30B-A3B-Instruct GPU token generation rising from 5.9 to 26.6 tokens per second. Prompt processing on the same model went from 68.2 to 232 tokens per second. Separately, GenieX 0.14.0 on the new driver lifted NPU text generation for Qwen3-4B by 29 percent, though NPU prompt processing on the 30B model dipped 12 percent.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds",
+    "first_seen": "2026-12-22T22:22:11Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.05113739136615,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds"
+    ],
+    "image": "img/5d3c8ae5726a.jpg"
+  },
+  "63ba961d4850": {
+    "include": true,
+    "category": "industry",
+    "title": "China's AI industry rewires for a world without Nvidia chips",
+    "summary": "Bloomberg reports on how China's AI industry is adapting to a world without Nvidia chips, using MiniMax Group as a case study. The company hosted hundreds of people at a new Shanghai waterfront complex in December, days after launching its M4 foundation model. Attendees wore red caps with the company logo and chanted \"Make MiniMax Great Again,\" and videos of the scene spread across social media.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+    "first_seen": "2026-12-22T22:00:00Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.0294944941057382,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips"
+    ],
+    "image": null
+  },
+  "773d5df01ef3": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Product marketing and sales landing page for a paid API reseller serving uncensored/abliterated models; no new release, research, or substantive news, just promotional copy and FAQs.",
+    "url": "https://silkcompute.com/",
+    "first_seen": "2026-12-22T22:12:15Z",
+    "last_seen": "2026-12-23T05:29:52Z",
+    "scored_at": "2026-12-23T05:29:52Z",
+    "score": 3.025844303168477,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51014633",
+        "signal": "22 pts"
+      }
+    ],
+    "urls": [
+      "https://silkcompute.com/"
     ]
   }
 }

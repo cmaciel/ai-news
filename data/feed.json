@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:59:06Z",
+  "generated_at": "2026-12-23T05:29:52Z",
   "items": [
     {
       "id": "7f261ffd7950",
@@ -16,11 +16,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "signal": "691 pts"
+          "signal": "705 pts"
         }
       ],
       "first_seen": "2026-12-21T23:47:39Z",
-      "score": 9.9381,
+      "score": 8.1411,
       "image": "img/7f261ffd7950.jpg"
     },
     {
@@ -33,12 +33,45 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "signal": "366 pts"
+          "signal": "640 pts"
         }
       ],
       "first_seen": "2026-12-22T17:21:32Z",
-      "score": 8.2685,
+      "score": 7.3347,
       "image": "img/817f3317d116.jpg"
+    },
+    {
+      "id": "bc5ac5f251f8",
+      "title": "Google's Melvin Johnson on how Gemini returned to the frontier with Neon and Helium",
+      "summary": "In a Q&A, Google DeepMind VP Melvin Johnson explains how the Gemini team rebuilt its coding and agentic post-training recipe and evaluation pipelines after gaps appeared, then shipped a rapid series of models. Google says paid AI Ultra subscriptions more than doubled since the Argon, Carbon, Hydrogen and Neon releases began rolling out. Gemini Helium, a high-volume model, matches Hydrogen's top intelligence score at default thinking while using over 40% fewer output tokens, and it is now the default in the Gemini app agent. Google also reports Neon cut under-service by 43% and overreach by 13% versus Carbon, and says more than 100,000 engineers moved to an agent-first workflow. Gemini Titanium, a cybersecurity model, is limited to approved partners.",
+      "category": "model_release",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51012173",
+          "signal": "335 pts"
+        }
+      ],
+      "first_seen": "2026-12-22T19:47:35Z",
+      "score": 6.8899,
+      "image": "img/bc5ac5f251f8.jpg"
+    },
+    {
+      "id": "1f2a872a86ba",
+      "title": "Cloudflare removes 'we don't train LLMs on your data' line from Responsible AI page",
+      "summary": "Cloudflare's Responsible AI page dropped a sentence stating that the company does not train large language models itself, so customers never need to worry their data is used to train LLMs. An archived December 8 snapshot contained the line, and the December 15 snapshot no longer did. Commenters note the claim became untrue after Cloudflare released its own models, Clef and Clef-flash, in October, described as fine-tuned Qwen models. Commenters also raise an RL fine-tuning feature that runs on AI Gateway traffic, and ask Cloudflare to clarify what customer data is used for. The discussion centers on the lack of clarity about data use in AI training.",
+      "category": "policy",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "signal": "306 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T00:28:03Z",
+      "score": 6.7566
     },
     {
       "id": "73ecc1a3f729",
@@ -50,11 +83,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "signal": "1143 pts"
+          "signal": "1197 pts"
         }
       ],
       "first_seen": "2026-12-22T02:18:16Z",
-      "score": 7.4134
+      "score": 6.1097
     },
     {
       "id": "4600b918ad26",
@@ -66,11 +99,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50995718",
-          "signal": "1273 pts"
+          "signal": "1286 pts"
         }
       ],
       "first_seen": "2026-12-21T19:36:02Z",
-      "score": 6.8588,
+      "score": 5.6108,
       "image": "img/4600b918ad26.jpg"
     },
     {
@@ -88,11 +121,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50990663",
-          "signal": "359 pts"
+          "signal": "361 pts"
         }
       ],
       "first_seen": "2026-12-21T06:00:00Z",
-      "score": 6.3567,
+      "score": 5.1941,
       "image": "img/161319e6b534.jpg"
     },
     {
@@ -105,12 +138,46 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
-          "signal": "918 pts"
+          "signal": "932 pts"
         }
       ],
       "first_seen": "2026-12-21T19:52:37Z",
-      "score": 6.1583,
+      "score": 5.0427,
       "image": "img/27cc86e273ba.jpg"
+    },
+    {
+      "id": "e5c9fa02cd55",
+      "title": "CIA's 1970s Insectothopter: A Dragonfly-Sized Spy Robot That Never Went Operational",
+      "summary": "The CIA's museum page describes the Insectothopter, a dragonfly-shaped micro unmanned aerial vehicle built by its Office of Research and Development in the 1970s to carry a miniature listening device for intelligence collection. A fluidic oscillator flapped its wings, and vented gas provided extra thrust. Weighing 1 gram, it flew 200 meters in 60 seconds in tests. Crosswinds above about five miles per hour knocked it off course, so it never became operational, though it spurred further UAV research.",
+      "category": "robotics",
+      "url": "https://cia.gov/legacy/museum/artifact/insectothopter",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51015578",
+          "signal": "58 pts"
+        }
+      ],
+      "first_seen": "2026-12-22T23:19:13Z",
+      "score": 5.0122,
+      "image": "img/e5c9fa02cd55.jpg"
+    },
+    {
+      "id": "6e480cd9ce56",
+      "title": "Tiny Hat Linux: a lightweight Arch-based distro for old computers",
+      "summary": "Tiny Hat is a Linux distribution based on Arch Linux, archlinux32 and Arch Linux ARM, with custom packages added on top. It uses about 100MB of RAM after booting and can run from a 1GB USB stick. It targets retro gaming and retro game development, shipping emulators such as ScummVM, DOSBox-X and ZSNES, plus tools like LibreSprite, SDL3, Raylib and cc65. It supports i486, i686, x86_64 and x86_64_v3, as well as aarch64 and Raspberry Pi 3, 4 and 5. Its stack uses dwl, Wayland, SDL3 and GTK4, and releases come with signed SHA256 checksums and reproducible builds.",
+      "category": "other",
+      "url": "https://github.com/xyproto/tinyhat",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51016887",
+          "signal": "47 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T01:16:36Z",
+      "score": 4.875,
+      "image": "img/6e480cd9ce56.jpg"
     },
     {
       "id": "dabee13d6878",
@@ -122,11 +189,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51001448",
-          "signal": "272 pts"
+          "signal": "276 pts"
         }
       ],
       "first_seen": "2026-12-22T03:33:41Z",
-      "score": 5.7772
+      "score": 4.7429
     },
     {
       "id": "1f76f061d2a9",
@@ -138,12 +205,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51005287",
-          "signal": "85 pts"
+          "signal": "94 pts"
         }
       ],
       "first_seen": "2026-12-22T11:50:33Z",
-      "score": 5.3784,
+      "score": 4.5069,
       "image": "img/1f76f061d2a9.jpg"
+    },
+    {
+      "id": "8301f0fa3472",
+      "title": "llm-anthropic 0.32 adds support for claude-opus-5.6 and claude-sonnet-5.6",
+      "summary": "Version 0.32 of the llm-anthropic plugin, dated 22 December 2026, adds two models: claude-opus-5.6 and claude-sonnet-5.6. The change is logged as pull request #110. The release note gives no further details on capabilities, pricing or benchmarks. It is a small update, but it shows the two Claude 5.6 models being wired into the llm tooling for use by developers.",
+      "category": "deployment",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-22T23:53:09Z",
+      "score": 4.4879
     },
     {
       "id": "ccc439177718",
@@ -155,12 +238,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999318",
-          "signal": "253 pts"
+          "signal": "257 pts"
         }
       ],
       "first_seen": "2026-12-21T23:42:42Z",
-      "score": 5.2814,
+      "score": 4.3304,
       "image": "img/ccc439177718.jpg"
+    },
+    {
+      "id": "35a6d876e160",
+      "title": "Lone: a freestanding Lisp interpreter that runs directly on the Linux kernel",
+      "summary": "Lone is an open-source Lisp interpreter designed to run directly on top of the Linux kernel with full access to Linux system calls and no dependencies, not even the C standard library. Its feature list covers data types such as signed 56-bit integers, UTF-8 texts, tables with prototypal inheritance, and delimited continuations, along with a module system, embedded ELF segment modules, and a step-based virtual machine with a mark-sweep-compact garbage collector. It can be built with GNU Make for x86_64 and aarch64 and includes a test suite of over 300 cases. The project is licensed under AGPLv3 and can even be brought up as PID 1, the init process.",
+      "category": "other",
+      "url": "https://github.com/lone-lang/lone",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51011417",
+          "signal": "43 pts"
+        }
+      ],
+      "first_seen": "2026-12-22T18:58:47Z",
+      "score": 4.1378,
+      "image": "img/35a6d876e160.jpg"
     },
     {
       "id": "9fc23ffe2d5d",
@@ -181,7 +281,7 @@
         }
       ],
       "first_seen": "2026-12-21T19:00:00Z",
-      "score": 4.9857,
+      "score": 4.0721,
       "image": "img/9fc23ffe2d5d.jpg"
     },
     {
@@ -194,11 +294,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50994523",
-          "signal": "262 pts"
+          "signal": "268 pts"
         }
       ],
       "first_seen": "2026-12-21T18:24:44Z",
-      "score": 4.9125,
+      "score": 4.0453,
       "image": "img/db3041f91433.jpg"
     },
     {
@@ -211,11 +311,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51001491",
-          "signal": "129 pts"
+          "signal": "138 pts"
         }
       ],
       "first_seen": "2026-12-22T03:39:25Z",
-      "score": 4.8065,
+      "score": 3.9907,
       "image": "img/fd53a814b1e8.jpg"
     },
     {
@@ -232,7 +332,7 @@
         }
       ],
       "first_seen": "2026-12-21T12:54:46Z",
-      "score": 4.6863,
+      "score": 3.8292,
       "image": "img/43904163df8b.jpg"
     },
     {
@@ -245,11 +345,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000311",
-          "signal": "96 pts"
+          "signal": "100 pts"
         }
       ],
       "first_seen": "2026-12-22T01:20:32Z",
-      "score": 4.4304,
+      "score": 3.6421,
       "image": "img/12229b52f80f.jpg"
     },
     {
@@ -262,11 +362,45 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50997015",
-          "signal": "164 pts"
+          "signal": "170 pts"
         }
       ],
       "first_seen": "2026-12-21T20:41:55Z",
-      "score": 4.3452
+      "score": 3.5679
+    },
+    {
+      "id": "5cdb70cc51da",
+      "title": "White House Directs Agencies to Police AI Using Existing Laws Rather Than New Rules",
+      "summary": "The White House ordered federal agencies to police artificial intelligence using existing criminal, civil and regulatory authorities rather than new regulations. A memo from the administration's Super Intelligence Force warns against unduly burdensome regulation, says developers and users remain responsible when AI breaks the law, and tells agencies to focus on protecting children, fighting fraud, guarding critical infrastructure and stopping advanced chips reaching foreign adversaries. The move comes as Democrats prepare to take control of Congress and as Microsoft, OpenAI and Anthropic call for tougher AI rules. Anthropic wants independent evaluators inside frontier AI companies, while Democrats such as incoming Speaker Hakeem Jeffries back mandatory independent safety testing.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-23T03:10:38Z",
+      "score": 3.347,
+      "image": "img/5cdb70cc51da.jpg"
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra and new tools",
+      "summary": "OpenAI updated ChatGPT for Financial Services with its recently released GPT-6.3 Astra model, which brings stronger financial reasoning and judgment. On 56 internal investment banking tasks, the model scored 50.9% on average versus 46.8% for Claude Fable 5.2, at roughly 70% lower cost per task. The update adds a new financial search index built on ChatGPT's web search infrastructure, Company Screeners, Email with ChatGPT for term sheet comparisons, Office add-in integration, and earnings call replay. New data sources include LSEG consensus estimates and Grata Intelligence private company data. Partners named include BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z.",
+      "category": "deployment",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-22T19:00:00Z",
+      "score": 3.2679,
+      "image": "img/aeb6ccc70b9b.jpg"
     },
     {
       "id": "583964678885",
@@ -282,8 +416,25 @@
         }
       ],
       "first_seen": "2026-12-21T01:30:52Z",
-      "score": 3.9527,
+      "score": 3.2284,
       "image": "img/583964678885.jpg"
+    },
+    {
+      "id": "0ec3c7ae131e",
+      "title": "Anthropic requires 30-day data retention for covered Claude models on ZDR plans",
+      "summary": "Anthropic is requiring limited data retention for covered models, including Mythos-class models and Claude Opus 5.6, effective June 9, 2026. Prompts and outputs from these models are retained for 30 days on every platform where they are offered, to support safety work. The company says the retention lets it detect multi-request misuse such as state-sponsored espionage and data extortion campaigns. Consumer plans are unaffected, and only organizations with legacy zero data retention setups are affected. Human review is limited to a small set of approved reviewers, with access logged in a tamper-proof record, and data is deleted after 30 days unless flagged or legally required.",
+      "category": "policy",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51012824",
+          "signal": "30 pts"
+        }
+      ],
+      "first_seen": "2026-12-22T20:26:33Z",
+      "score": 3.1757,
+      "image": "img/0ec3c7ae131e.jpg"
     },
     {
       "id": "a0e914825c36",
@@ -299,8 +450,92 @@
         }
       ],
       "first_seen": "2026-12-20T19:52:05Z",
-      "score": 3.8306,
+      "score": 3.1286,
       "image": "img/a0e914825c36.jpg"
+    },
+    {
+      "id": "0bf6c092b8c6",
+      "title": "Nvidia Releases Dory2.0 4B, a Looped Language Model That Scales Accuracy With Loop Count",
+      "summary": "Nvidia's Nemotron-Labs introduced Dory2.0 4B, a looped language model whose accuracy rises with inference compute as the number of loops grows from one to four, letting one checkpoint serve multiple compute budgets. Reported gains include AIME25 rising from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5 going from one to four loops. The model reuses a shared block of layers without adding parameters, and it is a hybrid of attention and Gated DeltaProduct layers supporting contexts up to 256K tokens. Open weights are offered in BF16, NVFP4 and GGUF formats, and the model reportedly generates 44% fewer output tokens at four loops than at one.",
+      "category": "model_release",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51016703",
+          "signal": "20 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T00:55:07Z",
+      "score": 3.1049,
+      "image": "img/0bf6c092b8c6.jpg"
+    },
+    {
+      "id": "2a37ba5cedea",
+      "title": "Grammarly parent Superhuman settles lawsuit over AI Expert Review feature",
+      "summary": "Grammarly parent Superhuman agreed to pay $3 million to $3.5 million to settle a class-action lawsuit over its AI 'Expert Review' feature, which used the names of Verge staff and other experts without permission. Journalist Julia Angwin filed the suit, alleging violations of privacy and publicity rights and of New York and California likeness protection laws. Grammarly disabled the feature in March after The Verge's reporting. The settlement requires expert consent and advance compensation for any future feature that names experts, a 45-day review of complaints, and an expert advisory panel for at least three years.",
+      "category": "policy",
+      "url": "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-22T22:54:35Z",
+      "score": 3.083,
+      "image": "img/2a37ba5cedea.jpg"
+    },
+    {
+      "id": "be28d9300bc4",
+      "title": "Harvard and Stanford Researchers Rebut Anthropic's Claude Conjecture #163 on Biology Flaws",
+      "summary": "Harvard PhD researcher Haoxuan Tang and co-authors from Harvard and Stanford published a technical audit disputing Conjecture #163, one of 270 AI-generated biological hypotheses released by Anthropic on December 17 as part of a $100 million life sciences push. The critics argue the hypothesis, that the E. coli enzyme YgiC attaches a polymer chain to the protein YgiB, violates basic cell biology: YgiC is cytoplasmic while YgiB is an outer-membrane lipoprotein, and YgiC is too small to carry out the multi-step assembly alone. They also say Claude's own preliminary notes listed the compartment limitation but were ignored. Stanford bioengineer Michael Lin backed the findings. The critique covers only one of 270 entries.",
+      "category": "research_trend",
+      "url": "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-22T22:23:07Z",
+      "score": 3.052,
+      "image": "img/be28d9300bc4.jpg"
+    },
+    {
+      "id": "5d3c8ae5726a",
+      "title": "Qualcomm Adreno 32.0.187.1 Driver Restores LLM Speeds, With One Test Showing 350% Gain",
+      "summary": "Qualcomm's Adreno 32.0.187.1 driver fixes an LLM performance regression introduced in the previous 32.0.181.0 release, which Qualcomm acknowledged in its release notes without disclosing the root cause. A Reddit user testing a Snapdragon X2 Elite Surface Laptop reported Qwen3-0.6B token generation recovering from 12.8 to 95.2 tokens per second, and Qwen3-Coder-30B-A3B-Instruct GPU token generation rising from 5.9 to 26.6 tokens per second. Prompt processing on the same model went from 68.2 to 232 tokens per second. Separately, GenieX 0.14.0 on the new driver lifted NPU text generation for Qwen3-4B by 29 percent, though NPU prompt processing on the 30B model dipped 12 percent.",
+      "category": "optimization",
+      "url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-22T22:22:11Z",
+      "score": 3.0511,
+      "image": "img/5d3c8ae5726a.jpg"
+    },
+    {
+      "id": "63ba961d4850",
+      "title": "China's AI industry rewires for a world without Nvidia chips",
+      "summary": "Bloomberg reports on how China's AI industry is adapting to a world without Nvidia chips, using MiniMax Group as a case study. The company hosted hundreds of people at a new Shanghai waterfront complex in December, days after launching its M4 foundation model. Attendees wore red caps with the company logo and chanted \"Make MiniMax Great Again,\" and videos of the scene spread across social media.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-22T22:00:00Z",
+      "score": 3.0295
     },
     {
       "id": "47ee5c7a801b",
@@ -316,7 +551,7 @@
         }
       ],
       "first_seen": "2026-12-22T03:18:21Z",
-      "score": 3.6971,
+      "score": 3.0196,
       "image": "img/47ee5c7a801b.jpg"
     },
     {
@@ -333,7 +568,7 @@
         }
       ],
       "first_seen": "2026-12-22T14:02:46Z",
-      "score": 3.6371,
+      "score": 2.9706,
       "image": "img/05b4320b4b5f.jpg"
     },
     {
@@ -350,7 +585,7 @@
         }
       ],
       "first_seen": "2026-12-22T12:00:42Z",
-      "score": 3.4974,
+      "score": 2.8565,
       "image": "img/89ef39eb0c8b.jpg"
     },
     {
@@ -367,7 +602,7 @@
         }
       ],
       "first_seen": "2026-12-22T18:40:33Z",
-      "score": 3.4792,
+      "score": 2.8417,
       "image": "img/de97aa1a58c8.jpg"
     },
     {
@@ -384,7 +619,7 @@
         }
       ],
       "first_seen": "2026-12-22T18:35:01Z",
-      "score": 3.473,
+      "score": 2.8366,
       "image": "img/f85aa92f69af.jpg"
     },
     {
@@ -401,7 +636,7 @@
         }
       ],
       "first_seen": "2026-12-21T23:59:32Z",
-      "score": 3.4686
+      "score": 2.833
     },
     {
       "id": "5a7efd99b145",
@@ -417,7 +652,7 @@
         }
       ],
       "first_seen": "2026-12-22T18:24:03Z",
-      "score": 3.4608,
+      "score": 2.8267,
       "image": "img/5a7efd99b145.jpg"
     },
     {
@@ -434,7 +669,7 @@
         }
       ],
       "first_seen": "2026-12-22T18:18:09Z",
-      "score": 3.4543
+      "score": 2.8213
     },
     {
       "id": "97be59c5ca7c",
@@ -450,249 +685,8 @@
         }
       ],
       "first_seen": "2026-12-22T18:16:27Z",
-      "score": 3.4524,
+      "score": 2.8198,
       "image": "img/97be59c5ca7c.jpg"
-    },
-    {
-      "id": "45c337c07293",
-      "title": "Anthropic's OSS Scanner Reports 21,000+ Open-Source Patches, Mixed Progress",
-      "summary": "Anthropic says its free, opt-in OSS Scanner tool has enrolled 594 open-source projects and sent them 85,077 vulnerability reports between its October launch and December 15. About 25 percent (21,337) have been patched so far, including 36 percent of the 12,253 high or critical findings. Claude also generated and vetted proposed patches for 84 percent of reports, and reports with a patch were about 40 percent more likely to be fixed within two weeks. A third-party spot check found 99 percent of critical and high-severity findings valid. Anthropic says the work aims to get fixes to maintainers before attackers gain the same capabilities, though many flaws remain unpatched.",
-      "category": "research_trend",
-      "url": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T18:00:43Z",
-      "score": 3.435,
-      "image": "img/45c337c07293.jpg"
-    },
-    {
-      "id": "996a2b0ffaad",
-      "title": "OpenAI Introduces GPT-6.2 Cyber and Expands Cyber-Critical Model Access via Daybreak",
-      "summary": "OpenAI introduced GPT-6.2 Cyber, a model it describes as its strongest for finding exploits, patching bugs, and red-teaming its own patches, and expanded access to three general-purpose models with fewer refusals for cybersecurity tasks. Daybreak Red customers get GPT-6.2 Cyber, including through Amazon Bedrock, plus GPT-6.3 Astra with fewer refusals. On ExploitBench Plus, GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of cases, versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2. OpenAI also reported that on RemoteExploitBench, GPT-6.2 Cyber completed 100% of tasks at maximum reasoning effort, compared with 0% for GPT-6.3 Astra. Access is limited to approved defenders with added safeguards.",
-      "category": "model_release",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "signal": ""
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50996913",
-          "signal": "27 pts"
-        }
-      ],
-      "first_seen": "2026-12-21T00:00:00Z",
-      "score": 3.4233,
-      "image": "img/996a2b0ffaad.jpg"
-    },
-    {
-      "id": "a69e19d160c2",
-      "title": "Cognition brings its Devin AI coding agent to iPhone and iPad",
-      "summary": "Cognition, valued at $78 billion, is launching its AI coding agent Devin on iPhone and iPad after a waitlisted beta that began September 28. Developers can start coding sessions on their phone, receive push notifications when Devin needs input, and review and merge pull requests without using a computer. Devin runs in the cloud and keeps working when the app is closed, and it supports hands-free live voice sessions. The app is free, with Devin Pro at $25.99 per month and Max at $259.99 per month, slightly above web prices to cover App Store fees. Cognition also said its annualized revenue run rate grew from nearly $900 million in September to over $1.4 billion. An Android version is in open testing on Google Play.",
-      "category": "deployment",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T16:41:50Z",
-      "score": 3.3492,
-      "image": "img/a69e19d160c2.jpg"
-    },
-    {
-      "id": "6c04f1d75921",
-      "title": "Meta launches Muse Network for AI agent-to-agent coordination",
-      "summary": "Meta launched the Muse Network, a network that lets users connect their Muse AI agent with the Muses of people they trust, such as partners, friends, or family, so the agents can coordinate tasks like comparing calendars, answering questions, or making plans. Users can access it from the Muse app's side menu or ask their Muse to send invitations. Meta also lets users share custom interactive mini-apps and planners, called spaces, built by describing them in plain language, which can be public or private. Meta says agent-to-agent communication runs over an encrypted channel and that each Muse decides which details to share based on the relationship between users. The company positions it as a way to free people from logistics like scheduling and travel changes.",
-      "category": "deployment",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T15:45:15Z",
-      "score": 3.2889,
-      "image": "img/6c04f1d75921.jpg"
-    },
-    {
-      "id": "0bde0495766d",
-      "title": "Wedbush Sees Long-Term Opportunity in Anthropic After New Model Launches",
-      "summary": "Anthropic has released two new AI models designed to handle complex business tasks, priced the same as comparable models it launched earlier this year. Ygal Arounian of Wedbush says in a note that new models have been proven to drive revenue boosts, and he discussed the outlook on Bloomberg Surveillance. The coverage is brief and does not provide model names, benchmark results, or specific financial figures. The note frames the releases as a long-term opportunity for Anthropic shares, highlighting how model launches can translate into commercial growth for AI companies.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T15:25:02Z",
-      "score": 3.2676
-    },
-    {
-      "id": "520c04e3cccb",
-      "title": "NSA restrictions on AI labs' cryptanalysis tools spark a new encryption fight",
-      "summary": "After OpenAI and Anthropic reported that their frontier AI models found previously unknown mathematical weaknesses in elliptic curve encryption, the NSA reportedly pushed labs to restrict cryptography work using those models. Anthropic and OpenAI introduced safeguards on Dec. 8 so only a small group of insiders and the government can access the high-powered cryptanalysis tools. Nearly 300 cryptographers signed an open letter on Dec. 11 urging the labs to reverse course, with critics accusing the government of seizing AI-driven cryptanalytic power. Lawmakers also added $2 billion for the NSA to respond to AI threats in a stopgap funding bill signed Dec. 12.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T15:00:00Z",
-      "score": 3.2415,
-      "image": "img/520c04e3cccb.jpg"
-    },
-    {
-      "id": "24a98f7e9df6",
-      "title": "Intel reportedly lands $16-22 billion in Crescent Island GPU commitments from Chinese cloud firms",
-      "summary": "Intel has reportedly secured purchase commitments worth $16 billion to $22 billion for over two million Crescent Island AI accelerators (Intel GPU D270) from Chinese cloud providers Alibaba, ByteDance and Tencent, according to Reuters. The D270 offers 1.3 peak FP8 PFLOPS, up to 480 GB of LPDDR5X memory, 1.5 TB/s bandwidth and a 350W TDP, and is built on TSMC's N3P process. Reuters sources say Chinese customers have not yet placed firm orders. Intel reportedly plans volume production in Q2 2027 and faces supply constraints, while U.S. export controls and Chinese import restrictions could complicate the deal.",
-      "category": "industry",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T14:42:21Z",
-      "score": 3.2232,
-      "image": "img/24a98f7e9df6.jpg"
-    },
-    {
-      "id": "4d6465fcf69d",
-      "title": "Y Combinator Rebuilds Its Software With Claude Code, Growing Codebase to 4 Million Lines",
-      "summary": "Jared Friedman, a partner at Y Combinator, says coding agents transformed how YC builds software. The codebase grew from under one million lines at the end of 2025 to over four million lines within nine months, after the software team, roughly a dozen people, began building with Claude Code. YC has built AI tools for founders, including a sales CRM, an automated legal and finance back office handling about 250 companies per batch, and the Office Hours Simulator, an AI avatar of a YC partner. That simulator runs on GLM, an open model, which YC post-trained and serves with its own inference. Friedman argues post-training is about to regain momentum, and that software companies must now consider per-user serving costs.",
-      "category": "industry",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-21T19:58:55Z",
-      "score": 3.2108,
-      "image": "img/4d6465fcf69d.jpg"
-    },
-    {
-      "id": "b59bd5503832",
-      "title": "State-Space Models Gain Ground as Recurrence Returns to Challenge Transformers",
-      "summary": "IEEE Spectrum reports a resurgence of recurrent designs in AI, focusing on state-space models (SSMs) that keep a fixed-size memory and scale linearly with context length, versus transformers whose attention cost grows quadratically. Albert Gu of Carnegie Mellon University predicts more frontier and near-frontier models will become hybrids combining transformers and SSMs. Gu and Tri Dao of Princeton introduced Mamba in 2023, the first SSM to compete with transformers on quality while being several times faster and handling contexts up to a million tokens. They followed with Mamba-2 and, in 2026, Mamba-3, which improves quality and efficiency and solves arithmetic tasks its predecessor could not. Some leading AI companies already use hybrid architectures.",
-      "category": "research_trend",
-      "url": "https://spectrum.ieee.org/recurrent-neural-network",
-      "sources": [
-        {
-          "name": "IEEE Spectrum AI",
-          "url": "https://spectrum.ieee.org/recurrent-neural-network",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T14:00:01Z",
-      "score": 3.1797,
-      "image": "img/b59bd5503832.jpg"
-    },
-    {
-      "id": "0fe02c87c760",
-      "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, DigiTimes report says",
-      "summary": "A DigiTimes Research report projects that shipments of custom AI accelerators will surpass AI GPU shipments for the first time in 2027 as hyperscalers deploy their own processors. The report forecasts Nvidia's share of global HBM bit demand falling from 69.9% in 2025 to 38.6% in 2027, while Google's rises from 8.6% to 33.3%, with the two together accounting for 71.9% of HBM consumption in 2026. AMD's share is forecast to reach only 7.8% in 2027, below its 11% in 2024. The report notes that HBM and advanced substrates are expected to constrain accelerator shipments, with global high-end cloud AI accelerator shipments exceeding 25 million units in 2027. It also cautions that HBM share is not the same as market share by revenue or units.",
-      "category": "industry",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T13:40:00Z",
-      "score": 3.1593,
-      "image": "img/0fe02c87c760.jpg"
-    },
-    {
-      "id": "8623c0de10b7",
-      "title": "Indian nonprofit asks antitrust regulator to block Meta's Muse on WhatsApp over rival AI bots",
-      "summary": "Indian nonprofit Together We Fight Society has asked the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp in India unless rival third-party AI assistants and agents are restored to the platform. The 505-page complaint alleges Meta uses WhatsApp's dominance in India, where it has over 500 million users, to give Muse an unfair advantage in the emerging AI agent market. Meta launched Muse in India just two days after cutting third-party AI agents off from the WhatsApp Business API. The complaint follows similar scrutiny in the EU, Britain and Brazil, where regulators have ordered or opened proceedings over WhatsApp's restrictions on rival AI assistants.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T13:33:18Z",
-      "score": 3.1525,
-      "image": "img/8623c0de10b7.jpg"
-    },
-    {
-      "id": "568d67e6a0a6",
-      "title": "Google blog post admits AI search means 'far fewer people' click through to websites",
-      "summary": "A Google Cloud blog post published December 15th, since deleted, said that AI answer engines are reducing clicks to the sources they cite, with 'far fewer people' clicking through. The post, spotted by Search Engine Roundtable and attributed to Vinod Muralidhar and Mike Hansen, argued that the traditional crawler-to-website contract is 'breaking' and that most websites were not built for this. It conflicts with prior Google statements denying the 'Google Zero' concept, including from Search head Liz Reid and CEO Sundar Pichai. Google spokesperson Laura Wheeler said the post was framed too broadly and was removed to avoid confusion.",
-      "category": "industry",
-      "url": "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T13:27:18Z",
-      "score": 3.1465,
-      "image": "img/568d67e6a0a6.jpg"
-    },
-    {
-      "id": "dd1fcaa2c4e3",
-      "title": "Amazon signs third X-Energy deal for up to 960 MW of small modular reactors",
-      "summary": "Amazon and X-Energy signed a third agreement to jointly develop 12 Xe-100 small modular reactors at the Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania, with each unit able to output up to 80 MW, for up to 960 MW of added capacity. The current deal funds feasibility work and permit applications, after which Amazon and plant operator Vistra would decide on a final investment before construction. Amazon also signed a 20-year agreement with Vistra to buy power from the site's existing reactors. The projects are part of Amazon's goal of deploying more than 5 GW of new nuclear power on the U.S. grid by 2039, as AI data centers strain power infrastructure.",
-      "category": "industry",
-      "url": "https://tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T12:55:42Z",
-      "score": 3.1147,
-      "image": "img/dd1fcaa2c4e3.jpg"
-    },
-    {
-      "id": "3595f5976894",
-      "title": "Congress Passes China AI Chip Curbs, Sparking Semiconductor Selloff",
-      "summary": "Legislation restricting China's access to AI chips has cleared the House and heads to President Trump's desk, while China threatens to retaliate. The prospect of tighter chip export restrictions fueled a global selloff in semiconductor stocks, stalling a year-end equity rally as US futures fell. The article is a brief video summary with few specifics beyond these developments, so it offers limited detail on the bill's terms or the scope of China's threatened response.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-22T12:50:32Z",
-      "score": 3.1096
     }
   ]
 }
