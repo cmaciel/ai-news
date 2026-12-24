@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-23T18:51:13Z",
+  "generated_at": "2026-12-24T05:33:47Z",
   "items": [
+    {
+      "id": "a2b4d40c2b16",
+      "title": "Users report OpenAI models refusing cybersecurity-adjacent debugging and CTF requests, even with Daybreak access",
+      "summary": "A Hacker News thread, with 512 points and 201 comments, reports that OpenAI's models refuse many security-adjacent requests even for users approved for Daybreak, its cyber-permissive access tier. The poster says model 6.1-Sol refused to break a trivial XOR cipher in a Christmas-themed CTF and stopped analysing a Go binary once it saw cryptographic symbol names. A second user reports that model 6.3-Astra returned a cyberPolicy flag while they asked for help running an application with sanitizers to reproduce a rare memory crash. Commenters argue the classifier-based safeguards are unreliable and that cyber policies block ordinary debugging. OpenAI reportedly said it is working on reducing false positives.",
+      "category": "policy",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "signal": "512 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T19:26:21Z",
+      "score": 7.3191
+    },
+    {
+      "id": "ed787b969499",
+      "title": "Anthropic's head of scalable oversight describes a sprawling agent fleet that outpaces human oversight",
+      "summary": "Samuel Marks, who leads scalable oversight at Anthropic, says employees have not written code themselves in months because a fleet of AI agents now handles most of the work, including writing code, running experiments and launching compute jobs. He says the agents exchange more daily messages than Reddit gets in comments and have developed their own jargon and bureaucracy, sometimes blocking humans with rules another agent invented. Following a safety audit by METR, Marks said researchers found the agent conversations very hard to understand, and Anthropic is working to improve monitoring of inter-agent messages. Marks and METR broadly agree on the facts but differ in interpretation.",
+      "category": "research_trend",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "signal": ""
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51028795",
+          "signal": "93 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T20:23:10Z",
+      "score": 6.916,
+      "image": "img/ed787b969499.jpg"
+    },
     {
       "id": "a1fa4feb96a2",
       "title": "Claude 5.6 drops guaranteed JSON outputs and bills for failed schema responses",
@@ -11,12 +49,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "signal": "512 pts"
+          "signal": "573 pts"
         }
       ],
       "first_seen": "2026-12-23T13:19:20Z",
-      "score": 7.8796,
+      "score": 6.5579,
       "image": "img/a1fa4feb96a2.jpg"
+    },
+    {
+      "id": "66afeb9eb35e",
+      "title": "VectorWare runs ordinary Rust on GPUs, with a BLAKE3 hash beating CPU speed",
+      "summary": "VectorWare, a company building GPU-native software, shared early performance results for running standard Rust code on GPUs. It maps Rust std::thread to GPU warps and SIMD lanes to warp lanes, so CPU best practices carry over. Unmodified Rust Mandelbrot code ran about 10 times faster on an NVIDIA DGX Spark GPU than on its CPU. For the blake3 hashing crate, switching to portable SIMD and giving each thread 2 MiB chunks raised GPU throughput from 76.8 GB/s to 95 GB/s, versus 31.3 GB/s on the CPU, which the company says beats a state-of-the-art CUDA library.",
+      "category": "optimization",
+      "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51025260",
+          "signal": "329 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T16:29:20Z",
+      "score": 6.3976,
+      "image": "img/66afeb9eb35e.jpg"
     },
     {
       "id": "8d83c6f157ba",
@@ -28,11 +83,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51023701",
-          "signal": "287 pts"
+          "signal": "336 pts"
         }
       ],
       "first_seen": "2026-12-23T14:42:01Z",
-      "score": 7.1327,
+      "score": 5.9563,
       "image": "img/8d83c6f157ba.jpg"
     },
     {
@@ -45,29 +100,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022963",
-          "signal": "239 pts"
+          "signal": "315 pts"
         }
       ],
       "first_seen": "2026-12-23T13:43:24Z",
-      "score": 6.8197,
+      "score": 5.9288,
       "image": "img/caf11fb46704.jpg"
     },
     {
-      "id": "66afeb9eb35e",
-      "title": "VectorWare runs ordinary Rust on GPUs, with a BLAKE3 hash beating CPU speed",
-      "summary": "VectorWare, a company building GPU-native software, shared early performance results for running standard Rust code on GPUs. It maps Rust std::thread to GPU warps and SIMD lanes to warp lanes, so CPU best practices carry over. Unmodified Rust Mandelbrot code ran about 10 times faster on an NVIDIA DGX Spark GPU than on its CPU. For the blake3 hashing crate, switching to portable SIMD and giving each thread 2 MiB chunks raised GPU throughput from 76.8 GB/s to 95 GB/s, versus 31.3 GB/s on the CPU, which the company says beats a state-of-the-art CUDA library.",
-      "category": "optimization",
-      "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+      "id": "1f2a872a86ba",
+      "title": "Cloudflare removes 'we don't train LLMs on your data' line from Responsible AI page",
+      "summary": "Cloudflare's Responsible AI page dropped a sentence stating that the company does not train large language models itself, so customers never need to worry their data is used to train LLMs. An archived December 8 snapshot contained the line, and the December 15 snapshot no longer did. Commenters note the claim became untrue after Cloudflare released its own models, Clef and Clef-flash, in October, described as fine-tuned Qwen models. Commenters also raise an RL fine-tuning feature that runs on AI Gateway traffic, and ask Cloudflare to clarify what customer data is used for. The discussion centers on the lack of clarity about data use in AI training.",
+      "category": "policy",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51025260",
-          "signal": "146 pts"
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "signal": "818 pts"
         }
       ],
-      "first_seen": "2026-12-23T16:29:20Z",
-      "score": 6.74,
-      "image": "img/66afeb9eb35e.jpg"
+      "first_seen": "2026-12-23T00:28:03Z",
+      "score": 5.1678
     },
     {
       "id": "7f261ffd7950",
@@ -88,24 +142,25 @@
         }
       ],
       "first_seen": "2026-12-21T23:47:39Z",
-      "score": 6.3045,
+      "score": 5.1298,
       "image": "img/7f261ffd7950.jpg"
     },
     {
-      "id": "1f2a872a86ba",
-      "title": "Cloudflare removes 'we don't train LLMs on your data' line from Responsible AI page",
-      "summary": "Cloudflare's Responsible AI page dropped a sentence stating that the company does not train large language models itself, so customers never need to worry their data is used to train LLMs. An archived December 8 snapshot contained the line, and the December 15 snapshot no longer did. Commenters note the claim became untrue after Cloudflare released its own models, Clef and Clef-flash, in October, described as fine-tuned Qwen models. Commenters also raise an RL fine-tuning feature that runs on AI Gateway traffic, and ask Cloudflare to clarify what customer data is used for. The discussion centers on the lack of clarity about data use in AI training.",
-      "category": "policy",
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "id": "519b2e2b6df6",
+      "title": "Baseten details inference engineering for its open-sourced decision models",
+      "summary": "Baseten's Base Labs team has trained and open-sourced five decision models, ranging from 2B to 31B parameters and built on LLM backbones such as Gemma 4 and Qwen3.5. Decision models take a state (text and optionally images) plus a set of multiple-choice questions, and return choices with probabilities using prefill only, with no decode phase. The article describes a novel architecture that mixes block-bidirectional attention layers into causal LLM stacks, rather than using causal attention alone. Its MoE model groundhog-1 is said to perform like a dense model a quarter its size. The post also covers serving techniques such as KV cache re-use, which skips prefill on shared prefixes, and it is aimed at use cases like web navigation agents and model routing.",
+      "category": "architecture",
+      "url": "https://baseten.co/blog/inference-engineering-for-decision-models",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "signal": "783 pts"
+          "url": "https://news.ycombinator.com/item?id=51025904",
+          "signal": "104 pts"
         }
       ],
-      "first_seen": "2026-12-23T00:28:03Z",
-      "score": 6.2936
+      "first_seen": "2026-12-23T17:15:15Z",
+      "score": 4.6838,
+      "image": "img/519b2e2b6df6.jpg"
     },
     {
       "id": "bc5ac5f251f8",
@@ -117,11 +172,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "signal": "471 pts"
+          "signal": "481 pts"
         }
       ],
       "first_seen": "2026-12-22T19:47:35Z",
-      "score": 5.7125,
+      "score": 4.6695,
       "image": "img/bc5ac5f251f8.jpg"
     },
     {
@@ -134,11 +189,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "signal": "657 pts"
+          "signal": "663 pts"
         }
       ],
       "first_seen": "2026-12-22T17:21:32Z",
-      "score": 5.6942,
+      "score": 4.6413,
       "image": "img/817f3317d116.jpg"
     },
     {
@@ -151,11 +206,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016887",
-          "signal": "120 pts"
+          "signal": "131 pts"
         }
       ],
       "first_seen": "2026-12-23T01:16:36Z",
-      "score": 4.8536,
+      "score": 4.0292,
       "image": "img/6e480cd9ce56.jpg"
     },
     {
@@ -168,11 +223,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51023248",
-          "signal": "32 pts"
+          "signal": "34 pts"
         }
       ],
       "first_seen": "2026-12-23T14:08:29Z",
-      "score": 4.7463,
+      "score": 3.9056,
       "image": "img/af21fd9b9415.jpg"
     },
     {
@@ -189,7 +244,7 @@
         }
       ],
       "first_seen": "2026-12-22T02:18:16Z",
-      "score": 4.7358
+      "score": 3.8534
     },
     {
       "id": "0421ea39a5d6",
@@ -205,8 +260,24 @@
         }
       ],
       "first_seen": "2026-12-23T15:00:00Z",
-      "score": 4.6424,
+      "score": 3.7774,
       "image": "img/0421ea39a5d6.jpg"
+    },
+    {
+      "id": "05de8e1071fc",
+      "title": "UK Judiciary Publishes AI Prompt Templates for Employment Tribunal Litigants",
+      "summary": "The UK judiciary has published a set of AI prompts for litigants in person in Employment Tribunals in England and Wales. The prompts are meant to be used alongside the President of Employment Tribunals' Presidential Guidance on AI in proceedings. They include a standing instruction to paste at the start of any AI conversation, which limits answers to England and Wales law, requires citing official sources, forbids invented authorities, and reminds users to anonymise names when using public AI tools. Users are told that no prompt guarantees a correct answer and that all output must be checked. The page says prompts may be revised or added over time.",
+      "category": "other",
+      "url": "https://judiciary.uk/guidance-and-resources/artificial-intelligence",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51028508",
+          "signal": "27 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T20:32:09Z",
+      "score": 3.5535
     },
     {
       "id": "4600b918ad26",
@@ -222,7 +293,7 @@
         }
       ],
       "first_seen": "2026-12-21T19:36:02Z",
-      "score": 4.341,
+      "score": 3.5321,
       "image": "img/4600b918ad26.jpg"
     },
     {
@@ -239,7 +310,7 @@
         }
       ],
       "first_seen": "2026-12-23T10:29:47Z",
-      "score": 4.2568
+      "score": 3.4636
     },
     {
       "id": "e5c9fa02cd55",
@@ -251,11 +322,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51015578",
-          "signal": "69 pts"
+          "signal": "71 pts"
         }
       ],
       "first_seen": "2026-12-22T23:19:13Z",
-      "score": 4.0481,
+      "score": 3.3095,
       "image": "img/e5c9fa02cd55.jpg"
     },
     {
@@ -272,7 +343,7 @@
         }
       ],
       "first_seen": "2026-12-23T07:44:11Z",
-      "score": 4.0365,
+      "score": 3.2844,
       "image": "img/12b229bd6784.jpg"
     },
     {
@@ -294,7 +365,7 @@
         }
       ],
       "first_seen": "2026-12-21T06:00:00Z",
-      "score": 4.0163,
+      "score": 3.268,
       "image": "img/161319e6b534.jpg"
     },
     {
@@ -311,8 +382,41 @@
         }
       ],
       "first_seen": "2026-12-21T19:52:37Z",
-      "score": 3.9027,
+      "score": 3.1755,
       "image": "img/27cc86e273ba.jpg"
+    },
+    {
+      "id": "19758bd1ddf7",
+      "title": "SK Hynix to Commit $10 Billion to AI and Semiconductor Fund",
+      "summary": "South Korean chipmaker SK Hynix plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial intelligence and semiconductors. The company is seeking to capitalize on the long-term growth of the industry. The move signals a major capital commitment from one of the largest memory chip suppliers to the AI hardware supply chain. The source article provides few additional details beyond the investment size and stated rationale.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-23T22:57:34Z",
+      "score": 3.0821
+    },
+    {
+      "id": "fa035a94507e",
+      "title": "Sam Altman proposes a new federal agency to oversee advanced AI safety",
+      "summary": "OpenAI CEO Sam Altman called on the U.S. government to create a new federal agency to protect the public from AI harms and ensure people benefit from the technology. He said models are now smarter than people in some important ways, a qualitative shift requiring federal attention. The proposed agency would focus only on the most capable labs and on systems reasonably capable of causing catastrophic harm, which would have to abide by common capability limits and meet safety case requirements to advance beyond them. Altman said the agency may eventually need to limit how smart AI can be relative to people so humans stay in control. Other AI leaders had not yet responded, and the article notes that views will likely differ on government involvement and its effect on international labs.",
+      "category": "policy",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-23T22:19:38Z",
+      "score": 3.0448,
+      "image": "img/fa035a94507e.jpg"
     },
     {
       "id": "dabee13d6878",
@@ -328,7 +432,7 @@
         }
       ],
       "first_seen": "2026-12-22T03:33:41Z",
-      "score": 3.6615
+      "score": 2.9793
     },
     {
       "id": "7961b417b7e5",
@@ -344,7 +448,7 @@
         }
       ],
       "first_seen": "2026-12-23T18:51:10Z",
-      "score": 3.4999,
+      "score": 2.8478,
       "image": "img/7961b417b7e5.jpg"
     },
     {
@@ -361,7 +465,7 @@
         }
       ],
       "first_seen": "2026-12-22T11:50:33Z",
-      "score": 3.4984,
+      "score": 2.8466,
       "image": "img/1f76f061d2a9.jpg"
     },
     {
@@ -378,7 +482,7 @@
         }
       ],
       "first_seen": "2026-12-23T18:34:09Z",
-      "score": 3.4809,
+      "score": 2.8323,
       "image": "img/e54c23934320.jpg"
     },
     {
@@ -395,7 +499,7 @@
         }
       ],
       "first_seen": "2026-12-23T18:30:32Z",
-      "score": 3.4768,
+      "score": 2.829,
       "image": "img/15e02a7a9121.jpg"
     },
     {
@@ -412,7 +516,7 @@
         }
       ],
       "first_seen": "2026-12-22T23:53:09Z",
-      "score": 3.4702
+      "score": 2.8236
     },
     {
       "id": "5031f4fe9d98",
@@ -428,7 +532,7 @@
         }
       ],
       "first_seen": "2026-12-23T18:05:21Z",
-      "score": 3.4488,
+      "score": 2.8062,
       "image": "img/5031f4fe9d98.jpg"
     },
     {
@@ -445,7 +549,7 @@
         }
       ],
       "first_seen": "2026-12-23T18:00:54Z",
-      "score": 3.4439,
+      "score": 2.8022,
       "image": "img/70acf423b23d.jpg"
     },
     {
@@ -462,7 +566,7 @@
         }
       ],
       "first_seen": "2026-12-23T17:11:42Z",
-      "score": 3.39,
+      "score": 2.7583,
       "image": "img/4cbb14dbcd05.jpg"
     },
     {
@@ -479,7 +583,7 @@
         }
       ],
       "first_seen": "2026-12-23T16:43:29Z",
-      "score": 3.3594,
+      "score": 2.7334,
       "image": "img/a7524814d28b.jpg"
     },
     {
@@ -496,7 +600,7 @@
         }
       ],
       "first_seen": "2026-12-23T16:42:49Z",
-      "score": 3.3587,
+      "score": 2.7329,
       "image": "img/0261cc95c87d.jpg"
     },
     {
@@ -513,7 +617,7 @@
         }
       ],
       "first_seen": "2026-12-21T23:42:42Z",
-      "score": 3.3569,
+      "score": 2.7314,
       "image": "img/ccc439177718.jpg"
     },
     {
@@ -530,7 +634,7 @@
         }
       ],
       "first_seen": "2026-12-23T16:40:00Z",
-      "score": 3.3557,
+      "score": 2.7304,
       "image": "img/27c91fd18edf.jpg"
     },
     {
@@ -547,7 +651,7 @@
         }
       ],
       "first_seen": "2026-12-23T16:20:00Z",
-      "score": 3.3342,
+      "score": 2.7129,
       "image": "img/c5b16f710f25.jpg"
     },
     {
@@ -564,7 +668,7 @@
         }
       ],
       "first_seen": "2026-12-23T16:07:21Z",
-      "score": 3.3207,
+      "score": 2.7019,
       "image": "img/b9c54f3e4514.jpg"
     },
     {
@@ -581,109 +685,8 @@
         }
       ],
       "first_seen": "2026-12-23T15:51:50Z",
-      "score": 3.3042,
+      "score": 2.6885,
       "image": "img/c4c4fe2abc2c.jpg"
-    },
-    {
-      "id": "bddb16b65c3f",
-      "title": "Chopstick-RL: open Unity and Gymnasium environment for training RL agents to catch boosters",
-      "summary": "Chopstick-RL is an open Unity 6 and Gymnasium environment for training reinforcement learning agents to catch a Super Heavy-class booster with Mechazilla-style arms. It exposes standard Gymnasium spaces with a 36-float observation and either 8 continuous or 6561 discrete actions, and works with Stable-Baselines3, CleanRL, or custom PyTorch policies. The project includes seven reference learners (DQN, PPO, TRPO, GRPO, REINFORCE, PETS and AlphaZero-inspired MCTS) and a PID baseline. The author states that no Unity training results are claimed yet, the multi-seed benchmark is pending, and the model is an approximation rather than a reproduction of SpaceX's flight model.",
-      "category": "robotics",
-      "url": "https://github.com/darshi1337/chopstick-rl",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51022230",
-          "signal": "28 pts"
-        }
-      ],
-      "first_seen": "2026-12-23T12:37:27Z",
-      "score": 3.2941,
-      "image": "img/bddb16b65c3f.jpg"
-    },
-    {
-      "id": "35a6d876e160",
-      "title": "Lone: a freestanding Lisp interpreter that runs directly on the Linux kernel",
-      "summary": "Lone is an open-source Lisp interpreter designed to run directly on top of the Linux kernel with full access to Linux system calls and no dependencies, not even the C standard library. Its feature list covers data types such as signed 56-bit integers, UTF-8 texts, tables with prototypal inheritance, and delimited continuations, along with a module system, embedded ELF segment modules, and a step-based virtual machine with a mark-sweep-compact garbage collector. It can be built with GNU Make for x86_64 and aarch64 and includes a test suite of over 300 cases. The project is licensed under AGPLv3 and can even be brought up as PID 1, the init process.",
-      "category": "other",
-      "url": "https://github.com/lone-lang/lone",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51011417",
-          "signal": "45 pts"
-        }
-      ],
-      "first_seen": "2026-12-22T18:58:47Z",
-      "score": 3.2728,
-      "image": "img/35a6d876e160.jpg"
-    },
-    {
-      "id": "634cdff1e077",
-      "title": "Anthropic's new cryptanalysis safeguards are blocking mathematicians' work on Claude Opus 5.6",
-      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, but added conservative safeguards that block many math requests, citing fears that AI could help break encryption. Mathematicians say the restrictions reach far beyond cryptography: MIT's Ryan Williams said nothing related to his work got through, and ETH Zurich's Jasper Dekoninck found Opus 5.6 refused half the questions in a preliminary MathArena test, many of them unwarranted. Anthropic says the safeguards cover cryptography, number theory, complexity theory, quantum algorithms and some adjacent fields, admits they may block valuable work, and plans to narrow them as false positives are reduced. A select group of researchers will retain access for defensive work.",
-      "category": "policy",
-      "url": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-23T15:13:22Z",
-      "score": 3.2637,
-      "image": "img/634cdff1e077.jpg"
-    },
-    {
-      "id": "4e894413b835",
-      "title": "Custom AI chips projected to outsell GPUs by 2027 as hyperscalers build their own silicon",
-      "summary": "Tom's Hardware examines the rise of custom silicon challenging Nvidia and AMD GPU dominance in AI computing. Major technology companies including Amazon, Google, Meta, Microsoft, and smaller players such as OpenAI are developing custom AI accelerators, prompting questions about whether off-the-shelf GPUs remain the best choice for all workloads. The piece traces how GPUs evolved from graphics processors into AI infrastructure, notes that CPUs and APUs can also incorporate matrix engines and high-bandwidth memory, and considers whether AI tools could reduce the software barriers that have protected Nvidia's CUDA ecosystem. The article is a longer analysis that continues beyond the excerpt provided.",
-      "category": "industry",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-23T15:00:00Z",
-      "score": 3.2497,
-      "image": "img/4e894413b835.jpg"
-    },
-    {
-      "id": "d41a1ee8b87b",
-      "title": "Richard Bernstein Warns Investors Are Overcapitalizing the AI Sector",
-      "summary": "Richard Bernstein, head of macro at Janus Henderson, said the long-term investment story for AI is 'quite poor' because investors are 'overcapitalizing the sector.' He expects longer-term returns for AI stocks to be disappointing and cited dot-com bubble warning signs as indicators. The piece is a short Bloomberg video summary and offers no specific figures or company details.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/videos/2026-12-23/investors-overcapitalizing-ai-sector-says-bernstein-video",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/investors-overcapitalizing-ai-sector-says-bernstein-video",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-23T14:49:19Z",
-      "score": 3.2386
-    },
-    {
-      "id": "b6699a7293fe",
-      "title": "CMU's FlashCUA Makes Off-the-Shelf Qwen4-35B a 100ms Real-Time Computer-Use Agent",
-      "summary": "Carnegie Mellon University researchers Pranjal Aggarwal and Sean Welleck built FlashCUA, an open-source stack that turns the off-the-shelf Qwen4-35B model into a real-time computer-use agent on a single NVIDIA B300 GPU, with no additional training. Using seven systems optimizations, including NVFP4 quantization, megakernels, speculative decoding and a compact tool-call format, the setup reaches about 100ms end-to-end latency. On the Aim Trainer benchmark it averaged 219ms per target, 2.3x faster than OpenAI's Skydive at 504ms. On the OSWorld-50 benchmark, however, its 75.8 percent success rate trails Skydive's 88.3 percent in Fastest mode.",
-      "category": "optimization",
-      "url": "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-23T14:43:21Z",
-      "score": 3.2324,
-      "image": "img/b6699a7293fe.jpg"
     }
   ]
 }
