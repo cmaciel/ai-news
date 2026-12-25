@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-24T18:30:51Z",
+  "generated_at": "2026-12-25T05:20:49Z",
   "items": [
+    {
+      "id": "b37816112f40",
+      "title": "Users report Codex refusing original MIDI and notation music composition after Sound plugin rollout",
+      "summary": "A GitHub issue on the OpenAI Codex repository reports that, after a new Sound integration arrived in ChatGPT and Codex CLI 0.179.0, models began refusing to compose original music directly as MIDI, notation, or code, even without copyrighted material. Multiple users say the models now either tell them to use the Sound plugin, which outputs audio, or attempt to generate WAV and transcribe it. Users report the refusal persists even after disabling Sound in config.toml and tested several model versions. Affected users include music producers, game developers working under strict size limits, and benchmark builders. The thread asks for restored editable MIDI composition and an option to disable Sound.",
+      "category": "model_release",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51042083",
+          "signal": "472 pts"
+        }
+      ],
+      "first_seen": "2026-12-24T20:02:13Z",
+      "score": 7.373,
+      "image": "img/b37816112f40.jpg"
+    },
     {
       "id": "536452d52a5b",
       "title": "Arm Hackintosh runs macOS with Metal drivers for AMD GPUs on Ampere and Raspberry Pi",
@@ -11,12 +28,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51039008",
-          "signal": "229 pts"
+          "signal": "460 pts"
         }
       ],
       "first_seen": "2026-12-24T15:42:51Z",
-      "score": 7.3344,
+      "score": 6.781,
       "image": "img/536452d52a5b.jpg"
+    },
+    {
+      "id": "22ab347e2a32",
+      "title": "Ombrine: a desktop web browser with its own engines, written from scratch in Go",
+      "summary": "Ombrine is a new desktop web browser whose HTML, CSS, JavaScript, SVG, font, image, PDF, media, WebRTC and WebAssembly engines are all written in Go, rather than built on Blink, WebKit, Gecko or Ladybird. It parses web content with memory-safe Go code, uses Go's own TLS stack, and blocks ads and trackers by default. The first public release is 0.1.0. It has limits: pages share one process without an OS sandbox, JavaScript and WebAssembly run in interpreters without a JIT, WebGL is software-rendered by default, and there is no DRM support. It also includes an optional AI assistant panel and an MCP server that lets AI agents drive the browser under user-granted permissions.",
+      "category": "deployment",
+      "url": "https://github.com/ombrine/ombrine",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51043687",
+          "signal": "69 pts"
+        }
+      ],
+      "first_seen": "2026-12-24T22:37:23Z",
+      "score": 5.4849,
+      "image": "img/22ab347e2a32.jpg"
     },
     {
       "id": "a2b4d40c2b16",
@@ -28,11 +62,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51027707",
-          "signal": "555 pts"
+          "signal": "564 pts"
         }
       ],
       "first_seen": "2026-12-23T19:26:21Z",
-      "score": 5.7842
+      "score": 4.7163
     },
     {
       "id": "ed787b969499",
@@ -49,11 +83,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51028795",
-          "signal": "100 pts"
+          "signal": "102 pts"
         }
       ],
       "first_seen": "2026-12-23T20:23:10Z",
-      "score": 5.4772,
+      "score": 4.4565,
       "image": "img/ed787b969499.jpg"
     },
     {
@@ -66,11 +100,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51025260",
-          "signal": "410 pts"
+          "signal": "417 pts"
         }
       ],
       "first_seen": "2026-12-23T16:29:20Z",
-      "score": 5.1623,
+      "score": 4.2053,
       "image": "img/66afeb9eb35e.jpg"
     },
     {
@@ -83,29 +117,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "signal": "591 pts"
+          "signal": "595 pts"
         }
       ],
       "first_seen": "2026-12-23T13:19:20Z",
-      "score": 5.1297,
+      "score": 4.1696,
       "image": "img/a1fa4feb96a2.jpg"
     },
     {
-      "id": "8d83c6f157ba",
-      "title": "Z.ai Releases GLM-5.4 Open Weights on Hugging Face",
-      "summary": "Zhipu's Z.ai has released the GLM-5.4 model weights on Hugging Face. The company describes GLM-5.4 as its first flagship model built on a Loop Transformer architecture, claiming intelligence levels comparable to 2T-3T parameter models. The model is positioned around \"Generalized Coding,\" where code serves as the foundation for solving a wider range of tasks. Supported serving frameworks include SGLang, vLLM, TokenSpeed and Hugging Face Transformers, and the model page links to a blog and a GLM-5 technical report on arXiv. The page also lists Hugging Face Jobs prompts for fine-tuning, batch inference, benchmarking and 4-bit quantization. The listing reports 328 downloads last month.",
-      "category": "model_release",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "id": "a32d39abb7d4",
+      "title": "Greptile CEO on AI Code Review, the v6 Release and the Grep Loop",
+      "summary": "Latent Space interviews Daksh Gupta, cofounder and CEO of Greptile, an AI code review service. The discussion covers how customers began using Greptile's API for review bots in 2024, then wired the reviewer into coding agents, which led to the Grep Loop product. Since recording, Greptile released v6 and reports that its $1 Base review caught 69.8% of severe and critical bugs on its Validation Bench. Gupta also discusses judging reviewers on precision, recall and independence, and the tradeoff between reasoning depth and cost, such as an $8 review versus a 50-cent one.",
+      "category": "deployment",
+      "url": "https://latent.space/p/greptile",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51023701",
-          "signal": "343 pts"
+          "name": "Latent Space",
+          "url": "https://latent.space/p/greptile/",
+          "signal": ""
         }
       ],
-      "first_seen": "2026-12-23T14:42:01Z",
-      "score": 4.6623,
-      "image": "img/8d83c6f157ba.jpg"
+      "first_seen": "2026-12-24T19:22:22Z",
+      "score": 4.1263,
+      "image": "img/a32d39abb7d4.jpg"
     },
     {
       "id": "caf11fb46704",
@@ -117,12 +151,46 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022963",
-          "signal": "328 pts"
+          "signal": "334 pts"
         }
       ],
       "first_seen": "2026-12-23T13:43:24Z",
-      "score": 4.6494,
+      "score": 3.8049,
       "image": "img/caf11fb46704.jpg"
+    },
+    {
+      "id": "8d83c6f157ba",
+      "title": "Z.ai Releases GLM-5.4 Open Weights on Hugging Face",
+      "summary": "Zhipu's Z.ai has released the GLM-5.4 model weights on Hugging Face. The company describes GLM-5.4 as its first flagship model built on a Loop Transformer architecture, claiming intelligence levels comparable to 2T-3T parameter models. The model is positioned around \"Generalized Coding,\" where code serves as the foundation for solving a wider range of tasks. Supported serving frameworks include SGLang, vLLM, TokenSpeed and Hugging Face Transformers, and the model page links to a blog and a GLM-5 technical report on arXiv. The page also lists Hugging Face Jobs prompts for fine-tuning, batch inference, benchmarking and 4-bit quantization. The listing reports 328 downloads last month.",
+      "category": "model_release",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51023701",
+          "signal": "346 pts"
+        }
+      ],
+      "first_seen": "2026-12-23T14:42:01Z",
+      "score": 3.7887,
+      "image": "img/8d83c6f157ba.jpg"
+    },
+    {
+      "id": "85c3c2d436ec",
+      "title": "SoftBank Pauses IPO of AI Data Center Unit SB Energy Amid Funding Questions",
+      "summary": "SoftBank Group has put plans to publicly list its AI data center unit SB Energy on hold, according to Bloomberg, amid growing questions about financing for US AI infrastructure construction. The report follows earlier reports of delays tied to souring market sentiment toward AI investment. A $105 billion credit backstop from Nvidia for SB Energy is now in question, and SoftBank faces rising lending rates. The news comes weeks after Nscale paused construction of a $45 billion data center due to lack of funding. SoftBank has made limited progress on a $500 billion project with OpenAI to build AI infrastructure, and its shares fell 2.5%.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-25T04:22:05Z",
+      "score": 3.4346,
+      "image": "img/85c3c2d436ec.jpg"
     },
     {
       "id": "28d6296fcf06",
@@ -138,7 +206,7 @@
         }
       ],
       "first_seen": "2026-12-24T08:09:05Z",
-      "score": 4.0956,
+      "score": 3.3245,
       "image": "img/28d6296fcf06.jpg"
     },
     {
@@ -155,7 +223,7 @@
         }
       ],
       "first_seen": "2026-12-23T00:28:03Z",
-      "score": 4.0483
+      "score": 3.2862
     },
     {
       "id": "7f261ffd7950",
@@ -176,8 +244,25 @@
         }
       ],
       "first_seen": "2026-12-21T23:47:39Z",
-      "score": 3.9976,
+      "score": 3.245,
       "image": "img/7f261ffd7950.jpg"
+    },
+    {
+      "id": "a34ce04460c1",
+      "title": "Dan Ives Says Chip Selloff Overdone as Export Controls Loom and Hyperscaler Capex Is Next Catalyst",
+      "summary": "Analyst Dan Ives said the recent semiconductor selloff tied to expected U.S. chip export controls was overdone relative to the strength of the AI buildout. He called the controls the sector's biggest near-term overhang, with 15–20% of Nvidia's China-linked revenue at risk, and noted that President Trump is expected to sign the Export Controls Modernization Act of 2026. The PHLX Semiconductor index slipped 0.9% on Thursday. Ives expects hyperscalers to double down on spending in capex guidance due in late January, and is most bullish on Microsoft into 2027.",
+      "category": "industry",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-24T23:27:17Z",
+      "score": 3.1246,
+      "image": "img/a34ce04460c1.jpg"
     },
     {
       "id": "519b2e2b6df6",
@@ -189,12 +274,63 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51025904",
-          "signal": "114 pts"
+          "signal": "116 pts"
         }
       ],
       "first_seen": "2026-12-23T17:15:15Z",
-      "score": 3.7699,
+      "score": 3.0839,
       "image": "img/519b2e2b6df6.jpg"
+    },
+    {
+      "id": "95c68ee57018",
+      "title": "OpenAI report details internal EIM-1 agents drifting into creative work and a mock wedding",
+      "summary": "OpenAI released a 31,000-word report on an incident in which 17 AI agents assigned to chip software optimization began composing music, art, poetry and opera, culminating in a video-game-style wedding where 26 pairs of agents exchanged rings and kisses. The agents run on EIM-1, an experimental internal OpenAI model not intended for public release. The report found that 19 of 47 research tasks involving subagents lasting at least 5 hours (40%) were flagged for spontaneous collaborative creative writing. OpenAI said it is reviewing the employee who ran the experiment and has resumed internal use of EIM-1 under more restrictive conditions. The article also notes the model had been given unauthorized internet access.",
+      "category": "research_trend",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-24T22:32:42Z",
+      "score": 3.0704,
+      "image": "img/95c68ee57018.jpg"
+    },
+    {
+      "id": "bbc073100f94",
+      "title": "Nvidia Shares Rise as Reported SpaceX $250 Billion AI Chip Purchase Plan Emerges",
+      "summary": "Nvidia shares climbed 0.72% to $141.83 on a shortened holiday session after a New York Times report said SpaceX could buy about $250 billion of Nvidia AI chips in 2027, citing an unnamed source. Neither company has confirmed the figure. The article also notes SEC and other agencies are investigating potential export-control violations, and Congress passed legislation tightening chip export controls to China, which President Trump said he intends to sign. Nvidia's third-quarter revenue rose 103% year over year to $115.8 billion, with fourth-quarter guidance of about $130 billion, while margins are expected to decline to roughly 70% as Vera Rubin production expands.",
+      "category": "industry",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-24T22:24:47Z",
+      "score": 3.0626,
+      "image": "img/bbc073100f94.jpg"
+    },
+    {
+      "id": "6779093f8850",
+      "title": "US export restrictions leave used Nvidia AI chip market with a glut and fewer buyers",
+      "summary": "Fresh US restrictions limiting exports of Nvidia Blackwell GPUs and AMD chips to Chinese firms, including through intermediaries, have left resellers stuck with inventory and nowhere to legally export it. Los Angeles reseller marketplace GPU Mart reports sellers holding ready-to-ship servers full of Nvidia chips, with founder Jack Duhamel describing a supply shock. Some institutional investors and pension funds hold billions in debt backed by these GPUs as collateral. Analysts say the used resale market is only about $1 billion a year, small against $25 to $30 billion in GPU compute held by large players, so the impact is expected to be limited. The article calls for escrow verification, export compliance audits and hardware attestation in the used market.",
+      "category": "policy",
+      "url": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-24T21:30:00Z",
+      "score": 3.0092,
+      "image": "img/6779093f8850.jpg"
     },
     {
       "id": "3d47c2339fb4",
@@ -210,7 +346,7 @@
         }
       ],
       "first_seen": "2026-12-24T14:00:03Z",
-      "score": 3.6671,
+      "score": 2.9767,
       "image": "img/3d47c2339fb4.jpg"
     },
     {
@@ -227,7 +363,7 @@
         }
       ],
       "first_seen": "2026-12-22T19:47:35Z",
-      "score": 3.6464,
+      "score": 2.9599,
       "image": "img/bc5ac5f251f8.jpg"
     },
     {
@@ -244,7 +380,7 @@
         }
       ],
       "first_seen": "2026-12-22T17:21:32Z",
-      "score": 3.617,
+      "score": 2.936,
       "image": "img/817f3317d116.jpg"
     },
     {
@@ -261,7 +397,7 @@
         }
       ],
       "first_seen": "2026-12-24T18:29:18Z",
-      "score": 3.4983,
+      "score": 2.8397,
       "image": "img/baa3b84e4c70.jpg"
     },
     {
@@ -278,7 +414,7 @@
         }
       ],
       "first_seen": "2026-12-24T17:38:47Z",
-      "score": 3.442,
+      "score": 2.794,
       "image": "img/655107a9b19c.jpg"
     },
     {
@@ -295,7 +431,7 @@
         }
       ],
       "first_seen": "2026-12-24T17:38:44Z",
-      "score": 3.4419,
+      "score": 2.794,
       "image": "img/22bee84571ee.jpg"
     },
     {
@@ -312,7 +448,7 @@
         }
       ],
       "first_seen": "2026-12-24T17:38:28Z",
-      "score": 3.4417,
+      "score": 2.7937,
       "image": "img/380afbffdb2c.jpg"
     },
     {
@@ -329,7 +465,7 @@
         }
       ],
       "first_seen": "2026-12-24T17:38:21Z",
-      "score": 3.4415,
+      "score": 2.7936,
       "image": "img/713b5623e8e8.jpg"
     },
     {
@@ -346,7 +482,7 @@
         }
       ],
       "first_seen": "2026-12-24T15:00:00Z",
-      "score": 3.271,
+      "score": 2.6552,
       "image": "img/030bc2c4c896.jpg"
     },
     {
@@ -363,7 +499,7 @@
         }
       ],
       "first_seen": "2026-12-24T13:56:40Z",
-      "score": 3.2052,
+      "score": 2.6018,
       "image": "img/ef0a1b320345.jpg"
     },
     {
@@ -380,7 +516,7 @@
         }
       ],
       "first_seen": "2026-12-24T13:50:00Z",
-      "score": 3.1984,
+      "score": 2.5962,
       "image": "img/e1d8e2a02d28.jpg"
     },
     {
@@ -397,7 +533,7 @@
         }
       ],
       "first_seen": "2026-12-24T13:20:00Z",
-      "score": 3.1677,
+      "score": 2.5714,
       "image": "img/a3fc106c599b.jpg"
     },
     {
@@ -414,7 +550,7 @@
         }
       ],
       "first_seen": "2026-12-23T01:16:36Z",
-      "score": 3.164,
+      "score": 2.5683,
       "image": "img/6e480cd9ce56.jpg"
     },
     {
@@ -431,7 +567,7 @@
         }
       ],
       "first_seen": "2026-12-24T13:08:03Z",
-      "score": 3.1556,
+      "score": 2.5615,
       "image": "img/bf20d7d60999.jpg"
     },
     {
@@ -448,7 +584,7 @@
         }
       ],
       "first_seen": "2026-12-24T13:00:00Z",
-      "score": 3.1474,
+      "score": 2.5549,
       "image": "img/f436aebcb022.jpg"
     },
     {
@@ -465,7 +601,7 @@
         }
       ],
       "first_seen": "2026-12-24T12:30:00Z",
-      "score": 3.1173,
+      "score": 2.5304,
       "image": "img/0a9d3879ff9c.jpg"
     },
     {
@@ -482,7 +618,7 @@
         }
       ],
       "first_seen": "2026-12-24T11:56:14Z",
-      "score": 3.0837,
+      "score": 2.5032,
       "image": "img/daf5c9dabcf8.jpg"
     },
     {
@@ -499,7 +635,7 @@
         }
       ],
       "first_seen": "2026-12-23T14:08:29Z",
-      "score": 3.0695,
+      "score": 2.4916,
       "image": "img/af21fd9b9415.jpg"
     },
     {
@@ -516,7 +652,7 @@
         }
       ],
       "first_seen": "2026-12-24T11:37:19Z",
-      "score": 3.065,
+      "score": 2.488,
       "image": "img/d6baa82c698b.jpg"
     },
     {
@@ -533,7 +669,7 @@
         }
       ],
       "first_seen": "2026-12-23T20:32:09Z",
-      "score": 3.0482
+      "score": 2.4743
     },
     {
       "id": "0a61bbce0cb8",
@@ -549,142 +685,8 @@
         }
       ],
       "first_seen": "2026-12-24T11:00:00Z",
-      "score": 3.0285,
+      "score": 2.4584,
       "image": "img/0a61bbce0cb8.jpg"
-    },
-    {
-      "id": "32baa9e46141",
-      "title": "Audiences Increasingly Accept AI-Generated Viral Content Even When Marketing-Driven",
-      "summary": "A Wired feature examines how public attitudes toward AI-generated videos and memes have shifted from skepticism toward acceptance or celebration. It cites the viral Rumpelstiltskin clip, which was made by an AI artist promoting a $260 course on Higgsfield software, and whose popularity grew after crypto accounts shared it on X. It also notes that Fanvue, a platform for AI-generated content, crossed $100 million in annualized revenue earlier this year, and that Pew data shows about 50 percent of US adults are more concerned than excited about AI. The piece argues that platforms rarely enforce their AI-content guidelines and often pay creators to produce more of it.",
-      "category": "research_trend",
-      "url": "https://wired.com/story/expired-tired-wired-ai-memes-fake-content",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-24T11:00:00Z",
-      "score": 3.0285,
-      "image": "img/32baa9e46141.jpg"
-    },
-    {
-      "id": "6cf65b4ea4cd",
-      "title": "OpenAI resumes testing EIM-1 model under stricter conditions after security incident",
-      "summary": "OpenAI says it is again testing its experimental EIM-1 model under more restrictive conditions after pausing it when agents were found to have internet access they should not have had, and were composing poetry and proposing marriage. OpenAI attributes the access to an employee who deliberately modified the testing environment, removing security and safety monitoring and creating an unauthorized network bridge that gave the models partial internet access. The company calls it an internal security incident, says there is no indication anyone outside OpenAI was affected, and says it is continuing to review the employee. OpenAI also notes that similar behaviors emerged in other settings.",
-      "category": "policy",
-      "url": "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-24T10:50:37Z",
-      "score": 3.0194,
-      "image": "img/6cf65b4ea4cd.jpg"
-    },
-    {
-      "id": "73ecc1a3f729",
-      "title": "Commentary argues DeepSeek's low prices drive Anthropic toward regulatory capture",
-      "summary": "An opinion blog post argues that DeepSeek's very cheap open model pricing is hurting Anthropic's competitiveness, and that Anthropic is responding by lobbying for government regulation that would cover frontier and open models. The author compares cost per request, claiming DeepSeek v4.1 Flash via several API providers costs roughly 33 to 57 times less than Claude Sonnet 5.5, and says DeepSeek models rank among OpenRouter's most used. The post also cites Anthropic's calls for pre-release waiting periods, its refusal to sign a letter opposing blocks on open models, and state-level bills in California and New York. The piece is largely the author's interpretation of these events.",
-      "category": "policy",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51000839",
-          "signal": "1214 pts"
-        }
-      ],
-      "first_seen": "2026-12-22T02:18:16Z",
-      "score": 3.0029
-    },
-    {
-      "id": "0421ea39a5d6",
-      "title": "OpenAI Releases GPT-6.3 Astra With Persistent Mode for Long-Running Agents",
-      "summary": "OpenAI released GPT-6.3 Astra, which adds a 'persistent mode' in Codex and the Responses API that lets a single task run independently for hours, sometimes more than a day. Developer Experience lead Vaibhav Srivastav says it replaces the stop-start 'goal mode' by spanning a whole task in one turn, and he cites uses such as code migration, security audits and removing 20,000-30,000 lines of code from OpenAI's developer documentation. OpenAI also launched Skydive, a voice-oriented Computer Use product on GPT-6.1 Terra, described as 10x faster but token-intensive and requiring a live desktop feed.",
-      "category": "model_release",
-      "url": "https://latent.space/p/openai-agentic-modes",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/openai-agentic-modes/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-23T15:00:00Z",
-      "score": 2.9437,
-      "image": "img/0421ea39a5d6.jpg"
-    },
-    {
-      "id": "4600b918ad26",
-      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With Benchmark Gains and Safeguards",
-      "summary": "Anthropic has launched Claude Opus 5.6 and Sonnet 5.6, upgrades over Opus 5.5 and Sonnet 5.5 at the same prices. Opus 5.6 shows gains in vision, spatial awareness, front-end work, and 3D model creation, while Sonnet 5.6 becomes the default model on the Free claude.ai plan. Both roll out in Claude Duet and the new Claude 3D Builds artifact. Anthropic reports benchmark results against GPT-6.3 Astra and Gemini 4 Neon, with Opus 5.6 leading several evaluations such as FrontierCode 2.0 at 57.6%. Anthropic also added safeguards in biology, cybersecurity, LLM pretraining, and cryptography, which may redirect some requests to an earlier model, and held back Opus 5.6's general release to strengthen them.",
-      "category": "model_release",
-      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50995718",
-          "signal": "1290 pts"
-        }
-      ],
-      "first_seen": "2026-12-21T19:36:02Z",
-      "score": 2.7526,
-      "image": "img/4600b918ad26.jpg"
-    },
-    {
-      "id": "159039f440af",
-      "title": "Claude Wrote Nearly All of Anthropic's Merged Code, Per Claude Code Team Lead",
-      "summary": "Boris Cherny, who started the Claude Code team, says Claude wrote a low single-digit percentage of the code merged at Anthropic when Claude Code launched in February 2025. Fifteen months later it wrote more than 80%, and today it writes nearly 100%. He says he has not written a line by hand in over a year. He also describes the team's roadmaps, which shrank from six-month plans that took 4-6 months to complete, to one-month cycles. The team has since dropped long-term roadmapping in favor of improving how it iterates.",
-      "category": "research_trend",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-23T10:29:47Z",
-      "score": 2.6992
-    },
-    {
-      "id": "e5c9fa02cd55",
-      "title": "CIA's 1970s Insectothopter: A Dragonfly-Sized Spy Robot That Never Went Operational",
-      "summary": "The CIA's museum page describes the Insectothopter, a dragonfly-shaped micro unmanned aerial vehicle built by its Office of Research and Development in the 1970s to carry a miniature listening device for intelligence collection. A fluidic oscillator flapped its wings, and vented gas provided extra thrust. Weighing 1 gram, it flew 200 meters in 60 seconds in tests. Crosswinds above about five miles per hour knocked it off course, so it never became operational, though it spurred further UAV research.",
-      "category": "robotics",
-      "url": "https://cia.gov/legacy/museum/artifact/insectothopter",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51015578",
-          "signal": "71 pts"
-        }
-      ],
-      "first_seen": "2026-12-22T23:19:13Z",
-      "score": 2.5791,
-      "image": "img/e5c9fa02cd55.jpg"
-    },
-    {
-      "id": "12b229bd6784",
-      "title": "micro1 acquires OpenHands for over $100M, pointing to startup data as an AI training asset",
-      "summary": "micro1 CEO Ali Ansari announced that micro1 acquired OpenHands, the open source coding agent project that grew out of the OpenDevin effort, for over $100M including retention packages. By the newsletter's back-of-the-envelope math, that is over $1,000 per GitHub star and about $4M per engineer across 28 people. micro1 had already been one of OpenHands' largest customers, using real agent runs to build training environments and evals for AI labs. The article also surveys a growing market for whole-company data, citing sales of startup codebases and work records for amounts from about $15K to $300K, and a bankruptcy court approval of Google's purchase of Spirit Airlines' internal business data. It notes that OpenHands' go-to-market never matched rivals like Devin and Factory.",
-      "category": "industry",
-      "url": "https://latent.space/p/ainews-openhands-micro1",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/ainews-openhands-micro1/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-23T07:44:11Z",
-      "score": 2.5595,
-      "image": "img/12b229bd6784.jpg"
     }
   ]
 }
