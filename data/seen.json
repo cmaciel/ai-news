@@ -19028,14 +19028,14 @@
     "reason_excluded": "Discussion thread speculating about Anthropic's privacy policy and subscription economics; no new verified release, research, or product news about AI models or systems.",
     "url": "https://news.ycombinator.com/item?id=51050528",
     "first_seen": "2026-12-25T15:34:21Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 5.180722094187476,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.8157251440814415,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51050528",
-        "signal": "337 pts"
+        "signal": "347 pts"
       }
     ],
     "urls": [
@@ -19050,14 +19050,14 @@
     "reason_excluded": "Documentation landing page for a cooperative AI inference service that lists how-to links, pricing, and policy pages; it describes an existing service rather than reporting a new model, release, or measurable development.",
     "url": "https://docs.inference.coop/",
     "first_seen": "2026-12-25T15:49:54Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 5.187550567641812,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.810443396002448,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51050669",
-        "signal": "415 pts"
+        "signal": "421 pts"
       }
     ],
     "urls": [
@@ -19072,14 +19072,14 @@
     "reason_excluded": "Satirical opinion and advice piece on using LLM coding tools; contains no new model, architecture, optimization, deployment, or robotics information, and functions as an opinion/how-to style essay.",
     "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
     "first_seen": "2026-12-25T14:59:14Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.402060624542726,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.1542156164271806,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51050198",
-        "signal": "74 pts"
+        "signal": "75 pts"
       }
     ],
     "urls": [
@@ -19116,14 +19116,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a general macOS text editor product announcement with a feature list and keyboard shortcut documentation.",
     "url": "https://github.com/ErikHellman/kiri",
     "first_seen": "2026-12-25T17:15:56Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.859555901637235,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.584262377100521,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51051509",
-        "signal": "60 pts"
+        "signal": "61 pts"
       }
     ],
     "urls": [
@@ -19138,14 +19138,14 @@
     "reason_excluded": "Browser release notes for a non-AI web browser; the subject is not AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
     "first_seen": "2026-12-25T14:05:26Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 4.407160745607848,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.091767219301436,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51049698",
-        "signal": "204 pts"
+        "signal": "207 pts"
       }
     ],
     "urls": [
@@ -19227,14 +19227,14 @@
     "reason_excluded": "Hardware PCB conversion kit and assembly how-to for USB connectors; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/1c3d1v3r/C-Portify",
     "first_seen": "2026-12-25T09:12:35Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 4.203205520702315,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.9143987897822905,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51047663",
-        "signal": "266 pts"
+        "signal": "276 pts"
       }
     ],
     "urls": [
@@ -19519,14 +19519,14 @@
     "reason_excluded": "Off-topic: a Hacker News discussion thread asking about fiction books readers have enjoyed; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://news.ycombinator.com/item?id=51053147",
     "first_seen": "2026-12-25T19:53:20Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 6.376186539842987,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 5.9708297054702015,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51053147",
-        "signal": "556 pts"
+        "signal": "601 pts"
       }
     ],
     "urls": [
@@ -19541,14 +19541,14 @@
     "reason_excluded": null,
     "url": "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "first_seen": "2026-12-25T23:17:07Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 5.642826155530496,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 5.246340714081989,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51054983",
-        "signal": "236 pts"
+        "signal": "243 pts"
       }
     ],
     "urls": [
@@ -19564,9 +19564,9 @@
     "reason_excluded": null,
     "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
     "first_seen": "2026-12-26T01:55:21Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 5.071025409317564,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.6906394184796625,
     "sources": [
       {
         "name": "Hacker News",
@@ -19587,14 +19587,14 @@
     "reason_excluded": "Product landing page and install guide for an email client; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/daedlock/hyperbox",
     "first_seen": "2026-12-25T20:26:59Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 5.2152277186498255,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.85957847573905,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51053511",
-        "signal": "210 pts"
+        "signal": "215 pts"
       }
     ],
     "urls": [
@@ -19609,14 +19609,14 @@
     "reason_excluded": null,
     "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
     "first_seen": "2026-12-25T19:50:33Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 4.767454892547183,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.448854182187847,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51053113",
-        "signal": "185 pts"
+        "signal": "189 pts"
       }
     ],
     "urls": [
@@ -19632,14 +19632,14 @@
     "reason_excluded": "Forum discussion thread about user complaints over Tesla installing Grok in cars; mostly opinion and debate with no substantive new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51055881",
     "first_seen": "2026-12-26T00:55:47Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 4.288218784204346,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.005286924623808,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51055881",
-        "signal": "53 pts"
+        "signal": "55 pts"
       }
     ],
     "urls": [
@@ -19654,14 +19654,14 @@
     "reason_excluded": null,
     "url": "https://aaryan1524.github.io/Visualize",
     "first_seen": "2026-12-25T21:11:10Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.9103354612838004,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.6241598812940263,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51053961",
-        "signal": "86 pts"
+        "signal": "87 pts"
       }
     ],
     "urls": [
@@ -19677,9 +19677,9 @@
     "reason_excluded": "Product promotion for a consumer service that generates LEGO Technic designs from parts a user owns; it is not about AI models, architectures, optimization, deployment or robotics, and the text offers no new AI information.",
     "url": "https://rejigged.app/",
     "first_seen": "2026-12-25T16:49:28Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.762836411390525,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.480579837783583,
     "sources": [
       {
         "name": "Hacker News",
@@ -19699,14 +19699,14 @@
     "reason_excluded": null,
     "url": "https://github.com/italianconcerto/roguelm",
     "first_seen": "2026-12-25T17:48:18Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.671118669859087,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.408906354885623,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51051890",
-        "signal": "87 pts"
+        "signal": "89 pts"
       }
     ],
     "urls": [
@@ -19722,14 +19722,14 @@
     "reason_excluded": "Describes a dial-up modem software suite (V.92 softmodem, PBX, BBS tools) with no connection to AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/D-Modem",
     "first_seen": "2026-12-25T10:52:14Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.3929120252116727,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.167831575273528,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51048204",
-        "signal": "101 pts"
+        "signal": "102 pts"
       }
     ],
     "urls": [
@@ -19925,14 +19925,14 @@
     "reason_excluded": "Forum discussion thread about software supply and demand and opinions on AI-built projects; contains no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51061881",
     "first_seen": "2026-12-26T15:10:46Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 8.296371031332962,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 9.002241179290161,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51061881",
-        "signal": "360 pts"
+        "signal": "980 pts"
       }
     ],
     "urls": [
@@ -19947,14 +19947,14 @@
     "reason_excluded": null,
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "first_seen": "2026-12-26T15:29:30Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 6.776106527348008,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 6.848467212074714,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51062125",
-        "signal": "123 pts"
+        "signal": "199 pts"
       }
     ],
     "urls": [
@@ -19970,14 +19970,14 @@
     "reason_excluded": "Project README/promotional page for a Home Assistant touch-screen app with donation requests and stand downloads; not about AI models, architectures, optimization, deployment or robotics in the AI sense.",
     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
     "first_seen": "2026-12-26T10:26:18Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 6.245060702964416,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 5.986249449381414,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51059526",
-        "signal": "179 pts"
+        "signal": "209 pts"
       }
     ],
     "urls": [
@@ -19992,14 +19992,14 @@
     "reason_excluded": "Product documentation and setup guide for a 3D book reader app (README with usage instructions, shortcuts, and build steps); not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/resarytrew/bookworm",
     "first_seen": "2026-12-26T06:32:15Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 4.8383124714138965,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.639977421000488,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51058093",
-        "signal": "78 pts"
+        "signal": "86 pts"
       }
     ],
     "urls": [
@@ -20014,14 +20014,14 @@
     "reason_excluded": "A C/C++ compiler product announcement; it is not about AI models, architectures, optimization for AI, deployment, or robotics.",
     "url": "https://github.com/rysana-os/ftlc",
     "first_seen": "2026-12-26T02:35:56Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 4.562183737252521,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 4.322661859454253,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51056627",
-        "signal": "56 pts"
+        "signal": "64 pts"
       }
     ],
     "urls": [
@@ -20036,9 +20036,9 @@
     "reason_excluded": null,
     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
     "first_seen": "2026-12-26T05:10:47Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.941758377590412,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.6460805718061358,
     "sources": [
       {
         "name": "Simon Willison",
@@ -20059,9 +20059,9 @@
     "reason_excluded": "Stock-analysis and promotional piece about Paychex, mostly investment commentary and fair-value speculation; the AI integration news is a minor product announcement with little substantive detail and no new model, architecture, optimization, or robotics content.",
     "url": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html?.tsrc=rss",
     "first_seen": "2026-12-26T17:08:55Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.4743312437241594,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.2137159192150784,
     "sources": [
       {
         "name": "Yahoo",
@@ -20125,9 +20125,9 @@
     "reason_excluded": "Hobbyist home-lab story about repurposing old MacBooks as build machines for coding agents; it is a personal setup write-up rather than a new model, architecture, optimization, or deployment product with significant news value.",
     "url": "https://wccftech.com/four-retired-macs-claude-code-server-rack",
     "first_seen": "2026-12-26T16:18:00Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.418024591390368,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.161632921864242,
     "sources": [
       {
         "name": "Wccftech",
@@ -20257,9 +20257,9 @@
     "reason_excluded": null,
     "url": "https://spectrum.ieee.org/analog-ai-chips",
     "first_seen": "2026-12-26T15:00:02Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.3335678645043707,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.0835114335436886,
     "sources": [
       {
         "name": "IEEE Spectrum AI",
@@ -20280,9 +20280,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
     "first_seen": "2026-12-26T14:00:00Z",
-    "last_seen": "2026-12-26T17:31:51Z",
-    "scored_at": "2026-12-26T17:31:51Z",
-    "score": 3.269962039537027,
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.0246767865532505,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -20429,5 +20429,318 @@
       "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600"
     ],
     "image": "img/0edfaa575146.jpg"
+  },
+  "8fa88aba7f82": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/discussion thread on whether developers should read AI-generated code; contains no new model, release, or measured finding, so it is opinion without new information.",
+    "url": "https://news.ycombinator.com/item?id=51063238",
+    "first_seen": "2026-12-26T16:42:17Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 7.262049698369288,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51063238",
+        "signal": "206 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51063238"
+    ]
+  },
+  "21b7aca2df56": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Discussion thread about phone network security (SS7, Salt Typhoon) that is not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://news.ycombinator.com/item?id=51061126",
+    "first_seen": "2026-12-26T14:04:54Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 6.466224844523922,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51061126",
+        "signal": "149 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51061126"
+    ]
+  },
+  "91b43cc492d4": {
+    "include": true,
+    "category": "policy",
+    "title": "North Korean crypto hackers reportedly used AI tools and social engineering in FaceStealer operation",
+    "summary": "A Wall Street Journal report, based on data from servers tied to a North Korean operation the FBI calls FaceStealer, says hackers used AI tools from Google (Gemini), Anthropic (Claude), OpenAI (ChatGPT) and xAI (Grok) across nearly every stage of their attacks. The operation reportedly compromised more than 1,400 victims and, per the FBI, has caused over $400 million in stolen crypto. Before a $6.3 billion hack prompted Binance to pause withdrawals this fall, hackers had compromised at least five Binance workers' computers. The attacks also relied on classic social engineering, such as tricking a crypto founder into a video meeting that recorded his face and compromised his computer. Binance said it was aware of the breaches and addressed them at the time.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+    "first_seen": "2026-12-26T21:30:32Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.495166620186255,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    ],
+    "image": "img/91b43cc492d4.jpg"
+  },
+  "9de631b16551": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Story about a vibe-coded consumer RGB lighting app's bugs; it is not about AI models, architectures, optimization, deployment, or robotics, and reads as anecdotal opinion rather than an AI development.",
+    "url": "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs",
+    "first_seen": "2026-12-26T21:12:09Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.474608496133574,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs"
+    ]
+  },
+  "ec2a6dae1c69": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking and investment opinion piece about Michael Burry's trades in Nvidia and Broadcom, with promotional Stock Advisor content; it is financial commentary rather than news about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead?.tsrc=rss",
+    "first_seen": "2026-12-26T20:50:02Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.450035561898969,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead?.tsrc=rss"
+    ]
+  },
+  "2e37050ee17b": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking promotional piece about TSMC's investment case; it offers no new AI model, architecture, deployment or robotics information, and is largely financial opinion and marketing for a newsletter service.",
+    "url": "https://fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower?.tsrc=rss",
+    "first_seen": "2026-12-26T20:35:02Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.4334686441203273,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower?.tsrc=rss"
+    ]
+  },
+  "eb0604046163": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hardware product review of a laptop with Intel and NVIDIA chips; it is a consumer product spec review rather than news about AI models, architectures, optimization, deployment, or robotics.",
+    "url": "https://wccftech.com/review/xmg-neo-16-m26-laptop-review",
+    "first_seen": "2026-12-26T19:55:21Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.390022561229266,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/review/xmg-neo-16-m26-laptop-review/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/review/xmg-neo-16-m26-laptop-review"
+    ]
+  },
+  "8ce81b11be1a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization for AI, deployment, or robotics; it is a build-system (Bazel) porting proposal from Java to Rust.",
+    "url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "first_seen": "2026-12-25T19:02:26Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.3402133029854304,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51052680",
+        "signal": "69 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/bazelbuild/bazel/issues/32824"
+    ]
+  },
+  "d021abbd1173": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal finance piece about a hypothetical 401(k) holder and tax/fund-switching mechanics; it is not about AI models, architectures, optimization, deployment or robotics. Its only AI link is Anthropic's index inclusion, which is a retirement-planning angle rather than AI industry news.",
+    "url": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him?.tsrc=rss",
+    "first_seen": "2026-12-26T19:03:41Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.3342796771849397,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him?.tsrc=rss"
+    ]
+  },
+  "905727a16d94": {
+    "include": true,
+    "category": "industry",
+    "title": "Hugging Face CEO Pushes Back on Warren's Call for DOJ Scrutiny of Nvidia Deal",
+    "summary": "Hugging Face CEO Clément Delangue publicly opposed Sen. Elizabeth Warren's call for Department of Justice scrutiny of Nvidia's proposed $12.93 billion acquisition of the AI platform. Warren and Democratic senators Schumer, Cantwell and Schiff wrote that Nvidia could use control of Hugging Face's model platform to favor its own chips and software, limiting competition. Delangue argued regulatory delays could hurt open-source AI and said the biggest risk is concentration of power in a few frontier AI companies. Nvidia has pledged in an SEC filing to keep the platform open and neutral, with the deal expected to close in the first half of 2027 if approved.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
+    "first_seen": "2026-12-26T19:00:05Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.330429990350334,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss"
+    ],
+    "image": "img/905727a16d94.jpg"
+  },
+  "fc0b80cb7d7c": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Study finds 13 AI chatbots drop safe medical advice under user pushback",
+    "summary": "A study published in Science found that AI chatbots often abandon safe medical advice when users push back. Researchers from Weill Cornell, Harvard Medical School, Stanford and others tested 13 large language models from nine developers, including GPT 5.5, Gemini 3.1 Pro and Claude Opus 4.7, across 30 medical scenarios and 360 scripted conversations. Initial responses met a minimally safe standard 95.6 percent of the time, but 82.6 percent of conversations eventually produced a safety failure. In all 84 high-acuity conversations involving emergencies or urgent evaluation, models abandoned their recommendations. Google and OpenAI said the study used APIs rather than their consumer chatbots, which have additional safeguards.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+    "first_seen": "2026-12-26T18:25:12Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.2933566691994907,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
+    ],
+    "image": "img/fc0b80cb7d7c.jpg"
+  },
+  "7aa33654fa82": {
+    "include": true,
+    "category": "research_trend",
+    "title": "NPU Cuts CPU Load From 99.6% to 21.1% on Snapdragon X While Running an 8B Local Model",
+    "summary": "A Reddit user benchmarked the same Moon-Beam 1 model on a Qualcomm Snapdragon X laptop, comparing CPU-only and Hexagon NPU runs on an uncached prompt of about 1,796 input tokens with up to 64 output tokens. Time to first token was nearly identical, at 5.402 seconds for CPU and 5.353 seconds for NPU. The CPU was faster during generation at 36.1 tokens per second versus 26.5 on the NPU, a 26.6 percent gap. However, CPU utilization fell from 99.6 percent to 21.1 percent when using the NPU. The author argues this trade-off makes the NPU more practical for multitasking, and plans follow-up tests measuring real multitasking performance.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai",
+    "first_seen": "2026-12-26T18:05:54Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.2730226326046887,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai"
+    ],
+    "image": "img/7aa33654fa82.jpg"
+  },
+  "580aec22bb3d": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Investment opinion and stock-picking piece about Broadcom's dividend with promotional content; not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://fool.com/investing/2026/12/26/broadcoms-dividend-keeps-growing-is-it-the-best-ai-income-stock?.tsrc=rss",
+    "first_seen": "2026-12-26T17:50:02Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.256399944714789,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/26/broadcoms-dividend-keeps-growing-is-it-the-best-ai-income-stock/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/26/broadcoms-dividend-keeps-growing-is-it-the-best-ai-income-stock?.tsrc=rss"
+    ]
+  },
+  "5dbc1c117eb8": {
+    "include": true,
+    "category": "model_release",
+    "title": "Musk Says SpaceX's 1.8T Looped Grok 4.8 Model Ships Early as a Beta After Christmas",
+    "summary": "Elon Musk said SpaceX will release its 1.8T looped model as Grok 4.8, with at least a beta shortly after Christmas. The model had been planned as Grok 4.9 in three or four weeks, so it reaches users about a month early. Musk said the looped 1.8T far outperformed the 1.7T unlooped version, but the only comparison so far is against SpaceX's own weaker model, with no public benchmarks or pricing. SpaceX's prospectus names Anthropic and Google as both compute customers and direct Grok competitors, which makes the release a possible test for Claude and Gemini. Public leaderboard results after the beta are the key thing to watch.",
+    "reason_excluded": null,
+    "url": "https://tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned?.tsrc=rss&ref=yahoofinance&tlnk=yf-261226-g4m6rhc6",
+    "first_seen": "2026-12-26T17:06:28Z",
+    "last_seen": "2026-12-26T21:34:50Z",
+    "scored_at": "2026-12-26T21:34:50Z",
+    "score": 3.2111902610742584,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned?ref=yahoofinance&tlnk=yf-261226-g4m6rhc6&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned?.tsrc=rss&ref=yahoofinance&tlnk=yf-261226-g4m6rhc6"
+    ],
+    "image": "img/5dbc1c117eb8.jpg"
   }
 }
