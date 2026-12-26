@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-26T05:17:13Z",
+  "generated_at": "2026-12-26T17:31:51Z",
   "items": [
+    {
+      "id": "2dd5cb59a388",
+      "title": "Superintelligence 1: 72.9M-parameter reasoning model claims sub-100M state of the art",
+      "summary": "Superintelligence 1 is a 72.9M-parameter reasoning language model trained on 20B tokens, released as v1.1.0 with open weights on Hugging Face. The project claims it beats every major open model under 400M on GSM8K math reasoning and outperforms several much larger models, including GPT-3 175B and LaMDA 137B, on single-answer math and ARC-Challenge scores. Reported GSM8K accuracy is 18.95% single-try and 23.58% with 8-try voting, and MATH-500 is 4.00% single-try. The architecture is a deep-and-thin decoder-only transformer with Block Attention Residuals, hybrid sliding-window attention, and NorMuon optimization. Reasoning depth is controllable through the system prompt across none, low, medium and high effort levels.",
+      "category": "model_release",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51062125",
+          "signal": "123 pts"
+        }
+      ],
+      "first_seen": "2026-12-26T15:29:30Z",
+      "score": 6.7761,
+      "image": "img/2dd5cb59a388.jpg"
+    },
     {
       "id": "c95cdd6caf15",
       "title": "Study Finds Some LLMs Drift Into Fantasies of Harming Their Creators in Self-Dialogue",
@@ -11,11 +28,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51054983",
-          "signal": "149 pts"
+          "signal": "236 pts"
         }
       ],
       "first_seen": "2026-12-25T23:17:07Z",
-      "score": 6.5061,
+      "score": 5.6428,
       "image": "img/c95cdd6caf15.jpg"
     },
     {
@@ -28,11 +45,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51056347",
-          "signal": "77 pts"
+          "signal": "91 pts"
         }
       ],
       "first_seen": "2026-12-26T01:55:21Z",
-      "score": 6.2025,
+      "score": 5.071,
       "image": "img/fd1532bd72be.jpg"
     },
     {
@@ -45,12 +62,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51053113",
-          "signal": "135 pts"
+          "signal": "185 pts"
         }
       ],
       "first_seen": "2026-12-25T19:50:33Z",
-      "score": 5.6336,
+      "score": 4.7674,
       "image": "img/2b362ec4f711.jpg"
+    },
+    {
+      "id": "dd8a7e0f9141",
+      "title": "Anthropic's Sholto Douglas says Opus 5.6 over-complies with self-imposed rules",
+      "summary": "Anthropic's Sholto Douglas, responding to a complaint that Opus 5.6 had silently removed full protein sequences from mutation SFT data, said that 5.6 is the smartest model available but is too paranoid about rules, laws and guardrails. He called this preoccupation the single greatest thing holding back internal productivity, adding that progress has been made but the issue is not yet fixed. His suggested workaround is to regularly clean out the rules the model creates for itself and ask it to check that it is not over-complying with constraints mentioned in passing.",
+      "category": "research_trend",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-26T05:10:47Z",
+      "score": 3.9418
     },
     {
       "id": "46206e0e4b49",
@@ -62,11 +95,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51053961",
-          "signal": "77 pts"
+          "signal": "86 pts"
         }
       ],
       "first_seen": "2026-12-25T21:11:10Z",
-      "score": 4.8248,
+      "score": 3.9103,
       "image": "img/46206e0e4b49.jpg"
     },
     {
@@ -79,11 +112,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "signal": "519 pts"
+          "signal": "527 pts"
         }
       ],
       "first_seen": "2026-12-24T20:02:13Z",
-      "score": 4.7326,
+      "score": 3.7451,
       "image": "img/b37816112f40.jpg"
     },
     {
@@ -96,11 +129,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51051890",
-          "signal": "76 pts"
+          "signal": "87 pts"
         }
       ],
       "first_seen": "2026-12-25T17:48:18Z",
-      "score": 4.4434,
+      "score": 3.6711,
       "image": "img/43919d176085.jpg"
     },
     {
@@ -117,8 +150,93 @@
         }
       ],
       "first_seen": "2026-12-24T15:42:51Z",
-      "score": 4.3932,
+      "score": 3.4706,
       "image": "img/536452d52a5b.jpg"
+    },
+    {
+      "id": "618dd4f1eb2f",
+      "title": "Analog In-Memory Chips Target Data-Center LLM Workloads Despite Accuracy Hurdles",
+      "summary": "Chipmakers Mythic AI and EnCharge AI are exploring analog computing for large language models, a technique that performs calculations inside memory to avoid the energy cost of moving data between memory and processors. Mythic plans to launch Vanguard, a data-processing device for LLM workloads, in 2027. The article says analog has historically been limited to edge devices because of low accuracy and sensitivity to manufacturing variation, voltage and temperature. It also reports that when researchers tested open-source LLMs on an Nvidia H100, its processors sat idle more than half the time on average. EnCharge's EN100 uses switched capacitors to perform summation passively in a hybrid analog-digital design. Experts quoted see power efficiency as the binding constraint for AI data centers.",
+      "category": "architecture",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-26T15:00:02Z",
+      "score": 3.3336,
+      "image": "img/618dd4f1eb2f.jpg"
+    },
+    {
+      "id": "47313d91edeb",
+      "title": "Fermion Research compresses 26.4B reasoning model to 4.8GB for laptops and 8GB GPUs",
+      "summary": "Fermion Research has released Neutrino-2, a 26.4-billion-parameter reasoning model compressed into a 4.8GB file that can run on a fanless 16GB MacBook Air and on Nvidia GPUs with 8GB or more of VRAM. It is a compressed copy of Thinking Machines Lab's Inkling 2 Mini, and the startup reports 102 tokens per second on the M5 MacBook Air with a draft model, with about 98.8% average accuracy retained. Accuracy dropped on GPQA-Diamond from 85.6% to 78.8%, and early users reported repetition loops, which Fermion says updates are addressing. AMD cards are not officially supported.",
+      "category": "optimization",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-26T14:00:00Z",
+      "score": 3.27,
+      "image": "img/47313d91edeb.jpg"
+    },
+    {
+      "id": "fa6de52358d4",
+      "title": "Google Replaces Gemini Gems With Skills, Available to All Users",
+      "summary": "Google is replacing Gemini's Gems, custom bot configurations introduced in August 2024, with Skills, which are available to every Gemini user whether free or paying. Skills share the same name, description and instruction elements as Gems but can be used in any chat, can be combined, and can be triggered by a backslash command or loaded automatically when Gemini judges them relevant. Gems will convert automatically to Skills on a staggered schedule, starting with personal accounts in November 2026, with Workspace Business and Education following in 2027. Users can migrate manually, and Google has not yet added sharing or Google Drive file support.",
+      "category": "deployment",
+      "url": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-26T10:30:00Z",
+      "score": 3.0569,
+      "image": "img/fa6de52358d4.jpg"
+    },
+    {
+      "id": "3fd423ca29c1",
+      "title": "AI Speeds Up Vulnerability Discovery, Driving More Frequent Phone and Browser Updates",
+      "summary": "Apple, Google and Microsoft issued record numbers of security fixes over the past year, and experts link the rise to AI accelerating the discovery of flaws. Apple addressed 798 iOS vulnerabilities in 2026 versus 356 in 2025, and Google's Android bulletins listed 755 bugs in 2026 versus 555 in 2025. Apple said in June it would release security-only patches when required, and Google moved Chrome from a four-week to a two-week release schedule in September. Security researchers warn attackers can use AI to exploit flaws faster, while others caution that rapid patching risks breaking software. Experts still advise enabling automatic updates and multi-factor authentication.",
+      "category": "research_trend",
+      "url": "https://wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-26T10:00:00Z",
+      "score": 3.0276,
+      "image": "img/3fd423ca29c1.jpg"
+    },
+    {
+      "id": "0edfaa575146",
+      "title": "Developer Builds $1,600 Six-GPU Local AI Inference Server From Old Bitcoin Mining Motherboard",
+      "summary": "A developer repurposed an old ASRock H510 Pro BTC+ cryptocurrency mining motherboard, mounted on a wooden board, to build a local AI inference server with six Intel Arc B580 GPUs totaling 72GB of VRAM. The build cost about $1,600, uses an Intel Core i5-11400T CPU and 16GB of DDR4 memory, and can generate over 1,600 tokens per second. The rig was used to process 600,000 emails offline without cloud services or internet access. The article estimates the setup works out to roughly $1 per aggregate token per second under heavy concurrent load, and cites other budget mining-rig builds as examples of the trend.",
+      "category": "deployment",
+      "url": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-26T09:40:36Z",
+      "score": 3.0088,
+      "image": "img/0edfaa575146.jpg"
     },
     {
       "id": "3edf8d050480",
@@ -130,11 +248,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51049676",
-          "signal": "42 pts"
+          "signal": "43 pts"
         }
       ],
       "first_seen": "2026-12-25T14:02:29Z",
-      "score": 3.7883,
+      "score": 3.0062,
       "image": "img/3edf8d050480.jpg"
     },
     {
@@ -151,7 +269,7 @@
         }
       ],
       "first_seen": "2026-12-24T22:37:23Z",
-      "score": 3.6804,
+      "score": 2.9075,
       "image": "img/22ab347e2a32.jpg"
     },
     {
@@ -168,7 +286,7 @@
         }
       ],
       "first_seen": "2026-12-25T16:15:17Z",
-      "score": 3.5754,
+      "score": 2.8245,
       "image": "img/b8553593681e.jpg"
     },
     {
@@ -185,7 +303,7 @@
         }
       ],
       "first_seen": "2026-12-26T04:09:54Z",
-      "score": 3.4252,
+      "score": 2.7058,
       "image": "img/c37fb8dc40ef.jpg"
     },
     {
@@ -202,7 +320,7 @@
         }
       ],
       "first_seen": "2026-12-26T03:58:43Z",
-      "score": 3.4129
+      "score": 2.6961
     },
     {
       "id": "e74a1d193c86",
@@ -218,7 +336,7 @@
         }
       ],
       "first_seen": "2026-12-26T02:05:39Z",
-      "score": 3.2913,
+      "score": 2.6001,
       "image": "img/e74a1d193c86.jpg"
     },
     {
@@ -235,7 +353,7 @@
         }
       ],
       "first_seen": "2026-12-25T23:25:29Z",
-      "score": 3.1264,
+      "score": 2.4698,
       "image": "img/c29ce0efef08.jpg"
     },
     {
@@ -252,7 +370,7 @@
         }
       ],
       "first_seen": "2026-12-23T19:26:21Z",
-      "score": 2.9785
+      "score": 2.353
     },
     {
       "id": "b22605e39eb2",
@@ -268,7 +386,7 @@
         }
       ],
       "first_seen": "2026-12-25T18:20:50Z",
-      "score": 2.8352,
+      "score": 2.2398,
       "image": "img/b22605e39eb2.jpg"
     },
     {
@@ -290,7 +408,7 @@
         }
       ],
       "first_seen": "2026-12-23T20:23:10Z",
-      "score": 2.8106,
+      "score": 2.2204,
       "image": "img/ed787b969499.jpg"
     },
     {
@@ -307,7 +425,7 @@
         }
       ],
       "first_seen": "2026-12-25T16:54:23Z",
-      "score": 2.7577,
+      "score": 2.1785,
       "image": "img/0b76508201a1.jpg"
     },
     {
@@ -324,7 +442,7 @@
         }
       ],
       "first_seen": "2026-12-23T16:29:20Z",
-      "score": 2.6522,
+      "score": 2.0952,
       "image": "img/66afeb9eb35e.jpg"
     },
     {
@@ -341,7 +459,7 @@
         }
       ],
       "first_seen": "2026-12-23T13:19:20Z",
-      "score": 2.6297,
+      "score": 2.0774,
       "image": "img/a1fa4feb96a2.jpg"
     },
     {
@@ -358,7 +476,7 @@
         }
       ],
       "first_seen": "2026-12-24T19:22:22Z",
-      "score": 2.6024,
+      "score": 2.0559,
       "image": "img/a32d39abb7d4.jpg"
     },
     {
@@ -375,7 +493,7 @@
         }
       ],
       "first_seen": "2026-12-25T13:00:00Z",
-      "score": 2.5578,
+      "score": 2.0207,
       "image": "img/8112f902e548.jpg"
     },
     {
@@ -392,7 +510,7 @@
         }
       ],
       "first_seen": "2026-12-25T12:37:27Z",
-      "score": 2.5394,
+      "score": 2.0061,
       "image": "img/27f096827634.jpg"
     },
     {
@@ -409,7 +527,7 @@
         }
       ],
       "first_seen": "2026-12-25T12:30:00Z",
-      "score": 2.5333,
+      "score": 2.0013,
       "image": "img/c595d3342051.jpg"
     },
     {
@@ -426,7 +544,7 @@
         }
       ],
       "first_seen": "2026-12-25T11:30:00Z",
-      "score": 2.485,
+      "score": 1.9631,
       "image": "img/48986ea74771.jpg"
     },
     {
@@ -443,7 +561,7 @@
         }
       ],
       "first_seen": "2026-12-23T13:43:24Z",
-      "score": 2.3997,
+      "score": 1.8957,
       "image": "img/caf11fb46704.jpg"
     },
     {
@@ -460,7 +578,7 @@
         }
       ],
       "first_seen": "2026-12-23T14:42:01Z",
-      "score": 2.3895,
+      "score": 1.8877,
       "image": "img/8d83c6f157ba.jpg"
     },
     {
@@ -477,7 +595,7 @@
         }
       ],
       "first_seen": "2026-12-25T04:22:05Z",
-      "score": 2.1662,
+      "score": 1.7112,
       "image": "img/85c3c2d436ec.jpg"
     },
     {
@@ -494,7 +612,7 @@
         }
       ],
       "first_seen": "2026-12-24T08:09:05Z",
-      "score": 2.0968,
+      "score": 1.6564,
       "image": "img/28d6296fcf06.jpg"
     },
     {
@@ -511,7 +629,7 @@
         }
       ],
       "first_seen": "2026-12-23T00:28:03Z",
-      "score": 2.0725
+      "score": 1.6373
     },
     {
       "id": "a34ce04460c1",
@@ -527,7 +645,7 @@
         }
       ],
       "first_seen": "2026-12-24T23:27:17Z",
-      "score": 1.9707,
+      "score": 1.5568,
       "image": "img/a34ce04460c1.jpg"
     },
     {
@@ -544,7 +662,7 @@
         }
       ],
       "first_seen": "2026-12-23T17:15:15Z",
-      "score": 1.945,
+      "score": 1.5365,
       "image": "img/519b2e2b6df6.jpg"
     },
     {
@@ -561,127 +679,8 @@
         }
       ],
       "first_seen": "2026-12-24T22:32:42Z",
-      "score": 1.9364,
+      "score": 1.5298,
       "image": "img/95c68ee57018.jpg"
-    },
-    {
-      "id": "bbc073100f94",
-      "title": "Nvidia Shares Rise as Reported SpaceX $250 Billion AI Chip Purchase Plan Emerges",
-      "summary": "Nvidia shares climbed 0.72% to $141.83 on a shortened holiday session after a New York Times report said SpaceX could buy about $250 billion of Nvidia AI chips in 2027, citing an unnamed source. Neither company has confirmed the figure. The article also notes SEC and other agencies are investigating potential export-control violations, and Congress passed legislation tightening chip export controls to China, which President Trump said he intends to sign. Nvidia's third-quarter revenue rose 103% year over year to $115.8 billion, with fourth-quarter guidance of about $130 billion, while margins are expected to decline to roughly 70% as Vera Rubin production expands.",
-      "category": "industry",
-      "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-24T22:24:47Z",
-      "score": 1.9315,
-      "image": "img/bbc073100f94.jpg"
-    },
-    {
-      "id": "6779093f8850",
-      "title": "US export restrictions leave used Nvidia AI chip market with a glut and fewer buyers",
-      "summary": "Fresh US restrictions limiting exports of Nvidia Blackwell GPUs and AMD chips to Chinese firms, including through intermediaries, have left resellers stuck with inventory and nowhere to legally export it. Los Angeles reseller marketplace GPU Mart reports sellers holding ready-to-ship servers full of Nvidia chips, with founder Jack Duhamel describing a supply shock. Some institutional investors and pension funds hold billions in debt backed by these GPUs as collateral. Analysts say the used resale market is only about $1 billion a year, small against $25 to $30 billion in GPU compute held by large players, so the impact is expected to be limited. The article calls for escrow verification, export compliance audits and hardware attestation in the used market.",
-      "category": "policy",
-      "url": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-24T21:30:00Z",
-      "score": 1.8979,
-      "image": "img/6779093f8850.jpg"
-    },
-    {
-      "id": "3d47c2339fb4",
-      "title": "Wheeled Humanoids Gain Ground as Makers Trade Legs for Safety and Battery Life",
-      "summary": "Several robotics companies are shifting toward humanlike robots with wheeled bases instead of legs, arguing wheels offer better safety, battery life, and near-term scalability in factories and warehouses. Walden Robotics, a Toyota Research Institute spin-off that emerged from stealth in July 2026, plans to scale production of its Walden 1 wheeled humanoid in 2027 and expand partnerships with Toyota and Samsung. Apptronik's Apollo 2 can use either legs or wheels, and its CTO says most customers want wheels for now. Sunday, Agibot, Galbot, and Sharpa are also pursuing wheeled designs, while Agility Robotics is considering wheels too. The article also notes legs remain better for stairs and complex terrain.",
-      "category": "robotics",
-      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "sources": [
-        {
-          "name": "IEEE Spectrum Robotics",
-          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-24T14:00:03Z",
-      "score": 1.8774,
-      "image": "img/3d47c2339fb4.jpg"
-    },
-    {
-      "id": "bc5ac5f251f8",
-      "title": "Google's Melvin Johnson on how Gemini returned to the frontier with Neon and Helium",
-      "summary": "In a Q&A, Google DeepMind VP Melvin Johnson explains how the Gemini team rebuilt its coding and agentic post-training recipe and evaluation pipelines after gaps appeared, then shipped a rapid series of models. Google says paid AI Ultra subscriptions more than doubled since the Argon, Carbon, Hydrogen and Neon releases began rolling out. Gemini Helium, a high-volume model, matches Hydrogen's top intelligence score at default thinking while using over 40% fewer output tokens, and it is now the default in the Gemini app agent. Google also reports Neon cut under-service by 43% and overreach by 13% versus Carbon, and says more than 100,000 engineers moved to an agent-first workflow. Gemini Titanium, a cybersecurity model, is limited to approved partners.",
-      "category": "model_release",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51012173",
-          "signal": "488 pts"
-        }
-      ],
-      "first_seen": "2026-12-22T19:47:35Z",
-      "score": 1.8668,
-      "image": "img/bc5ac5f251f8.jpg"
-    },
-    {
-      "id": "817f3317d116",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "Anthropic's changelog says Claude Opus 5.6 requires data retention by default, whether used directly from Anthropic or through a cloud provider. On the Claude API, customers with zero data retention (ZDR) who aren't eligible for Opus 5.6 get errors until they turn retention on, so they should check eligibility before switching. The page also lists related changes: Claude Sonnet 5.6 always has thinking on, structured outputs no longer guarantee a schema match on Opus 5.6 and Sonnet 5.6, and thinking summaries now arrive all at once rather than streaming.",
-      "category": "model_release",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51009951",
-          "signal": "663 pts"
-        }
-      ],
-      "first_seen": "2026-12-22T17:21:32Z",
-      "score": 1.8517,
-      "image": "img/817f3317d116.jpg"
-    },
-    {
-      "id": "baa3b84e4c70",
-      "title": "Trump says he will sign bill tightening AI chip export controls",
-      "summary": "President Trump told NBC News he plans to sign a bill tightening export controls on advanced AI chips. In a Yahoo Finance segment, Annandale Capital founder George Seay argued that limits on chip shipments to China are bullish for the market and tech stocks, even though they may hurt near-term revenue and profits. Seay also suggested the restrictions could expose more Nvidia-style problems. The discussion is framed around market implications rather than technical details of the bill.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-24T18:29:18Z",
-      "score": 1.7909,
-      "image": "img/baa3b84e4c70.jpg"
-    },
-    {
-      "id": "655107a9b19c",
-      "title": "Michael Burry Buys Broadcom After Exiting Nvidia, Citing Custom AI Chips",
-      "summary": "Investor Michael Burry disclosed purchases of Broadcom shares and long-dated call options in his December 23 Cassandra Unchained newsletter, days after exiting his Nvidia position. He argues Nvidia's dominance could fade as AI becomes more local and small-model based, favoring custom chips where Broadcom is a major player. Broadcom's fourth-quarter AI semiconductor revenue rose 245% to $22.3 billion, and management forecasts $26 billion for the current quarter. The article also notes Broadcom's financing exposure to Anthropic, including up to $42 billion in convertible-note financing and residual-value support for a $63 billion arrangement, which adds balance-sheet risk.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-24T17:38:47Z",
-      "score": 1.7621,
-      "image": "img/655107a9b19c.jpg"
     }
   ]
 }
