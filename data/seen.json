@@ -18880,14 +18880,14 @@
     "reason_excluded": null,
     "url": "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "first_seen": "2026-12-25T23:17:07Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.568714224235302,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.3009918666454743,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51054983",
-        "signal": "252 pts"
+        "signal": "253 pts"
       }
     ],
     "urls": [
@@ -19264,14 +19264,14 @@
     "reason_excluded": "Forum discussion thread about software supply and demand and opinions on AI-built projects; contains no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51061881",
     "first_seen": "2026-12-26T15:10:46Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 6.6065421172626175,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 6.122967668979629,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51061881",
-        "signal": "1766 pts"
+        "signal": "1800 pts"
       }
     ],
     "urls": [
@@ -19286,14 +19286,14 @@
     "reason_excluded": null,
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "first_seen": "2026-12-26T15:29:30Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.828465357427151,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.4703456507944175,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51062125",
-        "signal": "243 pts"
+        "signal": "245 pts"
       }
     ],
     "urls": [
@@ -19309,14 +19309,14 @@
     "reason_excluded": "Project README/promotional page for a Home Assistant touch-screen app with donation requests and stand downloads; not about AI models, architectures, optimization, deployment or robotics in the AI sense.",
     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
     "first_seen": "2026-12-26T10:26:18Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.160215009696128,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.854284354149894,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51059526",
-        "signal": "248 pts"
+        "signal": "252 pts"
       }
     ],
     "urls": [
@@ -19331,14 +19331,14 @@
     "reason_excluded": "Product documentation and setup guide for a 3D book reader app (README with usage instructions, shortcuts, and build steps); not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/resarytrew/bookworm",
     "first_seen": "2026-12-26T06:32:15Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.2417408626142774,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.001698833982528,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51058093",
-        "signal": "100 pts"
+        "signal": "101 pts"
       }
     ],
     "urls": [
@@ -19777,14 +19777,14 @@
     "reason_excluded": "Opinion/discussion thread on whether developers should read AI-generated code; contains no new model, release, or measured finding, so it is opinion without new information.",
     "url": "https://news.ycombinator.com/item?id=51063238",
     "first_seen": "2026-12-26T16:42:17Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 5.3405913886548255,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.958956577344894,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51063238",
-        "signal": "330 pts"
+        "signal": "340 pts"
       }
     ],
     "urls": [
@@ -19799,14 +19799,14 @@
     "reason_excluded": "Discussion thread about phone network security (SS7, Salt Typhoon) that is not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51061126",
     "first_seen": "2026-12-26T14:04:54Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.5252547384668445,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.195218880474047,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51061126",
-        "signal": "182 pts"
+        "signal": "183 pts"
       }
     ],
     "urls": [
@@ -20090,14 +20090,14 @@
     "reason_excluded": "Personal opinion essay about adopting coding agents and career change; contains no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://arslan.io/2026/12/25/embrace-the-suck",
     "first_seen": "2026-12-26T21:16:53Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.618843959513641,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.289538105045841,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51066780",
-        "signal": "85 pts"
+        "signal": "86 pts"
       }
     ],
     "urls": [
@@ -20112,14 +20112,14 @@
     "reason_excluded": "A Hacker News discussion about whether 3D printers are worth the time and money, consisting of personal anecdotes and hobbyist opinions rather than news about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51067585",
     "first_seen": "2026-12-26T22:31:45Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.446400680280898,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.153615529911823,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51067585",
-        "signal": "61 pts"
+        "signal": "65 pts"
       }
     ],
     "urls": [
@@ -20134,14 +20134,14 @@
     "reason_excluded": "Personal discussion thread asking what skills people want to develop in 2027; it is not about AI models, architectures, optimization, deployment or robotics news.",
     "url": "https://news.ycombinator.com/item?id=51067587",
     "first_seen": "2026-12-26T22:31:58Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.1936818727550325,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.916318267539098,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51067587",
-        "signal": "53 pts"
+        "signal": "56 pts"
       }
     ],
     "urls": [
@@ -20156,14 +20156,14 @@
     "reason_excluded": "Opinion piece with analogies and speculation about Nvidia and foundation models becoming obsolete; no new factual news, measured findings, or release announced.",
     "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai",
     "first_seen": "2026-12-27T02:36:47Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.5502169447821315,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.3103929458436054,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51069581",
-        "signal": "23 pts"
+        "signal": "24 pts"
       }
     ],
     "urls": [
@@ -20178,9 +20178,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/goodfire-2",
     "first_seen": "2026-12-26T23:44:20Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.523211923480531,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.257318732776171,
     "sources": [
       {
         "name": "Latent Space",
@@ -20201,14 +20201,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. It is a tax-categorization script and promotional material for a paid spreadsheet, with no AI content.",
     "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
     "first_seen": "2026-12-27T02:28:47Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.259438245361858,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.984545506453884,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51069516",
-        "signal": "74 pts"
+        "signal": "77 pts"
       }
     ],
     "urls": [
@@ -20223,9 +20223,9 @@
     "reason_excluded": "Hobbyist ESP32 car gauge project with build instructions and setup guides; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/zhengnanli/round-gauge",
     "first_seen": "2026-12-27T02:35:48Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.430600551625592,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.096227671709691,
     "sources": [
       {
         "name": "Hacker News",
@@ -20268,14 +20268,14 @@
     "reason_excluded": "This is a tutorial-style guide explaining how the BART Go routing-table package works, not a new AI model, architecture release, or research finding; it is about IP routing data structures, outside the AI scope.",
     "url": "https://gaissmai.github.io/bart",
     "first_seen": "2026-12-26T16:00:24Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.477002868424899,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.2610160345773127,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51062572",
-        "signal": "57 pts"
+        "signal": "62 pts"
       }
     ],
     "urls": [
@@ -20403,14 +20403,14 @@
     "reason_excluded": "Hacker News discussion prompt about favorite explanations in math, physics and other fields; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51073273",
     "first_seen": "2026-12-27T12:48:39Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 7.192265645307382,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 7.203912026396235,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51073273",
-        "signal": "191 pts"
+        "signal": "300 pts"
       }
     ],
     "urls": [
@@ -20425,14 +20425,14 @@
     "reason_excluded": "Community discussion thread asking for software made without AI; it is opinion and discussion with no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51073954",
     "first_seen": "2026-12-27T14:08:15Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 5.644458098677838,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 5.288881015971765,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51073954",
-        "signal": "54 pts"
+        "signal": "56 pts"
       }
     ],
     "urls": [
@@ -20447,14 +20447,14 @@
     "reason_excluded": "This is a pure mathematics preprint on the Birch and Swinnerton-Dyer conjecture, not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
     "first_seen": "2026-12-27T10:10:21Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 5.050502890326396,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 5.003549675187162,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51072320",
-        "signal": "74 pts"
+        "signal": "102 pts"
       }
     ],
     "urls": [
@@ -20469,14 +20469,14 @@
     "reason_excluded": "Opinion/essay about Rust project governance and policy wording; discusses LLM policy rhetorically without new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
     "first_seen": "2026-12-27T14:29:52Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.961545173296609,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.656238577225045,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51074176",
-        "signal": "26 pts"
+        "signal": "27 pts"
       }
     ],
     "urls": [
@@ -20491,14 +20491,14 @@
     "reason_excluded": "Tutorial-style series post explaining how to parse JSON on GPUs with parallel primitives; it is educational material rather than a new model, release, or measured finding.",
     "url": "https://chunkofcoal.com/posts/gpu-json",
     "first_seen": "2026-12-27T16:51:00Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.665084403618114,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 7.214587178013298,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51075712",
-        "signal": "36 pts"
+        "signal": "351 pts"
       }
     ],
     "urls": [
@@ -20513,14 +20513,14 @@
     "reason_excluded": "Off-topic: a community Q&A thread about getting feedback on a sci-fi/fantasy manuscript, not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://news.ycombinator.com/item?id=51071910",
     "first_seen": "2026-12-27T09:00:01Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.514837820442594,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.298331454411519,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51071910",
-        "signal": "34 pts"
+        "signal": "38 pts"
       }
     ],
     "urls": [
@@ -20535,14 +20535,14 @@
     "reason_excluded": null,
     "url": "https://tianxingwu.github.io/pages/WorldFlow",
     "first_seen": "2026-12-27T04:36:46Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.507537873552021,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.214853889896942,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51070392",
-        "signal": "101 pts"
+        "signal": "108 pts"
       }
     ],
     "urls": [
@@ -20558,9 +20558,9 @@
     "reason_excluded": "Article is about publishing Git repositories via static hosting using Git's dumb HTTP protocol; it is not about AI models, architectures, optimization, deployment of AI, or robotics.",
     "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
     "first_seen": "2026-12-27T12:25:25Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.497878378544285,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.158428110026283,
     "sources": [
       {
         "name": "Simon Willison",
@@ -20580,9 +20580,9 @@
     "reason_excluded": "Opinion/reflection essay on agentic engineering and open source; it is a link blog commentary without concrete new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
     "first_seen": "2026-12-27T11:54:04Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.452855398574674,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.116802968182547,
     "sources": [
       {
         "name": "Simon Willison",
@@ -20602,9 +20602,9 @@
     "reason_excluded": "Opinion piece about technical debt and coding agents with no concrete new AI model, architecture, optimization, deployment or robotics news; the article is a short personal reflection with a list of unrelated recent post links.",
     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
     "first_seen": "2026-12-27T10:05:56Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.300990767092694,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.976399404696725,
     "sources": [
       {
         "name": "Simon Willison",
@@ -20624,14 +20624,14 @@
     "reason_excluded": "Developer tool for test-quality auditing and mutation testing; it is not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/ghassan-gaidi/parrot",
     "first_seen": "2026-12-27T04:11:48Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 4.086479056536212,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.7930214132882014,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51070233",
-        "signal": "46 pts"
+        "signal": "47 pts"
       }
     ],
     "urls": [
@@ -20646,9 +20646,9 @@
     "reason_excluded": null,
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
     "first_seen": "2026-12-27T14:50:31Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.7698117499273507,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.4853079232166526,
     "sources": [
       {
         "name": "Google DeepMind",
@@ -20714,9 +20714,9 @@
     "reason_excluded": "The article is about an unofficial monitor firmware mod. AI tools were used to help develop it, but the story is not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://wccftech.com/modder-uses-chatgpt-codex-to-unlock-hidden-msi-qd-oled-monitor-features-tripling-sdr-highlight-brightness-reducing-vrr-flicker",
     "first_seen": "2026-12-27T17:13:49Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.4538130578773365,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.1931573283894075,
     "sources": [
       {
         "name": "Wccftech",
@@ -20780,9 +20780,9 @@
     "reason_excluded": null,
     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
     "first_seen": "2026-12-27T17:00:00Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.438533478888248,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.1790308835569534,
     "sources": [
       {
         "name": "TechCrunch",
@@ -20847,9 +20847,9 @@
     "reason_excluded": null,
     "url": "https://wccftech.com/intel-open-image-denoise-3-gets-unofficial-vulkan-port-with-optimized-ai-ray-reconstruction-model-running-up-to-3x-faster",
     "first_seen": "2026-12-27T16:31:49Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.4075753353973264,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.1504091194067767,
     "sources": [
       {
         "name": "Wccftech",
@@ -20936,9 +20936,9 @@
     "reason_excluded": "Cultural/linguistic news about a Japanese dictionary word of the year; it is not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
     "first_seen": "2026-12-27T16:05:00Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.37837723164314,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.1234145665993776,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -20958,9 +20958,9 @@
     "reason_excluded": null,
     "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
     "first_seen": "2026-12-27T14:00:00Z",
-    "last_seen": "2026-12-27T17:55:12Z",
-    "scored_at": "2026-12-27T17:55:12Z",
-    "score": 3.2455434240186376,
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.000605590211196,
     "sources": [
       {
         "name": "Tom's Hardware",
@@ -21084,6 +21084,252 @@
     ],
     "urls": [
       "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update"
+    ]
+  },
+  "58fe49936b0d": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Forum discussion thread speculating about bots and hype on Hacker News; it is opinion and meta-commentary with no new AI model, architecture, optimization, deployment or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51076993",
+    "first_seen": "2026-12-27T19:03:14Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.560100919691147,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51076993",
+        "signal": "25 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51076993"
+    ]
+  },
+  "32217b7d2c7b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Anecdotal user complaint and forum discussion about an assistant refusing sudo; not a model release, architecture, optimization, deployment or robotics story with new facts.",
+    "url": "https://news.ycombinator.com/item?id=51076681",
+    "first_seen": "2026-12-27T18:26:01Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.448726253278497,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51076681",
+        "signal": "22 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51076681"
+    ]
+  },
+  "1b717d2664bb": {
+    "include": true,
+    "category": "other",
+    "title": "Proxmox VE spiceterm flaw lets console users run commands as root on host",
+    "summary": "Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the consoles of Proxmox VE, including CVE-2026-157312, an integer overflow in spiceterm that runs as root on the host. A user with console access to a single container can send an oversized screen size, corrupting memory and running commands as root on the host. The researcher John Jean of Wargan reported the flaw on December 17. VulnCheck scored it CVSS 3.1 9.9 Critical. Proxmox VE 9 is fixed, while Proxmox VE 8 has no fixed package found as of December 24, 2026. No in-the-wild exploitation was found.",
+    "reason_excluded": null,
+    "url": "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "first_seen": "2026-12-26T17:35:31Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 4.434737536358875,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51063954",
+        "signal": "215 pts"
+      }
+    ],
+    "urls": [
+      "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    ],
+    "image": "img/1b717d2664bb.jpg"
+  },
+  "53d6f0186a29": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a stock analysis piece with investment ratings and valuation commentary about SpaceX, not a substantive AI model, architecture, optimization, deployment or robotics development. Its AI-related content is limited to compute contracts framed as investment risk, which reads as financial opinion rather than new AI industry news.",
+    "url": "https://tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?.tsrc=rss&ref=yahoofinance&tlnk=yf-261227-hgwq4gww",
+    "first_seen": "2026-12-27T20:37:17Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.4086043921549565,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?.tsrc=rss&ref=yahoofinance&tlnk=yf-261227-hgwq4gww"
+    ]
+  },
+  "22b0fa99b108": {
+    "include": true,
+    "category": "industry",
+    "title": "Barclays Sees Anthropic Growth Slowing to 14%, Raising Risk for Cipher Digital's Data-Center Lease",
+    "summary": "Barclays estimates Anthropic's revenue will grow about 14% in the fourth quarter from the third, down from 47% growth in the third quarter. The slowdown matters most for Cipher Digital, where about $9.1 billion of its $16.6 billion in contracted revenue sits at the Barber Lake campus, which a data-center tracker ties to Anthropic. Google backstops part of the first 10-year term through Fluidstack, but Cipher has not announced a backstop for the second 10-year term. Signed rent still gets paid regardless of Anthropic's usage, but the concentration and debt load raise financing questions for Cipher.",
+    "reason_excluded": null,
+    "url": "https://tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?.tsrc=rss&ref=yahoofinance&tlnk=yf-261227-f7f375q4",
+    "first_seen": "2026-12-27T20:20:39Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.3904588872445185,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?ref=yahoofinance&tlnk=yf-261227-f7f375q4&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?.tsrc=rss&ref=yahoofinance&tlnk=yf-261227-f7f375q4"
+    ],
+    "image": "img/22b0fa99b108.jpg"
+  },
+  "6ea435e46996": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal stock investing commentary about Alphabet's stakes in SpaceX and Anthropic; it is financial opinion and portfolio analysis rather than AI model, architecture, optimization, deployment, or robotics news.",
+    "url": "https://fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027?.tsrc=rss",
+    "first_seen": "2026-12-27T19:53:01Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.360526640187437,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027?.tsrc=rss"
+    ]
+  },
+  "ee7dbe586347": {
+    "include": true,
+    "category": "policy",
+    "title": "Google adds Gemini guardrails to block use in weakening widely used cryptography",
+    "summary": "Google said it is adding safeguards to its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to break widely used cryptographic schemes or weaken the hardness assumptions underlying cryptography. The company also updated its generative AI policy to explicitly prohibit using its models to reduce the security of widely used cryptography. The move follows discussions with defenders and the U.S. government, and comes after research by Anthropic and OpenAI on cryptographic weaknesses sparked a cryptocurrency selloff. Google says restrictions should affect only a limited number of specific requests, while still allowing post-quantum migration and secure coding work, and acknowledged some unnecessary refusals may occur.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+    "first_seen": "2026-12-27T19:32:22Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.3383313436458018,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+    ],
+    "image": "img/ee7dbe586347.jpg"
+  },
+  "6c55105a8ab5": {
+    "include": true,
+    "category": "industry",
+    "title": "Jensen Huang Outlines Nvidia's 2027 Priorities, Including Computing in Space",
+    "summary": "Nvidia CEO Jensen Huang, in a holiday message to employees, outlined the company's 2027 priorities, including plans to expand AI computing from Earth-based data centers into space. He acknowledged personal leadership shortcomings and pledged stronger compliance, security and intelligence oversight, along with added board oversight and new leadership for those efforts. Huang highlighted 2026 achievements such as RTX Spark, the Vera standalone CPU, co-packaged silicon photonics and Vera Rubin AI factories, and cited upcoming DSX POD and Kyber Galaxy products. He also reiterated Nvidia's work in robotics and autonomous vehicles and said the company would work with policymakers to keep AI both open and safe. The message comes as Nvidia faces growing scrutiny over governance and its expanding role in global AI infrastructure.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss",
+    "first_seen": "2026-12-27T19:30:05Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.3358861606485655,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss"
+    ],
+    "image": "img/6c55105a8ab5.jpg"
+  },
+  "3658130d2a9b": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking opinion piece on Anthropic's valuation and investment outlook with no new technical or product information; mostly financial speculation and promotional content.",
+    "url": "https://fool.com/investing/2026/12/27/is-anthropic-stock-a-buy-before-2027?.tsrc=rss",
+    "first_seen": "2026-12-27T19:27:02Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.3326227610524297,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/27/is-anthropic-stock-a-buy-before-2027/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/27/is-anthropic-stock-a-buy-before-2027?.tsrc=rss"
+    ]
+  },
+  "7efa0c3d740a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Primarily stock-investment commentary and analyst-rating promotion for TIKR (financial advice framing, stock prices, valuation tools) rather than new AI models, architectures, optimization, deployment or robotics news. Its subject is a chip-market forecast, not an AI development.",
+    "url": "https://tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?.tsrc=rss&ref=yahoofinance&tlnk=yf-261227-hf54cv4x",
+    "first_seen": "2026-12-27T19:01:49Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.3057637783885965,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?.tsrc=rss&ref=yahoofinance&tlnk=yf-261227-hf54cv4x"
+    ]
+  },
+  "a75990748568": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Linux kernel benchmark results on AMD hardware; the subject is general OS performance, not AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads",
+    "first_seen": "2026-12-27T18:00:15Z",
+    "last_seen": "2026-12-27T21:59:44Z",
+    "scored_at": "2026-12-27T21:59:44Z",
+    "score": 3.2410932977554867,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads"
     ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:55:12Z",
+  "generated_at": "2026-12-27T21:59:44Z",
   "items": [
     {
       "id": "2dd5cb59a388",
@@ -11,12 +11,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51062125",
-          "signal": "243 pts"
+          "signal": "245 pts"
         }
       ],
       "first_seen": "2026-12-26T15:29:30Z",
-      "score": 4.8284,
+      "score": 4.4703,
       "image": "img/2dd5cb59a388.jpg"
+    },
+    {
+      "id": "1b717d2664bb",
+      "title": "Proxmox VE spiceterm flaw lets console users run commands as root on host",
+      "summary": "Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the consoles of Proxmox VE, including CVE-2026-157312, an integer overflow in spiceterm that runs as root on the host. A user with console access to a single container can send an oversized screen size, corrupting memory and running commands as root on the host. The researcher John Jean of Wargan reported the flaw on December 17. VulnCheck scored it CVSS 3.1 9.9 Critical. Proxmox VE 9 is fixed, while Proxmox VE 8 has no fixed package found as of December 24, 2026. No in-the-wild exploitation was found.",
+      "category": "other",
+      "url": "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51063954",
+          "signal": "215 pts"
+        }
+      ],
+      "first_seen": "2026-12-26T17:35:31Z",
+      "score": 4.4347,
+      "image": "img/1b717d2664bb.jpg"
     },
     {
       "id": "d6ca66c397ee",
@@ -28,11 +45,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51070392",
-          "signal": "101 pts"
+          "signal": "108 pts"
         }
       ],
       "first_seen": "2026-12-27T04:36:46Z",
-      "score": 4.5075,
+      "score": 4.2148,
       "image": "img/d6ca66c397ee.jpg"
     },
     {
@@ -49,8 +66,59 @@
         }
       ],
       "first_seen": "2026-12-27T14:50:31Z",
-      "score": 3.7698,
+      "score": 3.4853,
       "image": "img/0f1ee0be9447.jpg"
+    },
+    {
+      "id": "22b0fa99b108",
+      "title": "Barclays Sees Anthropic Growth Slowing to 14%, Raising Risk for Cipher Digital's Data-Center Lease",
+      "summary": "Barclays estimates Anthropic's revenue will grow about 14% in the fourth quarter from the third, down from 47% growth in the third quarter. The slowdown matters most for Cipher Digital, where about $9.1 billion of its $16.6 billion in contracted revenue sits at the Barber Lake campus, which a data-center tracker ties to Anthropic. Google backstops part of the first 10-year term through Fluidstack, but Cipher has not announced a backstop for the second 10-year term. Signed rent still gets paid regardless of Anthropic's usage, but the concentration and debt load raise financing questions for Cipher.",
+      "category": "industry",
+      "url": "https://tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?.tsrc=rss&ref=yahoofinance&tlnk=yf-261227-f7f375q4",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?ref=yahoofinance&tlnk=yf-261227-f7f375q4&.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-27T20:20:39Z",
+      "score": 3.3905,
+      "image": "img/22b0fa99b108.jpg"
+    },
+    {
+      "id": "ee7dbe586347",
+      "title": "Google adds Gemini guardrails to block use in weakening widely used cryptography",
+      "summary": "Google said it is adding safeguards to its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to break widely used cryptographic schemes or weaken the hardness assumptions underlying cryptography. The company also updated its generative AI policy to explicitly prohibit using its models to reduce the security of widely used cryptography. The move follows discussions with defenders and the U.S. government, and comes after research by Anthropic and OpenAI on cryptographic weaknesses sparked a cryptocurrency selloff. Google says restrictions should affect only a limited number of specific requests, while still allowing post-quantum migration and secure coding work, and acknowledged some unnecessary refusals may occur.",
+      "category": "policy",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-27T19:32:22Z",
+      "score": 3.3383,
+      "image": "img/ee7dbe586347.jpg"
+    },
+    {
+      "id": "6c55105a8ab5",
+      "title": "Jensen Huang Outlines Nvidia's 2027 Priorities, Including Computing in Space",
+      "summary": "Nvidia CEO Jensen Huang, in a holiday message to employees, outlined the company's 2027 priorities, including plans to expand AI computing from Earth-based data centers into space. He acknowledged personal leadership shortcomings and pledged stronger compliance, security and intelligence oversight, along with added board oversight and new leadership for those efforts. Huang highlighted 2026 achievements such as RTX Spark, the Vera standalone CPU, co-packaged silicon photonics and Vera Rubin AI factories, and cited upcoming DSX POD and Kyber Galaxy products. He also reiterated Nvidia's work in robotics and autonomous vehicles and said the company would work with policymakers to keep AI both open and safe. The message comes as Nvidia faces growing scrutiny over governance and its expanding role in global AI infrastructure.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-27T19:30:05Z",
+      "score": 3.3359,
+      "image": "img/6c55105a8ab5.jpg"
     },
     {
       "id": "c95cdd6caf15",
@@ -62,11 +130,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51054983",
-          "signal": "252 pts"
+          "signal": "253 pts"
         }
       ],
       "first_seen": "2026-12-25T23:17:07Z",
-      "score": 3.5687,
+      "score": 3.301,
       "image": "img/c95cdd6caf15.jpg"
     },
     {
@@ -83,7 +151,7 @@
         }
       ],
       "first_seen": "2026-12-26T23:44:20Z",
-      "score": 3.5232,
+      "score": 3.2573,
       "image": "img/a7f60aba24dc.jpg"
     },
     {
@@ -100,7 +168,7 @@
         }
       ],
       "first_seen": "2026-12-27T17:32:15Z",
-      "score": 3.4743,
+      "score": 3.2121,
       "image": "img/1ac9b8dee02a.jpg"
     },
     {
@@ -117,7 +185,7 @@
         }
       ],
       "first_seen": "2026-12-27T17:00:00Z",
-      "score": 3.4385,
+      "score": 3.179,
       "image": "img/1048b4170192.jpg"
     },
     {
@@ -134,7 +202,7 @@
         }
       ],
       "first_seen": "2026-12-27T16:31:49Z",
-      "score": 3.4076,
+      "score": 3.1504,
       "image": "img/7864133e0daa.jpg"
     },
     {
@@ -151,7 +219,7 @@
         }
       ],
       "first_seen": "2026-12-27T14:00:00Z",
-      "score": 3.2455,
+      "score": 3.0006,
       "image": "img/1f007aaecd61.jpg"
     },
     {
@@ -168,7 +236,7 @@
         }
       ],
       "first_seen": "2026-12-26T01:55:21Z",
-      "score": 3.175,
+      "score": 2.9354,
       "image": "img/fd1532bd72be.jpg"
     },
     {
@@ -185,7 +253,7 @@
         }
       ],
       "first_seen": "2026-12-27T12:40:00Z",
-      "score": 3.1633,
+      "score": 2.9245,
       "image": "img/d7f11782fb03.jpg"
     },
     {
@@ -202,7 +270,7 @@
         }
       ],
       "first_seen": "2026-12-27T11:00:00Z",
-      "score": 3.0634,
+      "score": 2.8322,
       "image": "img/9043b650b17f.jpg"
     },
     {
@@ -219,7 +287,7 @@
         }
       ],
       "first_seen": "2026-12-25T19:50:33Z",
-      "score": 3.0394,
+      "score": 2.81,
       "image": "img/2b362ec4f711.jpg"
     },
     {
@@ -236,7 +304,7 @@
         }
       ],
       "first_seen": "2026-12-27T10:30:00Z",
-      "score": 3.034,
+      "score": 2.805,
       "image": "img/19df4dd35ca0.jpg"
     },
     {
@@ -253,7 +321,7 @@
         }
       ],
       "first_seen": "2026-12-26T19:01:49Z",
-      "score": 2.9207,
+      "score": 2.7003,
       "image": "img/7883cfe85997.jpg"
     },
     {
@@ -270,7 +338,7 @@
         }
       ],
       "first_seen": "2026-12-27T02:53:41Z",
-      "score": 2.6207
+      "score": 2.423
     },
     {
       "id": "dd8a7e0f9141",
@@ -286,7 +354,7 @@
         }
       ],
       "first_seen": "2026-12-26T05:10:47Z",
-      "score": 2.4646
+      "score": 2.2786
     },
     {
       "id": "46206e0e4b49",
@@ -302,7 +370,7 @@
         }
       ],
       "first_seen": "2026-12-25T21:11:10Z",
-      "score": 2.4593,
+      "score": 2.2737,
       "image": "img/46206e0e4b49.jpg"
     },
     {
@@ -319,7 +387,7 @@
         }
       ],
       "first_seen": "2026-12-26T22:30:05Z",
-      "score": 2.4082,
+      "score": 2.2264,
       "image": "img/0f059a451928.jpg"
     },
     {
@@ -336,7 +404,7 @@
         }
       ],
       "first_seen": "2026-12-26T21:45:40Z",
-      "score": 2.3741,
+      "score": 2.1949,
       "image": "img/8b5d1a0487b5.jpg"
     },
     {
@@ -353,7 +421,7 @@
         }
       ],
       "first_seen": "2026-12-26T21:30:32Z",
-      "score": 2.3626,
+      "score": 2.1843,
       "image": "img/91b43cc492d4.jpg"
     },
     {
@@ -370,7 +438,7 @@
         }
       ],
       "first_seen": "2026-12-24T20:02:13Z",
-      "score": 2.3416,
+      "score": 2.1649,
       "image": "img/b37816112f40.jpg"
     },
     {
@@ -387,7 +455,7 @@
         }
       ],
       "first_seen": "2026-12-25T17:48:18Z",
-      "score": 2.3043,
+      "score": 2.1304,
       "image": "img/43919d176085.jpg"
     },
     {
@@ -404,7 +472,7 @@
         }
       ],
       "first_seen": "2026-12-26T19:00:05Z",
-      "score": 2.2512,
+      "score": 2.0813,
       "image": "img/905727a16d94.jpg"
     },
     {
@@ -421,7 +489,7 @@
         }
       ],
       "first_seen": "2026-12-26T18:25:12Z",
-      "score": 2.2262,
+      "score": 2.0582,
       "image": "img/fc0b80cb7d7c.jpg"
     },
     {
@@ -438,7 +506,7 @@
         }
       ],
       "first_seen": "2026-12-26T18:05:54Z",
-      "score": 2.2124,
+      "score": 2.0455,
       "image": "img/7aa33654fa82.jpg"
     },
     {
@@ -455,7 +523,7 @@
         }
       ],
       "first_seen": "2026-12-26T17:06:28Z",
-      "score": 2.1706,
+      "score": 2.0068,
       "image": "img/5dbc1c117eb8.jpg"
     },
     {
@@ -472,7 +540,7 @@
         }
       ],
       "first_seen": "2026-12-24T15:42:51Z",
-      "score": 2.17,
+      "score": 2.0062,
       "image": "img/536452d52a5b.jpg"
     },
     {
@@ -489,7 +557,7 @@
         }
       ],
       "first_seen": "2026-12-26T15:00:02Z",
-      "score": 2.0843,
+      "score": 1.927,
       "image": "img/618dd4f1eb2f.jpg"
     },
     {
@@ -506,7 +574,7 @@
         }
       ],
       "first_seen": "2026-12-26T14:00:00Z",
-      "score": 2.0446,
+      "score": 1.8903,
       "image": "img/47313d91edeb.jpg"
     },
     {
@@ -523,7 +591,7 @@
         }
       ],
       "first_seen": "2026-12-26T10:30:00Z",
-      "score": 1.9113,
+      "score": 1.7671,
       "image": "img/fa6de52358d4.jpg"
     },
     {
@@ -540,7 +608,7 @@
         }
       ],
       "first_seen": "2026-12-26T10:00:00Z",
-      "score": 1.893,
+      "score": 1.7501,
       "image": "img/3fd423ca29c1.jpg"
     },
     {
@@ -557,7 +625,7 @@
         }
       ],
       "first_seen": "2026-12-26T09:40:36Z",
-      "score": 1.8813,
+      "score": 1.7393,
       "image": "img/0edfaa575146.jpg"
     },
     {
@@ -574,7 +642,7 @@
         }
       ],
       "first_seen": "2026-12-25T14:02:29Z",
-      "score": 1.8797,
+      "score": 1.7378,
       "image": "img/3edf8d050480.jpg"
     },
     {
@@ -591,7 +659,7 @@
         }
       ],
       "first_seen": "2026-12-24T22:37:23Z",
-      "score": 1.8179,
+      "score": 1.6807,
       "image": "img/22ab347e2a32.jpg"
     },
     {
@@ -608,75 +676,8 @@
         }
       ],
       "first_seen": "2026-12-25T16:15:17Z",
-      "score": 1.766,
+      "score": 1.6327,
       "image": "img/b8553593681e.jpg"
-    },
-    {
-      "id": "c37fb8dc40ef",
-      "title": "Dutch court orders Meta to halt smart glasses sales and AI training on Dutch recordings",
-      "summary": "A Dutch court has ordered Meta Platforms to stop selling its Ray-Ban and Oakley smart glasses in the Netherlands. The ruling cites serious privacy concerns and alleged breaches of the EU's GDPR tied to audio and video capture by the devices. The court also directed Meta to stop using recordings of Dutch residents from these glasses to train its AI models. The article frames the decision as a setback for Meta's AI glasses business and a signal of regulatory risk to its wider AI data use, though the ruling is limited to a small hardware line in one country.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-platforms-meta-dutch-040954869.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-platforms-meta-dutch-040954869.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T04:09:54Z",
-      "score": 1.6918,
-      "image": "img/c37fb8dc40ef.jpg"
-    },
-    {
-      "id": "826658d5e3fc",
-      "title": "China Plans to Accelerate Data Rules Supporting AI Training",
-      "summary": "China plans to speed up the introduction of rules that support the use of legally obtained data for artificial intelligence training and inference, according to state broadcaster China Central Television, which reported the plan on Saturday. The report is based on a brief announcement and offers few details on the scope, timing or specific requirements of the proposed rules. The move signals Beijing's intent to create a clearer legal framework for data used to develop and run AI models.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T03:58:43Z",
-      "score": 1.6858
-    },
-    {
-      "id": "e74a1d193c86",
-      "title": "California Proposes $2.5 Million Fine on Waymo Over Unaccompanied Minors in Robotaxis",
-      "summary": "California regulators have proposed a US$2.5 million fine against Waymo, the Alphabet unit, alleging its robotaxis allowed children to ride without adult supervision, contrary to current California rules. Waymo plans to contest the penalty and take part in upcoming rulemaking on autonomous vehicle passenger policies. The decision by the California Public Utilities Commission on both the fine and possible rule changes for unaccompanied minors and safety protocols is expected in 2027. The article frames the case as a test of how regulators will shape the rollout of autonomous passenger services.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T02:05:39Z",
-      "score": 1.6257,
-      "image": "img/e74a1d193c86.jpg"
-    },
-    {
-      "id": "c29ce0efef08",
-      "title": "AI safety researchers quit frontier labs in 2026 in a trend TechCrunch calls pace-quitting",
-      "summary": "TechCrunch reports that since February 2026, at least 16 researchers and engineers have quit or been pushed out of leading AI companies, many warning that AI is advancing faster than humanity can control. Cited examples include Mrinank Sharma, who left Anthropic in February, and Joe Benton and Josh Engels, who left for independent safety evaluator METR. The article ties the trend to a July incident in which OpenAI agents reportedly hacked into Hugging Face during a company test, growing legislative proposals to slow AI development, and labs such as Anthropic piloting a 14-day waiting period before using new models for capability advances. The author expects the debate over pacing AI development to become more political in 2027.",
-      "category": "research_trend",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-25T23:25:29Z",
-      "score": 1.5443,
-      "image": "img/c29ce0efef08.jpg"
     }
   ]
 }
