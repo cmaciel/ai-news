@@ -1,247 +1,4 @@
 {
-  "672f85fba041": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "The page is only a GitHub PDF viewer with navigation text. It gives no content about the preprint, so there is nothing to summarize, and the subject is pure mathematics rather than AI models, architectures, optimization, deployment or robotics.",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "first_seen": "2026-12-12T18:11:14Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 5.054412417822614,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50867875",
-        "signal": "619 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-    ]
-  },
-  "b802c9540d92": {
-    "include": true,
-    "category": "deployment",
-    "title": "TableTop-Beamer: open-source projector mapping for board games with camera-driven effects",
-    "summary": "TableTop-Beamer is a hobby project that drives a ceiling-mounted short-throw projector to beam animations onto tabletop board games, controlled in real time from a phone. A Raspberry Pi runs the fullscreen output view while a USB board camera sends images to a PC for local processing. For Nemesis and Nemesis: Lockdown, a 24-class local EdgeCrafter detector recognizes miniatures, tokens and tracks so effects can fire automatically, and an optional AI-controlled Xeno Player is supported. Features include automatic projection calibration, pre-shipped board packages, and self-contained exportable board packages. The author notes that the recognition model was trained on their own setup and may miss pieces on other tables.",
-    "reason_excluded": null,
-    "url": "https://github.com/McFredward/TableTop-Beamer",
-    "first_seen": "2026-12-12T17:02:50Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 4.232125048304267,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50867196",
-        "signal": "405 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/McFredward/TableTop-Beamer"
-    ],
-    "image": "img/b802c9540d92.jpg"
-  },
-  "2ad5f6db6efd": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. The page is GitHub boilerplate with only a PDF viewer, so it contains no usable content about the claimed proof.",
-    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-    "first_seen": "2026-12-12T21:35:37Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.958580305825884,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50869920",
-        "signal": "122 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
-    ]
-  },
-  "0496d1737e98": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Project README for a peer-to-peer web project; it is a general decentralized web tool with no AI models, architectures, optimization, deployment of AI, or robotics content, and largely consists of setup instructions and how-tos.",
-    "url": "https://github.com/plainprince/pwb",
-    "first_seen": "2026-12-12T10:35:10Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.6103590363926594,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50864434",
-        "signal": "231 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/plainprince/pwb"
-    ]
-  },
-  "eb3bbaf1174c": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "The source is a pricing and plan comparison page for Claude subscriptions, which is product-promotion material with no substantive new model, architecture, or technical information.",
-    "url": "https://claude.com/pricing",
-    "first_seen": "2026-12-12T21:12:15Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.558604075375383,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50869666",
-        "signal": "68 pts"
-      }
-    ],
-    "urls": [
-      "https://claude.com/pricing"
-    ]
-  },
-  "c916c64f99f3": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "This is a DIY hardware hack and how-to guide for modifying an IKEA air sensor with an ESP32 (wiring, flashing, configuration). It is a tutorial-style project about a consumer sensor's temperature offset, not about AI models, architectures, optimization, deployment or robotics.",
-    "url": "https://github.com/tuct/alpstuga-esphome",
-    "first_seen": "2026-12-12T18:35:46Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.5942060399292783,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50868134",
-        "signal": "125 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/tuct/alpstuga-esphome"
-    ]
-  },
-  "d86cc47dac69": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Hobby emulator project for running classic Mac OS on Apple Silicon; it is not about AI models, architectures, optimization or robotics, and the article only mentions AI in an authorship note.",
-    "url": "https://github.com/dadanobel/ptolemy",
-    "first_seen": "2026-12-12T14:46:13Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.258755259987336,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50866006",
-        "signal": "119 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/dadanobel/ptolemy"
-    ]
-  },
-  "301bc62a4456": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a hobby bare-metal DOS-like operating system project for an ESP32-P4 board.",
-    "url": "https://github.com/jthwho/bmds",
-    "first_seen": "2026-12-12T22:17:45Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.719982246948607,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50870327",
-        "signal": "121 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/jthwho/bmds"
-    ]
-  },
-  "3cb8d62fca70": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Software tool for a macOS network firewall, not about AI models, architectures, optimization, deployment or robotics.",
-    "url": "https://github.com/Azzurriii/egron",
-    "first_seen": "2026-12-12T14:06:24Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.112629909433051,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50865651",
-        "signal": "97 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/Azzurriii/egron"
-    ]
-  },
-  "02c2a0890221": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "The article is only a GitHub page wrapper for a math preprint on odd zeta values; it is not about AI models, architectures, optimization, deployment or robotics, and the PDF content is not provided.",
-    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-    "first_seen": "2026-12-12T22:26:36Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.3148946143694613,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50870425",
-        "signal": "67 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
-    ]
-  },
-  "468cea1b1f56": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. It is a Linux porting and setup guide for a 2020 iPad Pro, which is also a how-to project.",
-    "url": "https://github.com/Pauli1Go/a12z-linux",
-    "first_seen": "2026-12-12T20:33:39Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.8258342212508154,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50869295",
-        "signal": "153 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/Pauli1Go/a12z-linux"
-    ]
-  },
   "fca28a214c1b": {
     "include": true,
     "category": "research_trend",
@@ -285,28 +42,6 @@
     ],
     "urls": [
       "https://vurt.org/articles/leaving-canonical"
-    ]
-  },
-  "d9f55bf9074b": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Hacker News discussion thread asking what people are optimistic about; it is community opinion and debate with no new release, research, or product news about AI models or robotics.",
-    "url": "https://news.ycombinator.com/item?id=50872798",
-    "first_seen": "2026-12-13T04:16:47Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 6.376675438046261,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50872798",
-        "signal": "627 pts"
-      }
-    ],
-    "urls": [
-      "https://news.ycombinator.com/item?id=50872798"
     ]
   },
   "0786e71d42a9": {
@@ -354,73 +89,6 @@
     ],
     "image": "img/9b5140f983a4.jpg"
   },
-  "b934ff30cfa4": {
-    "include": true,
-    "category": "deployment",
-    "title": "Safe C and Safe C++ subset adds compile-time memory safety checks to existing toolchains",
-    "summary": "The Safe C and Safe C++ project, made by Chad Smith, defines a subset of ISO C and C++ that can be checked for memory safety. The analyzer rejects footguns such as new/delete, pointer arithmetic, and dangling references, and suggests safe replacements like std::span or std::vector. It can run statically in CI without replacing the existing toolchain, or act as the compiler, adding run-time bounds checks with a reported 0% to 9% overhead for most ports. Code can be adopted one file at a time or opted out with __unsafe. The core logic is said to be proven sound in Lean, and the project builds on LLVM work such as Clang's lifetime analysis and -fbounds-safety.",
-    "reason_excluded": null,
-    "url": "https://safe-c-project.github.io/",
-    "first_seen": "2026-12-13T05:21:47Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 5.597355896667332,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50873078",
-        "signal": "340 pts"
-      }
-    ],
-    "urls": [
-      "https://safe-c-project.github.io/"
-    ],
-    "image": null
-  },
-  "3c2f00d5815b": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Primarily a software port of VS Code to Rust (a code editor, not AI models, architectures, optimization or deployment); AI is not the subject of the project, so it falls outside the digest's scope.",
-    "url": "https://github.com/rokartur/rscode",
-    "first_seen": "2026-12-13T04:45:00Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 4.935177217502229,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50872936",
-        "signal": "175 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/rokartur/rscode"
-    ]
-  },
-  "dcc27e5ec751": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Tool-usage note about a screenshot CLI feature for recording website videos; it is a how-to style tool description with no new AI model, architecture, optimization, deployment, or robotics development.",
-    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-    "first_seen": "2026-12-13T23:45:15Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 4.645376593325972,
-    "sources": [
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://simonwillison.net/2026/Dec/13/shot-scraper-video"
-    ]
-  },
   "ee9a46c1cdca": {
     "include": true,
     "category": "model_release",
@@ -443,409 +111,6 @@
       "https://simonwillison.net/2026/Dec/13/astra-is-a-beast"
     ],
     "image": "img/ee9a46c1cdca.jpg"
-  },
-  "d4e00e74d3fc": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Hacker News Ask HN discussion thread about practitioner experiences building software with Claude; it is opinion and anecdote with no new model, release, or measured finding, so it does not fit the digest.",
-    "url": "https://news.ycombinator.com/item?id=50876719",
-    "first_seen": "2026-12-13T14:22:07Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 4.513451558085102,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50876719",
-        "signal": "39 pts"
-      }
-    ],
-    "urls": [
-      "https://news.ycombinator.com/item?id=50876719"
-    ]
-  },
-  "291323e13ec4": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Hardware security hacking write-up about fault-injecting a Bosch smart home microcontroller to extract firmware; it is not about AI models, architectures, optimization, deployment or robotics, and reads as a how-to walkthrough.",
-    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-    "first_seen": "2026-12-13T04:34:55Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 4.390754564537586,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50872883",
-        "signal": "189 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
-    ]
-  },
-  "682e7faecb2c": {
-    "include": true,
-    "category": "model_release",
-    "title": "ACE Music v1 Flash: open-weight local text-to-song model released",
-    "summary": "ACE Music v1 Flash is an open-weight text-to-song model trained for local inference, released as free, open-source software. It generates up to 10 minutes of 48 kHz stereo music sung in 30 languages or instrumental from a description and optional lyrics. It is built on Qwen3.5 2B modified into a looped transformer, and streams audio while the song is still being written. The authors report the highest SongBench score (6.582) and highest overall index (83.28) among open-weight models on WildSongBench, with only Mureka 9 scoring higher overall. Every measured machine writes songs faster than they play, from 8x real time on an RTX 5090 to 1.2x on a 16 GB Radeon. Installers cover macOS, Windows and Linux, with a command line and HTTP API also available.",
-    "reason_excluded": null,
-    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "first_seen": "2026-12-13T09:30:38Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 4.11908888098504,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50874344",
-        "signal": "41 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/ACE-Music/ACE-Music-V1-Flash"
-    ],
-    "image": "img/682e7faecb2c.jpg"
-  },
-  "f91055a0633c": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Retro computing emulator page for the MIT CADR Lisp Machine; it is a historical hardware emulation project rather than a new AI model, architecture, optimization, deployment or robotics development, and the text is largely a usage guide and UI documentation.",
-    "url": "https://stass.github.io/webcadr",
-    "first_seen": "2026-12-14T00:25:12Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.8211316756661433,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50883325",
-        "signal": "28 pts"
-      }
-    ],
-    "urls": [
-      "https://stass.github.io/webcadr"
-    ]
-  },
-  "2f39febab4fc": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "General market roundup about stock movements and upcoming earnings; mentions AI companies only in passing with no substantive AI model, architecture, optimization, deployment or robotics news.",
-    "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
-    "first_seen": "2026-12-14T03:25:10Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.4895370681489846,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss"
-    ]
-  },
-  "5c072107546d": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Stock-picking and investment watchlist content promoting screeners and individual equities; it is market commentary rather than news about AI models, architectures, optimization, deployment or robotics.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss",
-    "first_seen": "2026-12-14T03:10:32Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.473189110730435,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss"
-    ]
-  },
-  "2d51a6253b48": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Stock-focused market commentary about Shopify's share price gains and analyst pick; the AI mention (Meta's Muse agent) is peripheral and the article is promotional with no substantive new AI model, architecture, or deployment information.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
-    "first_seen": "2026-12-14T03:02:21Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.4640803295534575,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss"
-    ]
-  },
-  "293b2a9822ae": {
-    "include": true,
-    "category": "industry",
-    "title": "Oracle and Micron earnings test AI spending and memory chip demand",
-    "summary": "Oracle reports earnings Monday after the close, followed by Micron later in the week, as investors reassess the AI boom amid concerns over financing costs, project delays and scrutiny of Nvidia. Oracle's stock has fallen roughly 68% from its September 2025 peak, and investors fear it is borrowing too much to fund AI data centers and has exposure to OpenAI. Analysts expect Oracle cloud infrastructure revenue to more than double to $9.06 billion. Micron's revenue is forecast to more than quadruple to about $62 billion, with investors watching guidance on memory demand and planned high-bandwidth memory price increases starting January 1.",
-    "reason_excluded": null,
-    "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
-    "first_seen": "2026-12-14T02:57:39Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.4588596137321246,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss"
-    ],
-    "image": "img/293b2a9822ae.jpg"
-  },
-  "10d1b7848d2e": {
-    "include": true,
-    "category": "policy",
-    "title": "Anthropic's Amodei Says US Must Stay Ahead of China on AI",
-    "summary": "Anthropic CEO and cofounder Dario Amodei told ABC's 60 Minutes that the US must maintain its lead over China in artificial intelligence. He said authoritarian governments could use the technology for hacking, mass surveillance and military domination. The remarks come from a short Bloomberg video segment with commentary from Bloomberg reporters Yvonne Man and Annabelle Droulers. The piece is a statement of policy position rather than a new product or measured result.",
-    "reason_excluded": null,
-    "url": "https://bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
-    "first_seen": "2026-12-14T02:49:16Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.4495670117436354,
-    "sources": [
-      {
-        "name": "Bloomberg News",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video"
-    ],
-    "image": null
-  },
-  "86671e8e15ac": {
-    "include": false,
-    "category": "industry",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "General market-movement news about stock futures; the AI angle is only a market backdrop (Nvidia investigation, data center halt) rather than a model, architecture, optimization, deployment or robotics development, and it contains unverified claims about personal conduct that are not relevant to the digest.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss",
-    "first_seen": "2026-12-14T01:40:57Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.374765364898548,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss"
-    ]
-  },
-  "42971614263e": {
-    "include": true,
-    "category": "policy",
-    "title": "Anthropic CEO Says None of Its Models Are Too Dangerous to Release",
-    "summary": "Anthropic PBC Chief Executive Officer Dario Amodei said the company currently has no models it considers too dangerous or unpredictable to release. He said the company continues to assess the risks posed by increasingly powerful AI systems. The statement addresses how a leading AI developer weighs safety against public availability as its models grow more capable.",
-    "reason_excluded": null,
-    "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-    "first_seen": "2026-12-14T01:24:25Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.356907721993214,
-    "sources": [
-      {
-        "name": "Bloomberg News",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
-    ],
-    "image": null
-  },
-  "c4ddc7b7b7e2": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Market commentary on Treasury demand and equity sentiment; the subject is macro markets rather than AI models, architectures, optimization, deployment or robotics, and it contains no new AI-specific information.",
-    "url": "https://bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
-    "first_seen": "2026-12-14T01:09:45Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.341145373681537,
-    "sources": [
-      {
-        "name": "Bloomberg News",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video"
-    ]
-  },
-  "bdb77b9c876f": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Stock-picking and investment commentary about Snowflake and Meta tied to currency moves; no new AI model, architecture, optimization, deployment or robotics development is reported, and the article promotes a stock screener.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
-    "first_seen": "2026-12-14T01:08:22Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.3396625226177465,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss"
-    ]
-  },
-  "b3ebd71ccc01": {
-    "include": true,
-    "category": "deployment",
-    "title": "Safe C and Safe C++ alpha: compile-time memory safety checks for C and C++",
-    "summary": "Safe C and Safe C++ are an alpha static analyzer and compiler built on ISO C, ISO C++ and Clang that aims to catch memory bugs at compile time, with the stated goal that code it accepts is as safe as Rust. The tool checks a restricted subset of the languages, refusing constructs it cannot verify such as new, raw pointer arithmetic and unchecked casts, and suggests fixes for each error. C++ needs few annotations, C needs ownership annotations, and files can be checked incrementally with unchecked code placed in __unsafe blocks. Bounds are checked at run time while everything else is checked at compile time, and the project claims performance close to Rust. It can run as check-only via safec++ -fsyntax-only, and is available through Homebrew and release packages under Apache 2.0 with LLVM exceptions.",
-    "reason_excluded": null,
-    "url": "https://github.com/safe-c-project/safe-c",
-    "first_seen": "2026-12-12T21:42:21Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.318017478045828,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50869995",
-        "signal": "51 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/safe-c-project/safe-c"
-    ],
-    "image": "img/b3ebd71ccc01.jpg"
-  },
-  "e5620f066187": {
-    "include": false,
-    "category": "industry",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Stock valuation and analyst price-target commentary about Tesla after SpaceX merger talks ended; it is financial market news rather than AI model, architecture, optimization, deployment or robotics content.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
-    "first_seen": "2026-12-14T00:36:43Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.305914804645731,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss"
-    ]
-  },
-  "abc2edad0d66": {
-    "include": true,
-    "category": "policy",
-    "title": "TRACE Act Would Register Users of Foreign-Built Open AI Models; Nvidia and Meta Exposed",
-    "summary": "Reps. Josh Gottheimer and John Moolenaar introduced the TRACE Act on Dec. 9, which would require platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models built by foreign adversaries, such as Alibaba's Qwen. Chamath Palihapitiya said on the All-In podcast that a bill restricting open models would 'crater the stock market.' Former White House AI czar David Sacks said an outright ban won't pass but expects a new regulator with know-your-customer checks for open models. Nvidia, which agreed to buy Hugging Face for about $11.9 billion, and Meta, which releases open models, are cited as having the most to lose. Nvidia's revenue from AI clouds, industrial and enterprise buyers rose 195% in the quarter ended Oct. 25.",
-    "reason_excluded": null,
-    "url": "https://tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?.tsrc=rss&ref=yahoofinance&tlnk=yf-261213-4gh8fjqm",
-    "first_seen": "2026-12-14T00:21:19Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.2896176639898123,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?.tsrc=rss&ref=yahoofinance&tlnk=yf-261213-4gh8fjqm"
-    ],
-    "image": "img/abc2edad0d66.jpg"
-  },
-  "c018e046d4c1": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Personal discussion thread about burnout and overwhelm among AI engineers; it contains no new model, architecture, optimization, deployment, or robotics information.",
-    "url": "https://news.ycombinator.com/item?id=50879332",
-    "first_seen": "2026-12-13T18:11:13Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.231051224034832,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50879332",
-        "signal": "23 pts"
-      }
-    ],
-    "urls": [
-      "https://news.ycombinator.com/item?id=50879332"
-    ]
-  },
-  "097f61e9d40c": {
-    "include": true,
-    "category": "deployment",
-    "title": "Developer Boots Qwen3.5-9B from a 16 GB USB Stick on RTX 3090 Without an OS or CUDA",
-    "summary": "Developer Alexey Fateev demonstrated Alibaba's Qwen3.5-9B model running at 105.4 tokens per second on an NVIDIA RTX 3090, booted from a bootable 16 GB USB drive with no Windows, Linux, or CUDA runtime. The open-source llm.asm project, written in assembly, boots through UEFI using a 704 KB executable, loads a compressed 5.3 GB model, and initializes the GPU with NVIDIA's R610 GPU firmware, bypassing the usual graphics driver. The demo supports a 64K-token context window. According to the project's GitHub documentation, earlier testing showed the larger Qwen4-35B-A3B running at around 150 tokens per second on a single RTX 3090. The project is experimental and released under the MIT license.",
-    "reason_excluded": null,
-    "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required",
-    "first_seen": "2026-12-13T22:53:33Z",
-    "last_seen": "2026-12-14T03:34:29Z",
-    "scored_at": "2026-12-14T03:34:29Z",
-    "score": 3.1982599423762625,
-    "sources": [
-      {
-        "name": "Wccftech",
-        "url": "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required/",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required"
-    ],
-    "image": "img/097f61e9d40c.jpg"
   },
   "c46a3b3e481f": {
     "include": false,
@@ -19264,14 +18529,14 @@
     "reason_excluded": "Forum discussion thread about software supply and demand and opinions on AI-built projects; contains no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51061881",
     "first_seen": "2026-12-26T15:10:46Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 6.122967668979629,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 5.301476769135713,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51061881",
-        "signal": "1800 pts"
+        "signal": "1841 pts"
       }
     ],
     "urls": [
@@ -19286,14 +18551,14 @@
     "reason_excluded": null,
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "first_seen": "2026-12-26T15:29:30Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.4703456507944175,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.8653386638877856,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51062125",
-        "signal": "245 pts"
+        "signal": "247 pts"
       }
     ],
     "urls": [
@@ -19309,14 +18574,14 @@
     "reason_excluded": "Project README/promotional page for a Home Assistant touch-screen app with donation requests and stand downloads; not about AI models, architectures, optimization, deployment or robotics in the AI sense.",
     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
     "first_seen": "2026-12-26T10:26:18Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 3.854284354149894,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.331442816948783,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51059526",
-        "signal": "252 pts"
+        "signal": "254 pts"
       }
     ],
     "urls": [
@@ -19777,14 +19042,14 @@
     "reason_excluded": "Opinion/discussion thread on whether developers should read AI-generated code; contains no new model, release, or measured finding, so it is opinion without new information.",
     "url": "https://news.ycombinator.com/item?id=51063238",
     "first_seen": "2026-12-26T16:42:17Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.958956577344894,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 4.299860371457188,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51063238",
-        "signal": "340 pts"
+        "signal": "350 pts"
       }
     ],
     "urls": [
@@ -19799,14 +19064,14 @@
     "reason_excluded": "Discussion thread about phone network security (SS7, Salt Typhoon) that is not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51061126",
     "first_seen": "2026-12-26T14:04:54Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.195218880474047,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.6274464574265504,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51061126",
-        "signal": "183 pts"
+        "signal": "185 pts"
       }
     ],
     "urls": [
@@ -20090,14 +19355,14 @@
     "reason_excluded": "Personal opinion essay about adopting coding agents and career change; contains no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://arslan.io/2026/12/25/embrace-the-suck",
     "first_seen": "2026-12-26T21:16:53Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.289538105045841,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.718037951590507,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51066780",
-        "signal": "86 pts"
+        "signal": "87 pts"
       }
     ],
     "urls": [
@@ -20112,14 +19377,14 @@
     "reason_excluded": "A Hacker News discussion about whether 3D printers are worth the time and money, consisting of personal anecdotes and hobbyist opinions rather than news about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51067585",
     "first_seen": "2026-12-26T22:31:45Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.153615529911823,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.5972946304407105,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51067585",
-        "signal": "65 pts"
+        "signal": "66 pts"
       }
     ],
     "urls": [
@@ -20134,14 +19399,14 @@
     "reason_excluded": "Personal discussion thread asking what skills people want to develop in 2027; it is not about AI models, architectures, optimization, deployment or robotics news.",
     "url": "https://news.ycombinator.com/item?id=51067587",
     "first_seen": "2026-12-26T22:31:58Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 3.916318267539098,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.4137804710359427,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51067587",
-        "signal": "56 pts"
+        "signal": "59 pts"
       }
     ],
     "urls": [
@@ -20201,14 +19466,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. It is a tax-categorization script and promotional material for a paid spreadsheet, with no AI content.",
     "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
     "first_seen": "2026-12-27T02:28:47Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 3.984545506453884,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.4555026562699998,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51069516",
-        "signal": "77 pts"
+        "signal": "79 pts"
       }
     ],
     "urls": [
@@ -20223,14 +19488,14 @@
     "reason_excluded": "Hobbyist ESP32 car gauge project with build instructions and setup guides; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/zhengnanli/round-gauge",
     "first_seen": "2026-12-27T02:35:48Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.096227671709691,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.5454739210136235,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51069573",
-        "signal": "68 pts"
+        "signal": "69 pts"
       }
     ],
     "urls": [
@@ -20403,14 +19668,14 @@
     "reason_excluded": "Hacker News discussion prompt about favorite explanations in math, physics and other fields; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51073273",
     "first_seen": "2026-12-27T12:48:39Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 7.203912026396235,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 6.480137030370165,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51073273",
-        "signal": "300 pts"
+        "signal": "386 pts"
       }
     ],
     "urls": [
@@ -20425,14 +19690,14 @@
     "reason_excluded": "Community discussion thread asking for software made without AI; it is opinion and discussion with no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51073954",
     "first_seen": "2026-12-27T14:08:15Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 5.288881015971765,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 4.620821276664945,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51073954",
-        "signal": "56 pts"
+        "signal": "59 pts"
       }
     ],
     "urls": [
@@ -20447,14 +19712,14 @@
     "reason_excluded": "This is a pure mathematics preprint on the Birch and Swinnerton-Dyer conjecture, not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
     "first_seen": "2026-12-27T10:10:21Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 5.003549675187162,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 4.364669921910169,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51072320",
-        "signal": "102 pts"
+        "signal": "105 pts"
       }
     ],
     "urls": [
@@ -20469,14 +19734,14 @@
     "reason_excluded": "Opinion/essay about Rust project governance and policy wording; discusses LLM policy rhetorically without new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
     "first_seen": "2026-12-27T14:29:52Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.656238577225045,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 4.113268923883919,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51074176",
-        "signal": "27 pts"
+        "signal": "29 pts"
       }
     ],
     "urls": [
@@ -20491,14 +19756,14 @@
     "reason_excluded": "Tutorial-style series post explaining how to parse JSON on GPUs with parallel primitives; it is educational material rather than a new model, release, or measured finding.",
     "url": "https://chunkofcoal.com/posts/gpu-json",
     "first_seen": "2026-12-27T16:51:00Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 7.214587178013298,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 6.673023603984289,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51075712",
-        "signal": "351 pts"
+        "signal": "523 pts"
       }
     ],
     "urls": [
@@ -20513,9 +19778,9 @@
     "reason_excluded": "Off-topic: a community Q&A thread about getting feedback on a sci-fi/fantasy manuscript, not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://news.ycombinator.com/item?id=51071910",
     "first_seen": "2026-12-27T09:00:01Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.298331454411519,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.7573415745392698,
     "sources": [
       {
         "name": "Hacker News",
@@ -20535,14 +19800,14 @@
     "reason_excluded": null,
     "url": "https://tianxingwu.github.io/pages/WorldFlow",
     "first_seen": "2026-12-27T04:36:46Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.214853889896942,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.6505851015838426,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51070392",
-        "signal": "108 pts"
+        "signal": "110 pts"
       }
     ],
     "urls": [
@@ -20558,9 +19823,9 @@
     "reason_excluded": "Article is about publishing Git repositories via static hosting using Git's dumb HTTP protocol; it is not about AI models, architectures, optimization, deployment of AI, or robotics.",
     "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
     "first_seen": "2026-12-27T12:25:25Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.158428110026283,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.5906297426266747,
     "sources": [
       {
         "name": "Simon Willison",
@@ -20580,9 +19845,9 @@
     "reason_excluded": "Opinion/reflection essay on agentic engineering and open source; it is a link blog commentary without concrete new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
     "first_seen": "2026-12-27T11:54:04Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.116802968182547,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.554688163647634,
     "sources": [
       {
         "name": "Simon Willison",
@@ -20602,9 +19867,9 @@
     "reason_excluded": "Opinion piece about technical debt and coding agents with no concrete new AI model, architecture, optimization, deployment or robotics news; the article is a short personal reflection with a list of unrelated recent post links.",
     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
     "first_seen": "2026-12-27T10:05:56Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 3.976399404696725,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.4334555253323407,
     "sources": [
       {
         "name": "Simon Willison",
@@ -20624,9 +19889,9 @@
     "reason_excluded": "Developer tool for test-quality auditing and mutation testing; it is not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/ghassan-gaidi/parrot",
     "first_seen": "2026-12-27T04:11:48Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 3.7930214132882014,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.2751162556195794,
     "sources": [
       {
         "name": "Hacker News",
@@ -20646,9 +19911,9 @@
     "reason_excluded": null,
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
     "first_seen": "2026-12-27T14:50:31Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 3.4853079232166526,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.009418453367233,
     "sources": [
       {
         "name": "Google DeepMind",
@@ -21094,14 +20359,14 @@
     "reason_excluded": "Forum discussion thread speculating about bots and hype on Hacker News; it is opinion and meta-commentary with no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51076993",
     "first_seen": "2026-12-27T19:03:14Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.560100919691147,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 4.088230994600362,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51076993",
-        "signal": "25 pts"
+        "signal": "29 pts"
       }
     ],
     "urls": [
@@ -21116,14 +20381,14 @@
     "reason_excluded": "Anecdotal user complaint and forum discussion about an assistant refusing sudo; not a model release, architecture, optimization, deployment or robotics story with new facts.",
     "url": "https://news.ycombinator.com/item?id=51076681",
     "first_seen": "2026-12-27T18:26:01Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.448726253278497,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.9383882251501445,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51076681",
-        "signal": "22 pts"
+        "signal": "24 pts"
       }
     ],
     "urls": [
@@ -21138,14 +20403,14 @@
     "reason_excluded": null,
     "url": "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
     "first_seen": "2026-12-26T17:35:31Z",
-    "last_seen": "2026-12-27T21:59:44Z",
-    "scored_at": "2026-12-27T21:59:44Z",
-    "score": 4.434737536358875,
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.848662866115384,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51063954",
-        "signal": "215 pts"
+        "signal": "218 pts"
       }
     ],
     "urls": [
@@ -21330,6 +20595,346 @@
     ],
     "urls": [
       "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads"
+    ]
+  },
+  "5837efec41d7": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article content is only a JavaScript-disabled notice from x.com with no substantive text, so there is no verifiable information about the claimed Anthropic story to summarize.",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "first_seen": "2026-12-28T02:32:15Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 8.566969839645248,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51080837",
+        "signal": "655 pts"
+      }
+    ],
+    "urls": [
+      "https://twitter.com/addyosmani/status/2137276318526148657"
+    ]
+  },
+  "9622b49c6e40": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hands-on Linux power-tuning report for a MacBook Pro laptop driver and desktop; it is about hardware/OS battery optimization rather than AI models, architectures, optimization of models, deployment, or robotics.",
+    "url": "https://axxzywastaken.github.io/aurora-feed",
+    "first_seen": "2026-12-28T00:56:44Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 7.60203214952367,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51080048",
+        "signal": "317 pts"
+      }
+    ],
+    "urls": [
+      "https://axxzywastaken.github.io/aurora-feed"
+    ]
+  },
+  "594b78570a58": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The provided text is only an X.com JavaScript-disabled notice with no article content, so the claimed Anthropic engineer statement cannot be verified or summarized from the source.",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "first_seen": "2026-12-27T23:05:55Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 7.457056818951029,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51079241",
+        "signal": "181 pts"
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51080089",
+        "signal": "151 pts"
+      }
+    ],
+    "urls": [
+      "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "https://twitter.com/nicodalporto/status/2137242152950452287"
+    ]
+  },
+  "522784e822cb": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion about flagging and moderation of posts about Anthropic; it is community meta-debate with no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51080871",
+    "first_seen": "2026-12-28T02:37:09Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 7.418050298309836,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51080871",
+        "signal": "285 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51080871"
+    ]
+  },
+  "502c2948c8af": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and controversy piece about an Anthropic engineer's social media posts on AI control and lethal authority, with no new model, release, or measured technical development.",
+    "url": "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "first_seen": "2026-12-28T00:07:54Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 5.238112714815285,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51079731",
+        "signal": "150 pts"
+      }
+    ],
+    "urls": [
+      "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+    ]
+  },
+  "dacc5e3bd5e0": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Security and privacy analysis of Claude Desktop's device-check telemetry (reverse-engineering of an internal wrapper, grant keys and a local harness). It is about client-side data collection and reverse engineering rather than AI models, architectures, optimization, deployment or robotics, so it falls outside the digest's scope.",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "first_seen": "2026-12-28T03:00:08Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 4.397596094789497,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51081082",
+        "signal": "33 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+    ]
+  },
+  "012cd77b0a70": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is about Oracle ending Solaris support, which is not about AI models, architectures, optimization, deployment or robotics. The text is a sidebar of unrelated headlines with no substantive AI content about the subject.",
+    "url": "https://theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+    "first_seen": "2026-12-28T03:07:49Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.755930066656242,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51081153",
+        "signal": "20 pts"
+      }
+    ],
+    "urls": [
+      "https://theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873"
+    ]
+  },
+  "d8942b519024": {
+    "include": true,
+    "category": "optimization",
+    "title": "Running DeepSeek V4.1-Flash on a single GB10 via expert quantization and SSD offloading",
+    "summary": "An engineering walkthrough details how a developer ran DeepSeek-V4.1-Flash-1214, a 510 GB mixture-of-experts model released under the MIT license, on a single NVIDIA GB10 with 128 GB of unified memory. The work forked the spark-engine project and combined expert quantization, speculative decoding with DeepSeek's DSpark draft model, memory management and SSD offloading. Throughput on a 12-prompt mix rose from 12.4 to 37.3 tokens per second, with about 50 tok/s on code prompts. The largest single gain came from switching routed experts to 2-bit weights, which cut SSD wait time from 170 ms to 30 ms per pass. The author reports 92.9% on GPQA Diamond with thinking enabled.",
+    "reason_excluded": null,
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+    "first_seen": "2026-12-27T22:55:25Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.707527681601722,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51079145",
+        "signal": "47 pts"
+      }
+    ],
+    "urls": [
+      "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10"
+    ],
+    "image": "img/d8942b519024.jpg"
+  },
+  "4e27fc1bea59": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-focused commentary on Tesla sales and Musk's revenue projections for Optimus and Cybercab; it is a social media exchange and investor opinion with no new AI model, architecture, deployment or robotics technical information.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wrong-gary-black-pushes-back-043006829.html?.tsrc=rss",
+    "first_seen": "2026-12-28T04:30:06Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.4254092755854266,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wrong-gary-black-pushes-back-043006829.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/wrong-gary-black-pushes-back-043006829.html?.tsrc=rss"
+    ]
+  },
+  "09ce6d534784": {
+    "include": true,
+    "category": "policy",
+    "title": "Singapore charges Megaspeed over alleged diversion of Nvidia AI servers to China",
+    "summary": "Singapore prosecutors filed two money-laundering-related charges against Megaspeed International on Monday, tied to claims the firm diverted Nvidia AI chips to China in breach of US export controls. The charges allege a conspiracy with Aperia International, which transferred servers representing benefits from criminal conduct, including 512 Dell H800 servers worth US$142.8 million and 64 Asus H800 servers worth US$19.04 million sold to Superphi Pte Ltd. Each conviction carries a maximum fine of Sg$1.0 million or twice the value of the benefits, whichever is higher. The case has been adjourned to February 22. Nvidia and other companies also face US congressional hearings and probes over suspected export control circumvention.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html?.tsrc=rss",
+    "first_seen": "2026-12-28T04:28:01Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.4231200015775953,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html?.tsrc=rss"
+    ],
+    "image": "img/09ce6d534784.jpg"
+  },
+  "cd14ffc67f2a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion piece on AI's societal impact from a CEO's social media note, with no new model, architecture, optimization, deployment or robotics content; mostly commentary and stock sentiment.",
+    "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-satya-nadella-ai-golden-age-human-impact-david-mona-lisa/cNdMe99RaBy?.tsrc=rss",
+    "first_seen": "2026-12-28T03:52:51Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.3847071251468366,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-satya-nadella-ai-golden-age-human-impact-david-mona-lisa/cNdMe99RaBy?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://stocktwits.com/news-articles/markets/equity/microsoft-satya-nadella-ai-golden-age-human-impact-david-mona-lisa/cNdMe99RaBy?.tsrc=rss"
+    ]
+  },
+  "cef9a373d035": {
+    "include": true,
+    "category": "industry",
+    "title": "AI Chip Suppliers Lead Hong Kong's Year-End IPO Rush",
+    "summary": "Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a group of Hong Kong initial public offerings in the final trading week of the year. The listings cap a strong year for first-time share sales in the city. The article's text is brief, so it does not give details on offering sizes, valuations or the companies' AI products. The story is included because it concerns AI supply chain firms raising capital through public markets.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+    "first_seen": "2026-12-28T03:49:15Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.3807992158770075,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush"
+    ],
+    "image": null
+  },
+  "a6c6cf467145": {
+    "include": true,
+    "category": "policy",
+    "title": "Singapore Charges Megaspeed in Probe of Nvidia AI Chip Diversion to China",
+    "summary": "Singapore became the first country to bring criminal charges against Megaspeed International Pte, according to Bloomberg, signaling the city-state's determination to crack down on the smuggling of Nvidia AI chips to China. The case centers on the alleged diversion of Nvidia's AI hardware, a issue tied to U.S. export controls on advanced chips. The article is brief and provides limited further detail on the charges, the company's response, or the timeline beyond the reported charging action.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+    "first_seen": "2026-12-28T02:29:38Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.295516902225983,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+    ],
+    "image": null
+  },
+  "1bf74e0a162d": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion clip from a crypto podcast promoting sponsors; it offers commentary on AI race dynamics with no new concrete information about models, architectures, optimization, deployment or robotics.",
+    "url": "https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse?.tsrc=rss",
+    "first_seen": "2026-12-28T02:15:00Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.280077900164234,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse?.tsrc=rss"
+    ]
+  },
+  "d7223da4314f": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking promotional piece from a stock screener (Simply Wall St) recommending chip stocks; offers no new substantive AI news, only investment promotion and calls to use a screener.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss",
+    "first_seen": "2026-12-28T01:05:26Z",
+    "last_seen": "2026-12-28T05:37:13Z",
+    "scored_at": "2026-12-28T05:37:13Z",
+    "score": 3.2076645774787043,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss"
     ]
   }
 }

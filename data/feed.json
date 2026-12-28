@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:59:44Z",
+  "generated_at": "2026-12-28T05:37:13Z",
   "items": [
     {
       "id": "2dd5cb59a388",
@@ -11,11 +11,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51062125",
-          "signal": "245 pts"
+          "signal": "247 pts"
         }
       ],
       "first_seen": "2026-12-26T15:29:30Z",
-      "score": 4.4703,
+      "score": 3.8653,
       "image": "img/2dd5cb59a388.jpg"
     },
     {
@@ -28,12 +28,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51063954",
-          "signal": "215 pts"
+          "signal": "218 pts"
         }
       ],
       "first_seen": "2026-12-26T17:35:31Z",
-      "score": 4.4347,
+      "score": 3.8486,
       "image": "img/1b717d2664bb.jpg"
+    },
+    {
+      "id": "d8942b519024",
+      "title": "Running DeepSeek V4.1-Flash on a single GB10 via expert quantization and SSD offloading",
+      "summary": "An engineering walkthrough details how a developer ran DeepSeek-V4.1-Flash-1214, a 510 GB mixture-of-experts model released under the MIT license, on a single NVIDIA GB10 with 128 GB of unified memory. The work forked the spark-engine project and combined expert quantization, speculative decoding with DeepSeek's DSpark draft model, memory management and SSD offloading. Throughput on a 12-prompt mix rose from 12.4 to 37.3 tokens per second, with about 50 tok/s on code prompts. The largest single gain came from switching routed experts to 2-bit weights, which cut SSD wait time from 170 ms to 30 ms per pass. The author reports 92.9% on GPQA Diamond with thinking enabled.",
+      "category": "optimization",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51079145",
+          "signal": "47 pts"
+        }
+      ],
+      "first_seen": "2026-12-27T22:55:25Z",
+      "score": 3.7075,
+      "image": "img/d8942b519024.jpg"
     },
     {
       "id": "d6ca66c397ee",
@@ -45,12 +62,61 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51070392",
-          "signal": "108 pts"
+          "signal": "110 pts"
         }
       ],
       "first_seen": "2026-12-27T04:36:46Z",
-      "score": 4.2148,
+      "score": 3.6506,
       "image": "img/d6ca66c397ee.jpg"
+    },
+    {
+      "id": "09ce6d534784",
+      "title": "Singapore charges Megaspeed over alleged diversion of Nvidia AI servers to China",
+      "summary": "Singapore prosecutors filed two money-laundering-related charges against Megaspeed International on Monday, tied to claims the firm diverted Nvidia AI chips to China in breach of US export controls. The charges allege a conspiracy with Aperia International, which transferred servers representing benefits from criminal conduct, including 512 Dell H800 servers worth US$142.8 million and 64 Asus H800 servers worth US$19.04 million sold to Superphi Pte Ltd. Each conviction carries a maximum fine of Sg$1.0 million or twice the value of the benefits, whichever is higher. The case has been adjourned to February 22. Nvidia and other companies also face US congressional hearings and probes over suspected export control circumvention.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T04:28:01Z",
+      "score": 3.4231,
+      "image": "img/09ce6d534784.jpg"
+    },
+    {
+      "id": "cef9a373d035",
+      "title": "AI Chip Suppliers Lead Hong Kong's Year-End IPO Rush",
+      "summary": "Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a group of Hong Kong initial public offerings in the final trading week of the year. The listings cap a strong year for first-time share sales in the city. The article's text is brief, so it does not give details on offering sizes, valuations or the companies' AI products. The story is included because it concerns AI supply chain firms raising capital through public markets.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T03:49:15Z",
+      "score": 3.3808
+    },
+    {
+      "id": "a6c6cf467145",
+      "title": "Singapore Charges Megaspeed in Probe of Nvidia AI Chip Diversion to China",
+      "summary": "Singapore became the first country to bring criminal charges against Megaspeed International Pte, according to Bloomberg, signaling the city-state's determination to crack down on the smuggling of Nvidia AI chips to China. The case centers on the alleged diversion of Nvidia's AI hardware, a issue tied to U.S. export controls on advanced chips. The article is brief and provides limited further detail on the charges, the company's response, or the timeline beyond the reported charging action.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T02:29:38Z",
+      "score": 3.2955
     },
     {
       "id": "0f1ee0be9447",
@@ -66,7 +132,7 @@
         }
       ],
       "first_seen": "2026-12-27T14:50:31Z",
-      "score": 3.4853,
+      "score": 3.0094,
       "image": "img/0f1ee0be9447.jpg"
     },
     {
@@ -83,7 +149,7 @@
         }
       ],
       "first_seen": "2026-12-27T20:20:39Z",
-      "score": 3.3905,
+      "score": 2.9275,
       "image": "img/22b0fa99b108.jpg"
     },
     {
@@ -100,7 +166,7 @@
         }
       ],
       "first_seen": "2026-12-27T19:32:22Z",
-      "score": 3.3383,
+      "score": 2.8825,
       "image": "img/ee7dbe586347.jpg"
     },
     {
@@ -117,7 +183,7 @@
         }
       ],
       "first_seen": "2026-12-27T19:30:05Z",
-      "score": 3.3359,
+      "score": 2.8804,
       "image": "img/6c55105a8ab5.jpg"
     },
     {
@@ -134,7 +200,7 @@
         }
       ],
       "first_seen": "2026-12-25T23:17:07Z",
-      "score": 3.301,
+      "score": 2.8503,
       "image": "img/c95cdd6caf15.jpg"
     },
     {
@@ -151,7 +217,7 @@
         }
       ],
       "first_seen": "2026-12-26T23:44:20Z",
-      "score": 3.2573,
+      "score": 2.8126,
       "image": "img/a7f60aba24dc.jpg"
     },
     {
@@ -168,7 +234,7 @@
         }
       ],
       "first_seen": "2026-12-27T17:32:15Z",
-      "score": 3.2121,
+      "score": 2.7735,
       "image": "img/1ac9b8dee02a.jpg"
     },
     {
@@ -185,7 +251,7 @@
         }
       ],
       "first_seen": "2026-12-27T17:00:00Z",
-      "score": 3.179,
+      "score": 2.745,
       "image": "img/1048b4170192.jpg"
     },
     {
@@ -202,7 +268,7 @@
         }
       ],
       "first_seen": "2026-12-27T16:31:49Z",
-      "score": 3.1504,
+      "score": 2.7202,
       "image": "img/7864133e0daa.jpg"
     },
     {
@@ -219,7 +285,7 @@
         }
       ],
       "first_seen": "2026-12-27T14:00:00Z",
-      "score": 3.0006,
+      "score": 2.5909,
       "image": "img/1f007aaecd61.jpg"
     },
     {
@@ -236,7 +302,7 @@
         }
       ],
       "first_seen": "2026-12-26T01:55:21Z",
-      "score": 2.9354,
+      "score": 2.5346,
       "image": "img/fd1532bd72be.jpg"
     },
     {
@@ -253,7 +319,7 @@
         }
       ],
       "first_seen": "2026-12-27T12:40:00Z",
-      "score": 2.9245,
+      "score": 2.5252,
       "image": "img/d7f11782fb03.jpg"
     },
     {
@@ -270,7 +336,7 @@
         }
       ],
       "first_seen": "2026-12-27T11:00:00Z",
-      "score": 2.8322,
+      "score": 2.4455,
       "image": "img/9043b650b17f.jpg"
     },
     {
@@ -287,7 +353,7 @@
         }
       ],
       "first_seen": "2026-12-25T19:50:33Z",
-      "score": 2.81,
+      "score": 2.4263,
       "image": "img/2b362ec4f711.jpg"
     },
     {
@@ -304,7 +370,7 @@
         }
       ],
       "first_seen": "2026-12-27T10:30:00Z",
-      "score": 2.805,
+      "score": 2.422,
       "image": "img/19df4dd35ca0.jpg"
     },
     {
@@ -321,7 +387,7 @@
         }
       ],
       "first_seen": "2026-12-26T19:01:49Z",
-      "score": 2.7003,
+      "score": 2.3316,
       "image": "img/7883cfe85997.jpg"
     },
     {
@@ -338,7 +404,7 @@
         }
       ],
       "first_seen": "2026-12-27T02:53:41Z",
-      "score": 2.423
+      "score": 2.0921
     },
     {
       "id": "dd8a7e0f9141",
@@ -354,7 +420,7 @@
         }
       ],
       "first_seen": "2026-12-26T05:10:47Z",
-      "score": 2.2786
+      "score": 1.9675
     },
     {
       "id": "46206e0e4b49",
@@ -370,7 +436,7 @@
         }
       ],
       "first_seen": "2026-12-25T21:11:10Z",
-      "score": 2.2737,
+      "score": 1.9632,
       "image": "img/46206e0e4b49.jpg"
     },
     {
@@ -387,7 +453,7 @@
         }
       ],
       "first_seen": "2026-12-26T22:30:05Z",
-      "score": 2.2264,
+      "score": 1.9224,
       "image": "img/0f059a451928.jpg"
     },
     {
@@ -404,7 +470,7 @@
         }
       ],
       "first_seen": "2026-12-26T21:45:40Z",
-      "score": 2.1949,
+      "score": 1.8952,
       "image": "img/8b5d1a0487b5.jpg"
     },
     {
@@ -421,7 +487,7 @@
         }
       ],
       "first_seen": "2026-12-26T21:30:32Z",
-      "score": 2.1843,
+      "score": 1.886,
       "image": "img/91b43cc492d4.jpg"
     },
     {
@@ -438,7 +504,7 @@
         }
       ],
       "first_seen": "2026-12-24T20:02:13Z",
-      "score": 2.1649,
+      "score": 1.8693,
       "image": "img/b37816112f40.jpg"
     },
     {
@@ -455,7 +521,7 @@
         }
       ],
       "first_seen": "2026-12-25T17:48:18Z",
-      "score": 2.1304,
+      "score": 1.8395,
       "image": "img/43919d176085.jpg"
     },
     {
@@ -472,7 +538,7 @@
         }
       ],
       "first_seen": "2026-12-26T19:00:05Z",
-      "score": 2.0813,
+      "score": 1.7971,
       "image": "img/905727a16d94.jpg"
     },
     {
@@ -489,7 +555,7 @@
         }
       ],
       "first_seen": "2026-12-26T18:25:12Z",
-      "score": 2.0582,
+      "score": 1.7771,
       "image": "img/fc0b80cb7d7c.jpg"
     },
     {
@@ -506,7 +572,7 @@
         }
       ],
       "first_seen": "2026-12-26T18:05:54Z",
-      "score": 2.0455,
+      "score": 1.7662,
       "image": "img/7aa33654fa82.jpg"
     },
     {
@@ -523,25 +589,8 @@
         }
       ],
       "first_seen": "2026-12-26T17:06:28Z",
-      "score": 2.0068,
+      "score": 1.7328,
       "image": "img/5dbc1c117eb8.jpg"
-    },
-    {
-      "id": "536452d52a5b",
-      "title": "Arm Hackintosh runs macOS with Metal drivers for AMD GPUs on Ampere and Raspberry Pi",
-      "summary": "Jeff Geerling published a project running macOS natively on a Thelio Astra workstation with a 128-core Ampere Altra Max Arm CPU, and on a Raspberry Pi 5. He built Windfall, a native Arm Metal driver for AMD GPUs, working with the Pectin and Project Malum maintainers. An AMD RX 580 on the Pi beat the base M4 Mac mini in token generation on Llama 3.2 3B, and an RX 6700 XT beat an M4 Pro in Metal compute. Support covers some RDNA3 cards, while RDNA4 testing is planned. Caveats include no Apple support, SIP disabled, and sluggish app launches compared with Apple Silicon. The article also reports 126 CPU cores used with a kernel hack to exceed Apple's 64-core limit, and 1.6 TFLOPS FP64 on HPL.",
-      "category": "deployment",
-      "url": "https://jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51039008",
-          "signal": "548 pts"
-        }
-      ],
-      "first_seen": "2026-12-24T15:42:51Z",
-      "score": 2.0062,
-      "image": "img/536452d52a5b.jpg"
     },
     {
       "id": "618dd4f1eb2f",
@@ -557,7 +606,7 @@
         }
       ],
       "first_seen": "2026-12-26T15:00:02Z",
-      "score": 1.927,
+      "score": 1.6639,
       "image": "img/618dd4f1eb2f.jpg"
     },
     {
@@ -574,7 +623,7 @@
         }
       ],
       "first_seen": "2026-12-26T14:00:00Z",
-      "score": 1.8903,
+      "score": 1.6322,
       "image": "img/47313d91edeb.jpg"
     },
     {
@@ -591,7 +640,7 @@
         }
       ],
       "first_seen": "2026-12-26T10:30:00Z",
-      "score": 1.7671,
+      "score": 1.5258,
       "image": "img/fa6de52358d4.jpg"
     },
     {
@@ -608,7 +657,7 @@
         }
       ],
       "first_seen": "2026-12-26T10:00:00Z",
-      "score": 1.7501,
+      "score": 1.5112,
       "image": "img/3fd423ca29c1.jpg"
     },
     {
@@ -625,59 +674,8 @@
         }
       ],
       "first_seen": "2026-12-26T09:40:36Z",
-      "score": 1.7393,
+      "score": 1.5018,
       "image": "img/0edfaa575146.jpg"
-    },
-    {
-      "id": "3edf8d050480",
-      "title": "Swift Native: write SwiftUI-style Swift for native iOS and Android apps with hot reload",
-      "summary": "Swift Native is a proof-of-concept framework that lets developers write SwiftUI-style Swift code that renders as real native views on both iOS and Android from one codebase. Views, @State and NavigationStack map to each phone's own tab bars, sheets, switches and menus, and saving a file updates both phones in about 2 seconds on iOS builds or 8 to 10 seconds in Expo Go and on Android while keeping state. Tests run on the Mac without a simulator. Developers can embed real SwiftUI or Compose views through NativeView when needed. It builds on Expo and React Native's Fabric renderer, with hot reload running the Swift as WebAssembly, and it requires Xcode 27 and Swift 6.4. The project is not yet on npm.",
-      "category": "deployment",
-      "url": "https://github.com/cl3m/swift-native",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51049676",
-          "signal": "43 pts"
-        }
-      ],
-      "first_seen": "2026-12-25T14:02:29Z",
-      "score": 1.7378,
-      "image": "img/3edf8d050480.jpg"
-    },
-    {
-      "id": "22ab347e2a32",
-      "title": "Ombrine: a desktop web browser with its own engines, written from scratch in Go",
-      "summary": "Ombrine is a new desktop web browser whose HTML, CSS, JavaScript, SVG, font, image, PDF, media, WebRTC and WebAssembly engines are all written in Go, rather than built on Blink, WebKit, Gecko or Ladybird. It parses web content with memory-safe Go code, uses Go's own TLS stack, and blocks ads and trackers by default. The first public release is 0.1.0. It has limits: pages share one process without an OS sandbox, JavaScript and WebAssembly run in interpreters without a JIT, WebGL is software-rendered by default, and there is no DRM support. It also includes an optional AI assistant panel and an MCP server that lets AI agents drive the browser under user-granted permissions.",
-      "category": "deployment",
-      "url": "https://github.com/ombrine/ombrine",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51043687",
-          "signal": "90 pts"
-        }
-      ],
-      "first_seen": "2026-12-24T22:37:23Z",
-      "score": 1.6807,
-      "image": "img/22ab347e2a32.jpg"
-    },
-    {
-      "id": "b8553593681e",
-      "title": "Leo: Rust tensor-parallel server runs DeepSeek-V4.1-Flash on two Mac Studio M5 Ultras",
-      "summary": "Leo is a tensor-parallel inference server written in Rust on MLX, with custom Metal kernels, speculative decoding and an OpenAI-compatible HTTP API for text and images. It serves DeepSeek-V4.1-Flash-1214 across two Mac Studio M5 Ultra machines (64-core GPU, 256 GB each) linked by Thunderbolt 5 RDMA, and supports only this model and hardware. The author reports about 120.6 tokens per second for a single stream and roughly 281 to 303 tokens per second total across eight streams, with prefill near 3,000 to 3,850 tokens per second. Setup requires building from source, enabling RDMA, and a 510 GB model download.",
-      "category": "deployment",
-      "url": "https://github.com/cr0sh/leo-public",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050915",
-          "signal": "32 pts"
-        }
-      ],
-      "first_seen": "2026-12-25T16:15:17Z",
-      "score": 1.6327,
-      "image": "img/b8553593681e.jpg"
     }
   ]
 }
