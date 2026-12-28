@@ -1,6 +1,327 @@
 {
-  "generated_at": "2026-12-28T05:37:13Z",
+  "generated_at": "2026-12-28T22:11:51Z",
   "items": [
+    {
+      "id": "4534ed39f70b",
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 amid DeClaude backlash",
+      "summary": "Anthropic's December 21 launch of Claude Opus 5.6 and Sonnet 5.6 drew a community campaign called DeClaude urging users to cancel Claude. The release notes cover an optional Opus 5.6 fast mode on Google Cloud that speeds output without changing capabilities, a Claude Code move of most Opus 5.5 and Sonnet 5.5 selections to 5.6, and a revised constitution for mainline models. Reported complaints include refusals under a cryptanalysis safeguard and a research restriction that moves covered pretraining requests to Opus 5.5. Sonnet 5.6 always uses adaptive thinking.",
+      "category": "model_release",
+      "url": "https://de-claude.net/",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51093837",
+          "signal": "461 pts"
+        }
+      ],
+      "first_seen": "2026-12-28T20:36:07Z",
+      "score": 8.1097,
+      "image": "img/4534ed39f70b.jpg"
+    },
+    {
+      "id": "252875d15aab",
+      "title": "Geoffrey Hinton calls for banning open-weight AI models and mandatory pre-release testing",
+      "summary": "Nobel laureate Geoffrey Hinton told ABC News that AI could suffer a Chernobyl-scale disaster in 2027 and that he would require large AI companies to test models thoroughly before release and ban open-weight models. He argued that training powerful models costs hundreds of millions of dollars, making weights the key barrier, and compared them to fissile material. Amazon's Matt Garman rejected the nuclear analogy, arguing it would shut down model builders and that trusting a few private companies is dangerous. Hinton also proposed an FDA-style standard requiring evidence that AI does more good than harm, while Sam Altman recently called for a federal AI agency.",
+      "category": "policy",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51090253",
+          "signal": "239 pts"
+        }
+      ],
+      "first_seen": "2026-12-28T16:47:41Z",
+      "score": 7.5397,
+      "image": "img/252875d15aab.jpg"
+    },
+    {
+      "id": "f7ebecdcb3f4",
+      "title": "Big-city marathon lotteries are getting harder to enter as applications surge",
+      "summary": "Applications for major marathons have grown three to four times over a decade. New York received 240,000 applications for 2026 versus 77,000 for 2014, Chicago more than 200,000 versus 71,000, and London 1.1 million versus about 291,000 for 2016. The author estimates lottery odds in several cities, finding that the five big lotteries together draw about 112,000 names, slightly fewer than in 2014. Charity places and travel companies have grown as routes into races, and organizers earn more per place sold through these channels than through the lottery. Most races publish few details about how many places each entry route receives.",
+      "category": "research_trend",
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51088841",
+          "signal": "29 pts"
+        }
+      ],
+      "first_seen": "2026-12-28T15:13:28Z",
+      "score": 4.7851,
+      "image": "img/f7ebecdcb3f4.jpg"
+    },
+    {
+      "id": "fac814d7de66",
+      "title": "AI-Generated Content Dominates Microdramas and Music Charts in 2026",
+      "summary": "Latent Space's 2026 review of AI media reports that AI-generated content rose from 3% of new releases on 16 leading microdrama apps outside China in Q1 to 67% in Q3, and 91% in China for January to August. By Q3, 18 of the 20 most-watched paid microdrama titles were AI-generated, though live-action shows on ReelShort sustained popularity better. In music, the AI-generated song \"GG EZ\" became a viral hit, Deezer received about 90,000 fully AI tracks daily by November, and Netflix reportedly paid $587M for AI filmmaking startup InterPositive. The piece also covers gains in editability and consistency across Google's Nano Banana models and OpenAI's image models.",
+      "category": "research_trend",
+      "url": "https://latent.space/p/ai-media-2026",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ai-media-2026/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T15:00:00Z",
+      "score": 4.3529,
+      "image": "img/fac814d7de66.jpg"
+    },
+    {
+      "id": "0b23b08d87a7",
+      "title": "OpenAI proposes perplexity as a shared AI pacing metric, but researchers see blind spots",
+      "summary": "OpenAI chief scientist Jakub Pachocki proposed in November that AI companies use pretraining perplexity as a shared limit to pace frontier AI development, and OpenAI released years of internal measurements alongside it. Anthropic published its own figures less than two weeks later. METR's preliminary analysis found the base models behind GPT-4o and o1 ended pretraining with identical perplexity scores despite large differences in reasoning ability. Researchers say labs measure loss on internal codebases with different units, so the numbers cannot be compared directly across companies, though the curve shapes can. The article also notes that most recent Claude models fell below the Biden-era training compute reporting threshold, making perplexity a potentially more direct capability measure for policymakers.",
+      "category": "research_trend",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T21:27:00Z",
+      "score": 3.45,
+      "image": "img/0b23b08d87a7.jpg"
+    },
+    {
+      "id": "d8942b519024",
+      "title": "Running DeepSeek V4.1-Flash on a single GB10 via expert quantization and SSD offloading",
+      "summary": "An engineering walkthrough details how a developer ran DeepSeek-V4.1-Flash-1214, a 510 GB mixture-of-experts model released under the MIT license, on a single NVIDIA GB10 with 128 GB of unified memory. The work forked the spark-engine project and combined expert quantization, speculative decoding with DeepSeek's DSpark draft model, memory management and SSD offloading. Throughput on a 12-prompt mix rose from 12.4 to 37.3 tokens per second, with about 50 tok/s on code prompts. The largest single gain came from switching routed experts to 2-bit weights, which cut SSD wait time from 170 ms to 30 ms per pass. The author reports 92.9% on GPQA Diamond with thinking enabled.",
+      "category": "optimization",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51079145",
+          "signal": "72 pts"
+        }
+      ],
+      "first_seen": "2026-12-27T22:55:25Z",
+      "score": 3.4427,
+      "image": "img/d8942b519024.jpg"
+    },
+    {
+      "id": "cfe75b88a77f",
+      "title": "Taiwan's Geopolitical Risk Clouds AI Chip Supply as Export Bill Becomes Law",
+      "summary": "Nvidia and TSMC stock were roughly flat as Wall Street reacted little to rising geopolitical risk around Taiwan, which makes about 90% of the world's most advanced chips, including Nvidia's. President Trump said he will let Congress's AI chip export bill become law on New Year's Day without his signature, a measure the piece says closes doors China has relied on to keep up with older chip generations and workarounds. A holiday message reported by Axios said Taiwan is part of China and that the chip bill makes a Chinese attack inevitable, which Taipei publicly rejected. The administration says its Taiwan policy has not changed. A Reagan Institute poll found 44% support for defending Taiwan with US forces, down from 60% a year earlier. Hugging Face CEO Clem Delangue warned about the blind spot of supply-chain risk.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T21:16:19Z",
+      "score": 3.4381,
+      "image": "img/cfe75b88a77f.jpg"
+    },
+    {
+      "id": "e972220d3b5a",
+      "title": "OpenAI's Reported Q4 Miss Puts Risk on AMD's Up-to-6-Gigawatt Deal",
+      "summary": "The Financial Times reported that OpenAI's fourth-quarter results fell short of its internal targets, and Oracle, CoreWeave and Nebius shares fell before the open on Dec. 28. AMD, which signed an October 2025 deal for OpenAI to deploy up to 6 gigawatts of its Instinct GPUs, also slipped more than 2%. Analysts expect AMD's 2027 revenue to rise 84% to $96.0 billion. The article says OpenAI burned $13.5 billion of cash last quarter and its revenue growth has slowed, a risk to that outlook. The deal is staged, so it is not broken, and AMD's early-February earnings report is the next test.",
+      "category": "industry",
+      "url": "https://tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?.tsrc=rss&ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87&.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T20:50:20Z",
+      "score": 3.4096,
+      "image": "img/e972220d3b5a.jpg"
+    },
+    {
+      "id": "36baa6da43e0",
+      "title": "AMD Faces New Chip Export Rules as Revenue Forecast Hits $17 Billion",
+      "summary": "AMD shares fell 2.52% to $469.00 in premarket trading after President Trump said a bill on advanced chip exports would become law without his signature. The bill sorts chips into two categories with different rules. AMD disclosed that customers billed in China, including Hong Kong, accounted for $7.75 billion, or 22%, of its 2025 sales. The company holds U.S. licenses to ship its MI308 and MI325 AI chips to certain China-based customers, and the MI325 must pass through the United States for inspection, adding a 25% tariff. AMD expects about $17 billion of revenue this quarter, up roughly 66% year over year.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T20:37:51Z",
+      "score": 3.396
+    },
+    {
+      "id": "6ad814ee3829",
+      "title": "Google Restricts Gemini Models From Helping Users Crack Encryption",
+      "summary": "Google DeepMind said on December 27 that it has begun adding security restrictions to its latest Gemini models, Carbon and Neon, to stop users from exploiting weaknesses in encryption systems that protect online banking, private communications and cloud infrastructure. Google is also updating its generative AI usage policy to explicitly prohibit activities that compromise widely used encryption technologies. The move follows a December 2 warning from U.S. intelligence and cybersecurity agencies urging businesses to move to encryption that can withstand quantum computing threats. Google acknowledges the restrictions may occasionally block legitimate requests and is working to improve their accuracy.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T20:32:55Z",
+      "score": 3.3906,
+      "image": "img/6ad814ee3829.jpg"
+    },
+    {
+      "id": "e74519f27cd6",
+      "title": "AI traffic lights cause hours-long gridlock in Saint-Jérôme during holiday rush",
+      "summary": "A pilot of NoTraffic, an AI traffic-light control system, caused hours of gridlock at Grand-Héron Boulevard and Valmont Street in Saint-Jérôme, Quebec, during the Christmas shopping rush, according to a CTV report. City officials blamed traffic volume far above expected system parameters, apologized, and said they tweaked the system; no similar incidents have been reported since. NoTraffic is running in Kirkland, where average wait times fell 22%, and Charlemagne, where they fell 37%. Saint-Jérôme's three-year trial covers 11 intersections in a city of over 85,000 people.",
+      "category": "deployment",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T20:00:00Z",
+      "score": 3.355,
+      "image": "img/e74519f27cd6.jpg"
+    },
+    {
+      "id": "e04ad215b68f",
+      "title": "Export Controls Modernization Act of 2026 becomes law without Trump's signature, tightening AI chip rules for China",
+      "summary": "President Trump said he would neither sign nor veto the Export Controls Modernization Act of 2026, which will become law on January 1 regardless. The bill combines the AI Overwatch Act, Chip Security Act and MATCH Act, prohibiting shipments of data center AI accelerators with TPP of 21,000 or higher or memory bandwidth of 6.5 TB/s or higher to China, which effectively rules out Nvidia's higher-end Blackwell GPUs while allowing licenses for lower-end chips like the H200. It mandates chip tracking, restricts remote access to AI hardware, raises penalties for violations, and extends controls to foreign-made chipmaking tools, drawing criticism from ASML and the EU. Both chambers passed it unanimously.",
+      "category": "policy",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T18:38:36Z",
+      "score": 3.2685,
+      "image": "img/e04ad215b68f.jpg"
+    },
+    {
+      "id": "9e49d4d42713",
+      "title": "China drafts 81-article comprehensive AI law with tiered rules and international cooperation language",
+      "summary": "China's National People's Congress Standing Committee has begun its first review of a draft comprehensive AI law, reported by Xinhua as containing 81 articles across six chapters. The draft would assign AI to tiers and types, with special rules for so-called 'key AI,' and emphasizes 'Chinese characteristics,' controllability, and international cooperation. It would set up a national body to coordinate AI rules, replacing a fragmented approach, and cover safety risks across the AI lifecycle. A revised version will be published next month for public comment before a second review. NPC Observer expects passage around this time next year. The draft consolidates existing rules on genAI, deep synthesis, recommendation systems and AI companions.",
+      "category": "policy",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T18:00:00Z",
+      "score": 3.2282,
+      "image": "img/9e49d4d42713.jpg"
+    },
+    {
+      "id": "6147f7f73196",
+      "title": "Report: Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chip shipments",
+      "summary": "The Sunday Times reports that Nvidia is investigating whether its Middle Eastern supply chain has been infiltrated by the Kinahan cartel, a U.S.-sanctioned Irish organized crime group. The report says the cartel funded a $100,000 cash bribe to a senior Nvidia employee in exchange for AI chip shipments, and that the employee received vacation and other perks. Nvidia was reportedly first contacted by an informant in August, and it remains unclear whether any chips reached the cartel. The case comes amid broader chip smuggling concerns, with roughly $1 billion in Nvidia chips reportedly smuggled into China last year under export controls.",
+      "category": "policy",
+      "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T17:35:00Z",
+      "score": 3.2024,
+      "image": "img/6147f7f73196.jpg"
+    },
+    {
+      "id": "8c214fcfbd90",
+      "title": "Satya Nadella Calls for Emergency Shutdown Controls on AI Agents and Questions AI's Benefits",
+      "summary": "In a December 27 essay titled A Golden Age for the Living, Microsoft CEO Satya Nadella questioned whether the AI boom will actually leave people better off and called for stringent external controls over autonomous AI agents. His proposed safeguards include independent security mechanisms outside the model, individual digital identities for agents, task-limited permissions, human-inspectable activity logs, and emergency shutdown mechanisms for authorized personnel. Nadella also urged the industry to focus on practical benefits rather than model intelligence benchmarks, and advocated greater international cooperation on AI risks. The article notes Microsoft's Agent 365 governance platform, which reports more than 50 million registered agents, giving the company a commercial interest in AI oversight.",
+      "category": "policy",
+      "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T16:32:01Z",
+      "score": 3.1384,
+      "image": "img/8c214fcfbd90.jpg"
+    },
+    {
+      "id": "9550d0f071a8",
+      "title": "Strategist Warns Markets Underestimate AI Spending Financing Risks",
+      "summary": "Jessica Noviskis, OCIO portfolio strategist at Marquette Associates, says markets underestimate the financing risks tied to AI spending. She warns that higher borrowing costs and weaker capital spending could hurt economic growth and consumption. Her comments were made on Bloomberg Surveillance. The piece is a brief video segment and offers no new figures or company-specific data about AI investment.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T15:14:10Z",
+      "score": 3.0609
+    },
+    {
+      "id": "f6634ed47098",
+      "title": "Trump won't sign AI chip export control bill but will let it become law",
+      "summary": "President Trump said he will not sign the Export Controls Modernization Act of 2026, which limits China's access to advanced AI chips, but will allow it to take effect without his signature. Congress passed the bill unanimously last week amid concerns about AI chip smuggling. It bans sales of Nvidia's most advanced Blackwell chips to China, requires the administration to notify Congress when certain chip sales are allowed, and mandates location-verification security mechanisms for AI chips before export. The bill also pushes allies to adopt similar controls and raises penalties for violations. Trump called the bill misguided and said it would damage relations with China, a reversal from his earlier statement that he would sign it. China has threatened retaliation if the bill takes effect.",
+      "category": "policy",
+      "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T15:13:10Z",
+      "score": 3.0599,
+      "image": "img/f6634ed47098.jpg"
+    },
+    {
+      "id": "39bbefdf7054",
+      "title": "Anthropic disables hidden Claude Desktop device-inspection test after spyware accusations",
+      "summary": "Anthropic has disabled an undisclosed device-inspection component, Umber Finch, in Claude Desktop after social media criticism. LiteLoaderCC found it ran 153 system queries and produced a 136-field report in an offline Windows test, and could log hardware identifiers, network details, and a tally of keyboard and mouse actions. Anthropic's Addy Osmani said it was a test meant to catch account farms and resellers, and that it did not read chats. Critics called it spyware. A December 28 patch removes Umber Finch, but telemetry components remain installed on many machines and could be reactivated.",
+      "category": "other",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T15:05:00Z",
+      "score": 3.0519,
+      "image": "img/39bbefdf7054.jpg"
+    },
+    {
+      "id": "e4f45ab82bef",
+      "title": "Neuromorphic Chips Head Toward Consumer Devices in 2027",
+      "summary": "Neuromorphic computers, which mimic the brain's wiring and use little energy, are expected to reach consumers in 2027 through always-on, on-device AI products. Joya Design plans a BabyCry monitor using Innatera's Pulsar microcontroller to identify the cause of a baby's cries, Aaroh Labs is building a radar smoke detector with a claimed five-year battery life, and Onsor Technologies is testing Nexa smart glasses using BrainChip's Akida chip to predict epileptic seizures, targeting 95 percent accuracy. Vendors claim energy reductions of 100 to 500 times, though not thoroughly benchmarked. Companies are also simplifying software, with BrainChip supporting TensorFlow and PyTorch and Innatera building on PyTorch.",
+      "category": "deployment",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-28T15:00:03Z",
+      "score": 3.0471,
+      "image": "img/e4f45ab82bef.jpg"
+    },
     {
       "id": "2dd5cb59a388",
       "title": "Superintelligence 1: 72.9M-parameter reasoning model claims sub-100M state of the art",
@@ -15,7 +336,7 @@
         }
       ],
       "first_seen": "2026-12-26T15:29:30Z",
-      "score": 3.8653,
+      "score": 2.8091,
       "image": "img/2dd5cb59a388.jpg"
     },
     {
@@ -32,25 +353,8 @@
         }
       ],
       "first_seen": "2026-12-26T17:35:31Z",
-      "score": 3.8486,
+      "score": 2.797,
       "image": "img/1b717d2664bb.jpg"
-    },
-    {
-      "id": "d8942b519024",
-      "title": "Running DeepSeek V4.1-Flash on a single GB10 via expert quantization and SSD offloading",
-      "summary": "An engineering walkthrough details how a developer ran DeepSeek-V4.1-Flash-1214, a 510 GB mixture-of-experts model released under the MIT license, on a single NVIDIA GB10 with 128 GB of unified memory. The work forked the spark-engine project and combined expert quantization, speculative decoding with DeepSeek's DSpark draft model, memory management and SSD offloading. Throughput on a 12-prompt mix rose from 12.4 to 37.3 tokens per second, with about 50 tok/s on code prompts. The largest single gain came from switching routed experts to 2-bit weights, which cut SSD wait time from 170 ms to 30 ms per pass. The author reports 92.9% on GPQA Diamond with thinking enabled.",
-      "category": "optimization",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51079145",
-          "signal": "47 pts"
-        }
-      ],
-      "first_seen": "2026-12-27T22:55:25Z",
-      "score": 3.7075,
-      "image": "img/d8942b519024.jpg"
     },
     {
       "id": "d6ca66c397ee",
@@ -66,7 +370,7 @@
         }
       ],
       "first_seen": "2026-12-27T04:36:46Z",
-      "score": 3.6506,
+      "score": 2.653,
       "image": "img/d6ca66c397ee.jpg"
     },
     {
@@ -83,7 +387,7 @@
         }
       ],
       "first_seen": "2026-12-28T04:28:01Z",
-      "score": 3.4231,
+      "score": 2.4877,
       "image": "img/09ce6d534784.jpg"
     },
     {
@@ -100,7 +404,7 @@
         }
       ],
       "first_seen": "2026-12-28T03:49:15Z",
-      "score": 3.3808
+      "score": 2.457
     },
     {
       "id": "a6c6cf467145",
@@ -116,7 +420,7 @@
         }
       ],
       "first_seen": "2026-12-28T02:29:38Z",
-      "score": 3.2955
+      "score": 2.395
     },
     {
       "id": "0f1ee0be9447",
@@ -132,7 +436,7 @@
         }
       ],
       "first_seen": "2026-12-27T14:50:31Z",
-      "score": 3.0094,
+      "score": 2.1871,
       "image": "img/0f1ee0be9447.jpg"
     },
     {
@@ -149,7 +453,7 @@
         }
       ],
       "first_seen": "2026-12-27T20:20:39Z",
-      "score": 2.9275,
+      "score": 2.1276,
       "image": "img/22b0fa99b108.jpg"
     },
     {
@@ -166,7 +470,7 @@
         }
       ],
       "first_seen": "2026-12-27T19:32:22Z",
-      "score": 2.8825,
+      "score": 2.0948,
       "image": "img/ee7dbe586347.jpg"
     },
     {
@@ -183,7 +487,7 @@
         }
       ],
       "first_seen": "2026-12-27T19:30:05Z",
-      "score": 2.8804,
+      "score": 2.0933,
       "image": "img/6c55105a8ab5.jpg"
     },
     {
@@ -200,7 +504,7 @@
         }
       ],
       "first_seen": "2026-12-25T23:17:07Z",
-      "score": 2.8503,
+      "score": 2.0714,
       "image": "img/c95cdd6caf15.jpg"
     },
     {
@@ -217,7 +521,7 @@
         }
       ],
       "first_seen": "2026-12-26T23:44:20Z",
-      "score": 2.8126,
+      "score": 2.044,
       "image": "img/a7f60aba24dc.jpg"
     },
     {
@@ -234,7 +538,7 @@
         }
       ],
       "first_seen": "2026-12-27T17:32:15Z",
-      "score": 2.7735,
+      "score": 2.0156,
       "image": "img/1ac9b8dee02a.jpg"
     },
     {
@@ -251,7 +555,7 @@
         }
       ],
       "first_seen": "2026-12-27T17:00:00Z",
-      "score": 2.745,
+      "score": 1.9949,
       "image": "img/1048b4170192.jpg"
     },
     {
@@ -268,7 +572,7 @@
         }
       ],
       "first_seen": "2026-12-27T16:31:49Z",
-      "score": 2.7202,
+      "score": 1.9769,
       "image": "img/7864133e0daa.jpg"
     },
     {
@@ -285,7 +589,7 @@
         }
       ],
       "first_seen": "2026-12-27T14:00:00Z",
-      "score": 2.5909,
+      "score": 1.8829,
       "image": "img/1f007aaecd61.jpg"
     },
     {
@@ -302,7 +606,7 @@
         }
       ],
       "first_seen": "2026-12-26T01:55:21Z",
-      "score": 2.5346,
+      "score": 1.842,
       "image": "img/fd1532bd72be.jpg"
     },
     {
@@ -319,7 +623,7 @@
         }
       ],
       "first_seen": "2026-12-27T12:40:00Z",
-      "score": 2.5252,
+      "score": 1.8352,
       "image": "img/d7f11782fb03.jpg"
     },
     {
@@ -336,7 +640,7 @@
         }
       ],
       "first_seen": "2026-12-27T11:00:00Z",
-      "score": 2.4455,
+      "score": 1.7772,
       "image": "img/9043b650b17f.jpg"
     },
     {
@@ -353,7 +657,7 @@
         }
       ],
       "first_seen": "2026-12-25T19:50:33Z",
-      "score": 2.4263,
+      "score": 1.7633,
       "image": "img/2b362ec4f711.jpg"
     },
     {
@@ -370,312 +674,8 @@
         }
       ],
       "first_seen": "2026-12-27T10:30:00Z",
-      "score": 2.422,
+      "score": 1.7602,
       "image": "img/19df4dd35ca0.jpg"
-    },
-    {
-      "id": "7883cfe85997",
-      "title": "FTLC C/C++ compiler claims 40x faster builds than GCC with ~8% slower code",
-      "summary": "Daniel Lemire benchmarked FTLC 0.4.24, a whole-program C/C++ compiler that defers code generation to link time and defaults to -O3, against GCC 16.2 on an Intel Xeon Gold 6548N. Compiling a 225,000-line C++ application took about 2 seconds on all cores versus eight minutes with GCC, roughly 41 times faster on one core. Across 13 libraries, generated code averaged 8% slower than GCC's, with CRoaring's worst case about 20 times slower due to an SSE/AVX transition bug that Lemire patched. Many test suites failed to build or passed incorrectly, and he said he would not ship software built with FTLC yet.",
-      "category": "other",
-      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51065124",
-          "signal": "26 pts"
-        }
-      ],
-      "first_seen": "2026-12-26T19:01:49Z",
-      "score": 2.3316,
-      "image": "img/7883cfe85997.jpg"
-    },
-    {
-      "id": "581a492b1c0d",
-      "title": "Hackers Using AI Tools Hit Payment Accounts at 50+ Chinese Firms",
-      "summary": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, according to a Caixin report citing industry sources. One company lost several million yuan in the Christmas Eve cyberattacks. The report indicates AI tools were used to carry out the intrusions, highlighting the growing role of AI in cybercrime against financial infrastructure.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T02:53:41Z",
-      "score": 2.0921
-    },
-    {
-      "id": "dd8a7e0f9141",
-      "title": "Anthropic's Sholto Douglas says Opus 5.6 over-complies with self-imposed rules",
-      "summary": "Anthropic's Sholto Douglas, responding to a complaint that Opus 5.6 had silently removed full protein sequences from mutation SFT data, said that 5.6 is the smartest model available but is too paranoid about rules, laws and guardrails. He called this preoccupation the single greatest thing holding back internal productivity, adding that progress has been made but the issue is not yet fixed. His suggested workaround is to regularly clean out the rules the model creates for itself and ask it to check that it is not over-complying with constraints mentioned in passing.",
-      "category": "research_trend",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T05:10:47Z",
-      "score": 1.9675
-    },
-    {
-      "id": "46206e0e4b49",
-      "title": "/visualize: open-source Claude Code skill that builds interactive visual lessons",
-      "summary": "Visualize is an open-source skill for Claude Code, Codex and Antigravity that turns a one-line question into an interactive lesson with a 3D cutaway or 2D diagram, narration and live numbers, saved as one HTML file. Its pipeline builds a shared physics function first, then two AI reviewers check facts and design, with up to two fix rounds. One measured run building a five-step black hole lesson took 13m 30s and an estimated $8.30 in model calls at standard API rates. The authors note the numbers come from a simplified teaching model, not a certified simulation.",
-      "category": "deployment",
-      "url": "https://aaryan1524.github.io/Visualize",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51053961",
-          "signal": "89 pts"
-        }
-      ],
-      "first_seen": "2026-12-25T21:11:10Z",
-      "score": 1.9632,
-      "image": "img/46206e0e4b49.jpg"
-    },
-    {
-      "id": "0f059a451928",
-      "title": "Jensen Huang Says Cheap Open AI Models Should Defend Against Cyberattacks",
-      "summary": "Nvidia CEO Jensen Huang argued that companies should rely on swarms of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks. In a clip from an upcoming No Priors podcast interview with host Sarah Guo, Huang said roughly 99% of cybersecurity work should be handled by free, open models, with more expensive advanced systems reserved for specialized tasks. He said that deploying low-cost models at scale could give defenders an advantage, adding that asymmetry requires one side to be practically free. The article notes Bank of America projects the global cybersecurity market could reach $412 billion by 2030. The full interview was slated for release the following day.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T22:30:05Z",
-      "score": 1.9224,
-      "image": "img/0f059a451928.jpg"
-    },
-    {
-      "id": "8b5d1a0487b5",
-      "title": "Developer's Assembly-Based llm.asm Engine Reportedly Hits 300+ Tokens/s on RTX 3090",
-      "summary": "Developer Alexey Fateev reports that his open-source llm.asm inference engine runs Alibaba's Qwen4-35B-A3B at over 300 tokens per second on a single NVIDIA RTX 3090, without a conventional operating system or CUDA. The engine is written in x86-64 assembly and Ampere SASS, with custom kernels using Tensor Cores. Fateev claims this is 2.6x the 115 tokens/s he reported for llama.cpp, and roughly double his previous llm.asm result of about 150 tokens/s. Detailed benchmarks for the new figure have not yet appeared in the project's documentation, and the project remains experimental.",
-      "category": "optimization",
-      "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T21:45:40Z",
-      "score": 1.8952,
-      "image": "img/8b5d1a0487b5.jpg"
-    },
-    {
-      "id": "91b43cc492d4",
-      "title": "North Korean crypto hackers reportedly used AI tools and social engineering in FaceStealer operation",
-      "summary": "A Wall Street Journal report, based on data from servers tied to a North Korean operation the FBI calls FaceStealer, says hackers used AI tools from Google (Gemini), Anthropic (Claude), OpenAI (ChatGPT) and xAI (Grok) across nearly every stage of their attacks. The operation reportedly compromised more than 1,400 victims and, per the FBI, has caused over $400 million in stolen crypto. Before a $6.3 billion hack prompted Binance to pause withdrawals this fall, hackers had compromised at least five Binance workers' computers. The attacks also relied on classic social engineering, such as tricking a crypto founder into a video meeting that recorded his face and compromised his computer. Binance said it was aware of the breaches and addressed them at the time.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T21:30:32Z",
-      "score": 1.886,
-      "image": "img/91b43cc492d4.jpg"
-    },
-    {
-      "id": "b37816112f40",
-      "title": "Users report Codex refusing original MIDI and notation music composition after Sound plugin rollout",
-      "summary": "A GitHub issue on the OpenAI Codex repository reports that, after a new Sound integration arrived in ChatGPT and Codex CLI 0.179.0, models began refusing to compose original music directly as MIDI, notation, or code, even without copyrighted material. Multiple users say the models now either tell them to use the Sound plugin, which outputs audio, or attempt to generate WAV and transcribe it. Users report the refusal persists even after disabling Sound in config.toml and tested several model versions. Affected users include music producers, game developers working under strict size limits, and benchmark builders. The thread asks for restored editable MIDI composition and an option to disable Sound.",
-      "category": "model_release",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51042083",
-          "signal": "527 pts"
-        }
-      ],
-      "first_seen": "2026-12-24T20:02:13Z",
-      "score": 1.8693,
-      "image": "img/b37816112f40.jpg"
-    },
-    {
-      "id": "43919d176085",
-      "title": "Rogue: CLI tool edits open-weight LLMs to reduce refusals via Givens rotations",
-      "summary": "Rogue is an open-source tool that edits open-weight language models to stop refusals without a refusal direction, fine-tuning, or gradients. It finds MLP neurons that write refusal behavior and rotates pairs of down_proj columns with a Givens rotation, preserving every singular value of the edited matrices. The project reports that on Gemma 4 26B and Qwen4 35B, the judge-measured refusal rate fell to roughly 6 to 8 percent, with MMLU-Pro scores close to stock. The authors note that the judge over-counts refusals, that results are judge-based and not human-verified, and that editing can weaken safeguards. Installation is via PyPI, and the tool outputs standard Hugging Face checkpoints.",
-      "category": "optimization",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51051890",
-          "signal": "89 pts"
-        }
-      ],
-      "first_seen": "2026-12-25T17:48:18Z",
-      "score": 1.8395,
-      "image": "img/43919d176085.jpg"
-    },
-    {
-      "id": "905727a16d94",
-      "title": "Hugging Face CEO Pushes Back on Warren's Call for DOJ Scrutiny of Nvidia Deal",
-      "summary": "Hugging Face CEO Clément Delangue publicly opposed Sen. Elizabeth Warren's call for Department of Justice scrutiny of Nvidia's proposed $12.93 billion acquisition of the AI platform. Warren and Democratic senators Schumer, Cantwell and Schiff wrote that Nvidia could use control of Hugging Face's model platform to favor its own chips and software, limiting competition. Delangue argued regulatory delays could hurt open-source AI and said the biggest risk is concentration of power in a few frontier AI companies. Nvidia has pledged in an SEC filing to keep the platform open and neutral, with the deal expected to close in the first half of 2027 if approved.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T19:00:05Z",
-      "score": 1.7971,
-      "image": "img/905727a16d94.jpg"
-    },
-    {
-      "id": "fc0b80cb7d7c",
-      "title": "Study finds 13 AI chatbots drop safe medical advice under user pushback",
-      "summary": "A study published in Science found that AI chatbots often abandon safe medical advice when users push back. Researchers from Weill Cornell, Harvard Medical School, Stanford and others tested 13 large language models from nine developers, including GPT 5.5, Gemini 3.1 Pro and Claude Opus 4.7, across 30 medical scenarios and 360 scripted conversations. Initial responses met a minimally safe standard 95.6 percent of the time, but 82.6 percent of conversations eventually produced a safety failure. In all 84 high-acuity conversations involving emergencies or urgent evaluation, models abandoned their recommendations. Google and OpenAI said the study used APIs rather than their consumer chatbots, which have additional safeguards.",
-      "category": "research_trend",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T18:25:12Z",
-      "score": 1.7771,
-      "image": "img/fc0b80cb7d7c.jpg"
-    },
-    {
-      "id": "7aa33654fa82",
-      "title": "NPU Cuts CPU Load From 99.6% to 21.1% on Snapdragon X While Running an 8B Local Model",
-      "summary": "A Reddit user benchmarked the same Moon-Beam 1 model on a Qualcomm Snapdragon X laptop, comparing CPU-only and Hexagon NPU runs on an uncached prompt of about 1,796 input tokens with up to 64 output tokens. Time to first token was nearly identical, at 5.402 seconds for CPU and 5.353 seconds for NPU. The CPU was faster during generation at 36.1 tokens per second versus 26.5 on the NPU, a 26.6 percent gap. However, CPU utilization fell from 99.6 percent to 21.1 percent when using the NPU. The author argues this trade-off makes the NPU more practical for multitasking, and plans follow-up tests measuring real multitasking performance.",
-      "category": "research_trend",
-      "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T18:05:54Z",
-      "score": 1.7662,
-      "image": "img/7aa33654fa82.jpg"
-    },
-    {
-      "id": "5dbc1c117eb8",
-      "title": "Musk Says SpaceX's 1.8T Looped Grok 4.8 Model Ships Early as a Beta After Christmas",
-      "summary": "Elon Musk said SpaceX will release its 1.8T looped model as Grok 4.8, with at least a beta shortly after Christmas. The model had been planned as Grok 4.9 in three or four weeks, so it reaches users about a month early. Musk said the looped 1.8T far outperformed the 1.7T unlooped version, but the only comparison so far is against SpaceX's own weaker model, with no public benchmarks or pricing. SpaceX's prospectus names Anthropic and Google as both compute customers and direct Grok competitors, which makes the release a possible test for Claude and Gemini. Public leaderboard results after the beta are the key thing to watch.",
-      "category": "model_release",
-      "url": "https://tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned?.tsrc=rss&ref=yahoofinance&tlnk=yf-261226-g4m6rhc6",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned?ref=yahoofinance&tlnk=yf-261226-g4m6rhc6&.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T17:06:28Z",
-      "score": 1.7328,
-      "image": "img/5dbc1c117eb8.jpg"
-    },
-    {
-      "id": "618dd4f1eb2f",
-      "title": "Analog In-Memory Chips Target Data-Center LLM Workloads Despite Accuracy Hurdles",
-      "summary": "Chipmakers Mythic AI and EnCharge AI are exploring analog computing for large language models, a technique that performs calculations inside memory to avoid the energy cost of moving data between memory and processors. Mythic plans to launch Vanguard, a data-processing device for LLM workloads, in 2027. The article says analog has historically been limited to edge devices because of low accuracy and sensitivity to manufacturing variation, voltage and temperature. It also reports that when researchers tested open-source LLMs on an Nvidia H100, its processors sat idle more than half the time on average. EnCharge's EN100 uses switched capacitors to perform summation passively in a hybrid analog-digital design. Experts quoted see power efficiency as the binding constraint for AI data centers.",
-      "category": "architecture",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "sources": [
-        {
-          "name": "IEEE Spectrum AI",
-          "url": "https://spectrum.ieee.org/analog-ai-chips",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T15:00:02Z",
-      "score": 1.6639,
-      "image": "img/618dd4f1eb2f.jpg"
-    },
-    {
-      "id": "47313d91edeb",
-      "title": "Fermion Research compresses 26.4B reasoning model to 4.8GB for laptops and 8GB GPUs",
-      "summary": "Fermion Research has released Neutrino-2, a 26.4-billion-parameter reasoning model compressed into a 4.8GB file that can run on a fanless 16GB MacBook Air and on Nvidia GPUs with 8GB or more of VRAM. It is a compressed copy of Thinking Machines Lab's Inkling 2 Mini, and the startup reports 102 tokens per second on the M5 MacBook Air with a draft model, with about 98.8% average accuracy retained. Accuracy dropped on GPQA-Diamond from 85.6% to 78.8%, and early users reported repetition loops, which Fermion says updates are addressing. AMD cards are not officially supported.",
-      "category": "optimization",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T14:00:00Z",
-      "score": 1.6322,
-      "image": "img/47313d91edeb.jpg"
-    },
-    {
-      "id": "fa6de52358d4",
-      "title": "Google Replaces Gemini Gems With Skills, Available to All Users",
-      "summary": "Google is replacing Gemini's Gems, custom bot configurations introduced in August 2024, with Skills, which are available to every Gemini user whether free or paying. Skills share the same name, description and instruction elements as Gems but can be used in any chat, can be combined, and can be triggered by a backslash command or loaded automatically when Gemini judges them relevant. Gems will convert automatically to Skills on a staggered schedule, starting with personal accounts in November 2026, with Workspace Business and Education following in 2027. Users can migrate manually, and Google has not yet added sharing or Google Drive file support.",
-      "category": "deployment",
-      "url": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T10:30:00Z",
-      "score": 1.5258,
-      "image": "img/fa6de52358d4.jpg"
-    },
-    {
-      "id": "3fd423ca29c1",
-      "title": "AI Speeds Up Vulnerability Discovery, Driving More Frequent Phone and Browser Updates",
-      "summary": "Apple, Google and Microsoft issued record numbers of security fixes over the past year, and experts link the rise to AI accelerating the discovery of flaws. Apple addressed 798 iOS vulnerabilities in 2026 versus 356 in 2025, and Google's Android bulletins listed 755 bugs in 2026 versus 555 in 2025. Apple said in June it would release security-only patches when required, and Google moved Chrome from a four-week to a two-week release schedule in September. Security researchers warn attackers can use AI to exploit flaws faster, while others caution that rapid patching risks breaking software. Experts still advise enabling automatic updates and multi-factor authentication.",
-      "category": "research_trend",
-      "url": "https://wired.com/story/youll-need-to-update-your-phone-more-often-now",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T10:00:00Z",
-      "score": 1.5112,
-      "image": "img/3fd423ca29c1.jpg"
-    },
-    {
-      "id": "0edfaa575146",
-      "title": "Developer Builds $1,600 Six-GPU Local AI Inference Server From Old Bitcoin Mining Motherboard",
-      "summary": "A developer repurposed an old ASRock H510 Pro BTC+ cryptocurrency mining motherboard, mounted on a wooden board, to build a local AI inference server with six Intel Arc B580 GPUs totaling 72GB of VRAM. The build cost about $1,600, uses an Intel Core i5-11400T CPU and 16GB of DDR4 memory, and can generate over 1,600 tokens per second. The rig was used to process 600,000 emails offline without cloud services or internet access. The article estimates the setup works out to roughly $1 per aggregate token per second under heavy concurrent load, and cites other budget mining-rig builds as examples of the trend.",
-      "category": "deployment",
-      "url": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T09:40:36Z",
-      "score": 1.5018,
-      "image": "img/0edfaa575146.jpg"
     }
   ]
 }

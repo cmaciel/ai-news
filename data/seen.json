@@ -19668,14 +19668,14 @@
     "reason_excluded": "Hacker News discussion prompt about favorite explanations in math, physics and other fields; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://news.ycombinator.com/item?id=51073273",
     "first_seen": "2026-12-27T12:48:39Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 6.480137030370165,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 4.80923020737065,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51073273",
-        "signal": "386 pts"
+        "signal": "435 pts"
       }
     ],
     "urls": [
@@ -19690,9 +19690,9 @@
     "reason_excluded": "Community discussion thread asking for software made without AI; it is opinion and discussion with no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51073954",
     "first_seen": "2026-12-27T14:08:15Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 4.620821276664945,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.361928946344298,
     "sources": [
       {
         "name": "Hacker News",
@@ -19712,14 +19712,14 @@
     "reason_excluded": "This is a pure mathematics preprint on the Birch and Swinnerton-Dyer conjecture, not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
     "first_seen": "2026-12-27T10:10:21Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 4.364669921910169,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.1813417435557216,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51072320",
-        "signal": "105 pts"
+        "signal": "107 pts"
       }
     ],
     "urls": [
@@ -19734,9 +19734,9 @@
     "reason_excluded": "Opinion/essay about Rust project governance and policy wording; discusses LLM policy rhetorically without new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
     "first_seen": "2026-12-27T14:29:52Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 4.113268923883919,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0088424134944525,
     "sources": [
       {
         "name": "Hacker News",
@@ -19756,14 +19756,14 @@
     "reason_excluded": "Tutorial-style series post explaining how to parse JSON on GPUs with parallel primitives; it is educational material rather than a new model, release, or measured finding.",
     "url": "https://chunkofcoal.com/posts/gpu-json",
     "first_seen": "2026-12-27T16:51:00Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 6.673023603984289,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 5.020957783062282,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51075712",
-        "signal": "523 pts"
+        "signal": "648 pts"
       }
     ],
     "urls": [
@@ -20359,14 +20359,14 @@
     "reason_excluded": "Forum discussion thread speculating about bots and hype on Hacker News; it is opinion and meta-commentary with no new AI model, architecture, optimization, deployment or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51076993",
     "first_seen": "2026-12-27T19:03:14Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 4.088230994600362,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0133600983720554,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51076993",
-        "signal": "29 pts"
+        "signal": "30 pts"
       }
     ],
     "urls": [
@@ -20605,14 +20605,14 @@
     "reason_excluded": "The article content is only a JavaScript-disabled notice from x.com with no substantive text, so there is no verifiable information about the claimed Anthropic story to summarize.",
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "first_seen": "2026-12-28T02:32:15Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 8.566969839645248,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 7.675055131966217,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080837",
-        "signal": "655 pts"
+        "signal": "2724 pts"
       }
     ],
     "urls": [
@@ -20627,14 +20627,14 @@
     "reason_excluded": "Hands-on Linux power-tuning report for a MacBook Pro laptop driver and desktop; it is about hardware/OS battery optimization rather than AI models, architectures, optimization of models, deployment, or robotics.",
     "url": "https://axxzywastaken.github.io/aurora-feed",
     "first_seen": "2026-12-28T00:56:44Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 7.60203214952367,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 6.340107192957258,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080048",
-        "signal": "317 pts"
+        "signal": "735 pts"
       }
     ],
     "urls": [
@@ -20649,23 +20649,29 @@
     "reason_excluded": "The provided text is only an X.com JavaScript-disabled notice with no article content, so the claimed Anthropic engineer statement cannot be verified or summarized from the source.",
     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "first_seen": "2026-12-27T23:05:55Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 7.457056818951029,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 8.73808882165366,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51079241",
-        "signal": "181 pts"
+        "signal": "580 pts"
       },
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080089",
-        "signal": "151 pts"
+        "signal": "157 pts"
+      },
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+        "signal": ""
       }
     ],
     "urls": [
       "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "https://tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
       "https://twitter.com/nicodalporto/status/2137242152950452287"
     ]
   },
@@ -20677,14 +20683,14 @@
     "reason_excluded": "Hacker News discussion about flagging and moderation of posts about Anthropic; it is community meta-debate with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51080871",
     "first_seen": "2026-12-28T02:37:09Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 7.418050298309836,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 5.590768569630826,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080871",
-        "signal": "285 pts"
+        "signal": "334 pts"
       }
     ],
     "urls": [
@@ -20699,14 +20705,14 @@
     "reason_excluded": "Opinion and controversy piece about an Anthropic engineer's social media posts on AI control and lethal authority, with no new model, release, or measured technical development.",
     "url": "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
     "first_seen": "2026-12-28T00:07:54Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 5.238112714815285,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.823865383707588,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51079731",
-        "signal": "150 pts"
+        "signal": "154 pts"
       }
     ],
     "urls": [
@@ -20721,14 +20727,14 @@
     "reason_excluded": "Security and privacy analysis of Claude Desktop's device-check telemetry (reverse-engineering of an internal wrapper, grant keys and a local harness). It is about client-side data collection and reverse engineering rather than AI models, architectures, optimization, deployment or robotics, so it falls outside the digest's scope.",
     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
     "first_seen": "2026-12-28T03:00:08Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 4.397596094789497,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.361698156100793,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51081082",
-        "signal": "33 pts"
+        "signal": "40 pts"
       }
     ],
     "urls": [
@@ -20743,14 +20749,14 @@
     "reason_excluded": "The article is about Oracle ending Solaris support, which is not about AI models, architectures, optimization, deployment or robotics. The text is a sidebar of unrelated headlines with no substantive AI content about the subject.",
     "url": "https://theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
     "first_seen": "2026-12-28T03:07:49Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 3.755930066656242,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.3964471452618614,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51081153",
-        "signal": "20 pts"
+        "signal": "35 pts"
       }
     ],
     "urls": [
@@ -20765,14 +20771,14 @@
     "reason_excluded": null,
     "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
     "first_seen": "2026-12-27T22:55:25Z",
-    "last_seen": "2026-12-28T05:37:13Z",
-    "scored_at": "2026-12-28T05:37:13Z",
-    "score": 3.707527681601722,
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.442681157272329,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51079145",
-        "signal": "47 pts"
+        "signal": "72 pts"
       }
     ],
     "urls": [
@@ -20935,6 +20941,1014 @@
     ],
     "urls": [
       "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss"
+    ]
+  },
+  "d026d5f2b16f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal essay and forum discussion about exhaustion and anxiety around AI, with no new model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51083345",
+    "first_seen": "2026-12-28T07:38:47Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 8.269166679958573,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51083345",
+        "signal": "1973 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51083345"
+    ]
+  },
+  "4534ed39f70b": {
+    "include": true,
+    "category": "model_release",
+    "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 amid DeClaude backlash",
+    "summary": "Anthropic's December 21 launch of Claude Opus 5.6 and Sonnet 5.6 drew a community campaign called DeClaude urging users to cancel Claude. The release notes cover an optional Opus 5.6 fast mode on Google Cloud that speeds output without changing capabilities, a Claude Code move of most Opus 5.5 and Sonnet 5.5 selections to 5.6, and a revised constitution for mainline models. Reported complaints include refusals under a cryptanalysis safeguard and a research restriction that moves covered pretraining requests to Opus 5.5. Sonnet 5.6 always uses adaptive thinking.",
+    "reason_excluded": null,
+    "url": "https://de-claude.net/",
+    "first_seen": "2026-12-28T20:36:07Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 8.109692245602718,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51093837",
+        "signal": "461 pts"
+      }
+    ],
+    "urls": [
+      "https://de-claude.net/"
+    ],
+    "image": "img/4534ed39f70b.jpg"
+  },
+  "3fc564507c07": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "A Three.js procedural clay-animation kit and promotional project page; it is a graphics library with an agent skill and explicitly uses no AI models, so it is not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/fournarin/claymation",
+    "first_seen": "2026-12-28T16:52:49Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 7.590898614550358,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51090336",
+        "signal": "483 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/fournarin/claymation"
+    ]
+  },
+  "6d30b833ec75": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a how-to and tool page for a script that checks local logs for a hidden Claude Desktop check, mostly instructions and self-promotion for an unrelated game; it is not a new AI model, architecture, optimization, deployment, or robotics development.",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "first_seen": "2026-12-28T20:36:56Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 7.5900977128808504,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51093851",
+        "signal": "272 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/LayoutXML/Umber-Finch-check"
+    ]
+  },
+  "555a67047e05": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion thread of opinions about AI-generated code and software engineering practices; no new AI model, architecture, optimization, deployment, or robotics development is reported.",
+    "url": "https://news.ycombinator.com/item?id=51092820",
+    "first_seen": "2026-12-28T19:28:44Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 7.575603797931507,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51092820",
+        "signal": "215 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51092820"
+    ]
+  },
+  "252875d15aab": {
+    "include": true,
+    "category": "policy",
+    "title": "Geoffrey Hinton calls for banning open-weight AI models and mandatory pre-release testing",
+    "summary": "Nobel laureate Geoffrey Hinton told ABC News that AI could suffer a Chernobyl-scale disaster in 2027 and that he would require large AI companies to test models thoroughly before release and ban open-weight models. He argued that training powerful models costs hundreds of millions of dollars, making weights the key barrier, and compared them to fissile material. Amazon's Matt Garman rejected the nuclear analogy, arguing it would shut down model builders and that trusting a few private companies is dangerous. Hinton also proposed an FDA-style standard requiring evidence that AI does more good than harm, while Sam Altman recently called for a federal AI agency.",
+    "reason_excluded": null,
+    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "first_seen": "2026-12-28T16:47:41Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 7.539743921552498,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51090253",
+        "signal": "239 pts"
+      }
+    ],
+    "urls": [
+      "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+    ],
+    "image": "img/252875d15aab.jpg"
+  },
+  "8d31e4d386c1": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article is about tabletop gaming unions (Magic the Gathering and D&D staff), not AI models, architectures, optimization, deployment or robotics; the body text provided is only site navigation and unrelated headlines.",
+    "url": "https://wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+    "first_seen": "2026-12-28T15:43:25Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 6.977558529848792,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51089303",
+        "signal": "262 pts"
+      }
+    ],
+    "urls": [
+      "https://wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
+    ]
+  },
+  "395610435555": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion essay about developer labor, employer control and public attitudes toward LLM-generated code; contains no new model, architecture, optimization, deployment or robotics information.",
+    "url": "https://foal.neocities.org/post/llm_programming",
+    "first_seen": "2026-12-28T18:39:27Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 6.051540345382446,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51092087",
+        "signal": "68 pts"
+      }
+    ],
+    "urls": [
+      "https://foal.neocities.org/post/llm_programming"
+    ]
+  },
+  "10e3d9aa412a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal blog anecdote about playing chess against LLMs; informal experiment with no substantive new model release, benchmark methodology, or measured findings beyond anecdotes, and the article is partly a casual narrative rather than news.",
+    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
+    "first_seen": "2026-12-28T08:31:20Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 5.662872261071377,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51083908",
+        "signal": "172 pts"
+      }
+    ],
+    "urls": [
+      "https://alexandershov.github.io/playing-chess-with-astra-and-fable"
+    ]
+  },
+  "a24939665b56": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion asking for opinions on the future of software engineering; it is opinion and speculation with no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51088098",
+    "first_seen": "2026-12-28T14:30:45Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 5.424272113110564,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51088098",
+        "signal": "47 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51088098"
+    ]
+  },
+  "9077f78836cd": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and discussion piece about HN community sentiment and AI doomerism; contains no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51089986",
+    "first_seen": "2026-12-28T16:29:37Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 5.382858053916949,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51089986",
+        "signal": "61 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51089986"
+    ]
+  },
+  "59847627a595": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/hype essay with no new factual information about AI models, releases, or measured findings; it is philosophical commentary rather than news.",
+    "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind",
+    "first_seen": "2026-12-28T13:25:04Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 5.020972654620461,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51087197",
+        "signal": "51 pts"
+      }
+    ],
+    "urls": [
+      "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind"
+    ]
+  },
+  "f7ebecdcb3f4": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Big-city marathon lotteries are getting harder to enter as applications surge",
+    "summary": "Applications for major marathons have grown three to four times over a decade. New York received 240,000 applications for 2026 versus 77,000 for 2014, Chicago more than 200,000 versus 71,000, and London 1.1 million versus about 291,000 for 2016. The author estimates lottery odds in several cities, finding that the five big lotteries together draw about 112,000 names, slightly fewer than in 2014. Charity places and travel companies have grown as routes into races, and organizers earn more per place sold through these channels than through the lottery. Most races publish few details about how many places each entry route receives.",
+    "reason_excluded": null,
+    "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons",
+    "first_seen": "2026-12-28T15:13:28Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 4.785157962776023,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51088841",
+        "signal": "29 pts"
+      }
+    ],
+    "urls": [
+      "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons"
+    ],
+    "image": "img/f7ebecdcb3f4.jpg"
+  },
+  "21c4d14e6093": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hardware project about a Game Boy FM radio cartridge; not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "first_seen": "2026-12-28T04:39:26Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 4.764262019719009,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51081936",
+        "signal": "158 pts"
+      }
+    ],
+    "urls": [
+      "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
+    ]
+  },
+  "1ade9793ca89": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a investigative story about roller coaster safety and regulation.",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "first_seen": "2026-12-28T20:39:24Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 4.723901821557811,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51093891",
+        "signal": "52 pts"
+      }
+    ],
+    "urls": [
+      "https://lamaterial.com/p/x2-six-flags-investigation"
+    ]
+  },
+  "fac814d7de66": {
+    "include": true,
+    "category": "research_trend",
+    "title": "AI-Generated Content Dominates Microdramas and Music Charts in 2026",
+    "summary": "Latent Space's 2026 review of AI media reports that AI-generated content rose from 3% of new releases on 16 leading microdrama apps outside China in Q1 to 67% in Q3, and 91% in China for January to August. By Q3, 18 of the 20 most-watched paid microdrama titles were AI-generated, though live-action shows on ReelShort sustained popularity better. In music, the AI-generated song \"GG EZ\" became a viral hit, Deezer received about 90,000 fully AI tracks daily by November, and Netflix reportedly paid $587M for AI filmmaking startup InterPositive. The piece also covers gains in editability and consistency across Google's Nano Banana models and OpenAI's image models.",
+    "reason_excluded": null,
+    "url": "https://latent.space/p/ai-media-2026",
+    "first_seen": "2026-12-28T15:00:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 4.352940305872888,
+    "sources": [
+      {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/ai-media-2026/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://latent.space/p/ai-media-2026"
+    ],
+    "image": "img/fac814d7de66.jpg"
+  },
+  "ace32f7e3e94": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Infrastructure article about a Git virtual filesystem (SourceFS) for developer source control; it is not about AI models, architectures, optimization of models, deployment of AI, or robotics, though it mentions AI-driven load as motivation.",
+    "url": "https://source.dev/journal/beyond-the-git-bottleneck",
+    "first_seen": "2026-12-28T20:36:38Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 4.103705472744084,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51093845",
+        "signal": "25 pts"
+      }
+    ],
+    "urls": [
+      "https://source.dev/journal/beyond-the-git-bottleneck"
+    ]
+  },
+  "b4e10cbe95c8": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a year-end roundup list of popular stories rather than a single news item, which falls under listicles and is excluded from the digest.",
+    "url": "https://therobotreport.com/10-most-popular-robotics-stories-of-2026",
+    "first_seen": "2026-12-28T20:03:10Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.8381659202751774,
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://therobotreport.com/10-most-popular-robotics-stories-of-2026"
+    ]
+  },
+  "a82fea06796f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Event call for speakers and conference promotion for the Robotics Summit & Expo; it contains no new AI or robotics developments, only logistics and marketing.",
+    "url": "https://therobotreport.com/robotics-summit-2027-opens-call-for-speakers",
+    "first_seen": "2026-12-28T17:04:21Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.6241221589589223,
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://therobotreport.com/robotics-summit-2027-opens-call-for-speakers"
+    ]
+  },
+  "b0c59714eb93": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-investment commentary on Amazon Web Services market share and margins; it is financial analysis rather than news about AI models, architectures, optimization, deployment or robotics, and includes promotional fluff.",
+    "url": "https://fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will?.tsrc=rss",
+    "first_seen": "2026-12-28T21:52:01Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.477777221393799,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will?.tsrc=rss"
+    ]
+  },
+  "99f8c76fd5a2": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking investment advice about healthcare companies (Medtronic, AbbVie, J&J); not about AI models, architectures, optimization, deployment or robotics. AI is mentioned only as market context.",
+    "url": "https://fool.com/investing/2026/12/28/3-healthcare-stocks-to-buy-for-2027-as-investors-rotate-out-of-ai?.tsrc=rss",
+    "first_seen": "2026-12-28T21:52:01Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.477777221393799,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/28/3-healthcare-stocks-to-buy-for-2027-as-investors-rotate-out-of-ai/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/28/3-healthcare-stocks-to-buy-for-2027-as-investors-rotate-out-of-ai?.tsrc=rss"
+    ]
+  },
+  "0b23b08d87a7": {
+    "include": true,
+    "category": "research_trend",
+    "title": "OpenAI proposes perplexity as a shared AI pacing metric, but researchers see blind spots",
+    "summary": "OpenAI chief scientist Jakub Pachocki proposed in November that AI companies use pretraining perplexity as a shared limit to pace frontier AI development, and OpenAI released years of internal measurements alongside it. Anthropic published its own figures less than two weeks later. METR's preliminary analysis found the base models behind GPT-4o and o1 ended pretraining with identical perplexity scores despite large differences in reasoning ability. Researchers say labs measure loss on internal codebases with different units, so the numbers cannot be compared directly across companies, though the curve shapes can. The article also notes that most recent Claude models fell below the Biden-era training compute reporting threshold, making perplexity a potentially more direct capability measure for policymakers.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "first_seen": "2026-12-28T21:27:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.449969791980834,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+    ],
+    "image": "img/0b23b08d87a7.jpg"
+  },
+  "65644c9199bd": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Investment opinion piece recommending buying Nvidia stock, with a promotional footer. Its only new fact, a reported SpaceX chip order, is secondhand and framed around valuation rather than AI models, architecture, optimization, deployment or robotics.",
+    "url": "https://fool.com/investing/2026/12/28/nvidia-stock-is-down-41-from-its-peak-here-s-the-price-i-d-start-buying-more?.tsrc=rss",
+    "first_seen": "2026-12-28T21:22:01Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.444457150692394,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/28/nvidia-stock-is-down-41-from-its-peak-here-s-the-price-i-d-start-buying-more/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/28/nvidia-stock-is-down-41-from-its-peak-here-s-the-price-i-d-start-buying-more?.tsrc=rss"
+    ]
+  },
+  "cfe75b88a77f": {
+    "include": true,
+    "category": "policy",
+    "title": "Taiwan's Geopolitical Risk Clouds AI Chip Supply as Export Bill Becomes Law",
+    "summary": "Nvidia and TSMC stock were roughly flat as Wall Street reacted little to rising geopolitical risk around Taiwan, which makes about 90% of the world's most advanced chips, including Nvidia's. President Trump said he will let Congress's AI chip export bill become law on New Year's Day without his signature, a measure the piece says closes doors China has relied on to keep up with older chip generations and workarounds. A holiday message reported by Axios said Taiwan is part of China and that the chip bill makes a Chinese attack inevitable, which Taipei publicly rejected. The administration says its Taiwan policy has not changed. A Reagan Institute poll found 44% support for defending Taiwan with US forces, down from 60% a year earlier. Hugging Face CEO Clem Delangue warned about the blind spot of supply-chain risk.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
+    "first_seen": "2026-12-28T21:16:19Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.4381625205044157,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss"
+    ],
+    "image": "img/cfe75b88a77f.jpg"
+  },
+  "e972220d3b5a": {
+    "include": true,
+    "category": "industry",
+    "title": "OpenAI's Reported Q4 Miss Puts Risk on AMD's Up-to-6-Gigawatt Deal",
+    "summary": "The Financial Times reported that OpenAI's fourth-quarter results fell short of its internal targets, and Oracle, CoreWeave and Nebius shares fell before the open on Dec. 28. AMD, which signed an October 2025 deal for OpenAI to deploy up to 6 gigawatts of its Instinct GPUs, also slipped more than 2%. Analysts expect AMD's 2027 revenue to rise 84% to $96.0 billion. The article says OpenAI burned $13.5 billion of cash last quarter and its revenue growth has slowed, a risk to that outlook. The deal is staged, so it is not broken, and AMD's early-February earnings report is the next test.",
+    "reason_excluded": null,
+    "url": "https://tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?.tsrc=rss&ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
+    "first_seen": "2026-12-28T20:50:20Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.409613997701063,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?.tsrc=rss&ref=yahoofinance&tlnk=yf-261228-2jvqqq87"
+    ],
+    "image": "img/e972220d3b5a.jpg"
+  },
+  "36baa6da43e0": {
+    "include": true,
+    "category": "policy",
+    "title": "AMD Faces New Chip Export Rules as Revenue Forecast Hits $17 Billion",
+    "summary": "AMD shares fell 2.52% to $469.00 in premarket trading after President Trump said a bill on advanced chip exports would become law without his signature. The bill sorts chips into two categories with different rules. AMD disclosed that customers billed in China, including Hong Kong, accounted for $7.75 billion, or 22%, of its 2025 sales. The company holds U.S. licenses to ship its MI308 and MI325 AI chips to certain China-based customers, and the MI325 must pass through the United States for inspection, adding a 25% tariff. AMD expects about $17 billion of revenue this quarter, up roughly 66% year over year.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
+    "first_seen": "2026-12-28T20:37:51Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.3959826778489077,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss"
+    ],
+    "image": null
+  },
+  "77e4d81cbaf4": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-market and investor-holdings story about Pinterest and Etsy stakes held by Elliott Management; it is not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://247wallst.com/investing/2026/12/28/billionaire-paul-singer-had-886-million-riding-on-2-stocks-that-help-americans-find-and-buy-the-perfect-gift?.tsrc=rss",
+    "first_seen": "2026-12-28T20:34:28Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.392297603752478,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://247wallst.com/investing/2026/12/28/billionaire-paul-singer-had-886-million-riding-on-2-stocks-that-help-americans-find-and-buy-the-perfect-gift/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://247wallst.com/investing/2026/12/28/billionaire-paul-singer-had-886-million-riding-on-2-stocks-that-help-americans-find-and-buy-the-perfect-gift?.tsrc=rss"
+    ]
+  },
+  "85c63f7564c7": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Founder advice and panel lessons on startup strategy; opinion/advice content rather than news about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+    "first_seen": "2026-12-28T20:33:01Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.3907195106505386,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
+    ]
+  },
+  "6ad814ee3829": {
+    "include": true,
+    "category": "policy",
+    "title": "Google Restricts Gemini Models From Helping Users Crack Encryption",
+    "summary": "Google DeepMind said on December 27 that it has begun adding security restrictions to its latest Gemini models, Carbon and Neon, to stop users from exploiting weaknesses in encryption systems that protect online banking, private communications and cloud infrastructure. Google is also updating its generative AI usage policy to explicitly prohibit activities that compromise widely used encryption technologies. The move follows a December 2 warning from U.S. intelligence and cybersecurity agencies urging businesses to move to encryption that can withstand quantum computing threats. Google acknowledges the restrictions may occasionally block legitimate requests and is working to improve their accuracy.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss",
+    "first_seen": "2026-12-28T20:32:55Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.3906107037079893,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss"
+    ],
+    "image": "img/6ad814ee3829.jpg"
+  },
+  "e74519f27cd6": {
+    "include": true,
+    "category": "deployment",
+    "title": "AI traffic lights cause hours-long gridlock in Saint-Jérôme during holiday rush",
+    "summary": "A pilot of NoTraffic, an AI traffic-light control system, caused hours of gridlock at Grand-Héron Boulevard and Valmont Street in Saint-Jérôme, Quebec, during the Christmas shopping rush, according to a CTV report. City officials blamed traffic volume far above expected system parameters, apologized, and said they tweaked the system; no similar incidents have been reported since. NoTraffic is running in Kirkland, where average wait times fell 22%, and Charlemagne, where they fell 37%. Saint-Jérôme's three-year trial covers 11 intersections in a city of over 85,000 people.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+    "first_seen": "2026-12-28T20:00:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.3549841527882585,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program"
+    ],
+    "image": "img/e74519f27cd6.jpg"
+  },
+  "e04ad215b68f": {
+    "include": true,
+    "category": "policy",
+    "title": "Export Controls Modernization Act of 2026 becomes law without Trump's signature, tightening AI chip rules for China",
+    "summary": "President Trump said he would neither sign nor veto the Export Controls Modernization Act of 2026, which will become law on January 1 regardless. The bill combines the AI Overwatch Act, Chip Security Act and MATCH Act, prohibiting shipments of data center AI accelerators with TPP of 21,000 or higher or memory bandwidth of 6.5 TB/s or higher to China, which effectively rules out Nvidia's higher-end Blackwell GPUs while allowing licenses for lower-end chips like the H200. It mandates chip tracking, restricts remote access to AI hardware, raises penalties for violations, and extends controls to foreign-made chipmaking tools, drawing criticism from ASML and the EU. Both chambers passed it unanimously.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+    "first_seen": "2026-12-28T18:38:36Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.2684820331729516,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+    ],
+    "image": "img/e04ad215b68f.jpg"
+  },
+  "9e49d4d42713": {
+    "include": true,
+    "category": "policy",
+    "title": "China drafts 81-article comprehensive AI law with tiered rules and international cooperation language",
+    "summary": "China's National People's Congress Standing Committee has begun its first review of a draft comprehensive AI law, reported by Xinhua as containing 81 articles across six chapters. The draft would assign AI to tiers and types, with special rules for so-called 'key AI,' and emphasizes 'Chinese characteristics,' controllability, and international cooperation. It would set up a national body to coordinate AI rules, replacing a fragmented approach, and cover safety risks across the AI lifecycle. A revised version will be published next month for public comment before a second review. NPC Observer expects passage around this time next year. The draft consolidates existing rules on genAI, deep synthesis, recommendation systems and AI companions.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+    "first_seen": "2026-12-28T18:00:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.228245724214971,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017"
+    ],
+    "image": "img/9e49d4d42713.jpg"
+  },
+  "6147f7f73196": {
+    "include": true,
+    "category": "policy",
+    "title": "Report: Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chip shipments",
+    "summary": "The Sunday Times reports that Nvidia is investigating whether its Middle Eastern supply chain has been infiltrated by the Kinahan cartel, a U.S.-sanctioned Irish organized crime group. The report says the cartel funded a $100,000 cash bribe to a senior Nvidia employee in exchange for AI chip shipments, and that the employee received vacation and other perks. Nvidia was reportedly first contacted by an informant in August, and it remains unclear whether any chips reached the cartel. The case comes amid broader chip smuggling concerns, with roughly $1 billion in Nvidia chips reportedly smuggled into China last year under export controls.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+    "first_seen": "2026-12-28T17:35:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.2024506135167172,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+    ],
+    "image": "img/6147f7f73196.jpg"
+  },
+  "8c214fcfbd90": {
+    "include": true,
+    "category": "policy",
+    "title": "Satya Nadella Calls for Emergency Shutdown Controls on AI Agents and Questions AI's Benefits",
+    "summary": "In a December 27 essay titled A Golden Age for the Living, Microsoft CEO Satya Nadella questioned whether the AI boom will actually leave people better off and called for stringent external controls over autonomous AI agents. His proposed safeguards include independent security mechanisms outside the model, individual digital identities for agents, task-limited permissions, human-inspectable activity logs, and emergency shutdown mechanisms for authorized personnel. Nadella also urged the industry to focus on practical benefits rather than model intelligence benchmarks, and advocated greater international cooperation on AI risks. The article notes Microsoft's Agent 365 governance platform, which reports more than 50 million registered agents, giving the company a commercial interest in AI oversight.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off",
+    "first_seen": "2026-12-28T16:32:01Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.1383741808659815,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off"
+    ],
+    "image": "img/8c214fcfbd90.jpg"
+  },
+  "5dbd67d5cd57": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Covers an unofficial fan-made Secret of Mana HD-2D remaster, a video game story rather than AI models, architectures, optimization, deployment or robotics; AI is only mentioned as a development tool.",
+    "url": "https://wccftech.com/square-enix-secret-of-mana-hd-2d-remaster-march-2027",
+    "first_seen": "2026-12-28T16:21:19Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.1276165951190955,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/square-enix-secret-of-mana-hd-2d-remaster-march-2027/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/square-enix-secret-of-mana-hd-2d-remaster-march-2027"
+    ]
+  },
+  "e6fddc7e9f2e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics. It covers an experimental GPU-based C compiler (gpucc) for software compilation, which is general GPU computing rather than AI.",
+    "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu",
+    "first_seen": "2026-12-28T15:48:43Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0950679333282314,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu"
+    ]
+  },
+  "9ea1627c2310": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and how-to style piece on building a 'product harness' for AI agents; offers general founder advice rather than reporting new models, architectures, optimization, deployment or robotics developments.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/28/your-ai-co-founder-needs-a-harness-not-a-better-model",
+    "first_seen": "2026-12-28T15:30:25Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.076945420622475,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/28/your-ai-co-founder-needs-a-harness-not-a-better-model/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/28/your-ai-co-founder-needs-a-harness-not-a-better-model"
+    ]
+  },
+  "ccb084f0397c": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/thought-leadership piece from a Paychex executive on how AI should be governed in payroll and HR; it offers general principles and advice rather than a new model, release, or measured finding.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/28/from-busywork-to-business-impact-what-ai-should-own-in-payroll-and-hr",
+    "first_seen": "2026-12-28T15:15:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0617606529949057,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/28/from-busywork-to-business-impact-what-ai-should-own-in-payroll-and-hr/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/28/from-busywork-to-business-impact-what-ai-should-own-in-payroll-and-hr"
+    ]
+  },
+  "9550d0f071a8": {
+    "include": true,
+    "category": "industry",
+    "title": "Strategist Warns Markets Underestimate AI Spending Financing Risks",
+    "summary": "Jessica Noviskis, OCIO portfolio strategist at Marquette Associates, says markets underestimate the financing risks tied to AI spending. She warns that higher borrowing costs and weaker capital spending could hurt economic growth and consumption. Her comments were made on Bloomberg Surveillance. The piece is a brief video segment and offers no new figures or company-specific data about AI investment.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+    "first_seen": "2026-12-28T15:14:10Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0609419928770234,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video"
+    ],
+    "image": null
+  },
+  "f6634ed47098": {
+    "include": true,
+    "category": "policy",
+    "title": "Trump won't sign AI chip export control bill but will let it become law",
+    "summary": "President Trump said he will not sign the Export Controls Modernization Act of 2026, which limits China's access to advanced AI chips, but will allow it to take effect without his signature. Congress passed the bill unanimously last week amid concerns about AI chip smuggling. It bans sales of Nvidia's most advanced Blackwell chips to China, requires the administration to notify Congress when certain chip sales are allowed, and mandates location-verification security mechanisms for AI chips before export. The bill also pushes allies to adopt similar controls and raises penalties for violations. Trump called the bill misguided and said it would damage relations with China, a reversal from his earlier statement that he would sign it. China has threatened retaliation if the bill takes effect.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "first_seen": "2026-12-28T15:13:10Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0599598896719393,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    ],
+    "image": "img/f6634ed47098.jpg"
+  },
+  "39bbefdf7054": {
+    "include": true,
+    "category": "other",
+    "title": "Anthropic disables hidden Claude Desktop device-inspection test after spyware accusations",
+    "summary": "Anthropic has disabled an undisclosed device-inspection component, Umber Finch, in Claude Desktop after social media criticism. LiteLoaderCC found it ran 153 system queries and produced a 136-field report in an offline Windows test, and could log hardware identifiers, network details, and a tally of keyboard and mouse actions. Anthropic's Addy Osmani said it was a test meant to catch account farms and resellers, and that it did not read chats. Critics called it spyware. A December 28 patch removes Umber Finch, but telemetry components remain installed on many machines and could be reactivated.",
+    "reason_excluded": null,
+    "url": "https://tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "first_seen": "2026-12-28T15:05:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0519511657880223,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+    ],
+    "image": "img/39bbefdf7054.jpg"
+  },
+  "e4f45ab82bef": {
+    "include": true,
+    "category": "deployment",
+    "title": "Neuromorphic Chips Head Toward Consumer Devices in 2027",
+    "summary": "Neuromorphic computers, which mimic the brain's wiring and use little energy, are expected to reach consumers in 2027 through always-on, on-device AI products. Joya Design plans a BabyCry monitor using Innatera's Pulsar microcontroller to identify the cause of a baby's cries, Aaroh Labs is building a radar smoke detector with a claimed five-year battery life, and Onsor Technologies is testing Nexa smart glasses using BrainChip's Akida chip to predict epileptic seizures, targeting 95 percent accuracy. Vendors claim energy reductions of 100 to 500 times, though not thoroughly benchmarked. Companies are also simplifying software, with BrainChip supporting TensorFlow and PyTorch and Innatera building on PyTorch.",
+    "reason_excluded": null,
+    "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "first_seen": "2026-12-28T15:00:03Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0471071047766305,
+    "sources": [
+      {
+        "name": "IEEE Spectrum AI",
+        "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://spectrum.ieee.org/neuromorphic-gadgets"
+    ],
+    "image": "img/e4f45ab82bef.jpg"
+  },
+  "a7b046b07300": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion piece by a company CEO offering forecasts for 2027 about AI agents in production operations. It contains predictions and general commentary rather than new releases, measured findings, or concrete news.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/28/ai-agents-in-production-operations-5-predictions-for-2027",
+    "first_seen": "2026-12-28T14:30:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0178647987016283,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/28/ai-agents-in-production-operations-5-predictions-for-2027/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/28/ai-agents-in-production-operations-5-predictions-for-2027"
+    ]
+  },
+  "208962d75d59": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article is about an unofficial PC port of a Nintendo Switch video game. AI is only incidental (FSR 4 upscaling and AI-assisted coding), so it is not primarily about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://wccftech.com/metroid-prime-4-beyond-gets-a-new-native-pc-port-with-amd-fsr-4-uncapped-fps-and-ultrawide-support",
+    "first_seen": "2026-12-28T14:21:28Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0096121053461498,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/metroid-prime-4-beyond-gets-a-new-native-pc-port-with-amd-fsr-4-uncapped-fps-and-ultrawide-support/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/metroid-prime-4-beyond-gets-a-new-native-pc-port-with-amd-fsr-4-uncapped-fps-and-ultrawide-support"
+    ]
+  },
+  "f8df0a35651f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/thought-leadership piece by a company executive about organizational change; it offers no new AI model, architecture, optimization, deployment, or robotics development and reads as commentary rather than news.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/28/organizational-elasticity-and-plasticity-in-the-age-of-ai",
+    "first_seen": "2026-12-28T14:15:00Z",
+    "last_seen": "2026-12-28T22:11:51Z",
+    "scored_at": "2026-12-28T22:11:51Z",
+    "score": 3.0033731457635273,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/28/organizational-elasticity-and-plasticity-in-the-age-of-ai/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/28/organizational-elasticity-and-plasticity-in-the-age-of-ai"
     ]
   }
 }
