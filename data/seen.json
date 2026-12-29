@@ -1,94 +1,4 @@
 {
-  "fca28a214c1b": {
-    "include": true,
-    "category": "research_trend",
-    "title": "Analysis estimates LLMs will output 1.7x the tokens humans have written digitally by end-2026",
-    "summary": "A research paper estimates that by December 2026 LLMs will have generated about 1.7 times as many output tokens as humans have written across all digital sources, including the indexed public web, private messages, emails and local or cloud files. The authors estimate LLMs produced an indexed public web's worth of output tokens every 15 days in 2026. Their method triangulates global token volume, around 200-230 quadrillion total tokens with roughly 6.5% output, using Anthropic revenue, a Ramp market-share figure and OpenRouter blended prices. They estimate the accumulated human-generated digital text stock at about 8.7 quadrillion tokens, with 0.6 quadrillion on the indexed public web. The paper argues most LLM output lands outside these corpora.",
-    "reason_excluded": null,
-    "url": "https://sid.ai/research/llm-output-vs-human-text",
-    "first_seen": "2026-12-13T19:06:06Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.240077777939127,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50879862",
-        "signal": "445 pts"
-      }
-    ],
-    "urls": [
-      "https://sid.ai/research/llm-output-vs-human-text"
-    ],
-    "image": "img/fca28a214c1b.jpg"
-  },
-  "2468dc43ad8e": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Personal career announcement about leaving Canonical to support open source in Namibia; not about AI models, architectures, optimization, deployment, or robotics.",
-    "url": "https://vurt.org/articles/leaving-canonical",
-    "first_seen": "2026-12-13T23:31:19Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.6241998414116,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50882876",
-        "signal": "603 pts"
-      }
-    ],
-    "urls": [
-      "https://vurt.org/articles/leaving-canonical"
-    ]
-  },
-  "0786e71d42a9": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a hobbyist project porting macOS to an Android tablet, with no AI subject matter.",
-    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-    "first_seen": "2026-12-13T21:00:41Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.7956409094860426,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50881180",
-        "signal": "219 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
-    ]
-  },
-  "9b5140f983a4": {
-    "include": true,
-    "category": "optimization",
-    "title": "Standard fixes BitTorrent infohashes so independent tools produce identical torrents for open-weight models",
-    "summary": "A new packing spec for open-weight model distribution fixes every choice that makes BitTorrent tools produce different infohashes for the same model folder. Differences in piece size, file order, padding file names and layout can split a swarm, leaving each half with fewer seeders. The standard mandates a hybrid v1+v2 multi-file layout even for single files, byte-wise UTF-8 path sorting, piece size computed from total size alone (256 KiB to 256 MiB), BEP 47 zero padding so every file ends on a piece edge, and BEP 52 merkle roots built from 16 KiB blocks. Conformance is defined as byte-identical info dictionaries against a reference builder.",
-    "reason_excluded": null,
-    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "first_seen": "2026-12-13T14:26:20Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.3374408475188173,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50876782",
-        "signal": "321 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
-    ],
-    "image": "img/9b5140f983a4.jpg"
-  },
   "ee9a46c1cdca": {
     "include": true,
     "category": "model_release",
@@ -427,383 +337,6 @@
       "https://bbodi.github.io/pomarlang"
     ]
   },
-  "f41a806832c3": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Educational explainer on what open-weight models and weights are, mostly a primer rather than a news item about a release, result or event.",
-    "url": "https://ngrok.com/blog/open-weight-models",
-    "first_seen": "2026-12-14T17:23:32Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.226445728387047,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50893372",
-        "signal": "75 pts"
-      }
-    ],
-    "urls": [
-      "https://ngrok.com/blog/open-weight-models"
-    ]
-  },
-  "529a583d41c5": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "The article is only a page header and interactive demo index for a 360-degree JEPA research paper; it gives no substantive findings, numbers, or methods to summarize.",
-    "url": "https://deepcybo-physai.github.io/360-JEPA",
-    "first_seen": "2026-12-14T22:02:43Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.165668216201548,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50897868",
-        "signal": "65 pts"
-      }
-    ],
-    "urls": [
-      "https://deepcybo-physai.github.io/360-JEPA"
-    ]
-  },
-  "6d9e85c50382": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Describes a Datasette feature (extract columns UI for refactoring tables into foreign key relations) that is a database/data-cleaning tool, not about AI models, architectures, optimization, deployment or robotics; the piece is also a demo of a non-AI feature.",
-    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-    "first_seen": "2026-12-14T23:52:55Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.126320490104788,
-    "sources": [
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://simonwillison.net/2026/Dec/14/refactoring-tables"
-    ]
-  },
-  "9225170b8e4b": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Opinion quote about WebAssembly's changing cost calculus with AI; no new model, architecture, optimization, deployment or robotics release or measured finding is reported.",
-    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-    "first_seen": "2026-12-14T23:01:10Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.05836196851234,
-    "sources": [
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://simonwillison.net/2026/Dec/14/sarah-drasner"
-    ]
-  },
-  "12f4fbba9e3c": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Release note for sqlite-utils, a SQLite library. It is not about AI models, architectures, optimization, deployment or robotics; the only AI mention is an incidental credit for a suggested feature.",
-    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-    "first_seen": "2026-12-14T22:41:58Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 4.033434022585063,
-    "sources": [
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://simonwillison.net/2026/Dec/14/sqlite-utils"
-    ]
-  },
-  "f2b02da991f5": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Article is about philanthropy and wealth flows from AI companies, not about AI models, architectures, optimization, deployment, or robotics; it is general finance/philanthropy news.",
-    "url": "https://newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-    "first_seen": "2026-12-14T13:32:39Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.997160443870405,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50889685",
-        "signal": "39 pts"
-      }
-    ],
-    "urls": [
-      "https://newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
-    ]
-  },
-  "d1f8de2d41e6": {
-    "include": true,
-    "category": "research_trend",
-    "title": "Independent checks pass Lean proofs of 41 claimed conjectures produced with Claude",
-    "summary": "An independent verification page by Andrew Sutherland (MIT), run with Claude Code, checks 15 Lean projects that prove 41 published statements, including abc, ERH and related conjectures. The projects total 100,327 modules and 14.6 million lines of Lean on top of Mathlib. All 41 statements pass every finished check, with proofs depending only on Lean's three standard axioms and accepted by the kernel. Some checkers hit step or depth limits without rejecting anything. The page notes that Lean accepting these proofs does not settle whether the published statements say what is intended.",
-    "reason_excluded": null,
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude",
-    "first_seen": "2026-12-14T20:58:22Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.968288745816113,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50897003",
-        "signal": "32 pts"
-      }
-    ],
-    "urls": [
-      "https://math.mit.edu/~drew/alpoge-anon-claude"
-    ],
-    "image": null
-  },
-  "a0812c896b4a": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Developer repository README about TLA+ formal models of Ruby on Rails concurrency; it is a software verification experiment and how-to style documentation, not about AI models, architectures, optimization, deployment or robotics.",
-    "url": "https://github.com/rafaelfranca/rails-formal",
-    "first_seen": "2026-12-14T14:00:42Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.855318182619882,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50890071",
-        "signal": "61 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/rafaelfranca/rails-formal"
-    ]
-  },
-  "1323ae740e54": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Product promo and install guide for a keyboard-sound browser extension; not about AI models, architectures, optimization, deployment, or robotics.",
-    "url": "https://clackety.hunvreus.workers.dev/",
-    "first_seen": "2026-12-14T12:19:32Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.6336362080659046,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50888820",
-        "signal": "47 pts"
-      }
-    ],
-    "urls": [
-      "https://clackety.hunvreus.workers.dev/"
-    ]
-  },
-  "92b9de710ffb": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a general list of font-related programming misconceptions.",
-    "url": "https://github.com/RoelN/Font-Falsehoods",
-    "first_seen": "2026-12-14T13:47:14Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.612418230385953,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50889875",
-        "signal": "35 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/RoelN/Font-Falsehoods"
-    ]
-  },
-  "d3946de35377": {
-    "include": true,
-    "category": "research_trend",
-    "title": "ReverseBench finds frontier models recall benchmark task specs from memory",
-    "summary": "ReverseBench is a GitHub evaluation that tests whether LLMs have memorized benchmarks rather than solved them. It hides questions, gives models only opaque IDs or slugs, and grades recall with deterministic code plus a read-only multi-agent audit. Across 14 frontier models from 10 labs, five showed verified 2026 benchmark exposure, including Claude Opus 5.5 at 47.6% (10/21). Recall of un-canaried Terminal-Bench 2.0 task specs reached 12/12 for Anthropic and Google flagship models, yet dropped to 0/12 on canary-guarded solution scripts. Fresh SWE-bench PRs and canary-protected benchmarks showed zero detected recall. The findings suggest contamination stops at canary boundaries, a point relevant to how benchmark scores should be trusted.",
-    "reason_excluded": null,
-    "url": "https://github.com/nagisanzenin/ReverseBench",
-    "first_seen": "2026-12-14T12:19:50Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.5495225113717908,
-    "sources": [
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50888823",
-        "signal": "46 pts"
-      }
-    ],
-    "urls": [
-      "https://github.com/nagisanzenin/ReverseBench"
-    ],
-    "image": "img/d3946de35377.jpg"
-  },
-  "9e399fff8293": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Video game news about a Star Wars remake; it is not about AI models, architectures, optimization, deployment or robotics. The only AI content is a developer stating the game uses no generative AI, which is not a substantive AI development.",
-    "url": "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-no-genai-only-humans",
-    "first_seen": "2026-12-15T09:45:00Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.492827419003096,
-    "sources": [
-      {
-        "name": "Wccftech",
-        "url": "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-no-genai-only-humans/",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-no-genai-only-humans"
-    ]
-  },
-  "af7572aedea5": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "General daily market roundup covering futures, Bitcoin, China data and trade talks; AI appears only as a secondary topic, so the subject is not AI itself.",
-    "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
-    "first_seen": "2026-12-15T09:32:00Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.478286675036607,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss"
-    ]
-  },
-  "f3cf1d77eea7": {
-    "include": true,
-    "category": "industry",
-    "title": "Intel Partners With Toray Engineering on AI Chip-Packaging Technology",
-    "summary": "Intel is working with Japan's Toray Engineering on a key technology for AI chips aimed at easing a chip-packaging bottleneck. The article text is truncated and paywalled, so specific details such as the technology's name, financial terms, timelines and expected performance gains are not available. The partnership highlights that advanced packaging has become a constraint on producing AI chips, a factor that affects supply and compute capacity for AI systems.",
-    "reason_excluded": null,
-    "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-joins-toray-092511563.html?.tsrc=rss",
-    "first_seen": "2026-12-15T09:25:11Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.470686314011061,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-joins-toray-092511563.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-joins-toray-092511563.html?.tsrc=rss"
-    ],
-    "image": "img/f3cf1d77eea7.jpg"
-  },
-  "5f0d8962d50d": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Stock investment opinion piece comparing Anthropic and Nvidia shares with promotional content; no new model, architecture, optimization, deployment or robotics information.",
-    "url": "https://fool.com/investing/2026/12/15/anthropic-vs-nvidia-which-is-the-better-ai-stock-to-own-for-the-next-5-years?.tsrc=rss",
-    "first_seen": "2026-12-15T09:20:02Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.4649552470224014,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://www.fool.com/investing/2026/12/15/anthropic-vs-nvidia-which-is-the-better-ai-stock-to-own-for-the-next-5-years/?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://fool.com/investing/2026/12/15/anthropic-vs-nvidia-which-is-the-better-ai-stock-to-own-for-the-next-5-years?.tsrc=rss"
-    ]
-  },
-  "b6c1d18018aa": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Financial commentary about quantum computing threats to Bitcoin cryptography and investor advice; not about AI models, architectures, optimization, deployment or robotics, and AI is only a peripheral mention.",
-    "url": "https://fool.com/investing/2026/12/15/googles-quantum-ai-researchers-just-outlined-a-new-attack-scenario-for-bitcoin-heres-what-theyre-not-telling-you?.tsrc=rss",
-    "first_seen": "2026-12-15T09:20:02Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.4649552470224014,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://www.fool.com/investing/2026/12/15/googles-quantum-ai-researchers-just-outlined-a-new-attack-scenario-for-bitcoin-heres-what-theyre-not-telling-you/?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://fool.com/investing/2026/12/15/googles-quantum-ai-researchers-just-outlined-a-new-attack-scenario-for-bitcoin-heres-what-theyre-not-telling-you?.tsrc=rss"
-    ]
-  },
-  "b4c0e013bf25": {
-    "include": false,
-    "category": "industry",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Stock-screener style piece about Alibaba, Tencent and GDS Holdings with mostly speculative positioning commentary and promotional calls to read narratives; it lacks substantive new AI model, architecture, or deployment facts beyond a brief mention of Nvidia suspending China chips.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-tencent-shares-china-090957868.html?.tsrc=rss",
-    "first_seen": "2026-12-15T09:09:57Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.453761615210559,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-tencent-shares-china-090957868.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-tencent-shares-china-090957868.html?.tsrc=rss"
-    ]
-  },
   "8d47848fd503": {
     "include": false,
     "category": "robotics",
@@ -829,210 +362,6 @@
     ],
     "urls": [
       "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots"
-    ]
-  },
-  "91b9c98775ae": {
-    "include": true,
-    "category": "industry",
-    "title": "OpenAI taps Chinese ad agencies to reach overseas advertisers ahead of 2027 IPO",
-    "summary": "OpenAI has begun working with Chinese advertising firms BlueMedia, Meetsocial Group and Tec-Do to boost revenue before a planned stock market debut expected in 2027, Bloomberg reported. The agencies help Chinese companies place ads targeting users in overseas markets, since OpenAI's models are unavailable in mainland China and Hong Kong. Bloomberg reportedly saw ChatGPT ads for travel agency Trip.com and electronics maker TCL. An OpenAI spokesperson confirmed the partnerships. The move follows similar long-running arrangements by Meta Platforms and Google, and reflects OpenAI's push to accelerate revenue growth as its IPO approaches.",
-    "reason_excluded": null,
-    "url": "https://proactiveinvestors.com/companies/news/1103562/openai-enlists-chinese-ad-agencies-to-attract-overseas-advertisers-before-2027-ipo-1103562.html?.tsrc=rss",
-    "first_seen": "2026-12-15T09:00:00Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.4427514461127426,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103562/openai-enlists-chinese-ad-agencies-to-attract-overseas-advertisers-before-2027-ipo-1103562.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://proactiveinvestors.com/companies/news/1103562/openai-enlists-chinese-ad-agencies-to-attract-overseas-advertisers-before-2027-ipo-1103562.html?.tsrc=rss"
-    ],
-    "image": "img/91b9c98775ae.jpg"
-  },
-  "8ca7130abd82": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Market wrap on European stock indices; AI is only a secondary factor in the day's moves, so the subject is general finance rather than AI models, architectures, optimization, deployment or robotics.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-fall-fresh-ai-084316303.html?.tsrc=rss",
-    "first_seen": "2026-12-15T08:43:16Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.4243142728574623,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-fall-fresh-ai-084316303.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/markets/stocks/articles/european-shares-fall-fresh-ai-084316303.html?.tsrc=rss"
-    ]
-  },
-  "1a4019df5835": {
-    "include": true,
-    "category": "robotics",
-    "title": "Robots need practice in simulation, not just imitation, to learn physical tasks",
-    "summary": "An opinion piece by the cofounder of Eka Robotics argues that robots' execution skills, unlike planning, cannot be learned from teleoperation, videos or human-worn sensor gloves, because robot bodies differ in weight, stiffness and force response. The author says reinforcement learning in simulation, where thousands of copies can practice quickly, is the better route. Cited lab results: an imitation-trained assembly task plateaued near 80% success after 100,000 demonstrations, while a reinforcement learning controller reached 98% from 50 demonstrations. The piece also cites Google's claim that its Gemini 4 Argon model built a tabletop simulation from one photo, lifting a real-world robot's success from 56% to 75%. The article is cut off at the end.",
-    "reason_excluded": null,
-    "url": "https://technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
-    "first_seen": "2026-12-15T08:24:23Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.4036267350404246,
-    "sources": [
-      {
-        "name": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://technologyreview.com/2026/12/15/1152972/robots-learn-to-move"
-    ],
-    "image": "img/1a4019df5835.jpg"
-  },
-  "9dfd42f21d79": {
-    "include": true,
-    "category": "policy",
-    "title": "Two US federal bills would impose liability and KYC rules on open-weight AI models",
-    "summary": "Nathan Lambert of Interconnects reports on the biggest wave of anti-open-source AI regulation in recent years. Two federal bills drew open-source opposition: the SAFE AI Act, an in-discussion draft that would push liability for finetunes and modifications back to original developers of models above a 10^26 training FLOPs threshold and add a mandatory safety framework likely to become a licensing regime via CAISI; and the TRACE Act, a formally introduced House bill requiring know-your-customer checks for open-weight models downloaded from Hugging Face and GitHub, with models from China and other countries of concern automatically covered. Lambert says the bills are unlikely to pass under the current administration, but notes that states may follow and that a reported DeepSeek ban for DoD contractors could expand.",
-    "reason_excluded": null,
-    "url": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-    "first_seen": "2026-12-14T13:46:03Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.396147430319782,
-    "sources": [
-      {
-        "name": "Interconnects",
-        "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
-    ],
-    "image": "img/9dfd42f21d79.jpg"
-  },
-  "2b707cfb4cc2": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Stock analyst picks and market sentiment about Amazon, Meta and Netflix shares; this is investment commentary rather than AI models, architectures, optimization, deployment or robotics news.",
-    "url": "https://stocktwits.com/news-articles/markets/equity/evercore--top-picks-2027-amazon-meta-netflix-stocks-ai-spending-cash-flow/cN5UvaBRaG8?.tsrc=rss",
-    "first_seen": "2026-12-15T08:10:32Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.388532932668663,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://stocktwits.com/news-articles/markets/equity/evercore--top-picks-2027-amazon-meta-netflix-stocks-ai-spending-cash-flow/cN5UvaBRaG8?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://stocktwits.com/news-articles/markets/equity/evercore--top-picks-2027-amazon-meta-netflix-stocks-ai-spending-cash-flow/cN5UvaBRaG8?.tsrc=rss"
-    ]
-  },
-  "fdcd2271bf57": {
-    "include": true,
-    "category": "industry",
-    "title": "Nvidia Reportedly Gives Amazon 364 Days to Pay for AI Chips",
-    "summary": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a Financial Times report cited by Bloomberg. The contract reportedly gives Amazon 364 days to pay for deliveries of Nvidia's most advanced graphics processing units, based on unnamed people familiar with the terms. The arrangement is a deferred-payment term for high-end AI chips, a notable detail of how large cloud buyers secure AI compute supply. The source is a short video summary with limited additional detail.",
-    "reason_excluded": null,
-    "url": "https://bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
-    "first_seen": "2026-12-15T07:44:53Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.360755976687066,
-    "sources": [
-      {
-        "name": "Bloomberg News",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video"
-    ],
-    "image": null
-  },
-  "0c1b0efc5dae": {
-    "include": true,
-    "category": "industry",
-    "title": "Nvidia Extends Payment Terms for Amazon and Meta and Pauses China Chip Shipments",
-    "summary": "Nvidia reportedly gave Amazon 364 days to pay for advanced AI chips under a contract signed earlier this year, and Meta a 90-day payment window, according to the Financial Times. The terms let Nvidia recognize the sales as 2026 revenue despite delayed payment. Separately, CNBC reported that Nvidia has told Chinese customers it is suspending shipments of several export-compliant AI chips, including the L20, RTX Pro 5000 and RTX Pro 6000D, and canceled planned December shipments of the RTX Pro 5500. The pause reverses Nvidia's strategy of selling lower-performance products to China. Nvidia has not said why it paused shipments or how long the halt will last. Revenue from China and Hong Kong customers reached $11.05 billion in the quarter ended Oct. 25, up from $2.97 billion a year earlier.",
-    "reason_excluded": null,
-    "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-extends-ai-chip-payment-terms-for-top-customers-stop-sale-of-approved-chips-to-chinese-customers/cN5UujcRaGF?.tsrc=rss",
-    "first_seen": "2026-12-15T07:42:00Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.35764782189879,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-extends-ai-chip-payment-terms-for-top-customers-stop-sale-of-approved-chips-to-chinese-customers/cN5UujcRaGF?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-extends-ai-chip-payment-terms-for-top-customers-stop-sale-of-approved-chips-to-chinese-customers/cN5UujcRaGF?.tsrc=rss"
-    ],
-    "image": "img/0c1b0efc5dae.jpg"
-  },
-  "36ae62105a1c": {
-    "include": true,
-    "category": "industry",
-    "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
-    "summary": "Nvidia is giving Amazon up to 364 days to pay for deliveries of its most advanced GPUs, according to a Financial Times report citing unnamed sources. Meta reportedly secured a 90-day payment stay in a separate deal. The terms mark a shift from Nvidia's usual practice of collecting payment shortly after delivery and suggest customers are gaining bargaining power over the chipmaker. Nvidia's accounts receivable rose to $81 billion with 64 days sales outstanding in the latest quarter, up from $33.4 billion and 53 days a year earlier. Analysts see the move as a possible way to reduce hyperscalers' incentive to build in-house chips such as Amazon's Trainium.",
-    "reason_excluded": null,
-    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html?.tsrc=rss",
-    "first_seen": "2026-12-15T06:55:51Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.308288786783022,
-    "sources": [
-      {
-        "name": "Yahoo",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html?.tsrc=rss",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html?.tsrc=rss"
-    ],
-    "image": "img/36ae62105a1c.jpg"
-  },
-  "596894ac2d3e": {
-    "include": false,
-    "category": "other",
-    "title": "",
-    "summary": "",
-    "reason_excluded": "Promotional holiday marketing piece about a NORAD Santa-tracking collaboration with ChatGPT activities; no new AI model, architecture, optimization, deployment or robotics substance.",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "first_seen": "2026-12-14T20:00:00Z",
-    "last_seen": "2026-12-15T09:51:23Z",
-    "scored_at": "2026-12-15T09:51:23Z",
-    "score": 3.063319815057971,
-    "sources": [
-      {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/norad-tracks-santa-2026",
-        "signal": ""
-      }
-    ],
-    "urls": [
-      "https://openai.com/index/norad-tracks-santa-2026"
     ]
   },
   "9a14ba09816f": {
@@ -20605,14 +19934,14 @@
     "reason_excluded": "The article content is only a JavaScript-disabled notice from x.com with no substantive text, so there is no verifiable information about the claimed Anthropic story to summarize.",
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "first_seen": "2026-12-28T02:32:15Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 6.5998105808938075,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.1392108344877485,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080837",
-        "signal": "2980 pts"
+        "signal": "3056 pts"
       }
     ],
     "urls": [
@@ -20627,14 +19956,14 @@
     "reason_excluded": "Hands-on Linux power-tuning report for a MacBook Pro laptop driver and desktop; it is about hardware/OS battery optimization rather than AI models, architectures, optimization of models, deployment, or robotics.",
     "url": "https://axxzywastaken.github.io/aurora-feed",
     "first_seen": "2026-12-28T00:56:44Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 5.411094988371651,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.208183798389078,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080048",
-        "signal": "748 pts"
+        "signal": "761 pts"
       }
     ],
     "urls": [
@@ -20649,19 +19978,19 @@
     "reason_excluded": "The provided text is only an X.com JavaScript-disabled notice with no article content, so the claimed Anthropic engineer statement cannot be verified or summarized from the source.",
     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "first_seen": "2026-12-27T23:05:55Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 7.4653995732036575,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.806445969653209,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51079241",
-        "signal": "611 pts"
+        "signal": "627 pts"
       },
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080089",
-        "signal": "159 pts"
+        "signal": "160 pts"
       },
       {
         "name": "Tom's Hardware",
@@ -20683,14 +20012,14 @@
     "reason_excluded": "Hacker News discussion about flagging and moderation of posts about Anthropic; it is community meta-debate with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51080871",
     "first_seen": "2026-12-28T02:37:09Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.763663162459727,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.7186516603548254,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51080871",
-        "signal": "338 pts"
+        "signal": "344 pts"
       }
     ],
     "urls": [
@@ -20951,14 +20280,14 @@
     "reason_excluded": "Personal essay and forum discussion about exhaustion and anxiety around AI, with no new model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51083345",
     "first_seen": "2026-12-28T07:38:47Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 7.062964601000967,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.500074569971417,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51083345",
-        "signal": "2035 pts"
+        "signal": "2090 pts"
       }
     ],
     "urls": [
@@ -20973,14 +20302,14 @@
     "reason_excluded": null,
     "url": "https://de-claude.net/",
     "first_seen": "2026-12-28T20:36:07Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 8.44809781267639,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 6.854792263878962,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093837",
-        "signal": "1532 pts"
+        "signal": "2008 pts"
       }
     ],
     "urls": [
@@ -20996,14 +20325,14 @@
     "reason_excluded": "A Three.js procedural clay-animation kit and promotional project page; it is a graphics library with an agent skill and explicitly uses no AI models, so it is not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/fournarin/claymation",
     "first_seen": "2026-12-28T16:52:49Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 6.980412389837314,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.586578691091641,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51090336",
-        "signal": "768 pts"
+        "signal": "944 pts"
       }
     ],
     "urls": [
@@ -21018,14 +20347,14 @@
     "reason_excluded": "This is a how-to and tool page for a script that checks local logs for a hidden Claude Desktop check, mostly instructions and self-promotion for an unrelated game; it is not a new AI model, architecture, optimization, deployment, or robotics development.",
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "first_seen": "2026-12-28T20:36:56Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 7.936758156397015,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 6.39249060472652,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093851",
-        "signal": "865 pts"
+        "signal": "1115 pts"
       }
     ],
     "urls": [
@@ -21040,14 +20369,14 @@
     "reason_excluded": "Hacker News discussion thread of opinions about AI-generated code and software engineering practices; no new AI model, architecture, optimization, deployment, or robotics development is reported.",
     "url": "https://news.ycombinator.com/item?id=51092820",
     "first_seen": "2026-12-28T19:28:44Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 6.733135491126737,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.308145629263567,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51092820",
-        "signal": "275 pts"
+        "signal": "298 pts"
       }
     ],
     "urls": [
@@ -21062,14 +20391,14 @@
     "reason_excluded": null,
     "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
     "first_seen": "2026-12-28T16:47:41Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 6.615465075244401,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.213332718495363,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51090253",
-        "signal": "290 pts"
+        "signal": "322 pts"
       }
     ],
     "urls": [
@@ -21085,14 +20414,14 @@
     "reason_excluded": "Article is about tabletop gaming unions (Magic the Gathering and D&D staff), not AI models, architectures, optimization, deployment or robotics; the body text provided is only site navigation and unrelated headlines.",
     "url": "https://wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
     "first_seen": "2026-12-28T15:43:25Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 6.0162127820456925,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.698600335240419,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51089303",
-        "signal": "281 pts"
+        "signal": "285 pts"
       }
     ],
     "urls": [
@@ -21107,14 +20436,14 @@
     "reason_excluded": "Opinion essay about developer labor, employer control and public attitudes toward LLM-generated code; contains no new model, architecture, optimization, deployment or robotics information.",
     "url": "https://foal.neocities.org/post/llm_programming",
     "first_seen": "2026-12-28T18:39:27Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 5.309612555106063,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.26318607558504,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51092087",
-        "signal": "79 pts"
+        "signal": "97 pts"
       }
     ],
     "urls": [
@@ -21129,14 +20458,14 @@
     "reason_excluded": "Personal blog anecdote about playing chess against LLMs; informal experiment with no substantive new model release, benchmark methodology, or measured findings beyond anecdotes, and the article is partly a casual narrative rather than news.",
     "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
     "first_seen": "2026-12-28T08:31:20Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.9027952045207845,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.8812416392508795,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51083908",
-        "signal": "184 pts"
+        "signal": "201 pts"
       }
     ],
     "urls": [
@@ -21151,14 +20480,14 @@
     "reason_excluded": "Hacker News discussion asking for opinions on the future of software engineering; it is opinion and speculation with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51088098",
     "first_seen": "2026-12-28T14:30:45Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.928218384217187,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.9962438054949887,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51088098",
-        "signal": "66 pts"
+        "signal": "85 pts"
       }
     ],
     "urls": [
@@ -21173,14 +20502,14 @@
     "reason_excluded": "Opinion and discussion piece about HN community sentiment and AI doomerism; contains no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51089986",
     "first_seen": "2026-12-28T16:29:37Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.621992603526886,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.6044823174091754,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51089986",
-        "signal": "64 pts"
+        "signal": "66 pts"
       }
     ],
     "urls": [
@@ -21195,14 +20524,14 @@
     "reason_excluded": "Opinion/hype essay with no new factual information about AI models, releases, or measured findings; it is philosophical commentary rather than news.",
     "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind",
     "first_seen": "2026-12-28T13:25:04Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.296610030546461,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.38369443008065,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51087197",
-        "signal": "53 pts"
+        "signal": "55 pts"
       }
     ],
     "urls": [
@@ -21217,9 +20546,9 @@
     "reason_excluded": null,
     "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons",
     "first_seen": "2026-12-28T15:13:28Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.093367122688881,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.185379030941984,
     "sources": [
       {
         "name": "Hacker News",
@@ -21240,14 +20569,14 @@
     "reason_excluded": "Hardware project about a Game Boy FM radio cartridge; not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
     "first_seen": "2026-12-28T04:39:26Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.0933448056400925,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.1848793238993993,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51081936",
-        "signal": "163 pts"
+        "signal": "166 pts"
       }
     ],
     "urls": [
@@ -21262,14 +20591,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a investigative story about roller coaster safety and regulation.",
     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
     "first_seen": "2026-12-28T20:39:24Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 5.435365096806835,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.280225144167937,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093891",
-        "signal": "125 pts"
+        "signal": "132 pts"
       }
     ],
     "urls": [
@@ -21307,14 +20636,14 @@
     "reason_excluded": "Infrastructure article about a Git virtual filesystem (SourceFS) for developer source control; it is not about AI models, architectures, optimization of models, deployment of AI, or robotics, though it mentions AI-driven load as motivation.",
     "url": "https://source.dev/journal/beyond-the-git-bottleneck",
     "first_seen": "2026-12-28T20:36:38Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.683944801625564,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.885776138629366,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093845",
-        "signal": "70 pts"
+        "signal": "84 pts"
       }
     ],
     "urls": [
@@ -21959,14 +21288,14 @@
     "reason_excluded": null,
     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "first_seen": "2026-12-29T01:18:53Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 7.765154284292169,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 7.197238843063414,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51097445",
-        "signal": "346 pts"
+        "signal": "1062 pts"
       }
     ],
     "urls": [
@@ -21982,14 +21311,14 @@
     "reason_excluded": null,
     "url": "https://github.com/facebookresearch/stem-fission",
     "first_seen": "2026-12-28T21:28:47Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 5.276600724685861,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.47154330506671,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51094636",
-        "signal": "96 pts"
+        "signal": "146 pts"
       }
     ],
     "urls": [
@@ -22005,9 +21334,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-declaude",
     "first_seen": "2026-12-29T06:27:20Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.984382161215793,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.8677718843814897,
     "sources": [
       {
         "name": "Latent Space",
@@ -22028,14 +21357,14 @@
     "reason_excluded": "Product promotion for a membership co-op offering AI chat and API access; it is marketing copy with no new model, architecture, optimization, deployment technique or measured news.",
     "url": "https://inference.coop/",
     "first_seen": "2026-12-29T00:18:46Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.743677201644105,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.364538495866475,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51096845",
-        "signal": "66 pts"
+        "signal": "124 pts"
       }
     ],
     "urls": [
@@ -22050,14 +21379,14 @@
     "reason_excluded": "Old 2011 GitHub issue about a shell script bug in a graphics driver installer; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
     "first_seen": "2026-12-29T05:28:12Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.48452756269331,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.379033941248348,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51099356",
-        "signal": "39 pts"
+        "signal": "139 pts"
       }
     ],
     "urls": [
@@ -22072,14 +21401,14 @@
     "reason_excluded": null,
     "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
     "first_seen": "2026-12-28T23:38:45Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 4.13028968864161,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.4766334313359737,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51096430",
-        "signal": "64 pts"
+        "signal": "96 pts"
       }
     ],
     "urls": [
@@ -22095,14 +21424,14 @@
     "reason_excluded": "Forum discussion about a user filing a chargeback over frustration with Claude guardrails; it is a user-complaint thread with no new model, technical, or verified industry information, so it does not fit the digest.",
     "url": "https://news.ycombinator.com/item?id=51095831",
     "first_seen": "2026-12-28T22:53:08Z",
-    "last_seen": "2026-12-29T06:37:04Z",
-    "scored_at": "2026-12-29T06:37:04Z",
-    "score": 3.87543581180266,
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.201097978689262,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51095831",
-        "signal": "23 pts"
+        "signal": "29 pts"
       }
     ],
     "urls": [
@@ -22355,6 +21684,1017 @@
     ],
     "urls": [
       "https://bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms"
+    ]
+  },
+  "6f243d75f71e": {
+    "include": true,
+    "category": "policy",
+    "title": "Anthropic removes undisclosed Claude Desktop device-scanning module after backlash",
+    "summary": "Anthropic removed an undisclosed module called Umber Finch from its Claude Desktop app after users criticized it as spyware. Chinese developer WildVariable found the module ran 153 native system queries and generated a report with 136 data fields, covering hardware specifications, security software, and some user activity. Anthropic said the module was a fraud prevention test run from December 15 to December 27 on fewer than 10 percent of Free, Pro, Max, and Ultra accounts, aimed at fake accounts being sold. The company said the test did not read chats or documents, has terminated the test, removed the code, and is deleting the gathered data. It acknowledged the code was broader than the test required.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "first_seen": "2026-12-29T11:11:29Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 11.021184583695467,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "signal": ""
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51101985",
+        "signal": "546 pts"
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    ],
+    "image": "img/6f243d75f71e.jpg"
+  },
+  "267d9a2dafc2": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is only a JavaScript-disabled notice from x.com with no readable content about Claude or AI, so there is nothing to summarize.",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "first_seen": "2026-12-29T14:26:54Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 8.517539251505463,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104148",
+        "signal": "715 pts"
+      }
+    ],
+    "urls": [
+      "https://twitter.com/dennisivy11/status/2137618379943084101"
+    ]
+  },
+  "275a1740d585": {
+    "include": true,
+    "category": "policy",
+    "title": "Sony's PlayStation privacy policy lets it train AI on player data, with no opt-out",
+    "summary": "Sony Interactive Entertainment's updated PlayStation Privacy Policy (Version 10, effective September 29, 2026) says it may use players' personal information to develop and train AI and machine learning models. Sony began notifying players in late December, nearly three months after the policy's listed date, and says no action is needed. The wording does not specify which data is used, and covered personal information includes voice and text messages, support call recordings, user-generated content, gameplay recordings and in-game actions. PlayStation offers no opt-out from AI training, only controls for ads, marketing and similar settings. Sony has not confirmed whether player data is already being used for training.",
+    "reason_excluded": null,
+    "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "first_seen": "2026-12-29T11:37:46Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 7.977896124015587,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51102198",
+        "signal": "610 pts"
+      }
+    ],
+    "urls": [
+      "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    ],
+    "image": "img/275a1740d585.jpg"
+  },
+  "ba1488b8e819": {
+    "include": true,
+    "category": "model_release",
+    "title": "Marlin-4B: 2.6 GB open-weight model claims lead among sub-4 GB models",
+    "summary": "Simeron Technologies released Marlin, an Apache-2.0 open-weight model family built on Recurrent KV Memory for looped language models. Marlin-4B (2.6 GB at Q4_K_M, trained on Qwen3.5-4B, 256K context) reports a 66.0% six-exam average and 114.9 tok/s on an Apple M4 Max, and the authors say it leads all models at or under 4 GB. The release also includes Marlin-4B-Dory, trained on NVIDIA Dory 2.0-4B with no external teacher, reporting MATH-500 rising from 21.4% to 70.0%, and Marlin-9B, reporting 62.1% GPQA Diamond. The authors state that evaluation logs are published in the repository. These results are self-reported and were measured under a specific zero-shot No-Think setup.",
+    "reason_excluded": null,
+    "url": "https://github.com/simeronAI/marlin",
+    "first_seen": "2026-12-29T15:45:09Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 7.274093862811231,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51105330",
+        "signal": "295 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/simeronAI/marlin"
+    ],
+    "image": "img/ba1488b8e819.jpg"
+  },
+  "3c3a2a6cb5dc": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Cryptic GitHub stub about Langlands reciprocity and number theory in Lean; it is pure mathematics with no AI models, architectures, optimization, deployment or robotics content.",
+    "url": "https://github.com/constantterm/gln",
+    "first_seen": "2026-12-29T11:58:22Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 6.819099311241684,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51102377",
+        "signal": "223 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/constantterm/gln"
+    ]
+  },
+  "f343a8a2fbad": {
+    "include": true,
+    "category": "model_release",
+    "title": "Kanti TTS: 254KB Open-Source Neural Text-to-Speech Model Targets Microcontrollers",
+    "summary": "Kanti TTS is an open-source neural text-to-speech model, with a 254KB footprint, designed to run on CPU alone. The project page lists estimated real-time factors across many microcontroller boards, such as the ESP32-S3, ESP32-P4, Raspberry Pi Pico 2 and Teensy 4.1. Estimates range from about 0.5 to 0.97 seconds of compute per second of speech on the faster boards, with the slowest at 14 to 85 seconds. Some results were verified on real hardware, including an ESP32-P4 board and an ESP32-C3 that took 9.96 seconds for one short phrase, while others come from emulators of the processor. Boards with less than about 0.5 MB of RAM cannot run the model from the repository.",
+    "reason_excluded": null,
+    "url": "https://kantiai.com/",
+    "first_seen": "2026-12-29T14:34:56Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 6.585536331728283,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104266",
+        "signal": "175 pts"
+      }
+    ],
+    "urls": [
+      "https://kantiai.com/"
+    ],
+    "image": "img/f343a8a2fbad.jpg"
+  },
+  "c1761349393f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "A conference talk on philosophical and artistic framing of tiny chatbots, with no new model release, architecture, measured result, or deployment details to report.",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "first_seen": "2026-12-29T16:30:26Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.9428955193045665,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51106023",
+        "signal": "144 pts"
+      }
+    ],
+    "urls": [
+      "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+    ]
+  },
+  "d6cac1181bcc": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion thread about whether to build 'software factories' for developers; it is opinion and debate rather than a new AI model, architecture, optimization, deployment or robotics development, and offers no new factual announcement.",
+    "url": "https://news.ycombinator.com/item?id=51103021",
+    "first_seen": "2026-12-29T13:01:28Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.384150396485223,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51103021",
+        "signal": "49 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51103021"
+    ]
+  },
+  "da9042ff8e70": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The provided text is Anthropic's general privacy policy. It does not contain the claim in the headline about training opt-outs and safety review flags, and it is not news about models, architectures, optimization, deployment, or robotics.",
+    "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+    "first_seen": "2026-12-29T16:08:33Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.109342036992995,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51105698",
+        "signal": "61 pts"
+      }
+    ],
+    "urls": [
+      "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy"
+    ]
+  },
+  "607b9275a0ae": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Cryptic anonymous GitHub stub claiming Lean proofs of major number theory results; contains no verifiable content, model, or AI-related substance, so it is not an AI release, architecture, or research finding.",
+    "url": "https://github.com/constantterm/gln/tree/main",
+    "first_seen": "2026-12-29T13:22:29Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.040939540329033,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51103319",
+        "signal": "149 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/constantterm/gln/tree/main"
+    ]
+  },
+  "9705894cc88f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and speculation thread (Ask HN discussion about the long-term future of AI and jobs) with no new release, research finding, or concrete development.",
+    "url": "https://news.ycombinator.com/item?id=51108165",
+    "first_seen": "2026-12-29T18:59:30Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.035568160742776,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51108165",
+        "signal": "23 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51108165"
+    ]
+  },
+  "f676811c1bd3": {
+    "include": true,
+    "category": "research_trend",
+    "title": "First Simultaneous MD5 + SHA-1 and MD5 + SHA-0 Collisions Demonstrated",
+    "summary": "A GitHub repository released message pairs that collide simultaneously under MD5 and SHA-1, or under MD5 and SHA-0, which the authors say are the first such simultaneous collisions and the first identical-suffix collisions demonstrated for MD5. The method starts from a single SHA-1 or SHA-0 collision such as SHAttered, appends identical bytes to both files, and cancels the MD5 state difference across roughly 50 shared blocks using a SAT solver and message tunneling. The authors report the MD5 work as 2^31.5 to 2^33.2 evaluations, which they call practical, compared with cluster-scale prior combiner attacks needing about 60 chained SHA-1 collisions. They also generated fresh SHA-0 colliding PDFs in about two minutes on 16 CPU cores and 1,024 files sharing one MD5 and one SHA-0 digest.",
+    "reason_excluded": null,
+    "url": "https://github.com/kpdyer/dualcoll",
+    "first_seen": "2026-12-29T17:38:47Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 5.033455297908685,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51107070",
+        "signal": "59 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/kpdyer/dualcoll"
+    ],
+    "image": "img/f676811c1bd3.jpg"
+  },
+  "c55f29681116": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Personal essay/promotional piece by a magician about a honeypot on his website; it is self-promotion and an opinion piece with no new AI model, architecture, optimization, deployment or robotics findings.",
+    "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+    "first_seen": "2026-12-29T17:03:22Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.97574177699006,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51106526",
+        "signal": "32 pts"
+      }
+    ],
+    "urls": [
+      "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap"
+    ]
+  },
+  "cd82208e8f56": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion discussion thread on Hacker News about public perception of Anthropic and general distrust of AI companies; contains no new model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://news.ycombinator.com/item?id=51100230",
+    "first_seen": "2026-12-29T07:17:37Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.7785743304851565,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51100230",
+        "signal": "68 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51100230"
+    ]
+  },
+  "f45ee87f7c53": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a compatibility layer for running legacy 32-bit Mac apps and games on Apple silicon.",
+    "url": "https://github.com/JacksonDam/32Silicon",
+    "first_seen": "2026-12-29T05:21:30Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 4.669960998670632,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51099304",
+        "signal": "89 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/JacksonDam/32Silicon"
+    ]
+  },
+  "35df7d19012b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Only a headline and a one-line teaser ('The Claudefather is watching') are provided, with no article body, so there are not enough facts from the text to write a grounded 60-100 word summary.",
+    "url": "https://theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "first_seen": "2026-12-29T05:03:20Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.541483177852532,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51099141",
+        "signal": "77 pts"
+      }
+    ],
+    "urls": [
+      "https://theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    ]
+  },
+  "0ff07d2812b4": {
+    "include": true,
+    "category": "research_trend",
+    "title": "OpenAI's New Model Tops Arena Chatbot Rankings, Ahead of Google's Gemini",
+    "summary": "A new OpenAI model has displaced Google from the top of Arena's chatbot rankings, less than three weeks after Sam Altman asked people to forgive OpenAI for its previous model. Google's Gemini sits close behind the new OpenAI model, and the headline says Gemini is priced at half the cost per token. The source text is a short excerpt, so further details on the model's benchmark scores, release specifics, and exact pricing are not available here. The ranking shift matters for readers tracking which frontier models gain traction with users and developers.",
+    "reason_excluded": null,
+    "url": "https://benzinga.com/markets/prediction-markets/26/12/64490271/micron-sandisk-nand-price-outlook-2?.tsrc=rss",
+    "first_seen": "2026-12-29T19:30:07Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.4805836008908164,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64490271/micron-sandisk-nand-price-outlook-2?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://benzinga.com/markets/prediction-markets/26/12/64490271/micron-sandisk-nand-price-outlook-2?.tsrc=rss"
+    ],
+    "image": null
+  },
+  "d522b9d4c65d": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking promotional piece about AMD's share price and earnings outlook with a Motley Fool subscription pitch; it offers investment opinion rather than new AI model, architecture, optimization, deployment or robotics information.",
+    "url": "https://fool.com/investing/2026/12/29/1-ai-stock-to-buy-in-january-before-its-earnings-double?.tsrc=rss",
+    "first_seen": "2026-12-29T19:25:02Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.47491053019803,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/29/1-ai-stock-to-buy-in-january-before-its-earnings-double/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/29/1-ai-stock-to-buy-in-january-before-its-earnings-double?.tsrc=rss"
+    ]
+  },
+  "37718b4d2493": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Investment advice listicle about semiconductor ETFs with promotional content; not an AI model, architecture, optimization, deployment, or robotics story.",
+    "url": "https://fool.com/investing/2026/12/29/5-best-semiconductor-etfs-for-2027?.tsrc=rss",
+    "first_seen": "2026-12-29T19:20:02Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.469339481258337,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.fool.com/investing/2026/12/29/5-best-semiconductor-etfs-for-2027/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://fool.com/investing/2026/12/29/5-best-semiconductor-etfs-for-2027?.tsrc=rss"
+    ]
+  },
+  "71d7627c2cab": {
+    "include": true,
+    "category": "industry",
+    "title": "Vanguard says AI-linked stocks now make up half of US market cap and over two-thirds of risk",
+    "summary": "Vanguard's 2027 outlook estimates that companies tied to the AI build-out account for roughly half of US stock market capitalization and more than two-thirds of market risk. The firm expects this group to generate more than half of US earnings growth next year. Vanguard flags a possible timing mismatch between AI infrastructure coming online and end users paying for it, citing higher financing costs, cheaper competing models, faster chip obsolescence and slower revenue growth as risks. It projects annualized US stock returns of 5% to 8% over three to five years and favors value, developed international equities and high-quality government bonds.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html?.tsrc=rss",
+    "first_seen": "2026-12-29T19:00:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.447107585710457,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html?.tsrc=rss"
+    ],
+    "image": "img/71d7627c2cab.jpg"
+  },
+  "27d5ea41efe9": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock valuation and investment analysis of Arm Holdings share price; this is financial market commentary, not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?.tsrc=rss&ref=yahoofinance&tlnk=yf-261229-wrhxj3m8",
+    "first_seen": "2026-12-29T18:50:28Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.436578099364014,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?.tsrc=rss&ref=yahoofinance&tlnk=yf-261229-wrhxj3m8"
+    ]
+  },
+  "4a5a7f859d7a": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-analysis opinion piece about AI valuations and Meta's debt and free cash flow; it contains no new model, architecture, optimization, deployment or robotics information, and reads as investment commentary rather than AI-field news.",
+    "url": "https://tikr.com/blog/opinion-the-ai-trade-looks-awfully-bubbly-per-former-cea-chair-jared-bernstein-metas-lenders-are-already-nervous?.tsrc=rss&ref=yahoofinance&tlnk=yf-261229-4856f53q",
+    "first_seen": "2026-12-29T18:50:25Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.4365229596577564,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://www.tikr.com/blog/opinion-the-ai-trade-looks-awfully-bubbly-per-former-cea-chair-jared-bernstein-metas-lenders-are-already-nervous?ref=yahoofinance&tlnk=yf-261229-4856f53q&.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tikr.com/blog/opinion-the-ai-trade-looks-awfully-bubbly-per-former-cea-chair-jared-bernstein-metas-lenders-are-already-nervous?.tsrc=rss&ref=yahoofinance&tlnk=yf-261229-4856f53q"
+    ]
+  },
+  "3a98e814103a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock performance and investment return analysis of Microsoft; general finance news with no new AI model, architecture, optimization, deployment or robotics content.",
+    "url": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends?.tsrc=rss",
+    "first_seen": "2026-12-29T18:47:02Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.432793894187834,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends?.tsrc=rss"
+    ]
+  },
+  "f6fd2c86f374": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and panel discussion about Oracle's balance sheet and financial health; contains no new verifiable facts beyond restating backlog and financing comments, so it is commentary rather than a substantive AI industry development.",
+    "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html?.tsrc=rss",
+    "first_seen": "2026-12-29T18:43:09Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.428518722741012,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html?.tsrc=rss"
+    ]
+  },
+  "0e47eacf7319": {
+    "include": true,
+    "category": "industry",
+    "title": "Michael Burry Warns AI Funding Momentum and Nvidia Face Risks",
+    "summary": "Investor Michael Burry, in an interview with The New Yorker, said Nvidia's difficulties have put funding for the AI buildout at risk and that he believes the AI bubble has burst, though powerful rallies remain possible. He argued that infrastructure spending may peak within a year and then decline for several years, potentially pushing the U.S. economy into recession. Burry questioned Nvidia's investments in businesses that go on to buy its processors and computing capacity, and cited the disruption around CEO Jensen Huang's departure and reinstatement as evidence of dependence on one person. He remains bearish long term but is not rushing to add AI short positions.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-chilling-warning-184045481.html?.tsrc=rss",
+    "first_seen": "2026-12-29T18:40:45Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.4258792192004295,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-chilling-warning-184045481.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-chilling-warning-184045481.html?.tsrc=rss"
+    ],
+    "image": "img/0e47eacf7319.jpg"
+  },
+  "38a8ba7e99b7": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article is about bank stock outlooks and revenue forecasts, not about AI models, architectures, optimization, deployment or robotics; AI is mentioned only as an expense item.",
+    "url": "https://bloomberg.com/news/videos/2026-12-29/cyber-risks-weigh-on-bank-stocks-for-2027-video",
+    "first_seen": "2026-12-29T16:29:27Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.284530705027175,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/cyber-risks-weigh-on-bank-stocks-for-2027-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-29/cyber-risks-weigh-on-bank-stocks-for-2027-video"
+    ]
+  },
+  "55697b2014a8": {
+    "include": true,
+    "category": "industry",
+    "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+    "summary": "TechCrunch's updated roundup tracks Nvidia's investments in AI startups with rounds over $100 million since 2023. PitchBook data shows Nvidia took part in 139 investment deals in 2026, up from 67 in 2025 and 54 in 2024, excluding deals by its NVentures fund. The article covers stakes in OpenAI, including a $30 billion commitment in its March 2026 round, and Anthropic, where Nvidia committed up to $10 billion. It also notes Nvidia's roughly $20 billion Groq licensing deal, its entry into Cursor's $2.3 billion round, and its acquisition of Hugging Face for $12.93 billion. The piece frames these bets as a key force behind AI industry momentum.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+    "first_seen": "2026-12-29T16:05:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.2588609769982932,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
+    ],
+    "image": "img/55697b2014a8.jpg"
+  },
+  "0075cf97d2bb": {
+    "include": true,
+    "category": "policy",
+    "title": "Tech CEOs from OpenAI, Anthropic, Alphabet, Meta and SpaceX to Testify at House AI Hearing",
+    "summary": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet, Meta Platforms and SpaceX, are scheduled to testify before a US House committee hearing on Feb. 9 about the safety of their technology. The appearance puts AI safety oversight directly in front of lawmakers and signals growing congressional scrutiny of frontier AI developers. The article provides few additional details about the hearing's agenda or format.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+    "first_seen": "2026-12-29T16:03:02Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.2568049383931967,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+    ],
+    "image": null
+  },
+  "6f15d55e0362": {
+    "include": true,
+    "category": "industry",
+    "title": "Investors Expect AI to Get Cheaper to Use but Pricier to Build in 2027",
+    "summary": "TechCrunch surveyed investors and executives on AI economics heading into 2027. Token consumption rose 89% since the summer while overall token spending stayed flat, suggesting the Jevons paradox is losing steam. Open-weight models are gaining share at the bottom of the market while spending on closed frontier models keeps climbing. Investors expect GPU rental prices to diverge, with Tomasz Tunguz predicting a doubling, and expect neocloud consolidation as debt-financed providers face higher rates and tighter lending. Some expect new U.S. data center permits to fall to zero amid political pushback, and investors are looking to fund inference and efficiency startups.",
+    "reason_excluded": null,
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+    "first_seen": "2026-12-29T15:45:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.238012485954731,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
+    ],
+    "image": "img/6f15d55e0362.jpg"
+  },
+  "47e54d783ed1": {
+    "include": true,
+    "category": "policy",
+    "title": "Hacker Breaches Google Cloud-Testing Environment and Steals Gemini Model Code",
+    "summary": "Alphabet's Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code. The company described it as one of the first known successful cyberattacks of its kind against a major AI developer. The report is brief and does not give details on the attacker, the scope of the theft, or any remediation steps. The incident highlights security risks around the proprietary code and weights of frontier AI models.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "first_seen": "2026-12-29T15:15:16Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.207264011615105,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+    ],
+    "image": null
+  },
+  "d5e6fe3ec778": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/advice piece from a Forbes Council contributor on designing process guardrails for AI agents; no new model, release, or measured finding, and it reads as how-to guidance.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/29/give-your-ai-agents-rails-why-the-best-automation-mixes-process-and-judgment",
+    "first_seen": "2026-12-29T15:15:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.2069895658262237,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/29/give-your-ai-agents-rails-why-the-best-automation-mixes-process-and-judgment/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/29/give-your-ai-agents-rails-why-the-best-automation-mixes-process-and-judgment"
+    ]
+  },
+  "0988b8681199": {
+    "include": true,
+    "category": "industry",
+    "title": "Italy Drops Planned EU-Backed AI Data Center Bid Over Demand Concerns",
+    "summary": "Italy is withdrawing its bid for European Union funding to build a major artificial intelligence data center, according to people familiar with the matter. The reason cited is concern over whether there is sufficient demand to justify the investment. The report, published by Bloomberg News, is based on unnamed sources and the article text provided is brief, so further details on the project's scope, cost, or timeline are not available. The decision reflects broader questions about whether planned AI infrastructure capacity in Europe will be matched by customer demand.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+    "first_seen": "2026-12-29T15:06:39Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.198407852351483,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
+    ],
+    "image": null
+  },
+  "bfd3ec0f89d5": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/advisory piece from a Forbes council contributor on IT leadership and AI readiness; it offers general management guidance rather than news about AI models, architectures, optimization, deployment products or robotics.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/29/how-it-leaders-can-bridge-the-gap-between-ai-strategy-and-execution",
+    "first_seen": "2026-12-29T15:00:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.1915897441430054,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/29/how-it-leaders-can-bridge-the-gap-between-ai-strategy-and-execution/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/29/how-it-leaders-can-bridge-the-gap-between-ai-strategy-and-execution"
+    ]
+  },
+  "d85262a66dbc": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/governance essay by a tech executive arguing contestability matters more than accuracy; it contains advice and a checklist of recommendations rather than reporting a new AI model, architecture, optimization, deployment or robotics development.",
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/29/when-algorithms-make-decisions-the-right-to-appeal-matters-more-than-accuracy",
+    "first_seen": "2026-12-29T14:45:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.1762638717206153,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/29/when-algorithms-make-decisions-the-right-to-appeal-matters-more-than-accuracy/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/29/when-algorithms-make-decisions-the-right-to-appeal-matters-more-than-accuracy"
+    ]
+  },
+  "50f336f457de": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Interview-style profile of security engineer Niels Provos covering personal history, bcrypt, and hackathon anecdotes; it is not primarily about AI models, architectures, optimization, deployment or robotics, and only mentions an AI model finding a vulnerability in passing.",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+    "first_seen": "2026-12-29T16:35:56Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.16657740738929,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51106096",
+        "signal": "28 pts"
+      }
+    ],
+    "urls": [
+      "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
+    ]
+  },
+  "59ee781f917a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock market video recap about index inclusion and stock moves for IonQ, Xerox and Kodak; it lacks substantive AI model, architecture, optimization, deployment or robotics news and is largely market movement with vague claims.",
+    "url": "https://bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video",
+    "first_seen": "2026-12-29T14:26:12Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.1571593242686546,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video"
+    ]
+  },
+  "98df18d60e72": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Market commentary video interview about investment selectivity and sector rotation; no new AI model, architecture, optimization, deployment or robotics content.",
+    "url": "https://bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video",
+    "first_seen": "2026-12-29T14:19:25Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.150294352252986,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video"
+    ]
+  },
+  "3f685cf43f3f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article is about hiring pay for community managers near data centers and local opposition; it is business/community relations news not centered on AI models, architectures, optimization, deployment or robotics, and offers mainly job-listing details.",
+    "url": "https://tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+    "first_seen": "2026-12-29T14:15:49Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.146657090875068,
+    "sources": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
+    ]
+  },
+  "d50790a85909": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Study Finds Human Reviewers Adopt AI Bias, Undermining Human-in-the-Loop Safeguards",
+    "summary": "A Forbes Technology Council column argues that human review is a weak safeguard against AI bias. It cites a University of Washington study presented at the 2025 AAAI/ACM AIES conference, in which 528 participants screening job candidates with a biased simulated AI shifted their choices in the same direction, following the AI up to 90% of the time. It also cites a 2025 ACL study finding that four widely used language models often suggested lower salaries for women, people of color, Hispanic people and refugees. The piece links these findings to the Mobley v. Workday case and New York City's hiring-tool audit law, and recommends outcome tracking by group, paired-input testing and vendor bias testing.",
+    "reason_excluded": null,
+    "url": "https://forbes.com/councils/forbestechcouncil/2026/12/29/why-human-review-wont-catch-your-ais-bias",
+    "first_seen": "2026-12-29T14:15:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.145832555959213,
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/29/why-human-review-wont-catch-your-ais-bias/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://forbes.com/councils/forbestechcouncil/2026/12/29/why-human-review-wont-catch-your-ais-bias"
+    ],
+    "image": "img/d50790a85909.jpg"
+  },
+  "4eabcf33e155": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Year-end roundup of popular articles from the publication; it recaps prior coverage rather than reporting new AI models, architectures, optimization, deployment, or robotics developments.",
+    "url": "https://spectrum.ieee.org/top-ai-news-2026",
+    "first_seen": "2026-12-29T14:00:03Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.13077664066411,
+    "sources": [
+      {
+        "name": "IEEE Spectrum AI",
+        "url": "https://spectrum.ieee.org/top-ai-news-2026",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://spectrum.ieee.org/top-ai-news-2026"
+    ]
+  },
+  "6d55451e1168": {
+    "include": true,
+    "category": "policy",
+    "title": "Sony quietly updated PlayStation privacy policy to allow AI training on user data",
+    "summary": "Sony's updated PlayStation privacy policy allows it to use personal information collected from accounts to develop and train artificial intelligence and machine learning models. Archival snapshots show the AI-training sections were added in September, but users were only notified in a December 26th email, after the changes took effect. The notice says no action is needed from users, and the report says Sony has not provided a clear way for users to opt out of AI training datasets. The collected personal information may include names, email addresses, physical addresses, date of birth and billing information. The Verge said it had asked Sony whether users can opt out and would update if Sony responded.",
+    "reason_excluded": null,
+    "url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "first_seen": "2026-12-29T13:57:14Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.127948096329277,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    ],
+    "image": "img/6d55451e1168.jpg"
+  },
+  "cfc6b129c279": {
+    "include": true,
+    "category": "optimization",
+    "title": "Unsloth's Dynamic v3.5 Quantization Fits Qwen4-35B Into 16 GB RAM Near FP8 Quality",
+    "summary": "Unsloth released Dynamic v3.5 GGUF quantizations of Alibaba's Qwen4-35B-A3B, claiming they retain over 95% of the original FP8 model's benchmark performance at 15.7 GB, with configurations that run on systems with 16 GB of RAM. Its 3-bit variant (17.9 GB) matched the FP8 model's 65.49% on DeepSWE v1.1, and the company says the quantizations produce 10% to 20% fewer reasoning tokens than competing implementations. Unsloth also reports its inference engine reaches up to 450 tokens per second on a single GeForce RTX 5090 using the UD-Q4_K_XL quant. The GGUFs are free to download from Hugging Face and run in Unsloth Desktop or llama.cpp.",
+    "reason_excluded": null,
+    "url": "https://wccftech.com/unsloth-squeezes-alibabas-qwen4-35b-ai-into-just-16-gb-of-ram-delivering-near-fp8-performance-with-its-new-ggufs",
+    "first_seen": "2026-12-29T13:36:05Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.1067903863141306,
+    "sources": [
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/unsloth-squeezes-alibabas-qwen4-35b-ai-into-just-16-gb-of-ram-delivering-near-fp8-performance-with-its-new-ggufs/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://wccftech.com/unsloth-squeezes-alibabas-qwen4-35b-ai-into-just-16-gb-of-ram-delivering-near-fp8-performance-with-its-new-ggufs"
+    ],
+    "image": "img/cfc6b129c279.jpg"
+  },
+  "66c9181689de": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion column about the workplace implications of Claude's office suite; it offers personal reflection rather than new product facts, release details, or measured findings, so it is opinion without new information.",
+    "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "first_seen": "2026-12-29T13:00:00Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.071023729401286,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    ]
+  },
+  "2cfddaaa68b6": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Short video blurb about rates strategy and market volatility; it concerns financial markets rather than AI models, architectures, optimization, deployment or robotics, and contains no substantive new AI information.",
+    "url": "https://bloomberg.com/news/videos/2026-12-29/ai-wobbles-to-bring-rate-volatility-in-2027-brooks-video",
+    "first_seen": "2026-12-29T12:59:12Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.0702354337622757,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/ai-wobbles-to-bring-rate-volatility-in-2027-brooks-video",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/videos/2026-12-29/ai-wobbles-to-bring-rate-volatility-in-2027-brooks-video"
+    ]
+  },
+  "3b6b4ddcb94e": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Product landing page for a code review tool promoting its own features; marketing fluff with no new AI model, architecture, optimization, deployment or robotics information.",
+    "url": "https://buildwithchorus.com/review",
+    "first_seen": "2026-12-29T03:15:26Z",
+    "last_seen": "2026-12-29T19:47:27Z",
+    "scored_at": "2026-12-29T19:47:27Z",
+    "score": 3.0208779602901497,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51098368",
+        "signal": "44 pts"
+      }
+    ],
+    "urls": [
+      "https://buildwithchorus.com/review"
     ]
   }
 }
