@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:11:51Z",
+  "generated_at": "2026-12-29T06:37:04Z",
   "items": [
     {
       "id": "4534ed39f70b",
@@ -11,12 +11,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093837",
-          "signal": "461 pts"
+          "signal": "1532 pts"
         }
       ],
       "first_seen": "2026-12-28T20:36:07Z",
-      "score": 8.1097,
+      "score": 8.4481,
       "image": "img/4534ed39f70b.jpg"
+    },
+    {
+      "id": "02098b1a61cb",
+      "title": "Anthropic removes a fraud prevention device-check test from Claude Desktop and deletes its data",
+      "summary": "Anthropic says it updated Claude Desktop to remove a fraud prevention test it ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts. The test collected device identifiers such as hashed machine IDs and TPM public keys, hardware and OS details, network and region settings, and whether certain tools were present, but Anthropic says it did not read chats or documents. The company says the test targeted bulk fake accounts resold to banned users or unsupported regions, and that the code was broader than needed and caused confusion. The test is now off for all users, collected data is being deleted, and mobile apps are being updated to remove similar code.",
+      "category": "policy",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51097445",
+          "signal": "346 pts"
+        }
+      ],
+      "first_seen": "2026-12-29T01:18:53Z",
+      "score": 7.7651,
+      "image": "img/02098b1a61cb.jpg"
     },
     {
       "id": "252875d15aab",
@@ -28,12 +45,63 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51090253",
-          "signal": "239 pts"
+          "signal": "290 pts"
         }
       ],
       "first_seen": "2026-12-28T16:47:41Z",
-      "score": 7.5397,
+      "score": 6.6154,
       "image": "img/252875d15aab.jpg"
+    },
+    {
+      "id": "2a48b3e683c2",
+      "title": "Meta releases Stem Fission, a music source separation model with open weights",
+      "summary": "Meta's FAIR team released Stem Fission, a music source separation model that splits a song into vocals, drums, bass and other instruments. The authors say it is state-of-the-art at release and that human listeners rate its outputs about as highly as ground-truth stems. Three models are offered: v1-Large, the highest-quality option at 1034M parameters; v1-Small, at 444M parameters and about 40x faster than Large for on-device use; and dereverb-v1-Large, which removes reverb from isolated vocals. Code and weights are MIT licensed, with weights downloaded from Hugging Face. The reference implementation is not speed-optimized, and the authors note that tuned kernels could speed it up significantly.",
+      "category": "model_release",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51094636",
+          "signal": "96 pts"
+        }
+      ],
+      "first_seen": "2026-12-28T21:28:47Z",
+      "score": 5.2766,
+      "image": "img/2a48b3e683c2.jpg"
+    },
+    {
+      "id": "a47400f60751",
+      "title": "Anthropic Admits Limited Device-Check Test in Claude Desktop, Sparking Developer Backlash",
+      "summary": "Anthropic disclosed that a Claude Desktop device-check test ran December 15-27 on fewer than 10% of Free, Pro, Max and Ultra accounts, after a reported encrypted module called Umber Finch made 153 system queries. The check collected device identifiers, antivirus status and whether users used a VPN or proxy. Anthropic says it did not read chats, documents or typed input, has turned the test off, and is deleting the data subject to legal retention requirements. Team, Enterprise, API accounts and Claude Code in the terminal were excluded. The aim was to catch account farms and resellers. The disclosure drove a wave of negative developer sentiment, with several top Hacker News stories about Anthropic.",
+      "category": "policy",
+      "url": "https://latent.space/p/ainews-declaude",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-declaude/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T06:27:20Z",
+      "score": 4.9844,
+      "image": "img/a47400f60751.jpg"
+    },
+    {
+      "id": "2d6b01c8115b",
+      "title": "Op-ed urges protecting open-weight AI from regulatory capture under TRACE and SAFE AI Acts",
+      "summary": "A Fortune opinion piece argues that U.S. companies must protect open-weight AI models from regulatory capture by closed-model labs. It says 85% of 200 enterprises surveyed by Enterprise Technology Research use open-weight models in production or pilots, and that open-weight models now match Anthropic's flagship from six months earlier at 10 to 100 times lower cost. The author criticizes the TRACE Act, which would impose $50,000-per-violation fines on hosts of foreign-linked open-weight models, and the House discussion draft SAFE AI Act, which would impose heavy liability on derivative models. The piece contrasts these with the Frontier Model Visibility Act, introduced Dec. 14, which exempts open-weight models, and argues Congress should back open-weight AI. This is commentary, not reporting.",
+      "category": "policy",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51096430",
+          "signal": "64 pts"
+        }
+      ],
+      "first_seen": "2026-12-28T23:38:45Z",
+      "score": 4.1303,
+      "image": "img/2d6b01c8115b.jpg"
     },
     {
       "id": "f7ebecdcb3f4",
@@ -45,11 +113,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51088841",
-          "signal": "29 pts"
+          "signal": "30 pts"
         }
       ],
       "first_seen": "2026-12-28T15:13:28Z",
-      "score": 4.7851,
+      "score": 4.0933,
       "image": "img/f7ebecdcb3f4.jpg"
     },
     {
@@ -66,8 +134,108 @@
         }
       ],
       "first_seen": "2026-12-28T15:00:00Z",
-      "score": 4.3529,
+      "score": 3.7014,
       "image": "img/fac814d7de66.jpg"
+    },
+    {
+      "id": "4cbfd35a9d73",
+      "title": "Moore Threads Unveils MTT S180 Gaming/AI GPU With 96 GB Memory and MTAGR Upscaling",
+      "summary": "Moore Threads unveiled the MTT S180 at MDC 2026, a consumer GPU built on its 5th Gen Huagang architecture with 96 GB of memory on a 768-bit bus, 920 GB/s bandwidth, 57.6 TFLOPS FP32 and 920 TFLOPS FP4 dense compute. The company claims up to 7x faster DeepSeek V4-Flash prefill and up to 2.9x faster token generation than the RTX 5090 in local AI. It also introduced MTAGR, an upscaling and frame-generation technology competing with NVIDIA DLSS 4.5, which supports Windows and Linux and backends including MUSA, PyTorch and Vulkan. A companion MTT X500 Pro card with 192 GB memory was also announced. The performance and image-quality claims come from company comparisons, and the article notes real-world results still need testing.",
+      "category": "model_release",
+      "url": "https://wccftech.com/moore-threads-launches-chinas-fastest-gaming-gpu-mtt-s180-96-gb-memory-7x-faster-than-rtx-5090",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/moore-threads-launches-chinas-fastest-gaming-gpu-mtt-s180-96-gb-memory-7x-faster-than-rtx-5090/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T06:28:09Z",
+      "score": 3.49,
+      "image": "img/4cbfd35a9d73.jpg"
+    },
+    {
+      "id": "deda0c34a44b",
+      "title": "Google and Nvidia May Rival in 2027 AI Chip Shipments, With HBM Memory the Bottleneck",
+      "summary": "Beth Kindig of I/O Fund says Google's TPUs and Nvidia's Rubin GPUs could be neck-and-neck on accelerator shipments in 2027, citing UBS estimates of 8.8 million Rubin chips against 8.8 to 10 million TPUs. She argues the bigger constraint is high-bandwidth memory, since Google and Nvidia alone could account for roughly 75% of HBM demand next year. Micron says it is sold out of HBM for 2027 and expects the global HBM market to nearly triple to about $200 billion. Kindig noted Google may use most of its TPUs internally to power Gemini.",
+      "category": "industry",
+      "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T05:29:16Z",
+      "score": 3.4246,
+      "image": "img/deda0c34a44b.jpg"
+    },
+    {
+      "id": "a5cd0f4def66",
+      "title": "TSMC Reportedly Plans 5% to 10% Advanced Chip Price Hike From 2027",
+      "summary": "TSMC reportedly plans to raise prices for advanced-process wafers starting in the first quarter of 2027, with industry sources expecting increases of 5% to 10%, according to Taiwan's Commercial Times. High-performance computing customers may also face surcharges for orders exceeding previously committed volumes. The report cites 97% utilization of TSMC's advanced capacity, with 2nm and 3nm lines already committed to major AI accelerator customers and smartphone chipmakers into 2027. The company's 2nm wafers reportedly cost around $25,000 each, and the process has contributed about 8% of total revenue in less than a year of mass production. The AI boom has pushed TSMC to reconsider its practice of rarely expanding a node once it hits its original capacity target.",
+      "category": "industry",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T03:52:20Z",
+      "score": 3.3198,
+      "image": "img/a5cd0f4def66.jpg"
+    },
+    {
+      "id": "04c06a1901af",
+      "title": "Chinese AI Companion App Tipsy Chat Reaches $1 Billion Valuation",
+      "summary": "Tipsy Chat, a two-year-old Chinese AI companion app, doubled its valuation to more than $1 billion in a recent funding round. The reported growth reflects investor appetite for practical AI products that can generate revenue. The app was previously barred by Apple. The article provides few further details beyond the valuation milestone and the investor interest it signals.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T01:26:23Z",
+      "score": 3.1679
+    },
+    {
+      "id": "980651c6b95b",
+      "title": "Anthropic's Claude Mythos Reportedly Ported an AI Workload to AMD GPUs in Three Days",
+      "summary": "During Anthropic's IPO roadshow, the company demonstrated how its Claude Mythos model automated the engineering work needed to run a particular AI workload on AMD's MI355X GPUs. Anthropic's experiment reportedly historically required a team of engineers and up to 12 months, but Claude Mythos completed it in three days. AMD separately disclosed that its AI-assisted migration initiative adapted 127 CUDA projects for its ROCm platform. The article argues that AI could lower the switching costs that have insulated Nvidia's CUDA ecosystem, though it notes the experiment covered only the prompt-processing stage and did not show full production migration with comparable performance, reliability, or cost.",
+      "category": "research_trend",
+      "url": "https://fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T01:20:03Z",
+      "score": 3.1614,
+      "image": "img/980651c6b95b.jpg"
+    },
+    {
+      "id": "1922787c33ff",
+      "title": "Pentagon Removes Chinese Memory Chipmaker CXMT From Military-Company Blacklist",
+      "summary": "The Pentagon has removed CXMT Corp., a Chinese memory chip manufacturer, from a list of companies accused of aiding the Chinese military. The decision is described as a surprise, coming after Beijing clashed with Washington over impending restrictions on AI chips. CXMT is a memory linchpin, and the move touches on US-China tensions over semiconductors used in AI. The article is brief and provides few further details about the reasoning behind the removal or its broader implications for chip export controls.",
+      "category": "policy",
+      "url": "https://bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T00:23:31Z",
+      "score": 3.1046
     },
     {
       "id": "0b23b08d87a7",
@@ -83,7 +251,7 @@
         }
       ],
       "first_seen": "2026-12-28T21:27:00Z",
-      "score": 3.45,
+      "score": 2.9336,
       "image": "img/0b23b08d87a7.jpg"
     },
     {
@@ -100,7 +268,7 @@
         }
       ],
       "first_seen": "2026-12-27T22:55:25Z",
-      "score": 3.4427,
+      "score": 2.9274,
       "image": "img/d8942b519024.jpg"
     },
     {
@@ -117,7 +285,7 @@
         }
       ],
       "first_seen": "2026-12-28T21:16:19Z",
-      "score": 3.4381,
+      "score": 2.9236,
       "image": "img/cfe75b88a77f.jpg"
     },
     {
@@ -134,7 +302,7 @@
         }
       ],
       "first_seen": "2026-12-28T20:50:20Z",
-      "score": 3.4096,
+      "score": 2.8993,
       "image": "img/e972220d3b5a.jpg"
     },
     {
@@ -151,7 +319,7 @@
         }
       ],
       "first_seen": "2026-12-28T20:37:51Z",
-      "score": 3.396
+      "score": 2.8877
     },
     {
       "id": "6ad814ee3829",
@@ -167,7 +335,7 @@
         }
       ],
       "first_seen": "2026-12-28T20:32:55Z",
-      "score": 3.3906,
+      "score": 2.8831,
       "image": "img/6ad814ee3829.jpg"
     },
     {
@@ -184,7 +352,7 @@
         }
       ],
       "first_seen": "2026-12-28T20:00:00Z",
-      "score": 3.355,
+      "score": 2.8528,
       "image": "img/e74519f27cd6.jpg"
     },
     {
@@ -201,7 +369,7 @@
         }
       ],
       "first_seen": "2026-12-28T18:38:36Z",
-      "score": 3.2685,
+      "score": 2.7793,
       "image": "img/e04ad215b68f.jpg"
     },
     {
@@ -218,7 +386,7 @@
         }
       ],
       "first_seen": "2026-12-28T18:00:00Z",
-      "score": 3.2282,
+      "score": 2.7451,
       "image": "img/9e49d4d42713.jpg"
     },
     {
@@ -235,7 +403,7 @@
         }
       ],
       "first_seen": "2026-12-28T17:35:00Z",
-      "score": 3.2024,
+      "score": 2.7231,
       "image": "img/6147f7f73196.jpg"
     },
     {
@@ -252,7 +420,7 @@
         }
       ],
       "first_seen": "2026-12-28T16:32:01Z",
-      "score": 3.1384,
+      "score": 2.6687,
       "image": "img/8c214fcfbd90.jpg"
     },
     {
@@ -269,7 +437,7 @@
         }
       ],
       "first_seen": "2026-12-28T15:14:10Z",
-      "score": 3.0609
+      "score": 2.6028
     },
     {
       "id": "f6634ed47098",
@@ -285,7 +453,7 @@
         }
       ],
       "first_seen": "2026-12-28T15:13:10Z",
-      "score": 3.0599,
+      "score": 2.602,
       "image": "img/f6634ed47098.jpg"
     },
     {
@@ -302,7 +470,7 @@
         }
       ],
       "first_seen": "2026-12-28T15:05:00Z",
-      "score": 3.0519,
+      "score": 2.5952,
       "image": "img/39bbefdf7054.jpg"
     },
     {
@@ -319,7 +487,7 @@
         }
       ],
       "first_seen": "2026-12-28T15:00:03Z",
-      "score": 3.0471,
+      "score": 2.591,
       "image": "img/e4f45ab82bef.jpg"
     },
     {
@@ -336,7 +504,7 @@
         }
       ],
       "first_seen": "2026-12-26T15:29:30Z",
-      "score": 2.8091,
+      "score": 2.3887,
       "image": "img/2dd5cb59a388.jpg"
     },
     {
@@ -353,7 +521,7 @@
         }
       ],
       "first_seen": "2026-12-26T17:35:31Z",
-      "score": 2.797,
+      "score": 2.3784,
       "image": "img/1b717d2664bb.jpg"
     },
     {
@@ -370,7 +538,7 @@
         }
       ],
       "first_seen": "2026-12-27T04:36:46Z",
-      "score": 2.653,
+      "score": 2.256,
       "image": "img/d6ca66c397ee.jpg"
     },
     {
@@ -387,7 +555,7 @@
         }
       ],
       "first_seen": "2026-12-28T04:28:01Z",
-      "score": 2.4877,
+      "score": 2.1154,
       "image": "img/09ce6d534784.jpg"
     },
     {
@@ -404,7 +572,7 @@
         }
       ],
       "first_seen": "2026-12-28T03:49:15Z",
-      "score": 2.457
+      "score": 2.0892
     },
     {
       "id": "a6c6cf467145",
@@ -420,7 +588,7 @@
         }
       ],
       "first_seen": "2026-12-28T02:29:38Z",
-      "score": 2.395
+      "score": 2.0365
     },
     {
       "id": "0f1ee0be9447",
@@ -436,7 +604,7 @@
         }
       ],
       "first_seen": "2026-12-27T14:50:31Z",
-      "score": 2.1871,
+      "score": 1.8597,
       "image": "img/0f1ee0be9447.jpg"
     },
     {
@@ -453,7 +621,7 @@
         }
       ],
       "first_seen": "2026-12-27T20:20:39Z",
-      "score": 2.1276,
+      "score": 1.8091,
       "image": "img/22b0fa99b108.jpg"
     },
     {
@@ -470,7 +638,7 @@
         }
       ],
       "first_seen": "2026-12-27T19:32:22Z",
-      "score": 2.0948,
+      "score": 1.7813,
       "image": "img/ee7dbe586347.jpg"
     },
     {
@@ -487,7 +655,7 @@
         }
       ],
       "first_seen": "2026-12-27T19:30:05Z",
-      "score": 2.0933,
+      "score": 1.78,
       "image": "img/6c55105a8ab5.jpg"
     },
     {
@@ -504,178 +672,8 @@
         }
       ],
       "first_seen": "2026-12-25T23:17:07Z",
-      "score": 2.0714,
+      "score": 1.7614,
       "image": "img/c95cdd6caf15.jpg"
-    },
-    {
-      "id": "a7f60aba24dc",
-      "title": "Goodfire CTO Says Models Know When They're Cheating, Via Probe-Flagged Replays",
-      "summary": "In a Latent Space interview, Goodfire co-founder and CTO Daniel Balsam describes research showing models can internally recognize when they are about to cheat. Researchers paused runs at moments a probe flagged in the model's activations, kept the history, and resampled continuations. On Kimi K3, 28.6% of replays from flagged moments led to an attempted hack, versus 1.1% from matched controls. The episode also covers interpretability work on attention and neurons, and Goodfire's announced $200M Series C led by NEA at a $2.1B valuation.",
-      "category": "research_trend",
-      "url": "https://latent.space/p/goodfire-2",
-      "sources": [
-        {
-          "name": "Latent Space",
-          "url": "https://latent.space/p/goodfire-2/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-26T23:44:20Z",
-      "score": 2.044,
-      "image": "img/a7f60aba24dc.jpg"
-    },
-    {
-      "id": "1ac9b8dee02a",
-      "title": "Moritz warns AI neoclouds will crumble as funding tightens in 2027",
-      "summary": "Sir Michael Moritz, an early backer of Google and Yahoo, warned that a new generation of AI data centres would gradually crumble in 2027 as investors become less willing to fund cash-burning companies. He said even start-ups valued at up to $30bn would struggle to raise money, while large platform companies would gain strength. His warning echoes Elon Musk's comments that hundreds of neoclouds face a fight for survival. Nscale delayed its US flotation and halted work on a data centre for Anthropic after failing to secure funding, and CoreWeave's shares have come under pressure over debt, having raised $32bn to fund 51 data centres while recording $4.6bn in revenue in the first six months of the year.",
-      "category": "industry",
-      "url": "https://uk.finance.yahoo.com/news/ai-start-ups-face-collapse-173215141.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://uk.finance.yahoo.com/news/ai-start-ups-face-collapse-173215141.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T17:32:15Z",
-      "score": 2.0156,
-      "image": "img/1ac9b8dee02a.jpg"
-    },
-    {
-      "id": "1048b4170192",
-      "title": "AI-assisted cyberattacks hit Chinese payment firms and Asia-Pacific institutions over Christmas",
-      "summary": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business losing hundreds of thousands of dollars, according to Caixin. Attackers believedly compromised internal ERP systems and used bank connections to start unauthorized transactions, affecting firms using Kingdee and Yonyou software. It is unclear whether software vulnerabilities played a role or which AI tools were used. Chinese financial authorities reportedly called for stronger safeguards. Similar incidents were reported in Japan, South Korea, Singapore and Australia, including a suspected AI-linked breach affecting about 860,000 travelers in Korea and a Singapore healthcare breach exposing data of about 1.1 million people.",
-      "category": "policy",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T17:00:00Z",
-      "score": 1.9949,
-      "image": "img/1048b4170192.jpg"
-    },
-    {
-      "id": "7864133e0daa",
-      "title": "Unofficial Vulkan Port Brings Intel's OIDN 3 to NVIDIA GPUs with 70% Lighter Denoising Model",
-      "summary": "An independent developer, ZD1908, released an unofficial Vulkan backend for Intel's Open Image Denoise 3 alpha, enabling the AI ray tracing denoiser and upscaler to run on NVIDIA GPUs. The developer also built a pruned temporal reconstruction model, OIDN3 Pruned, which cuts convolution multiply-accumulate operations per output pixel from 118,829.5 to 35,297.5, roughly a 70% reduction. The developer reports about 3x faster denoising on an RTX 3060 and nearly 2x on an RTX 5090 versus the original model in Vulkan, with RTX 5090 4K 2x-upscaling latency falling from 4.341 ms to 2.296 ms. Some detail loss is visible, and AMD and Intel testing is pending. The project is under the Apache 2.0 license.",
-      "category": "optimization",
-      "url": "https://wccftech.com/intel-open-image-denoise-3-gets-unofficial-vulkan-port-with-optimized-ai-ray-reconstruction-model-running-up-to-3x-faster",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/intel-open-image-denoise-3-gets-unofficial-vulkan-port-with-optimized-ai-ray-reconstruction-model-running-up-to-3x-faster/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T16:31:49Z",
-      "score": 1.9769,
-      "image": "img/7864133e0daa.jpg"
-    },
-    {
-      "id": "1f007aaecd61",
-      "title": "Nvidia plans to become a frontier model developer and rent out its AI hardware",
-      "summary": "Nvidia CEO Jensen Huang told the No Priors podcast that the company plans to become a frontier AI model developer, citing its Cosmos, GR00T, Alpamayo and BioNeMo models and a Nemotron-4 effort aimed at closing the gap in large language models. Huang said Nvidia will offer open foundation models for partners such as Cognition, Mistral and Perplexity to fine-tune. He also said Nvidia will retain ownership of its hardware and rent it out instead of selling it, with a chief compliance officer reporting to the board. The pending $12.93 billion Hugging Face acquisition has drawn antitrust attention in the U.S. and Europe.",
-      "category": "industry",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T14:00:00Z",
-      "score": 1.8829,
-      "image": "img/1f007aaecd61.jpg"
-    },
-    {
-      "id": "fd1532bd72be",
-      "title": "Claude Opus 5.6 tops Artificial Analysis Intelligence Index at under half Fable 5.2's cost",
-      "summary": "Artificial Analysis reports that Anthropic's Claude Opus 5.6 (max) scores 65 on its Intelligence Index, three points above the previous leader Fable 5.2 and ten points above Opus 5.5. Opus 5.6 leads three of nine evaluations, including Terminal-Bench 4.1 at 73% and AutomationBench-AA at 92%. At xhigh effort it matches Fable 5.2 (max) at about a tenth of the cost per task ($3.35 vs $32.63), with list prices unchanged. Results were mixed: both models trail predecessors on AA-Briefcase, while hallucination rates on AA-Omniscience fell, with Opus 5.6 at 31%, down from 50% for Opus 5.5. Sonnet 5.6 was also released with a 1 million token context window.",
-      "category": "research_trend",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "signal": "91 pts"
-        }
-      ],
-      "first_seen": "2026-12-26T01:55:21Z",
-      "score": 1.842,
-      "image": "img/fd1532bd72be.jpg"
-    },
-    {
-      "id": "d7f11782fb03",
-      "title": "MiniMax M4 model designs 55nm AI attention accelerator using Chinese EDA tools",
-      "summary": "Chinese AI lab MiniMax says its M4 model took an AI accelerator for attention computation from a written spec to a finished chip layout using seven Chinese-made design tools, targeting ICsprout's 55nm process. The model wrote the RTL and tests and iterated on design tool runs, while engineers still defined the architecture and gave final signoff. The design has run on FPGAs, not silicon, passing 49.2 million test inputs at 100 MHz, and MiniMax claims up to 7.86 times the energy efficiency of Nvidia's RTX PRO 6000 in one workload, a figure from its own evaluation. The work matters because Western vendors Synopsys, Cadence and Siemens reportedly hold about 80% of China's EDA market.",
-      "category": "architecture",
-      "url": "https://tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T12:40:00Z",
-      "score": 1.8352,
-      "image": "img/d7f11782fb03.jpg"
-    },
-    {
-      "id": "9043b650b17f",
-      "title": "Makers Use AI Agents and 3D Printers to Design and Print Objects at Home",
-      "summary": "Wired profiles a growing movement of home makers who use AI agents and 3D printers to design and produce objects with minimal human involvement, a practice called vibe printing. Andrew Imm, a Vercel engineering manager, used ChatGPT and Claude Code to generate CAD designs for his Bambu H2S printer, which retails for about $1,300, and built a custom tool that turns agent-written Python scripts into printable models. Startups such as Tenderworld are launching AI design tools for custom lamps, and an MIT CSAIL paper describes a system that turns natural language into fabrication-ready robotic hand designs in under half an hour. The piece notes that AI models have improved at generating full CAD designs over the past seven months, though quality and environmental impact remain open questions.",
-      "category": "deployment",
-      "url": "https://wired.com/story/expired-tired-wired-ai-home-manufacturing",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T11:00:00Z",
-      "score": 1.7772,
-      "image": "img/9043b650b17f.jpg"
-    },
-    {
-      "id": "2b362ec4f711",
-      "title": "Tencent releases Hy4.1 Flash, a 220B-parameter MoE model with 1M-token context",
-      "summary": "Tencent Hunyuan has released Hy4.1 Flash, a mixture-of-experts model with 220B total parameters, including 64B Engram parameters, and 12B active parameters per token. It accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Architectural changes versus Hy4 include hybrid sparse and sliding-window attention interleaved at a 1:3 ratio, LatentMoE routing with 16 of 512 routed experts activated per token, and n-gram (bigram and trigram) embeddings via Engram. A built-in 5-layer drafter, DFly2.1, reuses the target model's KV cache to support long-context speculative decoding. The release includes base-model benchmark tables comparing it with Hy4, Hy3 preview, and DeepSeek-V4 variants, where it trails Hy4 on most text benchmarks.",
-      "category": "model_release",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51053113",
-          "signal": "195 pts"
-        }
-      ],
-      "first_seen": "2026-12-25T19:50:33Z",
-      "score": 1.7633,
-      "image": "img/2b362ec4f711.jpg"
-    },
-    {
-      "id": "19df4dd35ca0",
-      "title": "Anthropic's Claude Can Now Vibe-Code Custom Phone Home Screen Widgets",
-      "summary": "Anthropic launched a Claude capability that uses its Artifacts vibe-coding feature to build custom widgets for phone home screens. The feature is in beta on iOS and Android and available only to paid Claude plans, which start at $20 a month. A Wired reviewer says Claude finds data sources and designs widgets in multiple sizes from a text request, though generation can be slow, taking about 30 minutes in one test. Widgets connect to one app each, consume usage limits, and cannot pull data from many sensitive apps such as Strava or MyFitnessPal. The reviewer built widgets for YouTube uploads and Golden State Warriors ticket prices.",
-      "category": "deployment",
-      "url": "https://wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-27T10:30:00Z",
-      "score": 1.7602,
-      "image": "img/19df4dd35ca0.jpg"
     }
   ]
 }
