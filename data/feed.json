@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:47:27Z",
+  "generated_at": "2026-12-30T05:42:33Z",
   "items": [
     {
       "id": "6f243d75f71e",
@@ -16,12 +16,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
-          "signal": "546 pts"
+          "signal": "641 pts"
         }
       ],
       "first_seen": "2026-12-29T11:11:29Z",
-      "score": 11.0212,
+      "score": 9.2659,
       "image": "img/6f243d75f71e.jpg"
+    },
+    {
+      "id": "8aff43deddca",
+      "title": "Wakefield agents find 26-year-old glibc bug granting root via su without a password",
+      "summary": "Wakefield researchers reproduced a glibc local privilege escalation bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. The flaw stems from OUTPUT_CHARSET, an environment variable added in 1999 that glibc did not strip for setuid programs, combined with a UTF-7 encoding issue that left a translated message unterminated. This caused fprintf to read attacker-controlled input as a format string. The team said their AI agents wrote a working exploit for a couple of cents, producing a root shell on Debian 12 before su asked for a password. They reported it to the glibc security team on November 11 with patches for every supported branch, and said most systems remain vulnerable.",
+      "category": "research_trend",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51109070",
+          "signal": "934 pts"
+        }
+      ],
+      "first_seen": "2026-12-29T20:01:30Z",
+      "score": 8.1428,
+      "image": "img/8aff43deddca.jpg"
     },
     {
       "id": "275a1740d585",
@@ -33,11 +50,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51102198",
-          "signal": "610 pts"
+          "signal": "704 pts"
         }
       ],
       "first_seen": "2026-12-29T11:37:46Z",
-      "score": 7.9779,
+      "score": 6.7505,
       "image": "img/275a1740d585.jpg"
     },
     {
@@ -50,11 +67,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "signal": "295 pts"
+          "signal": "490 pts"
         }
       ],
       "first_seen": "2026-12-29T15:45:09Z",
-      "score": 7.2741,
+      "score": 6.5785,
       "image": "img/ba1488b8e819.jpg"
     },
     {
@@ -67,11 +84,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "signal": "1062 pts"
+          "signal": "1092 pts"
         }
       ],
       "first_seen": "2026-12-29T01:18:53Z",
-      "score": 7.1972,
+      "score": 5.9718,
       "image": "img/02098b1a61cb.jpg"
     },
     {
@@ -84,11 +101,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093837",
-          "signal": "2008 pts"
+          "signal": "2031 pts"
         }
       ],
       "first_seen": "2026-12-28T20:36:07Z",
-      "score": 6.8548,
+      "score": 5.679,
       "image": "img/4534ed39f70b.jpg"
     },
     {
@@ -101,29 +118,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51104266",
-          "signal": "175 pts"
+          "signal": "216 pts"
         }
       ],
       "first_seen": "2026-12-29T14:34:56Z",
-      "score": 6.5855,
+      "score": 5.6579,
       "image": "img/f343a8a2fbad.jpg"
-    },
-    {
-      "id": "252875d15aab",
-      "title": "Geoffrey Hinton calls for banning open-weight AI models and mandatory pre-release testing",
-      "summary": "Nobel laureate Geoffrey Hinton told ABC News that AI could suffer a Chernobyl-scale disaster in 2027 and that he would require large AI companies to test models thoroughly before release and ban open-weight models. He argued that training powerful models costs hundreds of millions of dollars, making weights the key barrier, and compared them to fissile material. Amazon's Matt Garman rejected the nuclear analogy, arguing it would shut down model builders and that trusting a few private companies is dangerous. Hinton also proposed an FDA-style standard requiring evidence that AI does more good than harm, while Sam Altman recently called for a federal AI agency.",
-      "category": "policy",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51090253",
-          "signal": "322 pts"
-        }
-      ],
-      "first_seen": "2026-12-28T16:47:41Z",
-      "score": 5.2133,
-      "image": "img/252875d15aab.jpg"
     },
     {
       "id": "f676811c1bd3",
@@ -135,12 +135,46 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51107070",
-          "signal": "59 pts"
+          "signal": "148 pts"
         }
       ],
       "first_seen": "2026-12-29T17:38:47Z",
-      "score": 5.0335,
+      "score": 5.1736,
       "image": "img/f676811c1bd3.jpg"
+    },
+    {
+      "id": "252875d15aab",
+      "title": "Geoffrey Hinton calls for banning open-weight AI models and mandatory pre-release testing",
+      "summary": "Nobel laureate Geoffrey Hinton told ABC News that AI could suffer a Chernobyl-scale disaster in 2027 and that he would require large AI companies to test models thoroughly before release and ban open-weight models. He argued that training powerful models costs hundreds of millions of dollars, making weights the key barrier, and compared them to fissile material. Amazon's Matt Garman rejected the nuclear analogy, arguing it would shut down model builders and that trusting a few private companies is dangerous. Hinton also proposed an FDA-style standard requiring evidence that AI does more good than harm, while Sam Altman recently called for a federal AI agency.",
+      "category": "policy",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51090253",
+          "signal": "327 pts"
+        }
+      ],
+      "first_seen": "2026-12-28T16:47:41Z",
+      "score": 4.3177,
+      "image": "img/252875d15aab.jpg"
+    },
+    {
+      "id": "29fab4f810db",
+      "title": "Trapman: an endless honeypot maze that traps AI attack agents",
+      "summary": "Trapman is an open-source deterministic honeynet built as an endless tarpit for AI attack agents such as ARTEX. It has no shell and no real system behind it; instead it simulates the network of an invented freight company, where each service leaks a low-privilege token or handover note that opens another service. The project has no dependencies and needs only Node 20 or newer, with Cloudflare required only for the public server. It computes hosts and records from a secret so answers stay consistent, offers thirteen kinds of service, and lists 48,384 hosts across 24 sites. Its event log records requests and recognised techniques so operators can watch how visiting agents behave.",
+      "category": "other",
+      "url": "https://github.com/colombo-77/trapman",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51102137",
+          "signal": "87 pts"
+        }
+      ],
+      "first_seen": "2026-12-29T11:30:35Z",
+      "score": 4.029,
+      "image": "img/29fab4f810db.jpg"
     },
     {
       "id": "2a48b3e683c2",
@@ -152,12 +186,97 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51094636",
-          "signal": "146 pts"
+          "signal": "155 pts"
         }
       ],
       "first_seen": "2026-12-28T21:28:47Z",
-      "score": 4.4715,
+      "score": 3.7501,
       "image": "img/2a48b3e683c2.jpg"
+    },
+    {
+      "id": "b7f81660d162",
+      "title": "Robotics venture funding nearly tripled in 2026 to over $60B, led by megarounds",
+      "summary": "Venture funding for robotics companies nearly tripled in 2026, exceeding $60 billion according to F-Prime Capital. Of the $50 billion invested through September, about 84% came from rounds of $250 million or more. The article lists 10 of the largest 2026 robotics deals, totaling nearly $30 billion, including Waymo's $16 billion round at a $126 billion valuation, Shield AI's $2 billion raise, Saronic's $1.75 billion Series D, ATOMS' $1.7 billion equity investment, Physical Intelligence's $1.5 billion raise, and Zipline's $1.5 billion round at a $21.5 billion valuation. NEURA Robotics raised $1.4 billion in a Series C.",
+      "category": "industry",
+      "url": "https://therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026",
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T22:19:22Z",
+      "score": 3.4697,
+      "image": "img/b7f81660d162.jpg"
+    },
+    {
+      "id": "271aa38bd0df",
+      "title": "Claude Code's compaction prompt change left summaries with thinner file details",
+      "summary": "A developer investigating complaints that Claude Code's auto-compaction had degraded traced changes to the compaction prompt. On December 9th, the analysis scratchpad section was removed after two months of testing seven candidate prompts, so Claude now writes a single summary. Median compaction time dropped by half. However, with Opus 5.6 the 'Files and Code' sections became roughly half as long, turning detailed notes into an annotated index of pointers. The author argues that opaque, frequently changing tools make it hard for users to build reliable expertise, and that compaction changes can silently affect agent behavior in long sessions.",
+      "category": "research_trend",
+      "url": "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51110228",
+          "signal": "21 pts"
+        }
+      ],
+      "first_seen": "2026-12-29T21:22:36Z",
+      "score": 3.3959,
+      "image": "img/271aa38bd0df.jpg"
+    },
+    {
+      "id": "3780b729aa43",
+      "title": "Asian chip stocks slide as AI spending and China chip curbs weigh on sentiment",
+      "summary": "Asian stocks were mixed as semiconductor shares fell, following a 0.6% drop in the NASDAQ Composite overnight. South Korea's KOSPI declined 1.5%, with Samsung Electronics down 3% and SK Hynix down 4%, while Tokyo Electron fell 2% and Advantest 1%. Investors weighed concerns over AI valuations and spending, including a report that Oracle arranged to borrow nearly $16 billion to buy OpenAI's custom data centre chips. Trump said he would allow legislation restricting China's access to advanced AI chips to become law, raising fears of Chinese retaliation and supply chain disruption.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-30T04:06:24Z",
+      "score": 3.3937,
+      "image": "img/3780b729aa43.jpg"
+    },
+    {
+      "id": "48c05e55a6e9",
+      "title": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Tactile Data Startup",
+      "summary": "NAVER D2SF, NAVER's corporate venture arm, has made a new investment in OpenGraph Labs, a San Francisco-founded physical AI data startup established in November 2025. The company builds data infrastructure that captures hand movements, contact points and pressure using its OGLO tactile glove and OVISION camera, helping robots learn dexterous manipulation. It reports a U.S. frontier research lab as a paying customer within eight months, more than 50 data collection sites across Korea and Mexico, and a goal of one million cumulative hours of data by 2027. OGLO is listed as supported hardware for NVIDIA's Isaac Capture tool. The funding will support customer self-collection solutions and broader data types, including sound and 3D spatial data.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023400375.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023400375.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-30T02:34:00Z",
+      "score": 3.2945,
+      "image": "img/48c05e55a6e9.jpg"
+    },
+    {
+      "id": "3a36d95a8199",
+      "title": "AWS Raises Nvidia B200 Capacity Block Rental Rates About 10% to $15.63 an Hour",
+      "summary": "Amazon Web Services will raise rental rates for Nvidia B200 GPU instances under its EC2 Capacity Blocks program by about 10%, to $15.63 an hour in most regions starting Jan. 7, up from $14.21 in October. The increase is the fifth consecutive price hike, according to Wall St Engine, and the new rate is nearly double the May 2025 price for the same chip. AWS said Mumbai and Hyderabad are excluded, and other Capacity Blocks and fixed pricing options are unchanged. The report ties the increase to strong demand straining computing capacity for AI training and inference. AWS sales rose over 39% year-over-year to $46 billion last quarter.",
+      "category": "industry",
+      "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-30T02:05:34Z",
+      "score": 3.2646,
+      "image": "img/3a36d95a8199.jpg"
     },
     {
       "id": "a47400f60751",
@@ -173,8 +292,41 @@
         }
       ],
       "first_seen": "2026-12-29T06:27:20Z",
-      "score": 3.8678,
+      "score": 3.1954,
       "image": "img/a47400f60751.jpg"
+    },
+    {
+      "id": "3705b0e78d2c",
+      "title": "AmaFloat: lossless BF16 weight compression runtime cuts VRAM ~33% with bit-exact outputs",
+      "summary": "AmaFloat is an open-source lossless compression codec and inference runtime for BF16 LLMs and diffusion models, written in Rust, CUDA, Vulkan and Metal. It Huffman-codes BF16 weights, storing each with only the bits its exponent needs, and decodes them on the fly inside the GEMV kernel. The project reports outputs bit-identical to BF16, about 33% less VRAM, and faster decoding; for example, Qwen3-8B on an RTX 5080 rose from 2.6 to 70.6 tokens/s because weights stay in VRAM instead of spilling. It also reports speculative decoding gains of up to 2.7x and a 4 GB GPU running Gemma 4 E2B losslessly. The article is a project README, so the benchmarks are self-reported.",
+      "category": "optimization",
+      "url": "https://github.com/AmaLS367/AmaFloat",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51102408",
+          "signal": "22 pts"
+        }
+      ],
+      "first_seen": "2026-12-29T12:02:46Z",
+      "score": 3.0849,
+      "image": "img/3705b0e78d2c.jpg"
+    },
+    {
+      "id": "3f3bc211c11f",
+      "title": "Asia IPOs Raise Most Money in Four Years on AI Supply Chain Demand",
+      "summary": "Initial public offerings in Asia raised the most money in 2026 in four years, driven by heavy demand tied to the artificial intelligence supply chain. The momentum later faltered as investors questioned the outlook for the AI trade. The article is a year-end Bloomberg review highlighting notable listings, including the Firmus debacle and a CXMT blockbuster. The provided text is brief, so specific deal figures and company details are not included here.",
+      "category": "industry",
+      "url": "https://bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-29T23:00:00Z",
+      "score": 3.0759
     },
     {
       "id": "0ff07d2812b4",
@@ -190,7 +342,7 @@
         }
       ],
       "first_seen": "2026-12-29T19:30:07Z",
-      "score": 3.4806
+      "score": 2.8755
     },
     {
       "id": "2d6b01c8115b",
@@ -206,7 +358,7 @@
         }
       ],
       "first_seen": "2026-12-28T23:38:45Z",
-      "score": 3.4766,
+      "score": 2.8722,
       "image": "img/2d6b01c8115b.jpg"
     },
     {
@@ -223,7 +375,7 @@
         }
       ],
       "first_seen": "2026-12-29T19:00:00Z",
-      "score": 3.4471,
+      "score": 2.8479,
       "image": "img/71d7627c2cab.jpg"
     },
     {
@@ -240,7 +392,7 @@
         }
       ],
       "first_seen": "2026-12-29T18:40:45Z",
-      "score": 3.4259,
+      "score": 2.8303,
       "image": "img/0e47eacf7319.jpg"
     },
     {
@@ -257,7 +409,7 @@
         }
       ],
       "first_seen": "2026-12-29T16:05:00Z",
-      "score": 3.2589,
+      "score": 2.6923,
       "image": "img/55697b2014a8.jpg"
     },
     {
@@ -274,7 +426,7 @@
         }
       ],
       "first_seen": "2026-12-29T16:03:02Z",
-      "score": 3.2568
+      "score": 2.6906
     },
     {
       "id": "6f15d55e0362",
@@ -290,7 +442,7 @@
         }
       ],
       "first_seen": "2026-12-29T15:45:00Z",
-      "score": 3.238,
+      "score": 2.6751,
       "image": "img/6f15d55e0362.jpg"
     },
     {
@@ -307,7 +459,7 @@
         }
       ],
       "first_seen": "2026-12-29T15:15:16Z",
-      "score": 3.2073
+      "score": 2.6497
     },
     {
       "id": "0988b8681199",
@@ -323,7 +475,7 @@
         }
       ],
       "first_seen": "2026-12-29T15:06:39Z",
-      "score": 3.1984
+      "score": 2.6424
     },
     {
       "id": "f7ebecdcb3f4",
@@ -339,7 +491,7 @@
         }
       ],
       "first_seen": "2026-12-28T15:13:28Z",
-      "score": 3.1854,
+      "score": 2.6316,
       "image": "img/f7ebecdcb3f4.jpg"
     },
     {
@@ -356,7 +508,7 @@
         }
       ],
       "first_seen": "2026-12-29T14:15:00Z",
-      "score": 3.1458,
+      "score": 2.599,
       "image": "img/d50790a85909.jpg"
     },
     {
@@ -373,7 +525,7 @@
         }
       ],
       "first_seen": "2026-12-29T13:57:14Z",
-      "score": 3.1279,
+      "score": 2.5842,
       "image": "img/6d55451e1168.jpg"
     },
     {
@@ -390,7 +542,7 @@
         }
       ],
       "first_seen": "2026-12-29T13:36:05Z",
-      "score": 3.1068,
+      "score": 2.5667,
       "image": "img/cfc6b129c279.jpg"
     },
     {
@@ -407,7 +559,7 @@
         }
       ],
       "first_seen": "2026-12-28T15:00:00Z",
-      "score": 2.8722,
+      "score": 2.3729,
       "image": "img/fac814d7de66.jpg"
     },
     {
@@ -424,7 +576,7 @@
         }
       ],
       "first_seen": "2026-12-29T06:28:09Z",
-      "score": 2.7081,
+      "score": 2.2373,
       "image": "img/4cbfd35a9d73.jpg"
     },
     {
@@ -441,7 +593,7 @@
         }
       ],
       "first_seen": "2026-12-29T05:29:16Z",
-      "score": 2.6574,
+      "score": 2.1955,
       "image": "img/deda0c34a44b.jpg"
     },
     {
@@ -458,7 +610,7 @@
         }
       ],
       "first_seen": "2026-12-29T03:52:20Z",
-      "score": 2.5761,
+      "score": 2.1282,
       "image": "img/a5cd0f4def66.jpg"
     },
     {
@@ -475,7 +627,7 @@
         }
       ],
       "first_seen": "2026-12-29T01:26:23Z",
-      "score": 2.4582
+      "score": 2.0309
     },
     {
       "id": "980651c6b95b",
@@ -491,7 +643,7 @@
         }
       ],
       "first_seen": "2026-12-29T01:20:03Z",
-      "score": 2.4532,
+      "score": 2.0267,
       "image": "img/980651c6b95b.jpg"
     },
     {
@@ -508,7 +660,7 @@
         }
       ],
       "first_seen": "2026-12-29T00:23:31Z",
-      "score": 2.4091
+      "score": 1.9903
     },
     {
       "id": "0b23b08d87a7",
@@ -524,160 +676,8 @@
         }
       ],
       "first_seen": "2026-12-28T21:27:00Z",
-      "score": 2.2764,
+      "score": 1.8807,
       "image": "img/0b23b08d87a7.jpg"
-    },
-    {
-      "id": "d8942b519024",
-      "title": "Running DeepSeek V4.1-Flash on a single GB10 via expert quantization and SSD offloading",
-      "summary": "An engineering walkthrough details how a developer ran DeepSeek-V4.1-Flash-1214, a 510 GB mixture-of-experts model released under the MIT license, on a single NVIDIA GB10 with 128 GB of unified memory. The work forked the spark-engine project and combined expert quantization, speculative decoding with DeepSeek's DSpark draft model, memory management and SSD offloading. Throughput on a 12-prompt mix rose from 12.4 to 37.3 tokens per second, with about 50 tok/s on code prompts. The largest single gain came from switching routed experts to 2-bit weights, which cut SSD wait time from 170 ms to 30 ms per pass. The author reports 92.9% on GPQA Diamond with thinking enabled.",
-      "category": "optimization",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51079145",
-          "signal": "72 pts"
-        }
-      ],
-      "first_seen": "2026-12-27T22:55:25Z",
-      "score": 2.2716,
-      "image": "img/d8942b519024.jpg"
-    },
-    {
-      "id": "cfe75b88a77f",
-      "title": "Taiwan's Geopolitical Risk Clouds AI Chip Supply as Export Bill Becomes Law",
-      "summary": "Nvidia and TSMC stock were roughly flat as Wall Street reacted little to rising geopolitical risk around Taiwan, which makes about 90% of the world's most advanced chips, including Nvidia's. President Trump said he will let Congress's AI chip export bill become law on New Year's Day without his signature, a measure the piece says closes doors China has relied on to keep up with older chip generations and workarounds. A holiday message reported by Axios said Taiwan is part of China and that the chip bill makes a Chinese attack inevitable, which Taipei publicly rejected. The administration says its Taiwan policy has not changed. A Reagan Institute poll found 44% support for defending Taiwan with US forces, down from 60% a year earlier. Hugging Face CEO Clem Delangue warned about the blind spot of supply-chain risk.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T21:16:19Z",
-      "score": 2.2686,
-      "image": "img/cfe75b88a77f.jpg"
-    },
-    {
-      "id": "e972220d3b5a",
-      "title": "OpenAI's Reported Q4 Miss Puts Risk on AMD's Up-to-6-Gigawatt Deal",
-      "summary": "The Financial Times reported that OpenAI's fourth-quarter results fell short of its internal targets, and Oracle, CoreWeave and Nebius shares fell before the open on Dec. 28. AMD, which signed an October 2025 deal for OpenAI to deploy up to 6 gigawatts of its Instinct GPUs, also slipped more than 2%. Analysts expect AMD's 2027 revenue to rise 84% to $96.0 billion. The article says OpenAI burned $13.5 billion of cash last quarter and its revenue growth has slowed, a risk to that outlook. The deal is staged, so it is not broken, and AMD's early-February earnings report is the next test.",
-      "category": "industry",
-      "url": "https://tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?.tsrc=rss&ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87&.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T20:50:20Z",
-      "score": 2.2498,
-      "image": "img/e972220d3b5a.jpg"
-    },
-    {
-      "id": "36baa6da43e0",
-      "title": "AMD Faces New Chip Export Rules as Revenue Forecast Hits $17 Billion",
-      "summary": "AMD shares fell 2.52% to $469.00 in premarket trading after President Trump said a bill on advanced chip exports would become law without his signature. The bill sorts chips into two categories with different rules. AMD disclosed that customers billed in China, including Hong Kong, accounted for $7.75 billion, or 22%, of its 2025 sales. The company holds U.S. licenses to ship its MI308 and MI325 AI chips to certain China-based customers, and the MI325 must pass through the United States for inspection, adding a 25% tariff. AMD expects about $17 billion of revenue this quarter, up roughly 66% year over year.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T20:37:51Z",
-      "score": 2.2408
-    },
-    {
-      "id": "6ad814ee3829",
-      "title": "Google Restricts Gemini Models From Helping Users Crack Encryption",
-      "summary": "Google DeepMind said on December 27 that it has begun adding security restrictions to its latest Gemini models, Carbon and Neon, to stop users from exploiting weaknesses in encryption systems that protect online banking, private communications and cloud infrastructure. Google is also updating its generative AI usage policy to explicitly prohibit activities that compromise widely used encryption technologies. The move follows a December 2 warning from U.S. intelligence and cybersecurity agencies urging businesses to move to encryption that can withstand quantum computing threats. Google acknowledges the restrictions may occasionally block legitimate requests and is working to improve their accuracy.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T20:32:55Z",
-      "score": 2.2373,
-      "image": "img/6ad814ee3829.jpg"
-    },
-    {
-      "id": "e74519f27cd6",
-      "title": "AI traffic lights cause hours-long gridlock in Saint-Jérôme during holiday rush",
-      "summary": "A pilot of NoTraffic, an AI traffic-light control system, caused hours of gridlock at Grand-Héron Boulevard and Valmont Street in Saint-Jérôme, Quebec, during the Christmas shopping rush, according to a CTV report. City officials blamed traffic volume far above expected system parameters, apologized, and said they tweaked the system; no similar incidents have been reported since. NoTraffic is running in Kirkland, where average wait times fell 22%, and Charlemagne, where they fell 37%. Saint-Jérôme's three-year trial covers 11 intersections in a city of over 85,000 people.",
-      "category": "deployment",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T20:00:00Z",
-      "score": 2.2137,
-      "image": "img/e74519f27cd6.jpg"
-    },
-    {
-      "id": "e04ad215b68f",
-      "title": "Export Controls Modernization Act of 2026 becomes law without Trump's signature, tightening AI chip rules for China",
-      "summary": "President Trump said he would neither sign nor veto the Export Controls Modernization Act of 2026, which will become law on January 1 regardless. The bill combines the AI Overwatch Act, Chip Security Act and MATCH Act, prohibiting shipments of data center AI accelerators with TPP of 21,000 or higher or memory bandwidth of 6.5 TB/s or higher to China, which effectively rules out Nvidia's higher-end Blackwell GPUs while allowing licenses for lower-end chips like the H200. It mandates chip tracking, restricts remote access to AI hardware, raises penalties for violations, and extends controls to foreign-made chipmaking tools, drawing criticism from ASML and the EU. Both chambers passed it unanimously.",
-      "category": "policy",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T18:38:36Z",
-      "score": 2.1567,
-      "image": "img/e04ad215b68f.jpg"
-    },
-    {
-      "id": "9e49d4d42713",
-      "title": "China drafts 81-article comprehensive AI law with tiered rules and international cooperation language",
-      "summary": "China's National People's Congress Standing Committee has begun its first review of a draft comprehensive AI law, reported by Xinhua as containing 81 articles across six chapters. The draft would assign AI to tiers and types, with special rules for so-called 'key AI,' and emphasizes 'Chinese characteristics,' controllability, and international cooperation. It would set up a national body to coordinate AI rules, replacing a fragmented approach, and cover safety risks across the AI lifecycle. A revised version will be published next month for public comment before a second review. NPC Observer expects passage around this time next year. The draft consolidates existing rules on genAI, deep synthesis, recommendation systems and AI companions.",
-      "category": "policy",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T18:00:00Z",
-      "score": 2.1301,
-      "image": "img/9e49d4d42713.jpg"
-    },
-    {
-      "id": "6147f7f73196",
-      "title": "Report: Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chip shipments",
-      "summary": "The Sunday Times reports that Nvidia is investigating whether its Middle Eastern supply chain has been infiltrated by the Kinahan cartel, a U.S.-sanctioned Irish organized crime group. The report says the cartel funded a $100,000 cash bribe to a senior Nvidia employee in exchange for AI chip shipments, and that the employee received vacation and other perks. Nvidia was reportedly first contacted by an informant in August, and it remains unclear whether any chips reached the cartel. The case comes amid broader chip smuggling concerns, with roughly $1 billion in Nvidia chips reportedly smuggled into China last year under export controls.",
-      "category": "policy",
-      "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-28T17:35:00Z",
-      "score": 2.1131,
-      "image": "img/6147f7f73196.jpg"
     }
   ]
 }

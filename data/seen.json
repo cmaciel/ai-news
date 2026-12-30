@@ -20280,14 +20280,14 @@
     "reason_excluded": "Personal essay and forum discussion about exhaustion and anxiety around AI, with no new model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51083345",
     "first_seen": "2026-12-28T07:38:47Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.500074569971417,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.5501251235034035,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51083345",
-        "signal": "2090 pts"
+        "signal": "2112 pts"
       }
     ],
     "urls": [
@@ -20302,14 +20302,14 @@
     "reason_excluded": null,
     "url": "https://de-claude.net/",
     "first_seen": "2026-12-28T20:36:07Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 6.854792263878962,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.679019842582533,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093837",
-        "signal": "2008 pts"
+        "signal": "2031 pts"
       }
     ],
     "urls": [
@@ -20325,14 +20325,14 @@
     "reason_excluded": "A Three.js procedural clay-animation kit and promotional project page; it is a graphics library with an agent skill and explicitly uses no AI models, so it is not about AI models, architectures, optimization, deployment or robotics.",
     "url": "https://github.com/fournarin/claymation",
     "first_seen": "2026-12-28T16:52:49Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.586578691091641,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.62369320262722,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51090336",
-        "signal": "944 pts"
+        "signal": "954 pts"
       }
     ],
     "urls": [
@@ -20347,14 +20347,14 @@
     "reason_excluded": "This is a how-to and tool page for a script that checks local logs for a hidden Claude Desktop check, mostly instructions and self-promotion for an unrelated game; it is not a new AI model, architecture, optimization, deployment, or robotics development.",
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "first_seen": "2026-12-28T20:36:56Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 6.39249060472652,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.292659951071501,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093851",
-        "signal": "1115 pts"
+        "signal": "1132 pts"
       }
     ],
     "urls": [
@@ -20369,14 +20369,14 @@
     "reason_excluded": "Hacker News discussion thread of opinions about AI-generated code and software engineering practices; no new AI model, architecture, optimization, deployment, or robotics development is reported.",
     "url": "https://news.ycombinator.com/item?id=51092820",
     "first_seen": "2026-12-28T19:28:44Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.308145629263567,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.398190540683209,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51092820",
-        "signal": "298 pts"
+        "signal": "302 pts"
       }
     ],
     "urls": [
@@ -20391,14 +20391,14 @@
     "reason_excluded": null,
     "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
     "first_seen": "2026-12-28T16:47:41Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.213332718495363,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.317674946536641,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51090253",
-        "signal": "322 pts"
+        "signal": "327 pts"
       }
     ],
     "urls": [
@@ -20414,14 +20414,14 @@
     "reason_excluded": "Article is about tabletop gaming unions (Magic the Gathering and D&D staff), not AI models, architectures, optimization, deployment or robotics; the body text provided is only site navigation and unrelated headlines.",
     "url": "https://wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
     "first_seen": "2026-12-28T15:43:25Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.698600335240419,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.8851417139365845,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51089303",
-        "signal": "285 pts"
+        "signal": "287 pts"
       }
     ],
     "urls": [
@@ -20436,14 +20436,14 @@
     "reason_excluded": "Opinion essay about developer labor, employer control and public attitudes toward LLM-generated code; contains no new model, architecture, optimization, deployment or robotics information.",
     "url": "https://foal.neocities.org/post/llm_programming",
     "first_seen": "2026-12-28T18:39:27Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.26318607558504,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.5521652783357247,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51092087",
-        "signal": "97 pts"
+        "signal": "102 pts"
       }
     ],
     "urls": [
@@ -20458,9 +20458,9 @@
     "reason_excluded": "Personal blog anecdote about playing chess against LLMs; informal experiment with no substantive new model release, benchmark methodology, or measured findings beyond anecdotes, and the article is partly a casual narrative rather than news.",
     "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
     "first_seen": "2026-12-28T08:31:20Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 3.8812416392508795,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.206520332853545,
     "sources": [
       {
         "name": "Hacker News",
@@ -20480,14 +20480,14 @@
     "reason_excluded": "Hacker News discussion asking for opinions on the future of software engineering; it is opinion and speculation with no new AI model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51088098",
     "first_seen": "2026-12-28T14:30:45Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 3.9962438054949887,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.3256540732096664,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51088098",
-        "signal": "85 pts"
+        "signal": "89 pts"
       }
     ],
     "urls": [
@@ -20591,14 +20591,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a investigative story about roller coaster safety and regulation.",
     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
     "first_seen": "2026-12-28T20:39:24Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.280225144167937,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.5512922046326367,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093891",
-        "signal": "132 pts"
+        "signal": "134 pts"
       }
     ],
     "urls": [
@@ -20636,14 +20636,14 @@
     "reason_excluded": "Infrastructure article about a Git virtual filesystem (SourceFS) for developer source control; it is not about AI models, architectures, optimization of models, deployment of AI, or robotics, though it mentions AI-driven load as motivation.",
     "url": "https://source.dev/journal/beyond-the-git-bottleneck",
     "first_seen": "2026-12-28T20:36:38Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 3.885776138629366,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.2325402095167783,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51093845",
-        "signal": "84 pts"
+        "signal": "86 pts"
       }
     ],
     "urls": [
@@ -21288,14 +21288,14 @@
     "reason_excluded": null,
     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "first_seen": "2026-12-29T01:18:53Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 7.197238843063414,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.97178565083722,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51097445",
-        "signal": "1062 pts"
+        "signal": "1092 pts"
       }
     ],
     "urls": [
@@ -21311,14 +21311,14 @@
     "reason_excluded": null,
     "url": "https://github.com/facebookresearch/stem-fission",
     "first_seen": "2026-12-28T21:28:47Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.47154330506671,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.7500631985880695,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51094636",
-        "signal": "146 pts"
+        "signal": "155 pts"
       }
     ],
     "urls": [
@@ -21334,9 +21334,9 @@
     "reason_excluded": null,
     "url": "https://latent.space/p/ainews-declaude",
     "first_seen": "2026-12-29T06:27:20Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 3.8677718843814897,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.195392181895238,
     "sources": [
       {
         "name": "Latent Space",
@@ -21357,14 +21357,14 @@
     "reason_excluded": "Product promotion for a membership co-op offering AI chat and API access; it is marketing copy with no new model, architecture, optimization, deployment technique or measured news.",
     "url": "https://inference.coop/",
     "first_seen": "2026-12-29T00:18:46Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.364538495866475,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.6236847479681575,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51096845",
-        "signal": "124 pts"
+        "signal": "128 pts"
       }
     ],
     "urls": [
@@ -21379,14 +21379,14 @@
     "reason_excluded": "Old 2011 GitHub issue about a shell script bug in a graphics driver installer; not about AI models, architectures, optimization, deployment, or robotics.",
     "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
     "first_seen": "2026-12-29T05:28:12Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.379033941248348,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.482370350943261,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51099356",
-        "signal": "139 pts"
+        "signal": "143 pts"
       }
     ],
     "urls": [
@@ -21694,9 +21694,9 @@
     "reason_excluded": null,
     "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "first_seen": "2026-12-29T11:11:29Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 11.021184583695467,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 9.265867930842568,
     "sources": [
       {
         "name": "The Verge",
@@ -21706,7 +21706,7 @@
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51101985",
-        "signal": "546 pts"
+        "signal": "641 pts"
       }
     ],
     "urls": [
@@ -21722,14 +21722,14 @@
     "reason_excluded": "The article is only a JavaScript-disabled notice from x.com with no readable content about Claude or AI, so there is nothing to summarize.",
     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "first_seen": "2026-12-29T14:26:54Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 8.517539251505463,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 7.339983859511685,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51104148",
-        "signal": "715 pts"
+        "signal": "928 pts"
       }
     ],
     "urls": [
@@ -21744,14 +21744,14 @@
     "reason_excluded": null,
     "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "first_seen": "2026-12-29T11:37:46Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 7.977896124015587,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 6.75053601171959,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51102198",
-        "signal": "610 pts"
+        "signal": "704 pts"
       }
     ],
     "urls": [
@@ -21767,14 +21767,14 @@
     "reason_excluded": null,
     "url": "https://github.com/simeronAI/marlin",
     "first_seen": "2026-12-29T15:45:09Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 7.274093862811231,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 6.578479922007319,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51105330",
-        "signal": "295 pts"
+        "signal": "490 pts"
       }
     ],
     "urls": [
@@ -21790,14 +21790,14 @@
     "reason_excluded": "Cryptic GitHub stub about Langlands reciprocity and number theory in Lean; it is pure mathematics with no AI models, architectures, optimization, deployment or robotics content.",
     "url": "https://github.com/constantterm/gln",
     "first_seen": "2026-12-29T11:58:22Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 6.819099311241684,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.9918515376383725,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51102377",
-        "signal": "223 pts"
+        "signal": "314 pts"
       }
     ],
     "urls": [
@@ -21812,14 +21812,14 @@
     "reason_excluded": null,
     "url": "https://kantiai.com/",
     "first_seen": "2026-12-29T14:34:56Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 6.585536331728283,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.657922835588835,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51104266",
-        "signal": "175 pts"
+        "signal": "216 pts"
       }
     ],
     "urls": [
@@ -21835,14 +21835,14 @@
     "reason_excluded": "A conference talk on philosophical and artistic framing of tiny chatbots, with no new model release, architecture, measured result, or deployment details to report.",
     "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
     "first_seen": "2026-12-29T16:30:26Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.9428955193045665,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.622980729153432,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51106023",
-        "signal": "144 pts"
+        "signal": "252 pts"
       }
     ],
     "urls": [
@@ -21857,14 +21857,14 @@
     "reason_excluded": "Hacker News discussion thread about whether to build 'software factories' for developers; it is opinion and debate rather than a new AI model, architecture, optimization, deployment or robotics development, and offers no new factual announcement.",
     "url": "https://news.ycombinator.com/item?id=51103021",
     "first_seen": "2026-12-29T13:01:28Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.384150396485223,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.81291451802671,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51103021",
-        "signal": "49 pts"
+        "signal": "76 pts"
       }
     ],
     "urls": [
@@ -21879,14 +21879,14 @@
     "reason_excluded": "The provided text is Anthropic's general privacy policy. It does not contain the claim in the headline about training opt-outs and safety review flags, and it is not news about models, architectures, optimization, deployment, or robotics.",
     "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
     "first_seen": "2026-12-29T16:08:33Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.109342036992995,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.659472874517007,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51105698",
-        "signal": "61 pts"
+        "signal": "99 pts"
       }
     ],
     "urls": [
@@ -21901,9 +21901,9 @@
     "reason_excluded": "Cryptic anonymous GitHub stub claiming Lean proofs of major number theory results; contains no verifiable content, model, or AI-related substance, so it is not an AI release, architecture, or research finding.",
     "url": "https://github.com/constantterm/gln/tree/main",
     "first_seen": "2026-12-29T13:22:29Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.040939540329033,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.16461448039866,
     "sources": [
       {
         "name": "Hacker News",
@@ -21923,14 +21923,14 @@
     "reason_excluded": "Opinion and speculation thread (Ask HN discussion about the long-term future of AI and jobs) with no new release, research finding, or concrete development.",
     "url": "https://news.ycombinator.com/item?id=51108165",
     "first_seen": "2026-12-29T18:59:30Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.035568160742776,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.38199367871319,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51108165",
-        "signal": "23 pts"
+        "signal": "61 pts"
       }
     ],
     "urls": [
@@ -21945,14 +21945,14 @@
     "reason_excluded": null,
     "url": "https://github.com/kpdyer/dualcoll",
     "first_seen": "2026-12-29T17:38:47Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 5.033455297908685,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.173591910601563,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51107070",
-        "signal": "59 pts"
+        "signal": "148 pts"
       }
     ],
     "urls": [
@@ -21968,14 +21968,14 @@
     "reason_excluded": "Personal essay/promotional piece by a magician about a honeypot on his website; it is self-promotion and an opinion piece with no new AI model, architecture, optimization, deployment or robotics findings.",
     "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
     "first_seen": "2026-12-29T17:03:22Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.97574177699006,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.200423602899389,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51106526",
-        "signal": "32 pts"
+        "signal": "36 pts"
       }
     ],
     "urls": [
@@ -21990,14 +21990,14 @@
     "reason_excluded": "Opinion discussion thread on Hacker News about public perception of Anthropic and general distrust of AI companies; contains no new model, architecture, optimization, deployment, or robotics information.",
     "url": "https://news.ycombinator.com/item?id=51100230",
     "first_seen": "2026-12-29T07:17:37Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.7785743304851565,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.975500635490906,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51100230",
-        "signal": "68 pts"
+        "signal": "71 pts"
       }
     ],
     "urls": [
@@ -22012,14 +22012,14 @@
     "reason_excluded": "Not about AI models, architectures, optimization, deployment or robotics; it is a compatibility layer for running legacy 32-bit Mac apps and games on Apple silicon.",
     "url": "https://github.com/JacksonDam/32Silicon",
     "first_seen": "2026-12-29T05:21:30Z",
-    "last_seen": "2026-12-29T19:47:27Z",
-    "scored_at": "2026-12-29T19:47:27Z",
-    "score": 4.669960998670632,
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.928743475326159,
     "sources": [
       {
         "name": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51099304",
-        "signal": "89 pts"
+        "signal": "98 pts"
       }
     ],
     "urls": [
@@ -22695,6 +22695,741 @@
     ],
     "urls": [
       "https://buildwithchorus.com/review"
+    ]
+  },
+  "8aff43deddca": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Wakefield agents find 26-year-old glibc bug granting root via su without a password",
+    "summary": "Wakefield researchers reproduced a glibc local privilege escalation bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. The flaw stems from OUTPUT_CHARSET, an environment variable added in 1999 that glibc did not strip for setuid programs, combined with a UTF-7 encoding issue that left a translated message unterminated. This caused fprintf to read attacker-controlled input as a format string. The team said their AI agents wrote a working exploit for a couple of cents, producing a root shell on Debian 12 before su asked for a password. They reported it to the glibc security team on November 11 with patches for every supported branch, and said most systems remain vulnerable.",
+    "reason_excluded": null,
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "first_seen": "2026-12-29T20:01:30Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 8.142846760033608,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51109070",
+        "signal": "934 pts"
+      }
+    ],
+    "urls": [
+      "https://wakefield.co/research/glibc-local-privilege-escalation"
+    ],
+    "image": "img/8aff43deddca.jpg"
+  },
+  "7b54f449db29": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article text is only a settings/UI fragment from a Windows 3.1 web demo with no substantive information about AI models, architectures, optimization, deployment or robotics. It is not AI-related.",
+    "url": "https://john-leitch.github.io/win31.html",
+    "first_seen": "2026-12-29T15:16:26Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.267114155159422,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104864",
+        "signal": "129 pts"
+      }
+    ],
+    "urls": [
+      "https://john-leitch.github.io/win31.html"
+    ]
+  },
+  "ef66efe2cc6d": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion/reader-sentiment piece about a researcher moving away from Claude over trust concerns; no new model, architecture, optimization, deployment, or robotics development, and it is not a substantive policy or industry report.",
+    "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+    "first_seen": "2026-12-29T20:46:58Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.190411148467745,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51109718",
+        "signal": "96 pts"
+      }
+    ],
+    "urls": [
+      "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding"
+    ]
+  },
+  "6766a1fcc3a8": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is only a Korean-language corporate footer from Anthropic (business registration, address, contact details) with no substantive AI content; the headline refers to a shared chat transcript that is not included in the text.",
+    "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+    "first_seen": "2026-12-29T20:34:54Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 5.051536297509883,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51109563",
+        "signal": "85 pts"
+      }
+    ],
+    "urls": [
+      "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829"
+    ]
+  },
+  "123f8b6c96a2": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Meta-discussion thread about Hacker News front-page composition and user commentary on AI-heavy topics; it reports no new AI model, architecture, optimization, deployment or robotics development.",
+    "url": "https://news.ycombinator.com/item?id=51109643",
+    "first_seen": "2026-12-29T20:40:52Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.929947201201063,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51109643",
+        "signal": "57 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51109643"
+    ]
+  },
+  "aec8d8c7b815": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion essay on how AI-generated prompts are replacing traditional software; it offers personal views rather than new model, deployment, or research information.",
+    "url": "https://burkeholland.github.io/posts/im-done-with-software",
+    "first_seen": "2026-12-29T21:01:31Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.85615066935621,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51109908",
+        "signal": "37 pts"
+      }
+    ],
+    "urls": [
+      "https://burkeholland.github.io/posts/im-done-with-software"
+    ]
+  },
+  "5d15ba3af120": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The article is an unusable X.com page stub showing only a JavaScript-disabled notice; it contains no substantive content to verify or summarize, and the headline makes an unverified claim about a model.",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "first_seen": "2026-12-30T04:39:27Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.821432158835243,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51114459",
+        "signal": "37 pts"
+      }
+    ],
+    "urls": [
+      "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+    ]
+  },
+  "5e4be06c3920": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Hacker News discussion thread speculating about using jailbroken LLMs to circumvent ads and subscriptions; it is opinion and legal/ethical debate rather than a new model, architecture, optimization, deployment or robotics development.",
+    "url": "https://news.ycombinator.com/item?id=51104172",
+    "first_seen": "2026-12-29T14:28:09Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.765954948176666,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104172",
+        "signal": "73 pts"
+      }
+    ],
+    "urls": [
+      "https://news.ycombinator.com/item?id=51104172"
+    ]
+  },
+  "fc18f52bc97f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Brief personal anecdote and opinion about voice-controlling Bambu Studio with OpenAI's Skydive. It gives no new technical details, numbers, or verifiable announcement about the model or product, so it adds no substantive news.",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+    "first_seen": "2026-12-30T01:28:11Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.608075343353089,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/30/jarvis"
+    ]
+  },
+  "b040620bf0b0": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion quote about personal experience with writing code by hand; contains no new information about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+    "first_seen": "2026-12-30T01:19:23Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.59508080400828,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/30/amos-wenger"
+    ]
+  },
+  "0e0db219b38f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Describes a LaTeX-rendering font and web tool, a how-to style product description rather than an AI model, architecture, optimization, deployment or robotics story.",
+    "url": "https://theblazehen.github.io/texfont",
+    "first_seen": "2026-12-29T17:13:12Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.548854037788406,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51106701",
+        "signal": "86 pts"
+      }
+    ],
+    "urls": [
+      "https://theblazehen.github.io/texfont"
+    ]
+  },
+  "c19e9894d10f": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Podcast episode promo page covering voice AI benchmarks and conversational agents; mostly a chapter list, timestamps, sponsor and subscription copy with little concrete new information in the text itself.",
+    "url": "https://latent.space/p/dailygram",
+    "first_seen": "2026-12-29T21:57:06Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.306275258603867,
+    "sources": [
+      {
+        "name": "Latent Space",
+        "url": "https://latent.space/p/dailygram/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://latent.space/p/dailygram"
+    ]
+  },
+  "d4a64f601ffd": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "This is a personal year-in-review and newsletter retrospective about the author's career move and blog statistics, not a report on a new AI model, architecture, optimization, deployment, or robotics development.",
+    "url": "https://interconnects.ai/p/2026-interconnects-year-in-review",
+    "first_seen": "2026-12-29T21:40:05Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.282824183493697,
+    "sources": [
+      {
+        "name": "Interconnects",
+        "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://interconnects.ai/p/2026-interconnects-year-in-review"
+    ]
+  },
+  "6dcb883e8d2b": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Retrospective on a video advent calendar and Datasette documentation practice; it is largely about content production workflow and a tutorial-like account of recording videos rather than a new AI model, architecture, optimization, deployment or robotics development.",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+    "first_seen": "2026-12-29T20:24:35Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.180306573411462,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective"
+    ]
+  },
+  "29fab4f810db": {
+    "include": true,
+    "category": "other",
+    "title": "Trapman: an endless honeypot maze that traps AI attack agents",
+    "summary": "Trapman is an open-source deterministic honeynet built as an endless tarpit for AI attack agents such as ARTEX. It has no shell and no real system behind it; instead it simulates the network of an invented freight company, where each service leaks a low-privilege token or handover note that opens another service. The project has no dependencies and needs only Node 20 or newer, with Cloudflare required only for the public server. It computes hosts and records from a secret so answers stay consistent, offers thirteen kinds of service, and lists 48,384 hosts across 24 sites. Its event log records requests and recognised techniques so operators can watch how visiting agents behave.",
+    "reason_excluded": null,
+    "url": "https://github.com/colombo-77/trapman",
+    "first_seen": "2026-12-29T11:30:35Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 4.028996767203846,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51102137",
+        "signal": "87 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/colombo-77/trapman"
+    ],
+    "image": "img/29fab4f810db.jpg"
+  },
+  "810f260e8fd9": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "The provided text is only an X.com JavaScript-disabled notice with no article content, so there is no verifiable information about the claimed Nemotron 4 release or its benchmark comparison.",
+    "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+    "first_seen": "2026-12-29T21:48:17Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.7234712521682387,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51110632",
+        "signal": "26 pts"
+      }
+    ],
+    "urls": [
+      "https://twitter.com/QadmiriOmar/status/2137953039151755546"
+    ]
+  },
+  "0d12621d46f6": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Release notes for a Wayland window manager (niri), not about AI models, architectures, optimization, deployment or robotics.",
+    "url": "https://github.com/niri-wm/niri/releases/tag/v26.12",
+    "first_seen": "2026-12-29T17:01:06Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.5387813027660084,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51106490",
+        "signal": "40 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/niri-wm/niri/releases/tag/v26.12"
+    ]
+  },
+  "b7f81660d162": {
+    "include": true,
+    "category": "industry",
+    "title": "Robotics venture funding nearly tripled in 2026 to over $60B, led by megarounds",
+    "summary": "Venture funding for robotics companies nearly tripled in 2026, exceeding $60 billion according to F-Prime Capital. Of the $50 billion invested through September, about 84% came from rounds of $250 million or more. The article lists 10 of the largest 2026 robotics deals, totaling nearly $30 billion, including Waymo's $16 billion round at a $126 billion valuation, Shield AI's $2 billion raise, Saronic's $1.75 billion Series D, ATOMS' $1.7 billion equity investment, Physical Intelligence's $1.5 billion raise, and Zipline's $1.5 billion round at a $21.5 billion valuation. NEURA Robotics raised $1.4 billion in a Series C.",
+    "reason_excluded": null,
+    "url": "https://therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026",
+    "first_seen": "2026-12-29T22:19:22Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.469724431102517,
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026"
+    ],
+    "image": "img/b7f81660d162.jpg"
+  },
+  "a6974a96fb1a": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Story is about a personal apology over remarks at a private event; it contains no new AI model, architecture, optimization, deployment, or robotics information.",
+    "url": "https://bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+    "first_seen": "2026-12-30T04:29:50Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.419270014884564,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
+    ]
+  },
+  "dc616283a782": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Article text is a single sentence about cyberattacks in Singapore; it contains no concrete AI model, architecture, optimization, deployment, or robotics content and too little substance to summarize accurately.",
+    "url": "https://bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
+    "first_seen": "2026-12-30T04:29:15Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.4186300129983747,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats"
+    ]
+  },
+  "271aa38bd0df": {
+    "include": true,
+    "category": "research_trend",
+    "title": "Claude Code's compaction prompt change left summaries with thinner file details",
+    "summary": "A developer investigating complaints that Claude Code's auto-compaction had degraded traced changes to the compaction prompt. On December 9th, the analysis scratchpad section was removed after two months of testing seven candidate prompts, so Claude now writes a single summary. Median compaction time dropped by half. However, with Opus 5.6 the 'Files and Code' sections became roughly half as long, turning detailed notes into an annotated index of pointers. The author argues that opaque, frequently changing tools make it hard for users to build reliable expertise, and that compaction changes can silently affect agent behavior in long sessions.",
+    "reason_excluded": null,
+    "url": "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+    "first_seen": "2026-12-29T21:22:36Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.3959510688170282,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51110228",
+        "signal": "21 pts"
+      }
+    ],
+    "urls": [
+      "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html"
+    ],
+    "image": "img/271aa38bd0df.jpg"
+  },
+  "3780b729aa43": {
+    "include": true,
+    "category": "industry",
+    "title": "Asian chip stocks slide as AI spending and China chip curbs weigh on sentiment",
+    "summary": "Asian stocks were mixed as semiconductor shares fell, following a 0.6% drop in the NASDAQ Composite overnight. South Korea's KOSPI declined 1.5%, with Samsung Electronics down 3% and SK Hynix down 4%, while Tokyo Electron fell 2% and Advantest 1%. Investors weighed concerns over AI valuations and spending, including a report that Oracle arranged to borrow nearly $16 billion to buy OpenAI's custom data centre chips. Trump said he would allow legislation restricting China's access to advanced AI chips to become law, raising fears of Chinese retaliation and supply chain disruption.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html?.tsrc=rss",
+    "first_seen": "2026-12-30T04:06:24Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.3936542517157693,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html?.tsrc=rss"
+    ],
+    "image": "img/3780b729aa43.jpg"
+  },
+  "b7ef8e075ea2": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Story is about a public apology over leaked remarks by Meta's AI chief on AI and capitalism; it is opinion/controversy with no new model, architecture, deployment, or robotics information.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html?.tsrc=rss",
+    "first_seen": "2026-12-30T03:20:37Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.3441593683889894,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html?.tsrc=rss"
+    ]
+  },
+  "da7e652b6f18": {
+    "include": false,
+    "category": "industry",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Stock-picking and investment screener promotion for Simply Wall St; it mainly pitches stocks and platform narratives without reporting new AI model, deployment, or hardware developments.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html?.tsrc=rss",
+    "first_seen": "2026-12-30T03:08:48Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.33150237650738,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html?.tsrc=rss"
+    ]
+  },
+  "48c05e55a6e9": {
+    "include": true,
+    "category": "industry",
+    "title": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Tactile Data Startup",
+    "summary": "NAVER D2SF, NAVER's corporate venture arm, has made a new investment in OpenGraph Labs, a San Francisco-founded physical AI data startup established in November 2025. The company builds data infrastructure that captures hand movements, contact points and pressure using its OGLO tactile glove and OVISION camera, helping robots learn dexterous manipulation. It reports a U.S. frontier research lab as a paying customer within eight months, more than 50 data collection sites across Korea and Mexico, and a goal of one million cumulative hours of data by 2027. OGLO is listed as supported hardware for NVIDIA's Isaac Capture tool. The funding will support customer self-collection solutions and broader data types, including sound and 3D spatial data.",
+    "reason_excluded": null,
+    "url": "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023400375.html?.tsrc=rss",
+    "first_seen": "2026-12-30T02:34:00Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.2945052176706864,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023400375.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023400375.html?.tsrc=rss"
+    ],
+    "image": "img/48c05e55a6e9.jpg"
+  },
+  "d8cb39eb8dc6": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Mainly a stock analysis piece about Rapid7's valuation, margins and revenue outlook. The AI element is a partnership to add NVIDIA's garak LLM scanner to Metasploit, which is a security-tooling tie-in rather than a model, architecture, optimization or deployment development.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss",
+    "first_seen": "2026-12-30T02:11:09Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.270436284926288,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss"
+    ]
+  },
+  "3a36d95a8199": {
+    "include": true,
+    "category": "industry",
+    "title": "AWS Raises Nvidia B200 Capacity Block Rental Rates About 10% to $15.63 an Hour",
+    "summary": "Amazon Web Services will raise rental rates for Nvidia B200 GPU instances under its EC2 Capacity Blocks program by about 10%, to $15.63 an hour in most regions starting Jan. 7, up from $14.21 in October. The increase is the fifth consecutive price hike, according to Wall St Engine, and the new rate is nearly double the May 2025 price for the same chip. AWS said Mumbai and Hyderabad are excluded, and other Capacity Blocks and fixed pricing options are unchanged. The report ties the increase to strong demand straining computing capacity for AI training and inference. AWS sales rose over 39% year-over-year to $46 billion last quarter.",
+    "reason_excluded": null,
+    "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
+    "first_seen": "2026-12-30T02:05:34Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.264581890825574,
+    "sources": [
+      {
+        "name": "Yahoo",
+        "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss"
+    ],
+    "image": "img/3a36d95a8199.jpg"
+  },
+  "674dbfc108e9": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Opinion and commentary piece about private remarks by Meta's chief AI officer; it contains no new model, architecture, optimization, deployment, or robotics development, and mostly restates familiar debates about AI and work.",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "first_seen": "2026-12-30T00:02:26Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.1381015921951145,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+    ]
+  },
+  "9344b62c8f33": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Year-end roundup of TechCrunch's favorite scoops across many topics; it is a list of previously reported stories rather than a new AI model, architecture, optimization, deployment or robotics development, and the AI items are only briefly mentioned.",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "first_seen": "2026-12-29T23:23:56Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.0995697821833654,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
+    ]
+  },
+  "9970e3dd8422": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Sponsored advertorial for Spotfire presented as a general article on root-cause analysis; it is product-promotion content with no new AI model, deployment, or research finding, and the excerpt is largely a conceptual framing piece.",
+    "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "first_seen": "2026-12-29T23:09:36Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.0853457762730367,
+    "sources": [
+      {
+        "name": "IEEE Spectrum AI",
+        "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+    ]
+  },
+  "3705b0e78d2c": {
+    "include": true,
+    "category": "optimization",
+    "title": "AmaFloat: lossless BF16 weight compression runtime cuts VRAM ~33% with bit-exact outputs",
+    "summary": "AmaFloat is an open-source lossless compression codec and inference runtime for BF16 LLMs and diffusion models, written in Rust, CUDA, Vulkan and Metal. It Huffman-codes BF16 weights, storing each with only the bits its exponent needs, and decodes them on the fly inside the GEMV kernel. The project reports outputs bit-identical to BF16, about 33% less VRAM, and faster decoding; for example, Qwen3-8B on an RTX 5080 rose from 2.6 to 70.6 tokens/s because weights stay in VRAM instead of spilling. It also reports speculative decoding gains of up to 2.7x and a 4 GB GPU running Gemma 4 E2B losslessly. The article is a project README, so the benchmarks are self-reported.",
+    "reason_excluded": null,
+    "url": "https://github.com/AmaLS367/AmaFloat",
+    "first_seen": "2026-12-29T12:02:46Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.084858580310423,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51102408",
+        "signal": "22 pts"
+      }
+    ],
+    "urls": [
+      "https://github.com/AmaLS367/AmaFloat"
+    ],
+    "image": "img/3705b0e78d2c.jpg"
+  },
+  "3f3bc211c11f": {
+    "include": true,
+    "category": "industry",
+    "title": "Asia IPOs Raise Most Money in Four Years on AI Supply Chain Demand",
+    "summary": "Initial public offerings in Asia raised the most money in 2026 in four years, driven by heavy demand tied to the artificial intelligence supply chain. The momentum later faltered as investors questioned the outlook for the AI trade. The article is a year-end Bloomberg review highlighting notable listings, including the Firmus debacle and a CXMT blockbuster. The provided text is brief, so specific deal figures and company details are not included here.",
+    "reason_excluded": null,
+    "url": "https://bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+    "first_seen": "2026-12-29T23:00:00Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.075855518653164,
+    "sources": [
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026"
+    ],
+    "image": null
+  },
+  "5290b11f2773": {
+    "include": false,
+    "category": "other",
+    "title": "",
+    "summary": "",
+    "reason_excluded": "Gossip-style story about remarks by Meta's AI chief from a private event; it is opinion and quotes without new product, model, or technical information relevant to the digest.",
+    "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "first_seen": "2026-12-29T22:44:41Z",
+    "last_seen": "2026-12-30T05:42:33Z",
+    "scored_at": "2026-12-30T05:42:33Z",
+    "score": 3.0607743488302885,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "signal": ""
+      }
+    ],
+    "urls": [
+      "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     ]
   }
 }
