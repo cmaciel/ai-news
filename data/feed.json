@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-30T19:15:35Z",
+  "generated_at": "2026-12-31T05:43:52Z",
   "items": [
+    {
+      "id": "babbf24b7bcf",
+      "title": "New Beeping Busy Beaver champion for 3-state 3-color machines exceeds 10↑↑↑3",
+      "summary": "A new 3-state, 3-color Turing machine has been found for the Beeping Busy Beaver game, quasihalting after a pentationally large number of steps, so BBB(3,3) > 10↑↑↑3. Unlike many prior champions, this machine does not behave exotically: it ends in a single-step loop on blank cells, a behavior called spinout, leaving a uniform contiguous block of marks. The author notes that the champion is nearly identical to a 2025 record holder that exceeded 10↑↑6, differing only in one instruction, and places it among related giant-number records such as BBB(6,2) and the holdouts for BBB(5,2). The author also says that all current BBB champions except those for 2x2 and 2x3 spin out, and that the first non-spinning champion would be an interesting find.",
+      "category": "research_trend",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51125212",
+          "signal": "141 pts"
+        }
+      ],
+      "first_seen": "2026-12-30T22:09:49Z",
+      "score": 5.9291
+    },
     {
       "id": "6f243d75f71e",
       "title": "Anthropic removes undisclosed Claude Desktop device-scanning module after backlash",
@@ -16,11 +32,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
-          "signal": "659 pts"
+          "signal": "662 pts"
         }
       ],
       "first_seen": "2026-12-29T11:11:29Z",
-      "score": 7.1643,
+      "score": 5.8581,
       "image": "img/6f243d75f71e.jpg"
     },
     {
@@ -33,11 +49,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51109070",
-          "signal": "1370 pts"
+          "signal": "1402 pts"
         }
       ],
       "first_seen": "2026-12-29T20:01:30Z",
-      "score": 6.6659,
+      "score": 5.4739,
       "image": "img/8aff43deddca.jpg"
     },
     {
@@ -50,11 +66,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51115249",
-          "signal": "276 pts"
+          "signal": "318 pts"
         }
       ],
       "first_seen": "2026-12-30T06:35:19Z",
-      "score": 6.1736,
+      "score": 5.1605,
       "image": "img/575dae7545d7.jpg"
     },
     {
@@ -67,11 +83,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "signal": "589 pts"
+          "signal": "597 pts"
         }
       ],
       "first_seen": "2026-12-29T15:45:09Z",
-      "score": 5.2358,
+      "score": 4.3016,
       "image": "img/ba1488b8e819.jpg"
     },
     {
@@ -84,12 +100,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51102198",
-          "signal": "718 pts"
+          "signal": "722 pts"
         }
       ],
       "first_seen": "2026-12-29T11:37:46Z",
-      "score": 5.2215,
+      "score": 4.2716,
       "image": "img/275a1740d585.jpg"
+    },
+    {
+      "id": "ccc3f01171d1",
+      "title": "'No Claude' license reaches 25,000 GitHub stars, then drops Anthropic's name",
+      "summary": "Croatia-based developer Mladen Lotar released MIT + No Claude (MITNC), a license giving MIT-equivalent permissions to everyone except Anthropic, in protest of Anthropic's restrictions on AI research. Within about ten days it was adopted by at least 3,080 projects and passed 25,000 GitHub stars, including Ant Group's inclusionAI team. Version 1.1 removes Anthropic's name and instead excludes any AI lab that restricts public research or offers frontier models only to selected partners, with no blacklist to enforce it. Open Source Initiative co-founder Eric S. Raymond argues both versions break the Open Source Definition.",
+      "category": "policy",
+      "url": "https://thenewstack.io/no-claude-license-mitnc",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51122781",
+          "signal": "42 pts"
+        }
+      ],
+      "first_seen": "2026-12-30T19:10:42Z",
+      "score": 3.9181,
+      "image": "img/ccc3f01171d1.jpg"
     },
     {
       "id": "02098b1a61cb",
@@ -105,7 +138,7 @@
         }
       ],
       "first_seen": "2026-12-29T01:18:53Z",
-      "score": 4.612,
+      "score": 3.7699,
       "image": "img/02098b1a61cb.jpg"
     },
     {
@@ -118,11 +151,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51104266",
-          "signal": "244 pts"
+          "signal": "248 pts"
         }
       ],
       "first_seen": "2026-12-29T14:34:56Z",
-      "score": 4.4591,
+      "score": 3.6526,
       "image": "img/f343a8a2fbad.jpg"
     },
     {
@@ -139,7 +172,7 @@
         }
       ],
       "first_seen": "2026-12-30T12:44:22Z",
-      "score": 4.4101
+      "score": 3.6048
     },
     {
       "id": "4534ed39f70b",
@@ -155,8 +188,42 @@
         }
       ],
       "first_seen": "2026-12-28T20:36:07Z",
-      "score": 4.3824,
+      "score": 3.5822,
       "image": "img/4534ed39f70b.jpg"
+    },
+    {
+      "id": "4022ef75050d",
+      "title": "SemiAnalysis Says AMD Venice EPYC CPUs Could Lead 2027 as AI Agents Drive Server Demand",
+      "summary": "SemiAnalysis analyst Sagar Kumathe said AMD's sixth-gen EPYC server processors, codenamed Venice, could outperform rivals in 2027 as AI agents boost demand for CPUs. He said AMD's expected doubling of server revenue in 2027 could prove conservative. AMD's share of x86 server shipments rose to 35.5% in Q3 from 27.8% a year earlier, per Mercury Research. AMD's hardware partners committed to more than 240 Venice-based platforms, 20% more than for Turin. Analysts noted that agentic AI workloads consume large amounts of CPU capacity, which cloud providers are seeing as heavy utilization. Intel's Diamond Rapids is expected to contribute little revenue in 2027.",
+      "category": "industry",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-31T04:43:31Z",
+      "score": 3.4329,
+      "image": "img/4022ef75050d.jpg"
+    },
+    {
+      "id": "cef2652042ef",
+      "title": "Anthropic Reportedly Foils Breach Attempts as Google Discloses Gemini Code Theft",
+      "summary": "Reuters reported that Anthropic detected and stopped hacking attempts resembling those recently disclosed by Google, citing a source familiar with the matter. Anthropic found no evidence that attackers stole information or compromised its source code, customer data, models or model weights. Google disclosed that an attacker accessed a testing environment on Dec. 24 and 25 and stole software code tied to Gemini 4 Hydrogen and Gemini 4 Carbon, and is working with law enforcement. Google also reported other attempts to steal AI model code from unnamed companies, and Mistral disclosed a security incident affecting its testing environments. CEO Dario Amodei said Anthropic would prioritize security even if it slows model development.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-31T03:27:04Z",
+      "score": 3.3497,
+      "image": "img/cef2652042ef.jpg"
     },
     {
       "id": "f676811c1bd3",
@@ -168,12 +235,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51107070",
-          "signal": "164 pts"
+          "signal": "165 pts"
         }
       ],
       "first_seen": "2026-12-29T17:38:47Z",
-      "score": 4.0756,
+      "score": 3.3344,
       "image": "img/f676811c1bd3.jpg"
+    },
+    {
+      "id": "5910bfb4d108",
+      "title": "Musk Says He Cut Off Anthropic Access Over 'Tainted Data', Restored Within Days",
+      "summary": "Elon Musk said on X that he, not Anthropic, cut off Tesla and SpaceX's access to Anthropic's models over what he called 'tainted data,' and that the dispute was resolved within days. He responded to a New York Times report that SpaceX engineers working on Grok were permanently cut off after using Anthropic's AI to help train it. Musk said Grok trains on about 130 trillion tokens, making Anthropic's coding examples 'irrelevant,' and that Tesla signed a long-term usage agreement with Anthropic last week. The Times reported Anthropic expects to spend $3 billion a month on SpaceX data centers, with commitments up to $120.5 billion through 2029 per its IPO prospectus.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-31T02:44:01Z",
+      "score": 3.3037,
+      "image": "img/5910bfb4d108.jpg"
     },
     {
       "id": "29fab4f810db",
@@ -185,11 +269,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51102137",
-          "signal": "176 pts"
+          "signal": "191 pts"
         }
       ],
       "first_seen": "2026-12-29T11:30:35Z",
-      "score": 3.8591,
+      "score": 3.2125,
       "image": "img/29fab4f810db.jpg"
     },
     {
@@ -206,7 +290,7 @@
         }
       ],
       "first_seen": "2026-12-30T05:23:10Z",
-      "score": 3.5179,
+      "score": 2.8755,
       "image": "img/8cf1348d4ef6.jpg"
     },
     {
@@ -223,7 +307,7 @@
         }
       ],
       "first_seen": "2026-12-30T18:17:00Z",
-      "score": 3.4348,
+      "score": 2.8076,
       "image": "img/6efe344aa8a4.jpg"
     },
     {
@@ -240,7 +324,7 @@
         }
       ],
       "first_seen": "2026-12-30T18:15:51Z",
-      "score": 3.4335,
+      "score": 2.8066,
       "image": "img/b9d3732a3af8.jpg"
     },
     {
@@ -257,7 +341,7 @@
         }
       ],
       "first_seen": "2026-12-28T16:47:41Z",
-      "score": 3.3261,
+      "score": 2.7188,
       "image": "img/252875d15aab.jpg"
     },
     {
@@ -274,7 +358,7 @@
         }
       ],
       "first_seen": "2026-12-30T15:45:11Z",
-      "score": 3.2715,
+      "score": 2.6741,
       "image": "img/47920564fc68.jpg"
     },
     {
@@ -291,7 +375,7 @@
         }
       ],
       "first_seen": "2026-12-30T15:08:53Z",
-      "score": 3.2336,
+      "score": 2.6432,
       "image": "img/4ac37bcd2bd8.jpg"
     },
     {
@@ -308,7 +392,7 @@
         }
       ],
       "first_seen": "2026-12-30T14:28:47Z",
-      "score": 3.1922,
+      "score": 2.6094,
       "image": "img/c4e853704fb4.jpg"
     },
     {
@@ -325,7 +409,7 @@
         }
       ],
       "first_seen": "2026-12-30T13:00:00Z",
-      "score": 3.1026,
+      "score": 2.5361,
       "image": "img/9821530a95ee.jpg"
     },
     {
@@ -342,7 +426,7 @@
         }
       ],
       "first_seen": "2026-12-30T12:40:00Z",
-      "score": 3.0827,
+      "score": 2.5198,
       "image": "img/8354dfe0868e.jpg"
     },
     {
@@ -359,7 +443,7 @@
         }
       ],
       "first_seen": "2026-12-30T12:00:00Z",
-      "score": 3.0434,
+      "score": 2.4877,
       "image": "img/040b37c7df04.jpg"
     },
     {
@@ -376,7 +460,7 @@
         }
       ],
       "first_seen": "2026-12-28T21:28:47Z",
-      "score": 2.8889,
+      "score": 2.3614,
       "image": "img/2a48b3e683c2.jpg"
     },
     {
@@ -393,7 +477,7 @@
         }
       ],
       "first_seen": "2026-12-29T22:19:22Z",
-      "score": 2.6729,
+      "score": 2.1849,
       "image": "img/b7f81660d162.jpg"
     },
     {
@@ -410,7 +494,7 @@
         }
       ],
       "first_seen": "2026-12-29T21:22:36Z",
-      "score": 2.6161,
+      "score": 2.1384,
       "image": "img/271aa38bd0df.jpg"
     },
     {
@@ -427,7 +511,7 @@
         }
       ],
       "first_seen": "2026-12-30T04:06:24Z",
-      "score": 2.6143,
+      "score": 2.137,
       "image": "img/3780b729aa43.jpg"
     },
     {
@@ -444,7 +528,7 @@
         }
       ],
       "first_seen": "2026-12-30T02:34:00Z",
-      "score": 2.5379,
+      "score": 2.0745,
       "image": "img/48c05e55a6e9.jpg"
     },
     {
@@ -461,7 +545,7 @@
         }
       ],
       "first_seen": "2026-12-30T02:05:34Z",
-      "score": 2.5149,
+      "score": 2.0557,
       "image": "img/3a36d95a8199.jpg"
     },
     {
@@ -478,7 +562,7 @@
         }
       ],
       "first_seen": "2026-12-29T06:27:20Z",
-      "score": 2.4616,
+      "score": 2.0121,
       "image": "img/a47400f60751.jpg"
     },
     {
@@ -495,7 +579,7 @@
         }
       ],
       "first_seen": "2026-12-29T12:02:46Z",
-      "score": 2.3764,
+      "score": 1.9425,
       "image": "img/3705b0e78d2c.jpg"
     },
     {
@@ -512,7 +596,7 @@
         }
       ],
       "first_seen": "2026-12-29T23:00:00Z",
-      "score": 2.3695
+      "score": 1.9368
     },
     {
       "id": "0ff07d2812b4",
@@ -528,7 +612,7 @@
         }
       ],
       "first_seen": "2026-12-29T19:30:07Z",
-      "score": 2.2152
+      "score": 1.8107
     },
     {
       "id": "2d6b01c8115b",
@@ -544,7 +628,7 @@
         }
       ],
       "first_seen": "2026-12-28T23:38:45Z",
-      "score": 2.2126,
+      "score": 1.8086,
       "image": "img/2d6b01c8115b.jpg"
     },
     {
@@ -561,7 +645,7 @@
         }
       ],
       "first_seen": "2026-12-29T19:00:00Z",
-      "score": 2.1939,
+      "score": 1.7933,
       "image": "img/71d7627c2cab.jpg"
     },
     {
@@ -578,7 +662,7 @@
         }
       ],
       "first_seen": "2026-12-29T18:40:45Z",
-      "score": 2.1803,
+      "score": 1.7822,
       "image": "img/0e47eacf7319.jpg"
     },
     {
@@ -595,90 +679,8 @@
         }
       ],
       "first_seen": "2026-12-29T16:05:00Z",
-      "score": 2.074,
+      "score": 1.6953,
       "image": "img/55697b2014a8.jpg"
-    },
-    {
-      "id": "0075cf97d2bb",
-      "title": "Tech CEOs from OpenAI, Anthropic, Alphabet, Meta and SpaceX to Testify at House AI Hearing",
-      "summary": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet, Meta Platforms and SpaceX, are scheduled to testify before a US House committee hearing on Feb. 9 about the safety of their technology. The appearance puts AI safety oversight directly in front of lawmakers and signals growing congressional scrutiny of frontier AI developers. The article provides few additional details about the hearing's agenda or format.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-29T16:03:02Z",
-      "score": 2.0727
-    },
-    {
-      "id": "6f15d55e0362",
-      "title": "Investors Expect AI to Get Cheaper to Use but Pricier to Build in 2027",
-      "summary": "TechCrunch surveyed investors and executives on AI economics heading into 2027. Token consumption rose 89% since the summer while overall token spending stayed flat, suggesting the Jevons paradox is losing steam. Open-weight models are gaining share at the bottom of the market while spending on closed frontier models keeps climbing. Investors expect GPU rental prices to diverge, with Tomasz Tunguz predicting a doubling, and expect neocloud consolidation as debt-financed providers face higher rates and tighter lending. Some expect new U.S. data center permits to fall to zero amid political pushback, and investors are looking to fund inference and efficiency startups.",
-      "category": "industry",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-29T15:45:00Z",
-      "score": 2.0608,
-      "image": "img/6f15d55e0362.jpg"
-    },
-    {
-      "id": "47e54d783ed1",
-      "title": "Hacker Breaches Google Cloud-Testing Environment and Steals Gemini Model Code",
-      "summary": "Alphabet's Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code. The company described it as one of the first known successful cyberattacks of its kind against a major AI developer. The report is brief and does not give details on the attacker, the scope of the theft, or any remediation steps. The incident highlights security risks around the proprietary code and weights of frontier AI models.",
-      "category": "policy",
-      "url": "https://bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-29T15:15:16Z",
-      "score": 2.0412
-    },
-    {
-      "id": "0988b8681199",
-      "title": "Italy Drops Planned EU-Backed AI Data Center Bid Over Demand Concerns",
-      "summary": "Italy is withdrawing its bid for European Union funding to build a major artificial intelligence data center, according to people familiar with the matter. The reason cited is concern over whether there is sufficient demand to justify the investment. The report, published by Bloomberg News, is based on unnamed sources and the article text provided is brief, so further details on the project's scope, cost, or timeline are not available. The decision reflects broader questions about whether planned AI infrastructure capacity in Europe will be matched by customer demand.",
-      "category": "industry",
-      "url": "https://bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
-      "sources": [
-        {
-          "name": "Bloomberg News",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-29T15:06:39Z",
-      "score": 2.0356
-    },
-    {
-      "id": "f7ebecdcb3f4",
-      "title": "Big-city marathon lotteries are getting harder to enter as applications surge",
-      "summary": "Applications for major marathons have grown three to four times over a decade. New York received 240,000 applications for 2026 versus 77,000 for 2014, Chicago more than 200,000 versus 71,000, and London 1.1 million versus about 291,000 for 2016. The author estimates lottery odds in several cities, finding that the five big lotteries together draw about 112,000 names, slightly fewer than in 2014. Charity places and travel companies have grown as routes into races, and organizers earn more per place sold through these channels than through the lottery. Most races publish few details about how many places each entry route receives.",
-      "category": "research_trend",
-      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51088841",
-          "signal": "30 pts"
-        }
-      ],
-      "first_seen": "2026-12-28T15:13:28Z",
-      "score": 2.0273,
-      "image": "img/f7ebecdcb3f4.jpg"
     }
   ]
 }
