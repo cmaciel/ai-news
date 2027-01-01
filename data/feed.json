@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:41:14Z",
+  "generated_at": "2027-01-01T06:03:19Z",
   "items": [
     {
       "id": "bef2c5567b9c",
@@ -20,7 +20,7 @@
         }
       ],
       "first_seen": "2026-12-31T13:57:20Z",
-      "score": 9.5012,
+      "score": 7.7818,
       "image": "img/bef2c5567b9c.jpg"
     },
     {
@@ -33,12 +33,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51133672",
-          "signal": "1028 pts"
+          "signal": "1368 pts"
         }
       ],
       "first_seen": "2026-12-31T15:01:25Z",
-      "score": 9.0422,
+      "score": 7.718,
       "image": "img/4ec137916908.jpg"
+    },
+    {
+      "id": "90f724a692a3",
+      "title": "River-1-Base: 2.66T-parameter open-weight MoE trained at 50× sparsity and 57% MFU",
+      "summary": "River AI released River-1-Base, a 2.66T-parameter open-weight mixture-of-experts model with 52.8B active parameters per token, a 50.4× sparsity ratio the company says is the highest of any public autoregressive foundation model. It routes across 1,536 fine-grained experts with 16 active per token and adds Engram conditional memory. Pretraining on 15.42 trillion tokens sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs. The company estimates the run cost roughly $7.5M and says River-1-Base reaches the lowest held-out code and scientific loss of any open model it tested. Weights are on Hugging Face under a permissive license.",
+      "category": "model_release",
+      "url": "https://river.ai/river-1-base",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51136885",
+          "signal": "742 pts"
+        }
+      ],
+      "first_seen": "2026-12-31T18:35:42Z",
+      "score": 7.3862,
+      "image": "img/90f724a692a3.jpg"
     },
     {
       "id": "30ad3e9051d1",
@@ -50,11 +67,16 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "signal": "1319 pts"
+          "signal": "1349 pts"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51134890",
+          "signal": "793 pts"
         }
       ],
       "first_seen": "2026-12-31T08:50:46Z",
-      "score": 8.2914,
+      "score": 7.2257,
       "image": "img/30ad3e9051d1.jpg"
     },
     {
@@ -67,11 +89,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51137223",
-          "signal": "187 pts"
+          "signal": "314 pts"
         }
       ],
       "first_seen": "2026-12-31T19:00:34Z",
-      "score": 7.4363,
+      "score": 6.7427,
       "image": "img/d4ba8511066d.jpg"
     },
     {
@@ -84,12 +106,29 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51132881",
-          "signal": "186 pts"
+          "signal": "260 pts"
         }
       ],
       "first_seen": "2026-12-31T14:04:36Z",
-      "score": 6.805,
+      "score": 5.9399,
       "image": "img/fd82ef929fc6.jpg"
+    },
+    {
+      "id": "339c32c64d93",
+      "title": "Anthropic says Claude chat titles and some location data were sent to fraud vendor Sift",
+      "summary": "Anthropic disclosed that it unintentionally sent chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, and in limited cases shared mobile location data. Chat titles are mostly short auto-generated summaries but can quote prompts word-for-word or be user-edited; full conversations were not shared, and Sift says it does not use title data to train its models. Affected surfaces span June 2024 to December 2026 on the web and Desktop, with location collected on mobile apps released between September 2025 and July 2026. Anthropic says it is fixing the issue, that Sift is deleting the data, and that it is auditing data shared with all other vendors.",
+      "category": "policy",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51141937",
+          "signal": "94 pts"
+        }
+      ],
+      "first_seen": "2027-01-01T02:25:31Z",
+      "score": 5.0818,
+      "image": "img/339c32c64d93.jpg"
     },
     {
       "id": "d4e6b146874f",
@@ -101,16 +140,16 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51129158",
-          "signal": "201 pts"
+          "signal": "205 pts"
         },
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51129192",
-          "signal": "73 pts"
+          "signal": "80 pts"
         }
       ],
       "first_seen": "2026-12-31T05:56:02Z",
-      "score": 5.8405,
+      "score": 4.814,
       "image": "img/d4e6b146874f.jpg"
     },
     {
@@ -123,12 +162,80 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51132673",
-          "signal": "102 pts"
+          "signal": "122 pts"
         }
       ],
       "first_seen": "2026-12-31T13:49:01Z",
-      "score": 5.6274,
+      "score": 4.7989,
       "image": "img/19fe9ed6aa44.jpg"
+    },
+    {
+      "id": "7096ae37dff8",
+      "title": "Runtime guidance lets low-cost coding models beat Claude Opus 5.5 on 28-task benchmark",
+      "summary": "A benchmark report finds that adding a thin runtime layer around Pi, a minimal open-source coding agent, lifts low-cost models' coding pass rates by roughly 20 percentage points without retraining or calling a larger model. Across 28 tasks and 1,258 runs, several routes, including DeepSeek V4.1 Flash on DeepSeek Official at 97.6% and Muse Ember 1.1 at 94.0%, scored within the confidence interval of Claude Opus 5.5's 92.9%, with guided runs costing well under a dollar. Code review results were also reported, with average accuracy rising 23.0 points, though the author notes results for some routes were not statistically significant and that cost comparisons do not fully isolate hosting effects.",
+      "category": "research_trend",
+      "url": "https://pathguided.com/reports/workhorses",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51141956",
+          "signal": "60 pts"
+        }
+      ],
+      "first_seen": "2027-01-01T02:27:19Z",
+      "score": 4.6714,
+      "image": "img/7096ae37dff8.jpg"
+    },
+    {
+      "id": "44ad8013e6c9",
+      "title": "Grok 5 enters early beta, ranks top three on several independent AI benchmarks",
+      "summary": "SpaceXSI released Grok 5 in request-only early beta, following a new pretrain started December 12. The model is described as a 1.8T-parameter looped foundation model and scored 60 on the Artificial Analysis Intelligence Index, a 25-point gain over Grok 4.7 and tied with Gemini 4 Neon. It placed third on SemiAnalysis GDPx at 29.9%, second on Mercor APEX-Agents 1.1 at 84%, and first on FrontierRSI with 83.44 of 150 points. Pricing is $2.00 input and $6.00 output per million tokens at up to 256K context, with a 500K-token context window. A 3.6T-parameter successor was reported 35% through pre-training.",
+      "category": "model_release",
+      "url": "https://latent.space/p/ainews-grok-5",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-grok-5/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-01T02:03:22Z",
+      "score": 4.6294,
+      "image": "img/44ad8013e6c9.jpg"
+    },
+    {
+      "id": "8b75178096b7",
+      "title": "SpaceX Super Intelligence launches Grok 5; River-1-Base open-weight model also released",
+      "summary": "SpaceX Super Intelligence announced Grok 5, a 1.8 trillion parameter looped transformer trained on 100 trillion tokens using its new C++ stack on 220,000 NVIDIA GPUs over 11 days. Artificial Analysis scores it 60, equal to Gemini 4 Neon and just behind OpenAI and Anthropic's best models, and 25 points above Grok 4.7. The same day, River, co-founded by former xAI co-founder Igor Babuschkin, released River-1-Base, a 2.66T-parameter open-weight model with 52.8B active parameters and 1M context. Built by a team of four in about 60 days on GB300 GPUs, its run reportedly consumed roughly 1.38M GPU-hours, or about $7.5M all-in. Both labs disclosed unusually detailed training compute figures.",
+      "category": "model_release",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2026-12-31T23:33:36Z",
+      "score": 4.4122,
+      "image": "img/8b75178096b7.jpg"
+    },
+    {
+      "id": "3928909d088f",
+      "title": "Firecracker microVMs now run natively on Apple Silicon Macs via Hypervisor.framework",
+      "summary": "An open-source project adapts Firecracker 1.19.0 to run directly on Apple Silicon Macs using Apple's Hypervisor.framework, without a Linux VM around it. Each VM is a single firecracker process, letting developers test on a Mac with the same API, guest devices and snapshot code they run in production on Firecracker. The project was built for Exo and supports only the Firecracker features Exo uses. It lacks a jailer and seccomp filters, so it is meant for local development only, and it is not maintained by the Firecracker team. macOS 15 or newer is required. A built-in network stack replaces TAP devices and nftables, and snapshots are not portable between macOS and Linux.",
+      "category": "deployment",
+      "url": "https://github.com/exoharness/firecracker-macos",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51140099",
+          "signal": "39 pts"
+        }
+      ],
+      "first_seen": "2026-12-31T23:20:07Z",
+      "score": 4.096,
+      "image": "img/3928909d088f.jpg"
     },
     {
       "id": "734c8aa3dd4a",
@@ -140,11 +247,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130664",
-          "signal": "67 pts"
+          "signal": "70 pts"
         }
       ],
       "first_seen": "2026-12-31T09:58:59Z",
-      "score": 4.8518
+      "score": 4.0159
     },
     {
       "id": "babbf24b7bcf",
@@ -156,11 +263,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51125212",
-          "signal": "194 pts"
+          "signal": "199 pts"
         }
       ],
       "first_seen": "2026-12-30T22:09:49Z",
-      "score": 4.8366
+      "score": 3.9795
     },
     {
       "id": "6f243d75f71e",
@@ -181,7 +288,7 @@
         }
       ],
       "first_seen": "2026-12-29T11:11:29Z",
-      "score": 4.4777,
+      "score": 3.6674,
       "image": "img/6f243d75f71e.jpg"
     },
     {
@@ -198,25 +305,25 @@
         }
       ],
       "first_seen": "2026-12-29T20:01:30Z",
-      "score": 4.195,
+      "score": 3.4359,
       "image": "img/8aff43deddca.jpg"
     },
     {
-      "id": "90f724a692a3",
-      "title": "River-1-Base: 2.66T-parameter open-weight MoE trained at 50× sparsity and 57% MFU",
-      "summary": "River AI released River-1-Base, a 2.66T-parameter open-weight mixture-of-experts model with 52.8B active parameters per token, a 50.4× sparsity ratio the company says is the highest of any public autoregressive foundation model. It routes across 1,536 fine-grained experts with 16 active per token and adds Engram conditional memory. Pretraining on 15.42 trillion tokens sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs. The company estimates the run cost roughly $7.5M and says River-1-Base reaches the lowest held-out code and scientific loss of any open model it tested. Weights are on Hugging Face under a permissive license.",
-      "category": "model_release",
-      "url": "https://river.ai/river-1-base",
+      "id": "2e4f5819d807",
+      "title": "Michael Burry Bets on Broadcom as Custom AI Chips Gain Ground Over Nvidia",
+      "summary": "Investor Michael Burry disclosed a new bullish position in Broadcom, buying common shares and long-dated call options, in a December 23 post on his Cassandra Unchained Substack. He argues Nvidia's troubles make near-term hypergrowth at Broadcom more likely, lifting his IV15 valuation for the company to $261.63. Broadcom trades at about 1.53 times that figure, which he says still implies roughly 13% annual returns over 15 years. The article frames the shift as major tech companies seeking alternatives to Nvidia GPUs, with Broadcom and Marvell supplying custom chips and Google developing its own TPUs. It also notes Nvidia faces possible export-control penalties and halted some AI chip shipments to China.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51136885",
-          "signal": "32 pts"
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+          "signal": ""
         }
       ],
-      "first_seen": "2026-12-31T18:35:42Z",
-      "score": 4.1024,
-      "image": "img/90f724a692a3.jpg"
+      "first_seen": "2027-01-01T02:30:05Z",
+      "score": 3.2685,
+      "image": "img/2e4f5819d807.jpg"
     },
     {
       "id": "575dae7545d7",
@@ -228,12 +335,46 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51115249",
-          "signal": "325 pts"
+          "signal": "327 pts"
         }
       ],
       "first_seen": "2026-12-30T06:35:19Z",
-      "score": 3.9625,
+      "score": 3.2479,
       "image": "img/575dae7545d7.jpg"
+    },
+    {
+      "id": "41104200087a",
+      "title": "JD.com plans to train 100,000 engineers to remotely run robots",
+      "summary": "JD.com plans to train 100,000 engineers within five years to operate robots remotely, in China and abroad, CEO Sandy Xu said. The engineers will staff a new global robot control center in Suqian, Jiangsu province, covering 100 countries, which will monitor and dispatch robots around the clock, diagnose faults and arrange on-site repairs. JD also plans to buy 3 million robots, 1 million driverless vehicles and 100,000 drones over five years. The company has signed up more than 120 schools to teach employees skills such as robot repair, and has opened remote control centers for driverless vans and drones in Suqian, where staff respond to problems within 30 seconds.",
+      "category": "robotics",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51119503",
+          "signal": "102 pts"
+        }
+      ],
+      "first_seen": "2026-12-30T14:51:36Z",
+      "score": 3.2471,
+      "image": "img/41104200087a.jpg"
+    },
+    {
+      "id": "d5f069bd0584",
+      "title": "Michael Burry Says AI Bubble Has Burst and Warns Nvidia Financing Is at Risk",
+      "summary": "In an interview with The New Yorker, investor Michael Burry said the AI bubble has already burst and that a long decline in spending on the technology is coming. He said trouble at Nvidia has put the financing behind the data center build-out at risk, and that capital spending might peak within the next year, followed by a multi-year drawdown. Burry called Nvidia's stock jump after CEO Jensen Huang returned a sign of weakness, but said his Nvidia thesis has nothing to do with Huang's personal scandal. He also said he closed some Nvidia shorts and bought call options he considered cheap.",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-01T01:30:04Z",
+      "score": 3.2061,
+      "image": "img/d5f069bd0584.jpg"
     },
     {
       "id": "e0dbd7b60689",
@@ -249,25 +390,8 @@
         }
       ],
       "first_seen": "2026-12-31T06:33:49Z",
-      "score": 3.8835,
+      "score": 3.1808,
       "image": "img/e0dbd7b60689.jpg"
-    },
-    {
-      "id": "41104200087a",
-      "title": "JD.com plans to train 100,000 engineers to remotely run robots",
-      "summary": "JD.com plans to train 100,000 engineers within five years to operate robots remotely, in China and abroad, CEO Sandy Xu said. The engineers will staff a new global robot control center in Suqian, Jiangsu province, covering 100 countries, which will monitor and dispatch robots around the clock, diagnose faults and arrange on-site repairs. JD also plans to buy 3 million robots, 1 million driverless vehicles and 100,000 drones over five years. The company has signed up more than 120 schools to teach employees skills such as robot repair, and has opened remote control centers for driverless vans and drones in Suqian, where staff respond to problems within 30 seconds.",
-      "category": "robotics",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51119503",
-          "signal": "88 pts"
-        }
-      ],
-      "first_seen": "2026-12-30T14:51:36Z",
-      "score": 3.8484,
-      "image": "img/41104200087a.jpg"
     },
     {
       "id": "c0d9030908fd",
@@ -283,7 +407,7 @@
         }
       ],
       "first_seen": "2026-12-31T19:27:58Z",
-      "score": 3.4851,
+      "score": 2.8544,
       "image": "img/c0d9030908fd.jpg"
     },
     {
@@ -300,7 +424,7 @@
         }
       ],
       "first_seen": "2026-12-31T19:05:18Z",
-      "score": 3.4598,
+      "score": 2.8337,
       "image": "img/6c597e97f5bb.jpg"
     },
     {
@@ -317,7 +441,7 @@
         }
       ],
       "first_seen": "2026-12-31T18:45:34Z",
-      "score": 3.438,
+      "score": 2.8158,
       "image": "img/950485398608.jpg"
     },
     {
@@ -334,7 +458,7 @@
         }
       ],
       "first_seen": "2026-12-31T18:30:00Z",
-      "score": 3.4209,
+      "score": 2.8018,
       "image": "img/41d836294ae9.jpg"
     },
     {
@@ -351,7 +475,7 @@
         }
       ],
       "first_seen": "2026-12-31T18:00:00Z",
-      "score": 3.3881,
+      "score": 2.775,
       "image": "img/141cdc303079.jpg"
     },
     {
@@ -368,7 +492,7 @@
         }
       ],
       "first_seen": "2026-12-31T17:32:23Z",
-      "score": 3.3582,
+      "score": 2.7505,
       "image": "img/c3859136d321.jpg"
     },
     {
@@ -385,7 +509,7 @@
         }
       ],
       "first_seen": "2026-12-31T16:53:12Z",
-      "score": 3.3162,
+      "score": 2.7161,
       "image": "img/d2ea4609b506.jpg"
     },
     {
@@ -402,7 +526,7 @@
         }
       ],
       "first_seen": "2026-12-29T15:45:09Z",
-      "score": 3.288,
+      "score": 2.693,
       "image": "img/ba1488b8e819.jpg"
     },
     {
@@ -419,7 +543,7 @@
         }
       ],
       "first_seen": "2026-12-31T16:12:36Z",
-      "score": 3.2733,
+      "score": 2.681,
       "image": "img/c20345094f30.jpg"
     },
     {
@@ -436,7 +560,7 @@
         }
       ],
       "first_seen": "2026-12-29T11:37:46Z",
-      "score": 3.2651,
+      "score": 2.6742,
       "image": "img/275a1740d585.jpg"
     },
     {
@@ -453,7 +577,7 @@
         }
       ],
       "first_seen": "2026-12-31T12:46:15Z",
-      "score": 3.0636,
+      "score": 2.5092,
       "image": "img/08cc1e88251c.jpg"
     },
     {
@@ -470,7 +594,7 @@
         }
       ],
       "first_seen": "2026-12-31T12:44:28Z",
-      "score": 3.0618,
+      "score": 2.5077,
       "image": "img/c289bd99a113.jpg"
     },
     {
@@ -487,7 +611,7 @@
         }
       ],
       "first_seen": "2026-12-30T19:10:42Z",
-      "score": 3.06,
+      "score": 2.5062,
       "image": "img/ccc3f01171d1.jpg"
     },
     {
@@ -504,7 +628,7 @@
         }
       ],
       "first_seen": "2026-12-31T12:00:00Z",
-      "score": 3.0184,
+      "score": 2.4722,
       "image": "img/79be26ee7cdf.jpg"
     },
     {
@@ -521,7 +645,7 @@
         }
       ],
       "first_seen": "2026-12-29T01:18:53Z",
-      "score": 2.8816,
+      "score": 2.3601,
       "image": "img/02098b1a61cb.jpg"
     },
     {
@@ -538,7 +662,7 @@
         }
       ],
       "first_seen": "2026-12-29T14:34:56Z",
-      "score": 2.7919,
+      "score": 2.2866,
       "image": "img/f343a8a2fbad.jpg"
     },
     {
@@ -555,7 +679,7 @@
         }
       ],
       "first_seen": "2026-12-30T12:44:22Z",
-      "score": 2.7554
+      "score": 2.2568
     },
     {
       "id": "4534ed39f70b",
@@ -571,127 +695,8 @@
         }
       ],
       "first_seen": "2026-12-28T20:36:07Z",
-      "score": 2.7381,
+      "score": 2.2426,
       "image": "img/4534ed39f70b.jpg"
-    },
-    {
-      "id": "4022ef75050d",
-      "title": "SemiAnalysis Says AMD Venice EPYC CPUs Could Lead 2027 as AI Agents Drive Server Demand",
-      "summary": "SemiAnalysis analyst Sagar Kumathe said AMD's sixth-gen EPYC server processors, codenamed Venice, could outperform rivals in 2027 as AI agents boost demand for CPUs. He said AMD's expected doubling of server revenue in 2027 could prove conservative. AMD's share of x86 server shipments rose to 35.5% in Q3 from 27.8% a year earlier, per Mercury Research. AMD's hardware partners committed to more than 240 Venice-based platforms, 20% more than for Turin. Analysts noted that agentic AI workloads consume large amounts of CPU capacity, which cloud providers are seeing as heavy utilization. Intel's Diamond Rapids is expected to contribute little revenue in 2027.",
-      "category": "industry",
-      "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-31T04:43:31Z",
-      "score": 2.6239,
-      "image": "img/4022ef75050d.jpg"
-    },
-    {
-      "id": "cef2652042ef",
-      "title": "Anthropic Reportedly Foils Breach Attempts as Google Discloses Gemini Code Theft",
-      "summary": "Reuters reported that Anthropic detected and stopped hacking attempts resembling those recently disclosed by Google, citing a source familiar with the matter. Anthropic found no evidence that attackers stole information or compromised its source code, customer data, models or model weights. Google disclosed that an attacker accessed a testing environment on Dec. 24 and 25 and stole software code tied to Gemini 4 Hydrogen and Gemini 4 Carbon, and is working with law enforcement. Google also reported other attempts to steal AI model code from unnamed companies, and Mistral disclosed a security incident affecting its testing environments. CEO Dario Amodei said Anthropic would prioritize security even if it slows model development.",
-      "category": "policy",
-      "url": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-31T03:27:04Z",
-      "score": 2.5604,
-      "image": "img/cef2652042ef.jpg"
-    },
-    {
-      "id": "f676811c1bd3",
-      "title": "First Simultaneous MD5 + SHA-1 and MD5 + SHA-0 Collisions Demonstrated",
-      "summary": "A GitHub repository released message pairs that collide simultaneously under MD5 and SHA-1, or under MD5 and SHA-0, which the authors say are the first such simultaneous collisions and the first identical-suffix collisions demonstrated for MD5. The method starts from a single SHA-1 or SHA-0 collision such as SHAttered, appends identical bytes to both files, and cancels the MD5 state difference across roughly 50 shared blocks using a SAT solver and message tunneling. The authors report the MD5 work as 2^31.5 to 2^33.2 evaluations, which they call practical, compared with cluster-scale prior combiner attacks needing about 60 chained SHA-1 collisions. They also generated fresh SHA-0 colliding PDFs in about two minutes on 16 CPU cores and 1,024 files sharing one MD5 and one SHA-0 digest.",
-      "category": "research_trend",
-      "url": "https://github.com/kpdyer/dualcoll",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51107070",
-          "signal": "165 pts"
-        }
-      ],
-      "first_seen": "2026-12-29T17:38:47Z",
-      "score": 2.5487,
-      "image": "img/f676811c1bd3.jpg"
-    },
-    {
-      "id": "5910bfb4d108",
-      "title": "Musk Says He Cut Off Anthropic Access Over 'Tainted Data', Restored Within Days",
-      "summary": "Elon Musk said on X that he, not Anthropic, cut off Tesla and SpaceX's access to Anthropic's models over what he called 'tainted data,' and that the dispute was resolved within days. He responded to a New York Times report that SpaceX engineers working on Grok were permanently cut off after using Anthropic's AI to help train it. Musk said Grok trains on about 130 trillion tokens, making Anthropic's coding examples 'irrelevant,' and that Tesla signed a long-term usage agreement with Anthropic last week. The Times reported Anthropic expects to spend $3 billion a month on SpaceX data centers, with commitments up to $120.5 billion through 2029 per its IPO prospectus.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-31T02:44:01Z",
-      "score": 2.5252,
-      "image": "img/5910bfb4d108.jpg"
-    },
-    {
-      "id": "29fab4f810db",
-      "title": "Trapman: an endless honeypot maze that traps AI attack agents",
-      "summary": "Trapman is an open-source deterministic honeynet built as an endless tarpit for AI attack agents such as ARTEX. It has no shell and no real system behind it; instead it simulates the network of an invented freight company, where each service leaks a low-privilege token or handover note that opens another service. The project has no dependencies and needs only Node 20 or newer, with Cloudflare required only for the public server. It computes hosts and records from a secret so answers stay consistent, offers thirteen kinds of service, and lists 48,384 hosts across 24 sites. Its event log records requests and recognised techniques so operators can watch how visiting agents behave.",
-      "category": "other",
-      "url": "https://github.com/colombo-77/trapman",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51102137",
-          "signal": "191 pts"
-        }
-      ],
-      "first_seen": "2026-12-29T11:30:35Z",
-      "score": 2.4555,
-      "image": "img/29fab4f810db.jpg"
-    },
-    {
-      "id": "8cf1348d4ef6",
-      "title": "Anthropic removes hidden device-scanning module from Claude Desktop after backlash",
-      "summary": "Anthropic disabled Umber Finch, an undocumented device-fingerprinting module in Claude Desktop for Windows and macOS, after developer Wild Variable reverse-engineered the app. The component ran 153 native system queries and produced a report with 136 data fields, including device identifiers, security software details, network settings and keyboard and mouse activity counts, though no keystroke recording was found. Anthropic's Addy Osmani confirmed it ran on some accounts as a test to catch resellers of Claude access, said chats were not read, and said the test has ended. Version 20.3155.2 no longer includes the module. Anthropic did not respond to questions about how many accounts were affected.",
-      "category": "policy",
-      "url": "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51114779",
-          "signal": "34 pts"
-        }
-      ],
-      "first_seen": "2026-12-30T05:23:10Z",
-      "score": 2.1979,
-      "image": "img/8cf1348d4ef6.jpg"
-    },
-    {
-      "id": "6efe344aa8a4",
-      "title": "SpaceX shares fall over 3% after Anthropic cuts employee access to its AI models",
-      "summary": "SpaceX shares dropped more than 3% to $149.19 after a New York Times report that Anthropic blocked SpaceX employees from using its Claude models. Anthropic reportedly acted after finding that some engineers used the models to help improve Grok, xAI's chatbot, which would violate its terms against distillation. Tesla employees regained access within days, while SpaceX projects involving hundreds of workers were halted. The dispute raises questions about SpaceX's AI development and its computing agreement with Anthropic, which could pay up to $120.5 billion through 2029 for capacity at SpaceX's Colossus 1 data center. Neither company had commented immediately.",
-      "category": "industry",
-      "url": "https://proactiveinvestors.com/companies/news/1104153/spacex-shares-fall-over-3-after-anthropic-blocks-access-to-ai-models-1104153.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://www.proactiveinvestors.com/companies/news/1104153/spacex-shares-fall-over-3-after-anthropic-blocks-access-to-ai-models-1104153.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2026-12-30T18:17:00Z",
-      "score": 2.146,
-      "image": "img/6efe344aa8a4.jpg"
     }
   ]
 }
