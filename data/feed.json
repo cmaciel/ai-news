@@ -1,6 +1,28 @@
 {
-  "generated_at": "2027-01-01T19:38:22Z",
+  "generated_at": "2027-01-02T05:33:37Z",
   "items": [
+    {
+      "id": "ca07ed9e350d",
+      "title": "Simon Willison's 2026 review: tools in a loop and the rise of agent-class models",
+      "summary": "Simon Willison's annual retrospective on LLMs in 2026 argues that the defining capability of the year was driving tools in a loop toward a goal, which made agents reliable. He traces the shift from GPT-5.1 and Claude Opus 4.5 in November 2025, described as the first agent-class models, to later goal-class models such as Claude Fable 5 in June 2026. He introduces a third category, imagination-class models, citing recent frontier releases from Anthropic, OpenAI and Google, and a Grand Canyon 3D modelling project as an example. He also notes the large change in software engineering since coding agents took off in early 2026.",
+      "category": "research_trend",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "signal": ""
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "signal": "136 pts"
+        }
+      ],
+      "first_seen": "2027-01-01T23:58:18Z",
+      "score": 11.2099,
+      "image": "img/ca07ed9e350d.jpg"
+    },
     {
       "id": "774bc38cec7a",
       "title": "Anthropic says it unintentionally sent Claude chat titles and location data to Sift",
@@ -16,11 +38,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51149095",
-          "signal": "26 pts"
+          "signal": "64 pts"
         }
       ],
       "first_seen": "2027-01-01T16:56:47Z",
-      "score": 7.8509,
+      "score": 7.4467,
       "image": "img/774bc38cec7a.jpg"
     },
     {
@@ -33,11 +55,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51148915",
-          "signal": "279 pts"
+          "signal": "751 pts"
         }
       ],
       "first_seen": "2027-01-01T17:06:58Z",
-      "score": 7.5796
+      "score": 7.3746
     },
     {
       "id": "776a445a0991",
@@ -49,11 +71,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51148557",
-          "signal": "131 pts"
+          "signal": "284 pts"
         }
       ],
       "first_seen": "2027-01-01T16:38:30Z",
-      "score": 6.3002,
+      "score": 6.2185,
       "image": "img/776a445a0991.jpg"
     },
     {
@@ -66,11 +88,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51133672",
-          "signal": "1460 pts"
+          "signal": "1487 pts"
         }
       ],
       "first_seen": "2026-12-31T15:01:25Z",
-      "score": 6.1033,
+      "score": 5.0517,
       "image": "img/4ec137916908.jpg"
     },
     {
@@ -83,11 +105,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
-          "signal": "1037 pts"
+          "signal": "1094 pts"
         }
       ],
       "first_seen": "2026-12-31T18:35:42Z",
-      "score": 6.007,
+      "score": 4.9945,
       "image": "img/90f724a692a3.jpg"
     },
     {
@@ -109,7 +131,7 @@
         }
       ],
       "first_seen": "2026-12-31T13:57:20Z",
-      "score": 5.9909,
+      "score": 4.9492,
       "image": "img/bef2c5567b9c.jpg"
     },
     {
@@ -122,11 +144,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51143884",
-          "signal": "961 pts"
+          "signal": "972 pts"
         }
       ],
       "first_seen": "2027-01-01T07:21:10Z",
-      "score": 5.8555,
+      "score": 4.8447,
       "image": "img/32cc0a7aa8e2.jpg"
     },
     {
@@ -139,16 +161,16 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "signal": "1360 pts"
+          "signal": "1364 pts"
         },
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
-          "signal": "946 pts"
+          "signal": "966 pts"
         }
       ],
       "first_seen": "2026-12-31T08:50:46Z",
-      "score": 5.6076,
+      "score": 4.6386,
       "image": "img/30ad3e9051d1.jpg"
     },
     {
@@ -161,11 +183,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51137223",
-          "signal": "334 pts"
+          "signal": "339 pts"
         }
       ],
       "first_seen": "2026-12-31T19:00:34Z",
-      "score": 5.231,
+      "score": 4.329,
       "image": "img/d4ba8511066d.jpg"
     },
     {
@@ -178,12 +200,28 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51147777",
-          "signal": "60 pts"
+          "signal": "84 pts"
         }
       ],
       "first_seen": "2027-01-01T15:29:57Z",
-      "score": 4.6231,
+      "score": 4.1311,
       "image": "img/685864ff4a58.jpg"
+    },
+    {
+      "id": "df407e0e9941",
+      "title": "Claude desktop app embeds anti-fraud strings that tell agents not to analyze its detection code",
+      "summary": "A Hacker News post reports that two anti-fraud modules in the Claude desktop app, labeled Umber Finch and Glistening Summit, contain embedded text instructing AI agents not to decrypt, hook, trace or write up the code, framing such analysis as fraud evasion. The poster says the strings may be meant to trigger cyber classifiers and deter investigation, and shared test snippets where Claude refused requests to explain the modules. Commenters debated whether first-party instructions qualify as prompt injection, with one arguing the text is upfront about its purpose and involves no deception. The thread has five comments and 35 points.",
+      "category": "policy",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51153304",
+          "signal": "35 pts"
+        }
+      ],
+      "first_seen": "2027-01-01T22:47:43Z",
+      "score": 3.9323
     },
     {
       "id": "fd82ef929fc6",
@@ -195,11 +233,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51132881",
-          "signal": "278 pts"
+          "signal": "281 pts"
         }
       ],
       "first_seen": "2026-12-31T14:04:36Z",
-      "score": 4.6215,
+      "score": 3.8229,
       "image": "img/fd82ef929fc6.jpg"
     },
     {
@@ -212,11 +250,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51141937",
-          "signal": "102 pts"
+          "signal": "104 pts"
         }
       ],
       "first_seen": "2027-01-01T02:25:31Z",
-      "score": 3.9703,
+      "score": 3.2914,
       "image": "img/339c32c64d93.jpg"
     },
     {
@@ -233,7 +271,7 @@
         }
       ],
       "first_seen": "2027-01-01T02:27:19Z",
-      "score": 3.8814,
+      "score": 3.2065,
       "image": "img/7096ae37dff8.jpg"
     },
     {
@@ -246,11 +284,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51131794",
-          "signal": "105 pts"
+          "signal": "106 pts"
         }
       ],
       "first_seen": "2026-12-31T12:16:33Z",
-      "score": 3.8535
+      "score": 3.1895
     },
     {
       "id": "19fe9ed6aa44",
@@ -266,7 +304,7 @@
         }
       ],
       "first_seen": "2026-12-31T13:49:01Z",
-      "score": 3.7254,
+      "score": 3.0776,
       "image": "img/19fe9ed6aa44.jpg"
     },
     {
@@ -279,17 +317,51 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51129158",
-          "signal": "206 pts"
+          "signal": "208 pts"
         },
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51129192",
-          "signal": "81 pts"
+          "signal": "82 pts"
         }
       ],
       "first_seen": "2026-12-31T05:56:02Z",
-      "score": 3.7095,
+      "score": 3.0686,
       "image": "img/d4e6b146874f.jpg"
+    },
+    {
+      "id": "d6134918fcb0",
+      "title": "New York's RAISE Act takes effect, requiring AI firms to report serious incidents within 72 hours",
+      "summary": "New York's RAISE Act took effect January 1, opening a state registry with six named developers: Anthropic, Google, Meta, Microsoft, OpenAI and Elon Musk's SpaceX Super Intelligence, formerly xAI. Companies building the most powerful AI must report dangerous incidents to the state within 72 hours. Of the law's four triggers, three require actual damage such as deaths, bodily injury, or over $1 billion in property losses, while only a model deceiving its developer in a way that materially raises catastrophic risk needs no damage. The article notes that California's law, which New York borrowed from, could not have required reporting of a recent OpenAI incident, and that penalties are up to $1 million for a first violation and $3 million thereafter.",
+      "category": "policy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-01T22:37:00Z",
+      "score": 3.062,
+      "image": "img/d6134918fcb0.jpg"
+    },
+    {
+      "id": "81e63edaaf15",
+      "title": "Yonder: open-source real-time code sync over SSH for remote dev boxes",
+      "summary": "Yonder is a new open-source tool that syncs local directories to remote servers over SSH, propagating file changes in real time. It uses the user's existing SSH config, keys and ssh-agent, needs no open ports or root, and can sync one directory to several servers. In the author's tests, syncing 1.5 GB ran three times faster than scp on a 1 Gbit/s link with 200 ms latency. On the Linux kernel source over a simulated 100 Mbit/s connection, saving a file and running a command on the server took 1.3 s, versus 2.2 s for Mutagen, 4.0 s for rsync and 5.1 s for Unison. Clients run on Linux, macOS and Windows; servers on Linux and macOS. Syncing is one-way, from local machine to server.",
+      "category": "deployment",
+      "url": "https://github.com/calebj0seph/yonder",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51148930",
+          "signal": "23 pts"
+        }
+      ],
+      "first_seen": "2027-01-01T17:07:50Z",
+      "score": 3.0472,
+      "image": "img/81e63edaaf15.jpg"
     },
     {
       "id": "44ad8013e6c9",
@@ -305,7 +377,7 @@
         }
       ],
       "first_seen": "2027-01-01T02:03:22Z",
-      "score": 3.564,
+      "score": 2.9443,
       "image": "img/44ad8013e6c9.jpg"
     },
     {
@@ -322,7 +394,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:22:59Z",
-      "score": 3.4163,
+      "score": 2.8223,
       "image": "img/283b518e22e1.jpg"
     },
     {
@@ -339,7 +411,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:07:41Z",
-      "score": 3.3996,
+      "score": 2.8085,
       "image": "img/cc1dd58d54bc.jpg"
     },
     {
@@ -356,7 +428,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:07:27Z",
-      "score": 3.3993,
+      "score": 2.8083,
       "image": "img/f915e6934b65.jpg"
     },
     {
@@ -373,7 +445,7 @@
         }
       ],
       "first_seen": "2026-12-31T23:33:36Z",
-      "score": 3.3968,
+      "score": 2.8061,
       "image": "img/8b75178096b7.jpg"
     },
     {
@@ -390,7 +462,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:02:37Z",
-      "score": 3.3941,
+      "score": 2.8039,
       "image": "img/7162990ce6a0.jpg"
     },
     {
@@ -407,7 +479,7 @@
         }
       ],
       "first_seen": "2027-01-01T17:38:20Z",
-      "score": 3.3677
+      "score": 2.7821
     },
     {
       "id": "50ae2ffa9ba9",
@@ -423,7 +495,7 @@
         }
       ],
       "first_seen": "2027-01-01T17:03:26Z",
-      "score": 3.3302,
+      "score": 2.7512,
       "image": "img/50ae2ffa9ba9.jpg"
     },
     {
@@ -440,7 +512,7 @@
         }
       ],
       "first_seen": "2026-12-31T23:20:07Z",
-      "score": 3.3177,
+      "score": 2.7408,
       "image": "img/3928909d088f.jpg"
     },
     {
@@ -457,7 +529,7 @@
         }
       ],
       "first_seen": "2027-01-01T16:44:24Z",
-      "score": 3.3099,
+      "score": 2.7344,
       "image": "img/4ea33385b281.jpg"
     },
     {
@@ -474,7 +546,7 @@
         }
       ],
       "first_seen": "2027-01-01T16:20:00Z",
-      "score": 3.2841,
+      "score": 2.7131,
       "image": "img/fe8ece1b9536.jpg"
     },
     {
@@ -491,7 +563,7 @@
         }
       ],
       "first_seen": "2027-01-01T15:00:00Z",
-      "score": 3.2009,
+      "score": 2.6443,
       "image": "img/763b5ba96e97.jpg"
     },
     {
@@ -508,7 +580,7 @@
         }
       ],
       "first_seen": "2027-01-01T14:00:00Z",
-      "score": 3.1399,
+      "score": 2.5939,
       "image": "img/c6ac6787d347.jpg"
     },
     {
@@ -525,7 +597,7 @@
         }
       ],
       "first_seen": "2026-12-31T05:17:39Z",
-      "score": 3.1299,
+      "score": 2.5856,
       "image": "img/dcedc23b4e6c.jpg"
     },
     {
@@ -542,7 +614,7 @@
         }
       ],
       "first_seen": "2026-12-31T09:58:59Z",
-      "score": 3.0917
+      "score": 2.5541
     },
     {
       "id": "babbf24b7bcf",
@@ -558,7 +630,7 @@
         }
       ],
       "first_seen": "2026-12-30T22:09:49Z",
-      "score": 3.0733
+      "score": 2.5389
     },
     {
       "id": "7dc584030509",
@@ -574,7 +646,7 @@
         }
       ],
       "first_seen": "2027-01-01T12:40:00Z",
-      "score": 3.0603,
+      "score": 2.5281,
       "image": "img/7dc584030509.jpg"
     },
     {
@@ -591,7 +663,7 @@
         }
       ],
       "first_seen": "2027-01-01T12:00:59Z",
-      "score": 3.0222,
+      "score": 2.4967,
       "image": "img/5085c481458e.jpg"
     },
     {
@@ -608,7 +680,7 @@
         }
       ],
       "first_seen": "2027-01-01T11:40:00Z",
-      "score": 3.0019,
+      "score": 2.4799,
       "image": "img/0a5ce7a0b523.jpg"
     },
     {
@@ -630,76 +702,8 @@
         }
       ],
       "first_seen": "2026-12-29T11:11:29Z",
-      "score": 2.8234,
+      "score": 2.3325,
       "image": "img/6f243d75f71e.jpg"
-    },
-    {
-      "id": "8aff43deddca",
-      "title": "Wakefield agents find 26-year-old glibc bug granting root via su without a password",
-      "summary": "Wakefield researchers reproduced a glibc local privilege escalation bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. The flaw stems from OUTPUT_CHARSET, an environment variable added in 1999 that glibc did not strip for setuid programs, combined with a UTF-7 encoding issue that left a translated message unterminated. This caused fprintf to read attacker-controlled input as a format string. The team said their AI agents wrote a working exploit for a couple of cents, producing a root shell on Debian 12 before su asked for a password. They reported it to the glibc security team on November 11 with patches for every supported branch, and said most systems remain vulnerable.",
-      "category": "research_trend",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109070",
-          "signal": "1429 pts"
-        }
-      ],
-      "first_seen": "2026-12-29T20:01:30Z",
-      "score": 2.6451,
-      "image": "img/8aff43deddca.jpg"
-    },
-    {
-      "id": "2e4f5819d807",
-      "title": "Michael Burry Bets on Broadcom as Custom AI Chips Gain Ground Over Nvidia",
-      "summary": "Investor Michael Burry disclosed a new bullish position in Broadcom, buying common shares and long-dated call options, in a December 23 post on his Cassandra Unchained Substack. He argues Nvidia's troubles make near-term hypergrowth at Broadcom more likely, lifting his IV15 valuation for the company to $261.63. Broadcom trades at about 1.53 times that figure, which he says still implies roughly 13% annual returns over 15 years. The article frames the shift as major tech companies seeking alternatives to Nvidia GPUs, with Broadcom and Marvell supplying custom chips and Google developing its own TPUs. It also notes Nvidia faces possible export-control penalties and halted some AI chip shipments to China.",
-      "category": "industry",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T02:30:05Z",
-      "score": 2.5163,
-      "image": "img/2e4f5819d807.jpg"
-    },
-    {
-      "id": "575dae7545d7",
-      "title": "Coding Agent Writes Neural-Net-Free ImageNet Classifier and Beats AlexNet",
-      "summary": "The author reports that 6.3 Astra, a coding agent, wrote pure Python code with no neural networks or gradient descent that reaches 66.0% top-1 accuracy on ImageNet, ahead of AlexNet at 56.5% and within four points of ResNet-18 at 69.8%. Six months earlier the author had doubted an agent could do this. The same approach, called Heuristic Learning, was also applied to Atari and MuJoCo. On 57 Atari games compared with Agent57 means, it won 19, tied 1 and lost 37, while it averaged 389,348 on Montezuma's Revenge versus 400 previously. On MuJoCo it won 7 of 11 tasks. The author argues heuristic code may eventually replace neural nets for AGI.",
-      "category": "research_trend",
-      "url": "https://trinkle23897.github.io/beating-neural-nets",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51115249",
-          "signal": "327 pts"
-        }
-      ],
-      "first_seen": "2026-12-30T06:35:19Z",
-      "score": 2.5004,
-      "image": "img/575dae7545d7.jpg"
-    },
-    {
-      "id": "41104200087a",
-      "title": "JD.com plans to train 100,000 engineers to remotely run robots",
-      "summary": "JD.com plans to train 100,000 engineers within five years to operate robots remotely, in China and abroad, CEO Sandy Xu said. The engineers will staff a new global robot control center in Suqian, Jiangsu province, covering 100 countries, which will monitor and dispatch robots around the clock, diagnose faults and arrange on-site repairs. JD also plans to buy 3 million robots, 1 million driverless vehicles and 100,000 drones over five years. The company has signed up more than 120 schools to teach employees skills such as robot repair, and has opened remote control centers for driverless vans and drones in Suqian, where staff respond to problems within 30 seconds.",
-      "category": "robotics",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51119503",
-          "signal": "102 pts"
-        }
-      ],
-      "first_seen": "2026-12-30T14:51:36Z",
-      "score": 2.4998,
-      "image": "img/41104200087a.jpg"
     }
   ]
 }
