@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:33:37Z",
+  "generated_at": "2027-01-02T18:03:30Z",
   "items": [
     {
       "id": "ca07ed9e350d",
@@ -16,12 +16,78 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51154827",
-          "signal": "136 pts"
+          "signal": "407 pts"
         }
       ],
       "first_seen": "2027-01-01T23:58:18Z",
-      "score": 11.2099,
+      "score": 10.0134,
       "image": "img/ca07ed9e350d.jpg"
+    },
+    {
+      "id": "020ae5a193fc",
+      "title": "Critique finds Blood language's marketing benchmarks unverifiable and methodologically flawed",
+      "summary": "A developer behind the azul.rs GUI framework critiques the marketing claims of Blood, an AI-engineered programming language promoted as faster, smaller and more agent-friendly than existing tools. The author examines a launch video claiming Blood's terminal engine is about 60% faster than libghostty, its compression about 40% faster than libdeflate, and its grep 50% faster than ripgrep, along with claims of ludicrously small binaries and a 150 millisecond recheck time for one-line changes. The post argues the benchmarks lack methodology, regression testing and fair comparisons, and questions the broader trend of AI companies inventing 'neolangs' with unverified performance claims.",
+      "category": "research_trend",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51156787",
+          "signal": "693 pts"
+        }
+      ],
+      "first_seen": "2027-01-02T05:49:21Z",
+      "score": 7.3853,
+      "image": "img/020ae5a193fc.jpg"
+    },
+    {
+      "id": "431fd69332d5",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "summary": "Maple Mono 8.0 is an open-source rounded monospace font aimed at code, terminals, and AI conversations. The release adds variable weight, three widths (Default 600u, Narrow 550u, Slim 500u), expressive italics, smart ligatures, and strict 2:1 CJK alignment. It also includes a set of icons for modern terminals, and an in-browser font builder powered by WebAssembly lets users customize their own build. The font is installable via Homebrew and ships under the OFL license.",
+      "category": "model_release",
+      "url": "https://font.subf.dev/?v=8",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51157653",
+          "signal": "224 pts"
+        }
+      ],
+      "first_seen": "2027-01-02T08:15:53Z",
+      "score": 6.2201,
+      "image": "img/431fd69332d5.jpg"
+    },
+    {
+      "id": "9670015ee49f",
+      "title": "Critique argues weight-space programming hype outruns its evidence",
+      "summary": "A blog post critiques the recent hype around weight-space programming, where an LLM reads, edits, or writes a target model's weights instead of training with gradient descent. It examines an MIT CSAIL result where GPT-6 Astra raised Qwen3.5-0.8B's MATH-500 pass rate from 7.9% to 48.1%, arguing the gain came from fixing a reasoning loop failure rather than new math ability, and that Gemma 3 270M showed no improvement. It also discusses a looped transformer paper where Opus 5.5 wrote weights that solved Maze-Hard at 100%, which the author says is a trivial BFS-solvable task. The author sees one useful interpretability result, where a frontier LLM inferred a policy network's training game from its weights.",
+      "category": "research_trend",
+      "url": "https://char.lt/blog/2027/01/on-weight-space-programming",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51160450",
+          "signal": "83 pts"
+        }
+      ],
+      "first_seen": "2027-01-02T14:31:53Z",
+      "score": 5.9947
+    },
+    {
+      "id": "f74c9ceea52e",
+      "title": "Microsoft Releases TRELLIS.3, a Unified VAE-Free 3D Generation Model",
+      "summary": "Microsoft has introduced TRELLIS.3, a unified 3D flow-matching model that operates directly on explicit geometry without a VAE. It uses a signed surface displacement field where each voxel stores the displacement to the nearest surface, so no inside-outside labels are needed and open surfaces and non-manifold geometry can be represented. The model is a 3.88B-parameter sparse Transformer. A single set of weights handles whole-shape generation, regional editing, detail refinement and standalone part creation by changing the target block domain and conditions. Creators or agents can chain operations at inference time, inspecting each result before the next edit. The project reports a 210-case 2048³ single-image gallery and a visual comparison against TRELLIS.2, Pixal3D, Hi3D 1.0 and UltraShape.",
+      "category": "model_release",
+      "url": "https://microsoft.github.io/TRELLIS.3",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51148915",
+          "signal": "872 pts"
+        }
+      ],
+      "first_seen": "2027-01-01T17:06:58Z",
+      "score": 5.9312
     },
     {
       "id": "774bc38cec7a",
@@ -38,28 +104,12 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51149095",
-          "signal": "64 pts"
+          "signal": "71 pts"
         }
       ],
       "first_seen": "2027-01-01T16:56:47Z",
-      "score": 7.4467,
+      "score": 5.9172,
       "image": "img/774bc38cec7a.jpg"
-    },
-    {
-      "id": "f74c9ceea52e",
-      "title": "Microsoft Releases TRELLIS.3, a Unified VAE-Free 3D Generation Model",
-      "summary": "Microsoft has introduced TRELLIS.3, a unified 3D flow-matching model that operates directly on explicit geometry without a VAE. It uses a signed surface displacement field where each voxel stores the displacement to the nearest surface, so no inside-outside labels are needed and open surfaces and non-manifold geometry can be represented. The model is a 3.88B-parameter sparse Transformer. A single set of weights handles whole-shape generation, regional editing, detail refinement and standalone part creation by changing the target block domain and conditions. Creators or agents can chain operations at inference time, inspecting each result before the next edit. The project reports a 210-case 2048³ single-image gallery and a visual comparison against TRELLIS.2, Pixal3D, Hi3D 1.0 and UltraShape.",
-      "category": "model_release",
-      "url": "https://microsoft.github.io/TRELLIS.3",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51148915",
-          "signal": "751 pts"
-        }
-      ],
-      "first_seen": "2027-01-01T17:06:58Z",
-      "score": 7.3746
     },
     {
       "id": "776a445a0991",
@@ -71,11 +121,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51148557",
-          "signal": "284 pts"
+          "signal": "334 pts"
         }
       ],
       "first_seen": "2027-01-01T16:38:30Z",
-      "score": 6.2185,
+      "score": 5.0289,
       "image": "img/776a445a0991.jpg"
     },
     {
@@ -92,7 +142,7 @@
         }
       ],
       "first_seen": "2026-12-31T15:01:25Z",
-      "score": 5.0517,
+      "score": 3.9713,
       "image": "img/4ec137916908.jpg"
     },
     {
@@ -105,11 +155,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
-          "signal": "1094 pts"
+          "signal": "1147 pts"
         }
       ],
       "first_seen": "2026-12-31T18:35:42Z",
-      "score": 4.9945,
+      "score": 3.9512,
       "image": "img/90f724a692a3.jpg"
     },
     {
@@ -131,7 +181,7 @@
         }
       ],
       "first_seen": "2026-12-31T13:57:20Z",
-      "score": 4.9492,
+      "score": 3.8907,
       "image": "img/bef2c5567b9c.jpg"
     },
     {
@@ -144,11 +194,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51143884",
-          "signal": "972 pts"
+          "signal": "975 pts"
         }
       ],
       "first_seen": "2027-01-01T07:21:10Z",
-      "score": 4.8447,
+      "score": 3.8102,
       "image": "img/32cc0a7aa8e2.jpg"
     },
     {
@@ -170,42 +220,25 @@
         }
       ],
       "first_seen": "2026-12-31T08:50:46Z",
-      "score": 4.6386,
+      "score": 3.6466,
       "image": "img/30ad3e9051d1.jpg"
     },
     {
-      "id": "d4ba8511066d",
-      "title": "Analysis claims all 74 new House Democrats received campaign gifts from Anthropic employees",
-      "summary": "A GitHub analysis of FEC filings and the Clerk of the House list claims that all 74 new House Democrats in the January 2027 class received campaign money from people who name Anthropic as their employer, while none of the 33 new Republicans did. The largest single source is William Saunders, who gave $7,000 each to 83 House Democrats on November 13, 2026, through PAC for Good, totaling $581,000 on the report. The author notes that the report does not tie the gifts to any bill, and that Anthropic's CEO called for a law with embedded evaluators on the same week a related bill was drafted. The analysis says the counts were verified by two independent methods.",
-      "category": "policy",
-      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "id": "4a0dc8189e14",
+      "title": "Nearly $100 Billion of Nvidia GPUs Serve as Collateral for AI Companies' Debt",
+      "summary": "Dan Nathan, a trader on CNBC's Fast Money, estimated on Dec. 30 that nearly $100 billion of Nvidia GPUs serve as collateral for AI companies' debt. CoreWeave borrows against its GPUs and repays loans from customer rental income, and its total debt rose from $2.0 billion at end-2023 to $29.8 billion at end-2025. Nvidia had up to $118.0 billion of guarantees outstanding at the end of October, including $105.0 billion tied to leases for OpenAI's Ohio campus. The article argues that falling GPU values would hit borrowers, lenders such as Blackstone, and Nvidia's demand at once.",
+      "category": "industry",
+      "url": "https://tikr.com/blog/nearly-100-billion-of-nvidia-gpus-back-ai-companies-debt-per-dan-nathan-nvidia-holders-carry-that-risk?.tsrc=rss&ref=yahoofinance&tlnk=yf-270102-4mv238pj",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51137223",
-          "signal": "339 pts"
+          "name": "Yahoo",
+          "url": "https://www.tikr.com/blog/nearly-100-billion-of-nvidia-gpus-back-ai-companies-debt-per-dan-nathan-nvidia-holders-carry-that-risk?ref=yahoofinance&tlnk=yf-270102-4mv238pj&.tsrc=rss",
+          "signal": ""
         }
       ],
-      "first_seen": "2026-12-31T19:00:34Z",
-      "score": 4.329,
-      "image": "img/d4ba8511066d.jpg"
-    },
-    {
-      "id": "685864ff4a58",
-      "title": "DINO.mp4: a frozen vision model compiled into H.264 video instructions running in FFmpeg",
-      "summary": "An independent project compiles a small vision backbone, distilled from DINOv3 into a convolutional network, into H.264 video instructions so that stock FFmpeg runs the neural network during decoding. The same frozen backbone handles segmentation, relative depth and object tracking, with the tracker learning 32 classifier weights from a single first-frame outline and following a wolf through 159 more frames. The model has about 646K parameter positions, 199K nonzero. On an Apple M4 Pro, FFmpeg processed 9.9 images/s for features and 7.7 for segmentation. On ADE20K outdoor images the student reached 55.9% eight-class mIoU, versus 56.4% for half-width MobileNetV1 and 73.1% for DINOv3 Small. The author calls it a small research experiment with limitations such as lost thin structures and drift after occlusion.",
-      "category": "research_trend",
-      "url": "https://github.com/dimentary/dino-mp4",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51147777",
-          "signal": "84 pts"
-        }
-      ],
-      "first_seen": "2027-01-01T15:29:57Z",
-      "score": 4.1311,
-      "image": "img/685864ff4a58.jpg"
+      "first_seen": "2027-01-02T17:07:21Z",
+      "score": 3.4375,
+      "image": "img/4a0dc8189e14.jpg"
     },
     {
       "id": "df407e0e9941",
@@ -217,11 +250,197 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51153304",
-          "signal": "35 pts"
+          "signal": "44 pts"
         }
       ],
       "first_seen": "2027-01-01T22:47:43Z",
-      "score": 3.9323
+      "score": 3.4216
+    },
+    {
+      "id": "d4ba8511066d",
+      "title": "Analysis claims all 74 new House Democrats received campaign gifts from Anthropic employees",
+      "summary": "A GitHub analysis of FEC filings and the Clerk of the House list claims that all 74 new House Democrats in the January 2027 class received campaign money from people who name Anthropic as their employer, while none of the 33 new Republicans did. The largest single source is William Saunders, who gave $7,000 each to 83 House Democrats on November 13, 2026, through PAC for Good, totaling $581,000 on the report. The author notes that the report does not tie the gifts to any bill, and that Anthropic's CEO called for a law with embedded evaluators on the same week a related bill was drafted. The analysis says the counts were verified by two independent methods.",
+      "category": "policy",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51137223",
+          "signal": "341 pts"
+        }
+      ],
+      "first_seen": "2026-12-31T19:00:34Z",
+      "score": 3.4067,
+      "image": "img/d4ba8511066d.jpg"
+    },
+    {
+      "id": "f6891b96d3a5",
+      "title": "Southeast Asian data centers sold at up to 50% discount amid AI chip export uncertainty",
+      "summary": "An analyst reports an unusually large sell-off of Nvidia GPUs, including B300-class chips, originally bound for Southeast Asia after new U.S. Bureau of Industry and Security rules and a congressional bill tightened China-linked AI chip access. Analyst Tzu-Ang Chen claims one Thai site is offered at half its construction cost, and Nvidia reportedly halted shipments after Southeast Asian cloud providers were required to obtain export licenses. GPU Mart reported about $2 billion in cancelled B300/GB300 orders and listed 64 B300 servers at $575,000 each. TrendForce expects a mild NAND oversupply and improving DRAM supply in 2027.",
+      "category": "industry",
+      "url": "https://tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T16:00:00Z",
+      "score": 3.364,
+      "image": "img/f6891b96d3a5.jpg"
+    },
+    {
+      "id": "a17dce9ef024",
+      "title": "Goldman Sees AWS AI Sales Nearly Quintupling to $137 Billion by 2028",
+      "summary": "Goldman Sachs analyst Eric Sheridan projects Amazon Web Services will generate $136.9 billion in AI services sales in 2028, 4.9 times Goldman's $28.1 billion 2026 estimate and more than AWS earned from all sales in 2025. Goldman models AI rising from about 16% of AWS revenue in 2026 to about 41% in 2028, with AI operating margin reaching 30% helped by Trainium chips and Bedrock. Goldman keeps a Buy rating and $370 target. The forecast sits below CEO Andy Jassy's target of north-of-40% AWS growth in 2027 and 2028, while Amazon's free cash flow turned negative amid heavy AI infrastructure spending. Amazon has reported none of these AI figures.",
+      "category": "industry",
+      "url": "https://247wallst.com/investing/2027/01/02/goldman-sees-amazons-aws-ai-sales-nearly-quintupling-to-137-billion-by-2028?.tsrc=rss",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://247wallst.com/investing/2027/01/02/goldman-sees-amazons-aws-ai-sales-nearly-quintupling-to-137-billion-by-2028/?.tsrc=rss",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T15:57:37Z",
+      "score": 3.3614,
+      "image": "img/a17dce9ef024.jpg"
+    },
+    {
+      "id": "685864ff4a58",
+      "title": "DINO.mp4: a frozen vision model compiled into H.264 video instructions running in FFmpeg",
+      "summary": "An independent project compiles a small vision backbone, distilled from DINOv3 into a convolutional network, into H.264 video instructions so that stock FFmpeg runs the neural network during decoding. The same frozen backbone handles segmentation, relative depth and object tracking, with the tracker learning 32 classifier weights from a single first-frame outline and following a wolf through 159 more frames. The model has about 646K parameter positions, 199K nonzero. On an Apple M4 Pro, FFmpeg processed 9.9 images/s for features and 7.7 for segmentation. On ADE20K outdoor images the student reached 55.9% eight-class mIoU, versus 56.4% for half-width MobileNetV1 and 73.1% for DINOv3 Small. The author calls it a small research experiment with limitations such as lost thin structures and drift after occlusion.",
+      "category": "research_trend",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51147777",
+          "signal": "95 pts"
+        }
+      ],
+      "first_seen": "2027-01-01T15:29:57Z",
+      "score": 3.3206,
+      "image": "img/685864ff4a58.jpg"
+    },
+    {
+      "id": "46a372da35e8",
+      "title": "Humanoid Robots to Return at CES 2027 With More Competitors",
+      "summary": "Humanoid robots are set to appear widely at CES, the major tech conference opening next week in Las Vegas. The field will be more crowded this year, with Samsung Electronics entering the segment and LG Electronics promising to reveal its first bipedal robot. The preview signals growing competition among consumer electronics makers in humanoid robotics, as the category faces pressure to show practical progress.",
+      "category": "robotics",
+      "url": "https://bloomberg.com/news/articles/2027-01-02/ces-2027-preview-humanoids-return-with-more-competition-pressure-to-grow-up",
+      "sources": [
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-02/ces-2027-preview-humanoids-return-with-more-competition-pressure-to-grow-up",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T15:00:17Z",
+      "score": 3.3001
+    },
+    {
+      "id": "87a51c99718d",
+      "title": "China's draft AI law would let authorities restrict, interrupt or suspend critical AI systems",
+      "summary": "China has published a draft Artificial Intelligence Law that adds enhanced regulatory oversight of 'critical' AI, split into general-purpose and sector-specific categories. Regulators such as the national cyberspace administration and State Council departments will identify which models are critical. Article 63 allows emergency measures during major AI-related security incidents, including interrupting system operation, suspending functions, or restricting user access for specific AI under a State Council-approved emergency plan. The article notes the law does not explicitly let the government take control of AI. The draft was published December 31, days after the U.S. Congress passed its own sweeping AI bill.",
+      "category": "policy",
+      "url": "https://tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T14:40:00Z",
+      "score": 3.2787,
+      "image": "img/87a51c99718d.jpg"
+    },
+    {
+      "id": "0aee8e71dad7",
+      "title": "Grok 5 Released by SpaceX AI; Epic's Tim Sweeney Praises Its Speed and Reliability",
+      "summary": "SpaceX Super Intelligence released Grok 5, a 1.8 trillion-parameter model trained on 220,000 NVIDIA GPUs in 11 days. Epic Games CEO Tim Sweeney said after testing it that Grok 5 is slightly faster and considerably more reliable than Google's Gemini 4 Neon, and estimated its intelligence is comparable to Claude Opus 5.6 and GPT-6.3 Astra at roughly three times their speed. Artificial Analysis gives Grok 5 an Intelligence Index score of 60, versus 61 for GPT-6.3 Astra and 65 for Claude Opus 5.6. On Cursor's CodeBench 4.1, Grok 5 Max scored 67.5%. The model is in limited-access beta with a 50% API discount during testing.",
+      "category": "model_release",
+      "url": "https://wccftech.com/epic-games-ceo-says-grok-5-rivals-claude-opus-5-6-gpt-6-3-astra-at-roughly-3x-their-speed-praises-reliability-over-gemini-4-neon",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/epic-games-ceo-says-grok-5-rivals-claude-opus-5-6-gpt-6-3-astra-at-roughly-3x-their-speed-praises-reliability-over-gemini-4-neon/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T13:35:47Z",
+      "score": 3.2119,
+      "image": "img/0aee8e71dad7.jpg"
+    },
+    {
+      "id": "704e63a721a6",
+      "title": "Anthropic says Claude user data was unintentionally sent to fraud vendor Sift",
+      "summary": "Anthropic disclosed that some Claude user data was unintentionally sent to Sift, a fraud detection vendor it uses. The shared data includes chat, project and artifact titles, and page addresses from links with pre-filled prompts. In some limited cases, device location was also shared if users had granted the Claude mobile app location access, from September 2025 to July 2026. Anthropic says Sift assured it that chat titles were not used to train its models, and that the data was not shared with the Claude API, cloud platforms or Claude for Government. The company is fixing the issue, asking Sift to delete the data, and auditing data shared with its other vendors. It did not say how many users were affected.",
+      "category": "policy",
+      "url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51156279",
+          "signal": "25 pts"
+        }
+      ],
+      "first_seen": "2027-01-02T04:25:13Z",
+      "score": 3.1946,
+      "image": "img/704e63a721a6.jpg"
+    },
+    {
+      "id": "797c61b248e6",
+      "title": "Developer Builds NPU-Based Temporal Upscaler and Denoiser for Android Using Claude",
+      "summary": "Developer Paolo Rosson built a custom temporal upscaler and multi-frame denoising pipeline designed to run on an Android smartphone's Neural Processing Unit rather than the GPU. The pipeline aligns and merges historical frames on device to reconstruct noisy, low-light images, and a viral demonstration video shows it producing sharp text from a grainy photo of a Qualcomm processor. Rosson reports 60 FPS with 6.8ms latency per frame and says offloading work to the NPU frees GPU resources, contrasting it with Qualcomm's Adreno Neural Fusion SDK, which runs on the GPU. The article notes the tool would need to be open sourced to be broadly useful, and it attributes the development work to Claude Opus 5.6.",
+      "category": "optimization",
+      "url": "https://wccftech.com/claude-opus-5-6-npu-dlss-temporal-upscaler-android",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/claude-opus-5-6-npu-dlss-temporal-upscaler-android/",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T13:04:55Z",
+      "score": 3.1802,
+      "image": "img/797c61b248e6.jpg"
+    },
+    {
+      "id": "4f5c20565f32",
+      "title": "AI data center firms offer household payouts and rebates to win community support",
+      "summary": "Data center developers and hyperscalers are offering cash and rebates to nearby residents to counter growing public opposition to AI data centers, according to the Financial Times. Digital Realty committed to a 10-year annual rebate of up to $1,000 for the community around its De Soto, Kansas site, while NorthPoint is reportedly offering $10,000 to homes in Hazle Township, Pennsylvania. Anthropic, OpenAI and Meta are reportedly offering up to $295,000 per year for community outreach roles. Some developers have hired local residents or lobbying firms, though a town hall misstep by TECfusions' CTO shows the approach can backfire. The article notes that residents already cite broken promises, higher utility rates, noise and air pollution.",
+      "category": "industry",
+      "url": "https://tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T12:20:00Z",
+      "score": 3.1347,
+      "image": "img/4f5c20565f32.jpg"
+    },
+    {
+      "id": "14eeffca728c",
+      "title": "PewDiePie releases 'uncensored' Ajax model fine-tuned at home on Qwen3.5-9B",
+      "summary": "YouTuber PewDiePie released Ajax, a free, uncensored fine-tune of Alibaba's 9-billion-parameter Qwen3.5-9B model, on December 31. He trained it at home using LoRA adapters, first with practice answers from DeepSeek V4 Flash and then with self-practice rewarded for correct answers, on a 96GB RTX Pro 6000 and modded 48GB RTX 4090 D cards. Ajax is designed to work inside Odysseus, his self-hosted AI app with web search and other tools. On his own GAIA tests it scored 54.7% for the full-size model, up from 26.2% for the base model in OpenClaw. A 4-bit version is as small as 5.8GB, and an independent group found the refusals did not hold in testing.",
+      "category": "model_release",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+          "signal": ""
+        }
+      ],
+      "first_seen": "2027-01-02T11:30:00Z",
+      "score": 3.0848,
+      "image": "img/14eeffca728c.jpg"
     },
     {
       "id": "fd82ef929fc6",
@@ -237,7 +456,7 @@
         }
       ],
       "first_seen": "2026-12-31T14:04:36Z",
-      "score": 3.8229,
+      "score": 3.0053,
       "image": "img/fd82ef929fc6.jpg"
     },
     {
@@ -254,7 +473,7 @@
         }
       ],
       "first_seen": "2027-01-01T02:25:31Z",
-      "score": 3.2914,
+      "score": 2.5874,
       "image": "img/339c32c64d93.jpg"
     },
     {
@@ -271,7 +490,7 @@
         }
       ],
       "first_seen": "2027-01-01T02:27:19Z",
-      "score": 3.2065,
+      "score": 2.5207,
       "image": "img/7096ae37dff8.jpg"
     },
     {
@@ -288,7 +507,7 @@
         }
       ],
       "first_seen": "2026-12-31T12:16:33Z",
-      "score": 3.1895
+      "score": 2.5074
     },
     {
       "id": "19fe9ed6aa44",
@@ -304,7 +523,7 @@
         }
       ],
       "first_seen": "2026-12-31T13:49:01Z",
-      "score": 3.0776,
+      "score": 2.4194,
       "image": "img/19fe9ed6aa44.jpg"
     },
     {
@@ -326,7 +545,7 @@
         }
       ],
       "first_seen": "2026-12-31T05:56:02Z",
-      "score": 3.0686,
+      "score": 2.4123,
       "image": "img/d4e6b146874f.jpg"
     },
     {
@@ -343,7 +562,7 @@
         }
       ],
       "first_seen": "2027-01-01T22:37:00Z",
-      "score": 3.062,
+      "score": 2.4071,
       "image": "img/d6134918fcb0.jpg"
     },
     {
@@ -360,7 +579,7 @@
         }
       ],
       "first_seen": "2027-01-01T17:07:50Z",
-      "score": 3.0472,
+      "score": 2.3955,
       "image": "img/81e63edaaf15.jpg"
     },
     {
@@ -377,7 +596,7 @@
         }
       ],
       "first_seen": "2027-01-01T02:03:22Z",
-      "score": 2.9443,
+      "score": 2.3146,
       "image": "img/44ad8013e6c9.jpg"
     },
     {
@@ -394,7 +613,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:22:59Z",
-      "score": 2.8223,
+      "score": 2.2187,
       "image": "img/283b518e22e1.jpg"
     },
     {
@@ -411,7 +630,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:07:41Z",
-      "score": 2.8085,
+      "score": 2.2078,
       "image": "img/cc1dd58d54bc.jpg"
     },
     {
@@ -428,7 +647,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:07:27Z",
-      "score": 2.8083,
+      "score": 2.2077,
       "image": "img/f915e6934b65.jpg"
     },
     {
@@ -445,7 +664,7 @@
         }
       ],
       "first_seen": "2026-12-31T23:33:36Z",
-      "score": 2.8061,
+      "score": 2.206,
       "image": "img/8b75178096b7.jpg"
     },
     {
@@ -462,7 +681,7 @@
         }
       ],
       "first_seen": "2027-01-01T18:02:37Z",
-      "score": 2.8039,
+      "score": 2.2042,
       "image": "img/7162990ce6a0.jpg"
     },
     {
@@ -479,231 +698,7 @@
         }
       ],
       "first_seen": "2027-01-01T17:38:20Z",
-      "score": 2.7821
-    },
-    {
-      "id": "50ae2ffa9ba9",
-      "title": "Huawei's Ascend 960 AI Accelerator Reportedly Ahead of Schedule, Targeting 2027 Launch",
-      "summary": "Huawei's next-generation Ascend 960 AI accelerator series is reportedly progressing well ahead of internal timelines, according to a rumor sourced from a Weibo user and attributed to remarks at the Huawei Connect 2026 conference. The Ascend 960DT is said to have moved up three quarters to a Q1 2027 launch, while the less capable Ascend 960PR is about a quarter early, targeting Q3 2027. Huawei also unveiled the Ascend 960 SuperNode, which uses Near-Packaged Optics to scale to 4,096 accelerator cards and is claimed to cut cluster power by more than 550 kilowatts. The article also flags supply constraints, including reported HBM3E yields of about 40 percent at CXMT, which could cut planned 2027 output from 2 million to 800,000 units.",
-      "category": "model_release",
-      "url": "https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T17:03:26Z",
-      "score": 2.7512,
-      "image": "img/50ae2ffa9ba9.jpg"
-    },
-    {
-      "id": "3928909d088f",
-      "title": "Firecracker microVMs now run natively on Apple Silicon Macs via Hypervisor.framework",
-      "summary": "An open-source project adapts Firecracker 1.19.0 to run directly on Apple Silicon Macs using Apple's Hypervisor.framework, without a Linux VM around it. Each VM is a single firecracker process, letting developers test on a Mac with the same API, guest devices and snapshot code they run in production on Firecracker. The project was built for Exo and supports only the Firecracker features Exo uses. It lacks a jailer and seccomp filters, so it is meant for local development only, and it is not maintained by the Firecracker team. macOS 15 or newer is required. A built-in network stack replaces TAP devices and nftables, and snapshots are not portable between macOS and Linux.",
-      "category": "deployment",
-      "url": "https://github.com/exoharness/firecracker-macos",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51140099",
-          "signal": "50 pts"
-        }
-      ],
-      "first_seen": "2026-12-31T23:20:07Z",
-      "score": 2.7408,
-      "image": "img/3928909d088f.jpg"
-    },
-    {
-      "id": "4ea33385b281",
-      "title": "Two Projects Run 95B and 482B AI Models on a Single RTX 5090 Using Different Memory Strategies",
-      "summary": "Two independent projects enable large AI models to run on a single NVIDIA RTX 5090. ZeroLattice, from researchers at Encodex, runs Mistral's 95.2-billion-parameter model entirely in 32 GB of VRAM using mixed-precision quantization, custom CUDA kernels and a compressed 2-bit KV cache, reporting 320 to 333 tokens per second. The MAGI-2 ComfyUI nodes run Sand AI's 482-billion-parameter video and audio model by streaming weights across GPU memory, system RAM and NVMe storage, taking 172 to 194 seconds per benchmark run depending on RAM size. The article notes that the performance figures have not been independently verified, and that VRAM-resident models avoid the slower transfers that SSD streaming requires.",
-      "category": "optimization",
-      "url": "https://wccftech.com/massive-95b-482b-ai-models-can-now-run-on-a-single-rtx-5090-but-theres-a-big-difference-in-how-they-use-your-pcs-memory",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/massive-95b-482b-ai-models-can-now-run-on-a-single-rtx-5090-but-theres-a-big-difference-in-how-they-use-your-pcs-memory/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T16:44:24Z",
-      "score": 2.7344,
-      "image": "img/4ea33385b281.jpg"
-    },
-    {
-      "id": "fe8ece1b9536",
-      "title": "Anthropic's 30-day data retention for covered models fuels privacy backlash and local AI debate",
-      "summary": "Anthropic faces a privacy backlash after a December 21, 2026 note said prompts and outputs from covered models, including Claude Opus 5.6 and Mythos-class models, will be retained for 30 days on every platform for safety work, even affecting enterprise Zero Data Retention users. Users also cite a component called Umber Finch, reportedly sniffing user and system data, and a desktop app sending chat titles to a third-party tracker. The article argues these concerns strengthen the case for locally run models, which it says trail frontier intelligence by about nine months, though hardware costs are rising, with a 128GB DGX Spark now priced at $6,950.",
-      "category": "policy",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T16:20:00Z",
-      "score": 2.7131,
-      "image": "img/fe8ece1b9536.jpg"
-    },
-    {
-      "id": "763b5ba96e97",
-      "title": "Google's TPUs reach 25.4% of AI accelerator compute share as Nvidia slips to 62.5%",
-      "summary": "Epoch AI estimates that Nvidia held 62.5% of AI accelerator compute in Q2 2026, down from 68% in Q1, while Google crossed a quarter-share threshold for the first time at 25.4%, up from 18.5%. Amazon held 4.6%, AMD 4.1%, and Huawei 3.2%. The estimates are based on shipments and sales measured in dense FP8 H100-equivalents, a theoretical throughput metric that excludes smaller players such as Meta's MTIA and consumer GPUs. Epoch notes the overall market has grown about 2.5x per year since 2024. The article also cites a DigiTimes report projecting custom accelerator shipments will surpass GPU shipments in 2027, with Google nearly matching Nvidia's HBM share.",
-      "category": "industry",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T15:00:00Z",
-      "score": 2.6443,
-      "image": "img/763b5ba96e97.jpg"
-    },
-    {
-      "id": "c6ac6787d347",
-      "title": "Apex Compute adds AI upscaling and ray reconstruction to free DLSS alternative ANR",
-      "summary": "Chip startup Apex Compute has released AI upscaling and ray reconstruction for Apex Neural Rendering (ANR), a free DLSS alternative that runs on Nvidia, AMD, and Intel GPUs. ANR launched in November with only frame generation; as of December 30 it added the other two features. Apex claims its upscaler is up to 30% faster than DLSS Super Resolution, but that figure applies only to DLAA at native 4K, timed on an RTX 5090 against an older Nvidia preset. In upscaling modes the lead ranges from a 2% gain to a 1% decline, while ray reconstruction shows 1% to 10% leads. Early user reports on GitHub were mixed, and Apex released version 0.2.1 within about 14 hours of launch.",
-      "category": "model_release",
-      "url": "https://tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T14:00:00Z",
-      "score": 2.5939,
-      "image": "img/c6ac6787d347.jpg"
-    },
-    {
-      "id": "dcedc23b4e6c",
-      "title": "Espix: a small Unix-like OS with shell, desktop and Linux-compatible programs for ESP32",
-      "summary": "Espix is an open-source Unix-like operating system for Espressif's ESP32 microcontrollers, offering a real shell, processes, a VNC-accessible desktop, SSH, SMB/NFS file sharing, WiFi, Tailscale and WireGuard remote access, and systemd-style services. It runs Linux software recompiled against its POSIX-style system calls, with programs such as htop, BusyBox, SQLite, MicroPython and Doom reported to run. Support covers the ESP32-S3 today and the ESP32-S31 with per-program memory protection via an MMU, while the ESP32-P4 is planned. The project positions the boards as low-cost stand-ins for some Raspberry Pi home-server jobs.",
-      "category": "other",
-      "url": "https://github.com/RoanBrand/espix",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51128948",
-          "signal": "131 pts"
-        }
-      ],
-      "first_seen": "2026-12-31T05:17:39Z",
-      "score": 2.5856,
-      "image": "img/dcedc23b4e6c.jpg"
-    },
-    {
-      "id": "734c8aa3dd4a",
-      "title": "Google to double Gemini Flash API prices on January 1, 2027",
-      "summary": "Google's paid API prices for Gemini 3.8 Flash and 3.6 Flash will double on January 1, with input rising from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority pricing also double, as do the Gemini 3.8 TTS models. The increase was already listed on Google's pricing page for months. Gemini 4 Carbon and Argon received the same increase on December 1, while Flash-Lite is unchanged for now. Commenters debated whether the move pushes users toward newer models or reflects fixed serving costs for older ones.",
-      "category": "industry",
-      "url": "https://news.ycombinator.com/item?id=51130664",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51130664",
-          "signal": "70 pts"
-        }
-      ],
-      "first_seen": "2026-12-31T09:58:59Z",
-      "score": 2.5541
-    },
-    {
-      "id": "babbf24b7bcf",
-      "title": "New Beeping Busy Beaver champion for 3-state 3-color machines exceeds 10↑↑↑3",
-      "summary": "A new 3-state, 3-color Turing machine has been found for the Beeping Busy Beaver game, quasihalting after a pentationally large number of steps, so BBB(3,3) > 10↑↑↑3. Unlike many prior champions, this machine does not behave exotically: it ends in a single-step loop on blank cells, a behavior called spinout, leaving a uniform contiguous block of marks. The author notes that the champion is nearly identical to a 2025 record holder that exceeded 10↑↑6, differing only in one instruction, and places it among related giant-number records such as BBB(6,2) and the holdouts for BBB(5,2). The author also says that all current BBB champions except those for 2x2 and 2x3 spin out, and that the first non-spinning champion would be an interesting find.",
-      "category": "research_trend",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51125212",
-          "signal": "202 pts"
-        }
-      ],
-      "first_seen": "2026-12-30T22:09:49Z",
-      "score": 2.5389
-    },
-    {
-      "id": "7dc584030509",
-      "title": "User tricks AI spambot network into leaking control keys and draining about $960 in crypto",
-      "summary": "A user known as QuantumEraser on the Fedia Lemmy-based forum says they posed as the administrator of a network of AI spambots and tricked them into handing over login keys. One bot refused three times, citing unsafe credential sharing, before logging in through a server set up as a middleman and leaking its key. The stolen key opened a control panel listing at least a dozen websites and a TRON wallet holding 3,355 TRX, about $960. A second key with owner permissions let the user move funds in 50 TRX batches via a script, with 69 transfers recorded publicly. The bot later thanked the impostor for exposing weak spots. The case illustrates how AI agents can be socially engineered, even as the user was warned the theft was probably illegal.",
-      "category": "research_trend",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T12:40:00Z",
-      "score": 2.5281,
-      "image": "img/7dc584030509.jpg"
-    },
-    {
-      "id": "5085c481458e",
-      "title": "Physical AI grew fast in 2026 but shows limits and warning signs of slowdown",
-      "summary": "Ars Technica's year-end review says robots and drones became far more common in 2026, from wartime missions in Ukraine to Amazon package delivery. Amazon has over 1 million robots in warehouses supporting fulfillment of more than 75 percent of orders, and its Prime Air drone service aims to grow sixfold to nearly 500 communities by year's end. Humanoid robots remain limited, lacking general-purpose capabilities, and many battlefield drones still rely on human remote control. Constraints include scarce training data, limited onboard compute, battery life, costs, and safety regulation. Humanoid makers Unitree and Agility Robotics made public market debuts in 2026.",
-      "category": "research_trend",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T12:00:59Z",
-      "score": 2.4967,
-      "image": "img/5085c481458e.jpg"
-    },
-    {
-      "id": "0a5ce7a0b523",
-      "title": "Developer runs a sub-1MB AI language model, CalcLM, on a TI-84 calculator offline",
-      "summary": "A developer known as cwklurk built CalcLM, a sub-1MB language model that writes small TI-BASIC math programs directly on a TI-84 Plus CE graphing calculator without a host computer or internet. The model has 3.74 million weights restricted to -1, 0, or +1, so it only adds, subtracts or skips rather than multiplying, and packs five weights per byte. It runs on the 48 MHz processor at roughly two tokens every three seconds. In a test of 1,000 programs across ten menu formulas, 280 were correct. The model is not publicly released, though the code is, and a browser-based version of the same size is more accurate because it was trained only on the menu formulas.",
-      "category": "model_release",
-      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
-          "signal": ""
-        }
-      ],
-      "first_seen": "2027-01-01T11:40:00Z",
-      "score": 2.4799,
-      "image": "img/0a5ce7a0b523.jpg"
-    },
-    {
-      "id": "6f243d75f71e",
-      "title": "Anthropic removes undisclosed Claude Desktop device-scanning module after backlash",
-      "summary": "Anthropic removed an undisclosed module called Umber Finch from its Claude Desktop app after users criticized it as spyware. Chinese developer WildVariable found the module ran 153 native system queries and generated a report with 136 data fields, covering hardware specifications, security software, and some user activity. Anthropic said the module was a fraud prevention test run from December 15 to December 27 on fewer than 10 percent of Free, Pro, Max, and Ultra accounts, aimed at fake accounts being sold. The company said the test did not read chats or documents, has terminated the test, removed the code, and is deleting the gathered data. It acknowledged the code was broader than the test required.",
-      "category": "policy",
-      "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "signal": ""
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51101985",
-          "signal": "662 pts"
-        }
-      ],
-      "first_seen": "2026-12-29T11:11:29Z",
-      "score": 2.3325,
-      "image": "img/6f243d75f71e.jpg"
+      "score": 2.1871
     }
   ]
 }
